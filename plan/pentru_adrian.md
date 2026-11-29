@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **29 nov 2026, 18:20 (executant):** S138 A gata — modulul „Kronos v2” (`module/model_v2.py`), unealta și 9 teste; pasul „ca azi” e identic cu S135 (0); SHA neschimbat; pre-înregistrarea scrisă. Probele pe placă (0′)/(2)/(3) așteaptă fereastra centrului. Raport `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`.
+
 ## 29 noiembrie 2026, 17:15 — Am pus în coadă „da”-urile tale pentru C-169: S138 (Kronos v2) și S144 (antrenarea pe 8 biți)
 
 - **Comanda C-169 (16:52 + 17:01 + 17:03) — preluată pentru partea Kronos:**

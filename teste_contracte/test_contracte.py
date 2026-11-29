@@ -97,6 +97,17 @@ MODULE = [
         marks=pytest.mark.skipif(not ARE_TORCH, reason="PyTorch nu e instalat"),
     ),
     pytest.param(
+        "model", "module.model_v2:ModelV2", {**GPT_MIC, "tokenizer": "bpe", "cale_tokenizer": "__tokenizer_mic__"},
+        marks=pytest.mark.skipif(not ARE_TORCH, reason="PyTorch nu e instalat"),
+    ),
+    pytest.param(
+        "model", "module.model_v2:ModelV2",
+        {**GPT_MIC, "tokenizer": "bpe", "cale_tokenizer": "__tokenizer_mic__", "activare": "relu2", "deplasari": False,
+         "norma": "rms", "gamma_straturi": False, "adunare_loturi": 2, "abatere_incorporari": 0.02,
+         "incalzire_secunde": 0.5, "racire_secunde": 0.5},
+        marks=pytest.mark.skipif(not ARE_TORCH, reason="PyTorch nu e instalat"),
+    ),
+    pytest.param(
         "model", "module.model_plasa_mare:ModelPlasaMare",
         {**GPT_MIC, "n_ascuns_nod": 16, "cale_tokenizer": "__tokenizer_mic__"},
         marks=pytest.mark.skipif(not ARE_TORCH, reason="PyTorch nu e instalat"),

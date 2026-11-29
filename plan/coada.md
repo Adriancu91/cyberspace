@@ -4613,7 +4613,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - aprobat de: Adrian (hub `DECIZII.md`, 24 nov 2026 21:39 — „da harta”, a treia probă în laboratorul C-163) — trecută în coadă de supraveghetor, 24 nov 2026 23:15
 
 ### S138 — C-169 piciorul M: probele „Kronos v2” din laborator: (0′) zgomotul · (2) piesele ieftine · (3) + fără γ în straturi (A: procesor · B: placa 3 × ~1 h 40 min, 07:00–23:00, în ferestrele date de centru)
-- stare A: in_lucru (executant, 29 nov 2026 17:35) — procesor (`CUDA_VISIBLE_DEVICES=-1`), doar în fișiere noi (lucru în bucăți care se pot relua: un test OS poate reporni calculatorul)
+- stare A: gata (executant, 29 nov 2026 18:20; `module/model_v2.py` + `unelte/laborator_v2.py` + 9 teste + 2 rânduri în contracte + fișa `model_v2.toml`; „ca azi” = pasul S135 (0) identic; proba de 2 min pe procesor merge la (2) și (3); SHA înainte = după 21/21; pre-înregistrarea `2026-11-29_laborator_v2.md` scrisă — B poate porni când e dată fereastra)
+- raport A: `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`
+- (istoric) stare A: in_lucru (executant, 29 nov 2026 17:35) — procesor (`CUDA_VISIBLE_DEVICES=-1`), doar în fișiere noi (lucru în bucăți care se pot relua: un test OS poate reporni calculatorul)
 - stare B: **aprobat — așteaptă fereastra centrului** (vezi „fereastra de la centru” mai jos); pornește doar după A `gata` și pre-înregistrarea scrisă
 - **fereastra de la centru:** — *(încă nedată; o scrie aici supraveghetorul când centrul de comandă o dă în hub. Cât e „—”, NU pornești B, chiar dacă placa e liberă: testele OS din C-168 au întâietate.)*
 - aprobat de: Adrian (hub `COMENZI.md` C-169 punctul 7 și `DECIZII.md`, 29 nov 2026 17:01: „Da aprob” la piciorul M = S138) — trecută în coadă de supraveghetor, 29 nov 2026 17:15
