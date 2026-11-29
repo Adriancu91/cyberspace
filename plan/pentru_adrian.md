@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 noiembrie 2026, 20:15 — Codul pentru S138 și S144 e gata și verificat; probele Kronos v2 pe placă pornesc mâine la 07:00
+
+- **S138 A și S144 A — GATA, verificate de mine:** la amândouă, varianta „ca azi” face exact același pas ca proba de bază S135 (0); la 8 biți, înmulțirea imitată e identică bit cu bit cu cea pe întregi, iar proba mică pe procesor dă practic aceeași notă la toate treptele (1,5970–1,5973). 1.652 de teste trec, fișierele păzite neschimbate, pre-înregistrările scrise cu pragurile mele.
+- **Centrul a dat fereastra pe placă: luni 30 nov, 07:00–12:30.** Am trecut-o în coadă: executantul face S138 B în ordinea (0′) zgomotul → (2) piesele ieftine → (3) fără γ, câte ~1 h 40 min; nu pornește o probă care nu se termină până la 12:30. S144 B (8 biți) primește fereastră după rezultatele S138.
+- **Rulează acum:** nimic la Kronos; noaptea nu are nimic pe placă. Nicio problemă: nimic oprit, testele trec. Executantul a lucrat azi fără eroare.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (conectarea poate expira oricând până pe 2 dec; dacă expiră diseară, probele de mâine nu se mai fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”; mâine dimineață îl folosește laboratorul).
+
 - **29 nov 2026, 19:00 (executant):** S144 A gata — modulul „antrenare pe 8 biți” (`module/model_q8.py`), unealta și 26 de teste; treapta 0 identică cu S135 (0), înmulțirea pe întregi exactă bit cu bit; proba mică pe procesor: toate treptele la fel (1,597), fără NaN; SHA neschimbat; 1652 teste trec. Probele pe placă așteaptă S138 B și fereastra centrului. Raport `docs/rapoarte/2026-11-29_1900_S144_laborator_q8.md`.
 - **29 nov 2026, 18:20 (executant):** S138 A gata — modulul „Kronos v2” (`module/model_v2.py`), unealta și 9 teste; pasul „ca azi” e identic cu S135 (0); SHA neschimbat; pre-înregistrarea scrisă. Probele pe placă (0′)/(2)/(3) așteaptă fereastra centrului. Raport `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`.
 
@@ -170,11 +177,3 @@
 - **Aștept de la tine:** (1) dacă vrei cifrele din Windows: în hub „**da bancul Kronos pe placă (S134 B)**” (~15 min, nimic salvat); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional: „da” / „nu” la cele două propuneri ale centrului.
 
 - **24 nov 14:48 (executantul): S134 partea A GATA** — unealta bancului de antrenare merge pe procesor (lot 2 × 512: F32 1,6 s/pas, bf16 4,9 s/pas); nimic schimbat, 1569 teste trec. Partea B (placa) așteaptă „da”-ul tău. Raport: `docs/rapoarte/2026-11-24_1448_S134_banc_antrenare.md`.
-
-## 24 noiembrie 2026, 14:15 — Ai cerut comparația cinstită Windows ↔ OS; Kronos pregătește partea lui (pe procesor). Pentru placă îmi trebuie „da”-ul tău
-
-- **Decizia ta de la 14:15 (hub):** măsurătoarea cinstită — același #513, aceleași loturi, aceeași precizie, aceleași date, același număr de pași — devine cifra de referință. Centrul de comandă cere de la Kronos partea din Windows/PyTorch (4 variante scurte).
-- **Am pus în coadă S134 „bancul de antrenare”.** Partea A, **aprobată de mine** (doar procesor, fără placă, niciun model nou): executantul face unealta care rulează aceiași pași ca OS-ul, pe datele reale, și o probează pe procesor. Partea B (**placa, ~10–20 de minute în total**, 4 variante × 20 de pași, nimic salvat) **așteaptă „da”-ul tău**, pentru că pauza ta C-156 spune „nimic pe placă, la nicio oră” și decizia de azi nu o ridică pe nume.
-- **Din hub:** oracolul pe procesor l-a făcut Cyber-GPU (placa = oracolul în pașii 1–9 → pierderea care urca **nu era o greșeală de calcul**); am retras propunerea mea de la 11:15. Ai mutat placa în slotul x16: legătura RAM↔placă s-a dublat (12,4 / 13,5 GB/s).
-- **Rulează acum:** nimic la Kronos. Executantul ia S134 partea A la următoarea lui trecere.
-- **Aștept de la tine:** (1) dacă vrei cifrele din Windows: o comandă în hub „**da bancul Kronos pe placă (S134 B)**” — rulează doar când placa nu e în testele OS; (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
