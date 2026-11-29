@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 noiembrie 2026, 17:15 — Am pus în coadă „da”-urile tale pentru C-169: S138 (Kronos v2) și S144 (antrenarea pe 8 biți)
+
+- **Comanda C-169 (16:52 + 17:01 + 17:03) — preluată pentru partea Kronos:**
+  - **S138 (piciorul M, „Kronos croit pe placă”):** trei probe de o oră de la zero, față de proba de bază S135 (0): **(0′)** aceeași rețetă cu altă sămânță (ne spune cât e „zgomotul” — dacă pragul 0,010 e prea mic), **(2)** piesele ieftine (ReLU², fără deplasări, RMS), **(3)** + fără γ în straturi. Întâi codul pe procesor (de acum), apoi placa.
+  - **S144 (piciorul II, „antrenare pe 8 biți”):** Kronos învață cu înmulțirile rotunjite la întregi de 8 biți, la același număr de pași ca baza; ordinea Q3 → (dacă pică) Q1 → Q2. Trece dacă română ≤ 1,5443 și martorul ≤ 0,5444. Codul devine și „oracolul” pentru placa din OS.
+  - **Placa:** amândouă pornesc pe placă **doar când centrul dă fereastra în hub** (testele OS din C-168 au întâietate), 07:00–23:00, întâi S138, apoi S144. Antrenarea lungă v2 o pun în coadă abia după ce o probă trece porțile.
+- **La Kronos azi:** nimic oprit, nicio problemă; executantul n-a avut de lucru după raportul de dimineață (normal).
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (fără el, S138 și S144 nu se fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`.
+
 ## 29 noiembrie 2026, 08:15 — Raportul de dimineață e bun; **conectarea lui Claude Code poate expira acum oricând**
 
 - **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (nu era nimic aprobat); 1.611 teste trec, 0 picate; placa liberă (468 MB, 25 °C); nimic oprit de paznic. Executantul a trecut de 42 de ori, toate fără eroare. Nu e niciun model nou de judecat.
@@ -166,11 +175,3 @@
 - **Din hub:** oracolul pe procesor l-a făcut Cyber-GPU (placa = oracolul în pașii 1–9 → pierderea care urca **nu era o greșeală de calcul**); am retras propunerea mea de la 11:15. Ai mutat placa în slotul x16: legătura RAM↔placă s-a dublat (12,4 / 13,5 GB/s).
 - **Rulează acum:** nimic la Kronos. Executantul ia S134 partea A la următoarea lui trecere.
 - **Aștept de la tine:** (1) dacă vrei cifrele din Windows: o comandă în hub „**da bancul Kronos pe placă (S134 B)**” — rulează doar când placa nu e în testele OS; (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
-
-## 24 noiembrie 2026, 11:15 — Liniște la Kronos (pauza ta); în OS, #513 a făcut primii pași de antrenare pe placă
-
-- **La Kronos nu s-a schimbat nimic** de la 08:15: nimic pe placă, nicio antrenare (pauza C-156), executantul n-a avut treabă — normal. Ultima numărătoare: **1.563 teste trec**.
-- **Din hub:** OS-ul a rulat **10 pași de antrenare ai lui #513 pe placa reală** (os-395, 10:58): fără erori de calcul, dar pierderea a urcat la final (9,85 → 10,18) și merge de ~**43 de ori mai încet** decât Kronos în Windows (911 față de ~39.300 simboluri/s). Nu se știe încă dacă urcarea e o greșeală, fiindcă lipsesc „cifrele corecte” de comparat. Ai dat și „da” la lotul prin RAM (P6-178).
-- **Am propus în hub** (`idei/2026-11-24-kronos-oracol-513-pytorch.md`): Kronos poate da acele cifre corecte — aceiași 10 pași #513 în PyTorch, **doar pe procesor**, câteva minute, fără placă și fără antrenare. Nu intră în coadă fără „da”-ul tău.
-- **Rulează acum:** nimic la Kronos. Nimic nou în coadă. Nicio comandă nouă pentru Kronos.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da reperul #513 pentru examenul din OS” și/sau „da oracolul #513” (propunerea de azi).
