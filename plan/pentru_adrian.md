@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 noiembrie 2026, 08:15 — Raportul de dimineață e bun; **conectarea lui Claude Code poate expira acum oricând**
+
+- **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (nu era nimic aprobat); 1.611 teste trec, 0 picate; placa liberă (468 MB, 25 °C); nimic oprit de paznic. Executantul a trecut de 42 de ori, toate fără eroare. Nu e niciun model nou de judecat.
+- **REZOLVAT (întrebarea din raport, punctul 4):** supraveghetorul rulează; de ieri de la 14:15 n-a lăsat commit pentru că n-a fost nimic nou (așa e regula). Nu trebuie verificat nimic.
+- **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS (acum os-521). **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (de azi până pe 2 dec se poate opri oricând tot: executantul, supraveghetorul, raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
+
 ## 28 noiembrie 2026, 14:15 — OS-ul a antrenat Kronos pe datele lui adevărate și a ieșit EXACT ca la noi
 
 - **Rezultatul OS-ului (os-507, 28 nov ~11:15), verificat de mine cu cifrele:** pornit din greutățile #513 copiate de Kronos pe stick (S143) și pe loturile reale (S141), OS-ul a dat **aceleași numere** ca „oracolul” nostru PyTorch la primii 10 pași: lot 2 pasul 1 = 1,067859 (la noi 1,067867), lot 6 = 1,010690 (la noi 1,010662); abaterea cea mai mare 5,2e-5, mult sub pragul 1e-3. Deci partea Kronos din planul de reparație (C-168) și-a făcut treaba. Sursa: hub `rezultate/2026-11-28-workstation-os507-date-reale-si-atentia-in-pas/REZULTAT.md`.
@@ -167,11 +174,3 @@
 - **Am propus în hub** (`idei/2026-11-24-kronos-oracol-513-pytorch.md`): Kronos poate da acele cifre corecte — aceiași 10 pași #513 în PyTorch, **doar pe procesor**, câteva minute, fără placă și fără antrenare. Nu intră în coadă fără „da”-ul tău.
 - **Rulează acum:** nimic la Kronos. Nimic nou în coadă. Nicio comandă nouă pentru Kronos.
 - **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da reperul #513 pentru examenul din OS” și/sau „da oracolul #513” (propunerea de azi).
-
-## 24 noiembrie 2026, 08:15 — Raportul de dimineață e bun; în OS, pasul de antrenare a devenit de ~89 de ori mai rapid
-
-- **Raportul de dimineață (06:49) e la locul lui și e bun:** noaptea n-a rulat nimic pe placă (pauza ta C-156 respectată), **1.563 teste trec**, 0 picate; placa liberă și rece (460 MB, 27 °C); disc C ~139 GB liberi. Nu e verdict azi. Calculatorul a repornit de 6 ori din ieri dimineață (ultima la 05:24), cel mai probabil din testele OS-ului pe placă — la Kronos n-a stricat nimic.
-- **Din hub (doar de știut):** OS-ul a tăiat pasul de antrenare al modelului mic de la ~370 ms la **4,15 ms** (os-390, 07:37 — ~15.400 simboluri/s, aceleași numere ca verificarea pe procesor). Comparația corectă cu Kronos din Windows (~39.300 simb/s) vine abia cu un pas al lui #513 pe placă. Kronos n-are nimic de făcut.
-- **Rulează acum:** nimic la Kronos. Nimic nou în coadă. Nicio comandă nouă pentru Kronos.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov** (mai sunt 5 zile); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace` (actualizarea automată a picat iar azi la 06:40 din cauza asta); (3) opțional: „da reperul #513 pentru examenul din OS”.
-
