@@ -4788,7 +4788,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - aprobat de: supraveghetor, 28 nov 2026 05:15, ca pas pregătitor al comenzii lui **Adrian C-168 punctul 2** (27 nov 17:57 + 20:00). Adrian o poate opri cu un rând în hub.
 
 ### S144 — C-169 piciorul II: LABORATORUL „ANTRENARE PE 8 BIȚI” — învață Kronos la fel de bine cu înmulțirile pe întregi de 8 biți? Q3 → (Q1 → Q2) (A: procesor · B: placa, ~1 h 40 min – 3 h pe probă, 07:00–23:00, în ferestrele date de centru, DUPĂ S138 B)
-- stare A: **aprobat** — procesor (`CUDA_VISIBLE_DEVICES=-1`), după S138 A `gata` (ori în paralel, dacă S138 A așteaptă ceva), doar în fișiere noi, în bucăți care se pot relua
+- stare A: in_lucru (executant, 29 nov 2026 18:35) — procesor (`CUDA_VISIBLE_DEVICES=-1`), S138 A `gata`; placa liberă 483 MB / 25 °C, nimic altceva în lucru
+- (istoric) stare A: **aprobat** — procesor (`CUDA_VISIBLE_DEVICES=-1`), după S138 A `gata` (ori în paralel, dacă S138 A așteaptă ceva), doar în fișiere noi, în bucăți care se pot relua
 - stare B: **aprobat — așteaptă fereastra centrului și S138 B `gata`**; pornește doar după A `gata` și pre-înregistrarea scrisă
 - **fereastra de la centru:** — *(încă nedată; o scrie aici supraveghetorul. Cât e „—”, NU pornești B.)*
 - aprobat de: Adrian (hub `COMENZI.md` C-169 punctul 4 și `DECIZII.md`, 29 nov 2026 16:52; planul `idei/2026-11-29-centru-calcul-propriu.md`, „Piciorul II”) — trecută în coadă de supraveghetor, 29 nov 2026 17:15
