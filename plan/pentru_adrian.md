@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **29 nov 2026, 19:00 (executant):** S144 A gata — modulul „antrenare pe 8 biți” (`module/model_q8.py`), unealta și 26 de teste; treapta 0 identică cu S135 (0), înmulțirea pe întregi exactă bit cu bit; proba mică pe procesor: toate treptele la fel (1,597), fără NaN; SHA neschimbat; 1652 teste trec. Probele pe placă așteaptă S138 B și fereastra centrului. Raport `docs/rapoarte/2026-11-29_1900_S144_laborator_q8.md`.
 - **29 nov 2026, 18:20 (executant):** S138 A gata — modulul „Kronos v2” (`module/model_v2.py`), unealta și 9 teste; pasul „ca azi” e identic cu S135 (0); SHA neschimbat; pre-înregistrarea scrisă. Probele pe placă (0′)/(2)/(3) așteaptă fereastra centrului. Raport `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`.
 
 ## 29 noiembrie 2026, 17:15 — Am pus în coadă „da”-urile tale pentru C-169: S138 (Kronos v2) și S144 (antrenarea pe 8 biți)

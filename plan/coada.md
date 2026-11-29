@@ -4788,7 +4788,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - aprobat de: supraveghetor, 28 nov 2026 05:15, ca pas pregătitor al comenzii lui **Adrian C-168 punctul 2** (27 nov 17:57 + 20:00). Adrian o poate opri cu un rând în hub.
 
 ### S144 — C-169 piciorul II: LABORATORUL „ANTRENARE PE 8 BIȚI” — învață Kronos la fel de bine cu înmulțirile pe întregi de 8 biți? Q3 → (Q1 → Q2) (A: procesor · B: placa, ~1 h 40 min – 3 h pe probă, 07:00–23:00, în ferestrele date de centru, DUPĂ S138 B)
-- stare A: in_lucru (executant, 29 nov 2026 18:35) — procesor (`CUDA_VISIBLE_DEVICES=-1`), S138 A `gata`; placa liberă 483 MB / 25 °C, nimic altceva în lucru
+- stare A: gata (executant, 29 nov 2026 19:00; `module/model_q8.py` + `unelte/laborator_q8.py` + 26 teste + 2 rânduri în contracte + fișa `model_q8.toml`; treapta 0 = pasul S135 (0) identic; produsul întreg = int64 bit cu bit (K până la 3.072, ±127); programul ratei din (0): încălzire 143, răcire de la 2.148; semnalul ieftin 1.000 pași, 2 × 64: validare Q0 1,5972 · Q1 1,5970 · Q2 1,5971 · Q3 1,5973, fără NaN; SHA 21/21 neschimbat; **1652 teste trec, 1 sărit**; pre-înregistrarea `2026-11-29_laborator_q8.md` scrisă — B așteaptă S138 B `gata` și fereastra centrului)
+- raport A: `docs/rapoarte/2026-11-29_1900_S144_laborator_q8.md`
+- (istoric) stare A: in_lucru (executant, 29 nov 2026 18:35) — procesor (`CUDA_VISIBLE_DEVICES=-1`), S138 A `gata`; placa liberă 483 MB / 25 °C, nimic altceva în lucru
 - (istoric) stare A: **aprobat** — procesor (`CUDA_VISIBLE_DEVICES=-1`), după S138 A `gata` (ori în paralel, dacă S138 A așteaptă ceva), doar în fișiere noi, în bucăți care se pot relua
 - stare B: **aprobat — așteaptă fereastra centrului și S138 B `gata`**; pornește doar după A `gata` și pre-înregistrarea scrisă
 - **fereastra de la centru:** — *(încă nedată; o scrie aici supraveghetorul. Cât e „—”, NU pornești B.)*
