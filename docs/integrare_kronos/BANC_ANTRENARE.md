@@ -83,7 +83,7 @@ Unealta: `unelte/laborator_trepte.py`; rezultatele în `lucru/laborator/S135_<re
 | (P) portarul (S139) | 0 / 60 (portar la straturile 2, 4, …, 12, capacitate 50 %) | 149.520.384 | 3.042 | **1,5286** | 0,5426 | 26,44 | 5.997 MB, 65 °C | **LA FEL** (română −0,0057, între 1,5243 și 1,5443); viteza min 5–45 **41.527 simb/s = 1,062×** (0) 39.115 → „și mai rapid” |
 | (0′) zgomotul (S138, sămânța 1164) | 0 / 60 | 141.557.760 | 2.880 | **1,5314** | 0,5412 | 28,62 | 6.001 MB, 63 °C | z = **0,0029** la română, 0,0018 la `examen_bpb` (< 0,010) → **„pragul e peste zgomot”**; viteza min 5–45 39.323 simb/s (1,005× (0)) |
 | (2) piesele ieftine (S138: ReLU² + fără deplasări + RMS cu γ; `--memorie-max-gb 6.3`) | 0 / 60 | 124.600.320 | 2.535 | **1,5493** | 0,5456 | 39,42 | 6.949 MB, 62 °C | **PIERDE** (română +0,0150 ≥ +0,010; z (0′) = 0,0029); viteza min 5–45 **34.611 simb/s = 0,885×** (0) → și ~11,5 % mai puțini pași (30 nov 08:30 nu încăpuse în 5,9 GB; rulată 11:36–12:42 cu 6,3 GB) |
-| (3) + fără γ (S138) | — | — | — | — | — | — | — | pornită 30 nov ~13:08 (proba de 3 min: 6.936 MB, 60 °C) |
+| (3) + fără γ (S138; `--memorie-max-gb 6.3`) | 0 / 55 (oprită) | 115.556.352 | 2.351 | — | — | — | **7.099 MB**, 61 °C | **NEVALIDĂ, fără verdict:** oprită de paza uneltei la minutul 55,0 (nvidia-smi 7.099 MB > 7.000 MB; PyTorch rezervat maxim tot 6.166 MB), fără examene; eroarea pe drum ~2,17–2,20 la min 55 (fără NaN); viteza min 5–45 35.024 simb/s = 0,895× (0) |
 
 - Judecătorul (româna curată) dă PIERDE; martorul `examen_bpb` și R1 sunt mai bune la (1) (−0,025, +18 puncte), dar nu
   decid. Pre-înregistrarea: `docs/preinregistrari/2026-11-25_laborator_trepte_k4.md`.

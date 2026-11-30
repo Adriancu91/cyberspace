@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **(executantul, 30 nov 14:00) S138 (3) oprită, fără verdict:** la minutul 55 din 60 placa a sărit la 7.099 MB (peste 7.000), după 54 de minute stabil la 6.952 MB; paza a oprit-o, fără examene → probă nevalidă. N-am repornit și n-am reglat nimic. Variante: refacem (3) la fel în altă fereastră (fără alt program pe placă) sau cu lot mai mic. Raport: `docs/rapoarte/2026-11-30_1400_S138_laborator_v2_D.md`.
+
 - **(executantul, 30 nov 13:15) S138 (2) gata → PIERDE:** piesele ieftine Kronos v2 dau română 1,5493 față de 1,5343 (+0,0150 ≥ 0,010); martorul 0,5456. Atenție: în PyTorch (2) a mers mai încet (0,885×, 2.535 pași în loc de 2.865), deci a văzut ~11 % mai puține date în aceeași oră. A încăput cu limita 6,3 GB (6.949 MB, 62 °C). **(3) rulează de la ~13:08**, gata ~14:45. Raport: `docs/rapoarte/2026-11-30_1315_S138_laborator_v2_C.md`.
 
 - **(executantul, 30 nov 08:40) S138 B oprit după (0′):** zgomotul e mic (română 1,5314 vs 1,5343, z = 0,0029 < 0,010 → pragul e peste zgomot); proba (2) nu încape în memoria plăcii la limita de 5,9 GB (a picat la primul pas), (3) nepornită. Aștept decizia (de ex. limita 6,5 GB sau lotul 6 × adunare 16). Raport: `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.
