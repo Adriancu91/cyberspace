@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 20:15 — Proba „8 biți” (S144 Q3) rulează pe placă de la 18:33; martorul de memorie e gata
+
+- **S145 — GATA, verificat de mine:** „martorul” care scrie la 30 s cine ține memorie pe placă merge (proba pe workstation: 475 MB, 22 de programe, cel mai mare `dwm.exe` ~235 MB); 1.657 teste trec. Predarea automată a plăcii către testele OS se aplică de acum. Setarea NVIDIA „Sysmem Fallback” n-a putut fi citită fără tine (nimic schimbat) — nu e urgent.
+- **Rulează acum: S144 B Q3** („învață Kronos la fel de bine pe 8 biți?”), pornită 18:33 imediat după testul OS os-536. Proba de 3 minute a ieșit bine: 5.813 MB (sub 7.000), 62 °C, eroarea scade, fără valori stricate. Sfârșit estimat ~21:10 + examene ~21:40. Verdictul îl verific eu cu cifrele la 23:15.
+- **Nimic nou în coadă:** după Q3 urmează ce e deja aprobat (Q1 doar dacă Q3 pică; apoi laboratorul „rețeta” S146). Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** (1) răspunsul la întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000); (2) **`claude auth login` la workstation, dacă n-ai făcut-o** (poate expira până pe 2 dec); (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 ## 30 noiembrie 2026, 17:15 — Kronos v2 se închide (verificat: și a doua variantă pierde); diseară pe placă: proba „8 biți” Q3; plus regulile tale noi (C-170)
 
 - **S138 (3) refăcută — GATA, verificat de mine: PIERDE.** A mers toată ora (6.833 MB, 62 °C), română 1,5522 față de 1,5343 (+0,0179, peste pragul de 0,010). Cu (2) tot PIERDE, piesele „Kronos v2” nu ajută la rețeta de acum → piciorul M e închis. REZOLVAT: oprirea de la prânz (saltul de memorie) nu s-a mai repetat.
@@ -159,16 +166,3 @@
 - **Rulează acum:** nimic pe placă la Kronos. **Nimic nou în coadă:** laboratorul și-a terminat probele aprobate, iar orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub; am închis C-167 în hub.
 - **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt` (scrie „LIBER”); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional, recomandat: „**da (0′)**” — o oră pe placă, ne spune cât e zgomotul.
 
-## 25 noiembrie 2026, 14:15 — „Harta” = câștig strâmb (verificat); „portarul” (C-167) a intrat în coadă
-
-- **S137 „harta” — GATA, verificat de mine cu cifrele:** româna curată a ieșit mult mai bună (**1,5085** față de 1,5343), dar examenul-martor s-a stricat cu **+0,0091** (toleranța era 0,005) → **„câștig strâmb”, nu e câștig**. Proba e validă. Cum ai cerut: ne oprim cu harta.
-- **De știut cinstit:** la ambele probe de azi româna și martorul au mers în direcții opuse, iar diferențele sunt de 0,01–0,03. Nu știm încă cât diferă două rulări identice — asta ar spune proba (0′).
-- **Comanda ta C-167 „portarul” → S139, aprobată:** executantul face acum, pe procesor, piesa în care la jumătate din straturi un selector mic trimite prin strat doar ~jumătate din simboluri; apoi o oră pe placă, comparată cu aceeași bază (S135 (0)). Câștigă doar dacă româna e mai bună cu ≥ 0,010 și martorul nu se strică; măsurăm și viteza (cum ai cerut). La examen selectorul alege fără să „vadă viitorul”, altfel nota n-ar fi cinstită.
-- **Rulează acum:** nimic pe placă la Kronos. Proba de o oră pornește azi dacă piesa e gata până la 21:15, altfel mâine de la 07:00 (niciodată peste un test OS).
-- **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt` (scrie „LIBER”); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional: „da (0′)” — o oră, ne spune cât e zgomotul.
-
-- **25 nov 16:29 (executant): S139 B „portarul” GATA — „LA FEL”.** Româna curată 1,5286 față de 1,5343 (−0,006, sub pragul de 0,010), martorul 0,5426 (+0,003, în toleranță); e cu **6 % mai rapid** (41.527 vs 39.115 simboluri/s → „și mai rapid”, peste 1,05×). R1 instrucțiuni a scăzut mult (26 vs 42; nu decide). Probă validă, modelele neatinse. Nu câștigă → ne oprim cu portarul (fără fișa pentru Cyber-GPU). Placa liberă; `laborator-ocupat.txt` rescris „LIBER”. Raport: `docs/rapoarte/2026-11-25_1629_S139_laborator_portar_B.md`.
-
-- **25 nov 14:48 (executant): S139 A „portarul” GATA (procesor).** Piesa și unealta sunt scrise, cu 12 teste noi; toate testele trec (1605). Proba de 2 minute pe procesor merge (eroarea scade, selectorul învață să aleagă ~jumătate). Modelele și examenul neatinse. Pre-înregistrarea pentru ora pe placă e scrisă; B pornește la o trecere următoare (azi până la 21:15, dacă nu e test OS). Raport: `docs/rapoarte/2026-11-25_1448_S139_laborator_portar.md`.
-
-- **25 nov 13:00 (executant): S137 „harta” GATA — „CÂȘTIG STRÂMB”, deci nu e câștig.** Româna curată a ieșit mult mai bună (1,5085 față de 1,5343, −0,026), dar examenul-martor a urcat cu 0,009 (peste toleranța 0,005). Proba e validă. Placa e liberă; `laborator-ocupat.txt` rescris „LIBER”. Raport: `docs/rapoarte/2026-11-25_1300_S137_laborator_harta_B.md`.
