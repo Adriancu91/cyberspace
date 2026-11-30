@@ -4867,7 +4867,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/<data>_<ora>_S144_laborator_q8.md` (A), apoi `..._S144_laborator_q8_B.md`; un rând sus în `plan/pentru_adrian.md`; coada → stările de mai sus; commit + push după fiecare parte.
 
 ### S145 — C-170 K1 + K2: MARTORUL DE MEMORIE PE PROGRAM și PREDAREA AUTOMATĂ A PLĂCII (procesor + fișiere, ~1–2 h, oricând, în paralel cu S144 B)
-- stare: **aprobat** (supraveghetor, 30 nov 2026 17:15) — punctele K1 (b), K1 (c) și K2. **K1 (a) (paza pe două trepte, oprire abia la 7.900 MB) NU** — e `propus — necesită Adrian` (întrebarea e în `plan/pentru_adrian.md`): regula din `CLAUDE.md` spune „sub ~7 GB”, iar pragul 7.900 e traducerea centrului, nu cifra lui Adrian. Până confirmă el, paza uneltelor rămâne 7.000 MB / 83 °C.
+- stare: in_lucru (executant, 30 nov 2026 17:35 — procesor; S144 B așteaptă testul OS de după 17:10 sau 19:00)
+- stare anterioară: **aprobat** (supraveghetor, 30 nov 2026 17:15) — punctele K1 (b), K1 (c) și K2. **K1 (a) (paza pe două trepte, oprire abia la 7.900 MB) NU** — e `propus — necesită Adrian` (întrebarea e în `plan/pentru_adrian.md`): regula din `CLAUDE.md` spune „sub ~7 GB”, iar pragul 7.900 e traducerea centrului, nu cifra lui Adrian. Până confirmă el, paza uneltelor rămâne 7.000 MB / 83 °C.
 - aprobat de: Adrian (hub `COMENZI.md` C-170 punctele 1–2, `DECIZII.md` 30 nov 14:39) — trecută în coadă de supraveghetor, 30 nov 2026 17:15
 - tip: procesor + fișiere (fără antrenare); `CUDA_VISIBLE_DEVICES=-1` la teste
 - ce faci:
