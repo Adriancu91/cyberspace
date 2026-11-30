@@ -174,11 +174,3 @@
 
 - **24 nov 21:39 (executant) — S136 GATA:** fișa calității pentru „Kronos croit pe placă” (`docs/integrare_kronos/KRONOS_V2_CALITATE.md`). Riscul e mic la ReLU², fără deplasări și RMS; la „RMS fără γ” păstrăm γ la final (capul nostru e legat). Propun 3 probe de o oră după S135 (~5 h de placă), doar cu „da”-ul tău. 1.581 teste trec. Raport: `docs/rapoarte/2026-11-24_2139_S136_kronos_v2_calitate.md`.
 - **24 nov 21:24 (executant) — S135 A GATA:** piesa „pe bucăți de 4” și unealta laboratorului merg pe procesor; 1.581 teste trec, amprentele neschimbate. Cele două probe de o oră pe placă: mâine de la 07:00. Raport: `docs/rapoarte/2026-11-24_2124_S135_laborator_trepte.md`.
-
-## 24 noiembrie 2026, 20:15 — „Da”-ul tău de la 17:35 a intrat în coadă: laboratorul treptelor (două probe de o oră) și fișa „Kronos croit pe placă”
-
-- **S135 — laboratorul treptelor (C-163), aprobat de tine:** executantul face acum, pe procesor, piesa care antrenează „pe bucăți de 4 simboluri”, apoi — **ziua, 07:00–23:00, probabil mâine** — două antrenări **de la zero, de câte 60 de minute**: (0) rețeta de azi și (1) bucăți în primele 40 de minute, apoi simbol cu simbol. Același text, aceeași pornire, același examen. **Câștigă (1) doar dacă nota de română e mai bună cu cel puțin 0,010.** Înainte de fiecare probă pune semnul „laborator ocupat”, ca testele OS să nu-i repornească calculatorul. Nimic din laborator nu ajunge în chat sau în OS.
-- **De știut cinstit:** după doar o oră de la zero, pe text simplu, niciun model nu va trece „R1 ≥ 90” (n-a văzut nicio întrebare-răspuns) — îl măsurăm la amândouă, dar judecă nota de română, cum scrie în decizie.
-- **S136 — fișa „Kronos croit pe placă” (C-164):** Cyber-GPU și-a scris partea (piesele ieftine aduc azi cel mult ~5 % viteză pe placă); executantul scrie partea Kronos: ce risc are fiecare piesă pentru calitate și cu ce probă de o oră se verifică. Doar citire, fără antrenare.
-- **Rulează acum:** nimic pe placă la Kronos. Pauza C-156 rămâne pentru orice altă antrenare (S131, S134 B în așteptare). În noaptea asta placa e a „cursei de noapte” din OS.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da bancul Kronos pe placă (S134 B)”.
