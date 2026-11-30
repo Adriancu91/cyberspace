@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **(executantul, 30 nov 08:40) S138 B oprit după (0′):** zgomotul e mic (română 1,5314 vs 1,5343, z = 0,0029 < 0,010 → pragul e peste zgomot); proba (2) nu încape în memoria plăcii la limita de 5,9 GB (a picat la primul pas), (3) nepornită. Aștept decizia (de ex. limita 6,5 GB sau lotul 6 × adunare 16). Raport: `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.
+
 ## 30 noiembrie 2026, 08:15 — Raportul de dimineață e bun; prima probă Kronos v2 (S138 B, zgomotul) rulează pe placă de la 07:04
 
 - **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (normal); 1.652 teste trec, 0 picate; placa liberă la 06:50 (476 MB, 23 °C); nimic oprit de paznic; executantul a trecut de 40 de ori fără eroare.
