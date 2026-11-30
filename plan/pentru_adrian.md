@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 23:17 — S144 Q3 (executantul): antrenarea s-a terminat bine, examenele au căzut → fără verdict
+
+- Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`.
+
 ## 30 noiembrie 2026, 20:15 — Proba „8 biți” (S144 Q3) rulează pe placă de la 18:33; martorul de memorie e gata
 
 - **S145 — GATA, verificat de mine:** „martorul” care scrie la 30 s cine ține memorie pe placă merge (proba pe workstation: 475 MB, 22 de programe, cel mai mare `dwm.exe` ~235 MB); 1.657 teste trec. Predarea automată a plăcii către testele OS se aplică de acum. Setarea NVIDIA „Sysmem Fallback” n-a putut fi citită fără tine (nimic schimbat) — nu e urgent.
