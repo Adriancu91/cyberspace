@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 08:15 — Raportul de dimineață e bun; prima probă Kronos v2 (S138 B, zgomotul) rulează pe placă de la 07:04
+
+- **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (normal); 1.652 teste trec, 0 picate; placa liberă la 06:50 (476 MB, 23 °C); nimic oprit de paznic; executantul a trecut de 40 de ori fără eroare.
+- **Rulează acum: S138 B, proba (0′)** („aceeași rețetă, altă sămânță” — ne spune cât e zgomotul), pornită la 07:04 în fereastra centrului. Proba de 3 minute: 5.973 MB (sub 7.000) și 61 °C (sub 83), eroarea scade normal (7,98 → 6,10); fișierele păzite neschimbate. Sfârșit estimat ~08:44, apoi (2) și (3) până la 12:30. Verdictele le verific eu cu cifrele, la 11:15 și 14:15.
+- **Nimic nou în coadă** (S144 B așteaptă rezultatele S138 și fereastra centrului). Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră conectarea, se opresc probele de azi și tot restul); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`. (Fișierul `laborator-ocupat.txt` nu-l mai șterge: acum îl folosește proba.)
+
 ## 30 noiembrie 2026, 05:15 — Liniște la Kronos; placa e liberă pentru probele S138 de la 07:00
 
 - **La Kronos:** nimic nou de la 02:15 (normal, noaptea n-avea nimic de făcut); nimic oprit de paznic, nicio sarcină picată. Nicio comandă nouă pentru Kronos în hub.
@@ -162,15 +169,3 @@
 - **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da probele v2 (S138)”.
 
 - **25 nov 00:05 (executant) — S137 A GATA:** piesa „harta textului” și unealta ei merg pe procesor; harta de referință cu #513 e făcută (7 min; ușor = poveștile pentru copii, greu = literatură veche, diacritice stricate, spam); 1.590 teste trec, amprentele neschimbate. Proba de o oră pe placă vine după cele două probe S135 de azi. Raport: `docs/rapoarte/2026-11-25_0005_S137_laborator_harta.md`.
-
-## 24 noiembrie 2026, 23:15 — Piesa „pe bucăți” și fișa Kronos v2 sunt gata (verificate); „harta textului” a intrat în coadă ca a treia probă
-
-- **S135 partea A — GATA, verificat:** piesa care antrenează „pe bucăți de 4” și unealta laboratorului merg pe procesor; **1.581 teste trec**, amprentele modelelor și ale examenului identice. **Mâine de la 07:00** executantul rulează pe placă cele două probe de câte o oră: (0) rețeta de azi și (1) pe bucăți.
-- **S136 — GATA, verificat:** fișa „calitate” pentru Kronos v2 — riscul e mic la toate piesele ieftine (ReLU², fără deplasări, RMS); o singură capcană (RMS fără γ cu capul nostru legat → γ păstrat la final). Am copiat coloanele în fișa comună din hub.
-- **„Da harta” de la 21:39 → S137 în coadă:** a treia probă de o oră, după cele două de mâine: modelul ia mai des bucățile de text din care mai are de învățat (scor = pierderea de acum minus cea a lui #513, ca să nu fugă după „zgomot”). Câștigă doar dacă nota de română e mai bună cu cel puțin 0,010 și martorul nu se strică.
-- **Propus, nu pornit (S138):** probele v2 din fișă — (0′) aceeași rețetă cu altă sămânță (ne spune cât e „zgomotul”), (2) piesele ieftine, (3) + fără γ; ~5 h de placă.
-- **Rulează acum:** nimic la Kronos; noaptea placa e a cursei OS-ului.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „**da (0′)**” sau „**da probele v2 (S138)**” în hub; „da bancul Kronos pe placă (S134 B)” rămâne opțional.
-
-- **24 nov 21:39 (executant) — S136 GATA:** fișa calității pentru „Kronos croit pe placă” (`docs/integrare_kronos/KRONOS_V2_CALITATE.md`). Riscul e mic la ReLU², fără deplasări și RMS; la „RMS fără γ” păstrăm γ la final (capul nostru e legat). Propun 3 probe de o oră după S135 (~5 h de placă), doar cu „da”-ul tău. 1.581 teste trec. Raport: `docs/rapoarte/2026-11-24_2139_S136_kronos_v2_calitate.md`.
-- **24 nov 21:24 (executant) — S135 A GATA:** piesa „pe bucăți de 4” și unealta laboratorului merg pe procesor; 1.581 teste trec, amprentele neschimbate. Cele două probe de o oră pe placă: mâine de la 07:00. Raport: `docs/rapoarte/2026-11-24_2124_S135_laborator_trepte.md`.
