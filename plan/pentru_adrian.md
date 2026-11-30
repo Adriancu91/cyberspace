@@ -4,7 +4,15 @@
 
 ## 30 noiembrie 2026, 23:17 — S144 Q3 (executantul): antrenarea s-a terminat bine, examenele au căzut → fără verdict
 
-- Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`.
+- Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`. (Scris înainte să văd nota supraveghetorului de la 23:15 de mai jos; varianta lui — doar examenele pe modelul salvat — e „1”.)
+
+## 30 noiembrie 2026, 23:15 — Antrenarea „8 biți” (Q3) s-a terminat, dar examenele au căzut; executantul nu mai trimite nimic pe GitHub din 18:35
+
+- **De dimineață, întâi asta (nu e nevoie noaptea):** pe workstation, executantul n-a mai trimis nimic în cyberspace de la **18:35** (aproape 5 ore), deși a lucrat (centrul a văzut „LIBER” la ~21:30 și predarea plăcii la 21:34). Cel mai probabil a expirat conectarea lui Claude sau e un rebase rămas în mijloc. **Ce faci:** în `C:\Kronos\cyberspace` rulezi `claude auth login`, apoi `git -c core.editor=true rebase --continue` și `git push`. (Centrul ți-a cerut același lucru la 22:00.)
+- **S144 Q3 — FĂRĂ VERDICT încă:** antrenarea a mers toată (gata 21:08), dar **examenele au căzut cu o eroare a plăcii (cuBLAS)** — știm doar din hub, de la centru. Nu e nimic pierdut dacă modelul s-a salvat.
+- **Pus în coadă (aprobat de mine, intră în granițe: examene + unealtă nouă mică):** refacem **doar examenele** pe modelul salvat, pe placă când e liberă (~30 min); dacă eroarea se repetă, o singură dată pe procesor. Fără reantrenare. Apoi verdictul P-II (Q3 trece → ne oprim; pică → Q1), apoi laboratorul „rețeta” S146.
+- **Placa acum:** a rulat testul OS os-537 (22:10–22:58, toate trei rândurile trec); așteaptă examenele noastre sau os-538.
+- **Aștept de la tine:** (1) **`claude auth login` + `rebase --continue` + `git push` la workstation** (vezi sus); (2) tot întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000).
 
 ## 30 noiembrie 2026, 20:15 — Proba „8 biți” (S144 Q3) rulează pe placă de la 18:33; martorul de memorie e gata
 
@@ -162,11 +170,4 @@
 - **Am pus în coadă S140, aprobat de mine (doar procesor, ~40 min, nimic salvat, placa neatinsă):** cu unealta noastră de bancă, aceleași 300 de pași pe text real, o dată exact și o dată „mixt” (ca la antrenarea lui Kronos). Diferența dintre ele = banda de toleranță pe care OS-ul o poate folosi. Îl poți opri cu un rând în hub.
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional, recomandat: „**da (0′)**”.
-
-## 25 noiembrie 2026, 17:15 — „Portarul” = LA FEL (verificat): puțin mai bun și cu 6 % mai rapid, dar sub prag
-
-- **S139 „portarul” — GATA, verificat de mine cu cifrele:** româna curată **1,5286** față de 1,5343 (mai bună cu 0,006; pentru „câștigă” trebuia 0,010), martorul 0,5426 (în toleranță) → **„LA FEL”**. E cu **6 % mai rapid** (41.527 vs 39.115 simboluri/s → peste pragul de 5 %). Proba e validă. Cum ai cerut: ne oprim cu portarul (fără fișa pentru Cyber-GPU).
-- **De știut cinstit:** la examen selectorul a lăsat să treacă doar ~39 % din simboluri (la antrenare 50 %), iar R1 a scăzut mult (26 vs 42; nu decide). Toate trei probele de azi au diferențe de 0,006–0,026 — fără (0′) nu știm cât din ele e întâmplare.
-- **Rulează acum:** nimic pe placă la Kronos. **Nimic nou în coadă:** laboratorul și-a terminat probele aprobate, iar orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub; am închis C-167 în hub.
-- **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt` (scrie „LIBER”); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional, recomandat: „**da (0′)**” — o oră pe placă, ne spune cât e zgomotul.
 
