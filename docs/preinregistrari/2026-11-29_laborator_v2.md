@@ -105,3 +105,10 @@ păstrat ar trebui să ajungă; ghicesc **LA FEL**, cu o notă cu ~0,003 mai sla
   „Probă C-163” / verdictul în `docs/integrare_kronos/KRONOS_V2_CALITATE.md` §4, un rând sus în `plan/pentru_adrian.md`.
 - **Nu** încep antrenarea lungă v2 (o pune supraveghetorul în coadă, după porți).
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Notă datată — 30 nov 2026, 11:31 (executant, înainte de pornirea (2))
+
+30 nov: la (2) și (3) singura schimbare e `--memorie-max-gb 6.3` (decizia lui Adrian 10:38, plafonul total 7 GB);
+rețeta, sămânța, examenele și pragurile rămân identice. (Motivul: dimineață proba de 3 minute a (2) a picat cu „CUDA out
+of memory” în limita implicită de 5,9 GB — raportul `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.) Dacă
+nvidia-smi arată peste 7.000 MB sau proba pică iar cu „out of memory” → opresc, nu încerc alte valori.
