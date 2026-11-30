@@ -82,8 +82,8 @@ Unealta: `unelte/laborator_trepte.py`; rezultatele în `lucru/laborator/S135_<re
 | (H) harta (S137) | 0 / 60 (harta din min 5) | 139.542.528 | 2.839 (2.602 cu harta) | **1,5085** | 0,5485 | 43,33 | 6.005 MB, 65 °C | **CÂȘTIG STRÂMB** (română −0,0258, dar `examen_bpb` +0,0091 > +0,005) — nu e câștig |
 | (P) portarul (S139) | 0 / 60 (portar la straturile 2, 4, …, 12, capacitate 50 %) | 149.520.384 | 3.042 | **1,5286** | 0,5426 | 26,44 | 5.997 MB, 65 °C | **LA FEL** (română −0,0057, între 1,5243 și 1,5443); viteza min 5–45 **41.527 simb/s = 1,062×** (0) 39.115 → „și mai rapid” |
 | (0′) zgomotul (S138, sămânța 1164) | 0 / 60 | 141.557.760 | 2.880 | **1,5314** | 0,5412 | 28,62 | 6.001 MB, 63 °C | z = **0,0029** la română, 0,0018 la `examen_bpb` (< 0,010) → **„pragul e peste zgomot”**; viteza min 5–45 39.323 simb/s (1,005× (0)) |
-| (2) piesele ieftine (S138) | — | — | — | — | — | — | — | **nu a rulat** (30 nov 08:30): memorie plină la primul pas în limita de 5,9 GB a uneltei; aștept decizia |
-| (3) + fără γ (S138) | — | — | — | — | — | — | — | nu a pornit (după (2)) |
+| (2) piesele ieftine (S138: ReLU² + fără deplasări + RMS cu γ; `--memorie-max-gb 6.3`) | 0 / 60 | 124.600.320 | 2.535 | **1,5493** | 0,5456 | 39,42 | 6.949 MB, 62 °C | **PIERDE** (română +0,0150 ≥ +0,010; z (0′) = 0,0029); viteza min 5–45 **34.611 simb/s = 0,885×** (0) → și ~11,5 % mai puțini pași (30 nov 08:30 nu încăpuse în 5,9 GB; rulată 11:36–12:42 cu 6,3 GB) |
+| (3) + fără γ (S138) | — | — | — | — | — | — | — | pornită 30 nov ~13:08 (proba de 3 min: 6.936 MB, 60 °C) |
 
 - Judecătorul (româna curată) dă PIERDE; martorul `examen_bpb` și R1 sunt mai bune la (1) (−0,025, +18 puncte), dar nu
   decid. Pre-înregistrarea: `docs/preinregistrari/2026-11-25_laborator_trepte_k4.md`.

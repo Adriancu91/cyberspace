@@ -62,7 +62,7 @@ minute pe ceas; aceleași examene (română curat = judecătorul, `examen_bpb` =
 | Proba | Ce schimbă față de (0) | Cost placă (DEDUS, ca la S135) | De ce |
 |---|---|---|---|
 | **(0′)** | nimic — doar sămânța 1164 | ~1 h 40 min | **Zgomotul.** Pragul „câștigă” e 0,010 bpb; nu știm cât diferă două rulări identice cu altă sămânță. Fără (0′) un ±0,010 poate fi întâmplare. O singură dată, folosește și la S135. |
-| **(2)** | ReLU² + fără deplasări + RMS cu γ, toate deodată | ~1 h 40 min | „toate piesele ieftine”: dacă (2) e LA FEL sau CÂȘTIGĂ, le luăm împreună; dacă PIERDE, le despart (câte o probă). |
+| **(2)** | ReLU² + fără deplasări + RMS cu γ, toate deodată | ~1 h 40 min | „toate piesele ieftine”: dacă (2) e LA FEL sau CÂȘTIGĂ, le luăm împreună; dacă PIERDE, le despart (câte o probă). **Rezultat (S138, 30 nov): PIERDE** — română 1,5493 (+0,0150 față de 1,5343), `examen_bpb` 0,5456; 2.535 pași (0,885× (0): în PyTorch pasul a fost mai lent, nu la fel) — vezi `docs/rapoarte/2026-11-30_1315_S138_laborator_v2_C.md`. |
 | **(3)** | (2) + fără γ în straturi (γ păstrat la final) | ~1 h 40 min | candidatul care dă cel mai mult pe placă (−5,0 % împreună). |
 | **(4)** | cel mai bun dintre (0)/(2)/(3) + capul dezlegat | ~1 h 40 min (+ ~200 MB) | doar dacă vrem; nu schimbă viteza. |
 
