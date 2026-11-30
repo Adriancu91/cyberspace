@@ -112,3 +112,8 @@ păstrat ar trebui să ajungă; ghicesc **LA FEL**, cu o notă cu ~0,003 mai sla
 rețeta, sămânța, examenele și pragurile rămân identice. (Motivul: dimineață proba de 3 minute a (2) a picat cu „CUDA out
 of memory” în limita implicită de 5,9 GB — raportul `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.) Dacă
 nvidia-smi arată peste 7.000 MB sau proba pică iar cu „out of memory” → opresc, nu încerc alte valori.
+
+## Notă datată — 30 nov 2026, 14:52 (executant, înainte de reluarea (3))
+
+30 nov: (3) refăcută identic în `S138_3b`, după oprirea de la minutul 55 (7.099 MB, salt din afara PyTorch). Aceeași
+rețetă, sămânță, limită (`--memorie-max-gb 6.3`) și praguri; o singură reluare — dacă paza o oprește iar, nu mai încerc nimic.
