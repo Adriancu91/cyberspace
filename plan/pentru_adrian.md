@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 02:15 — Noapte liniștită la Kronos; OS-ul a antrenat pe datele lui Kronos cu aceleași numere ca la noi, la viteză record
+
+- **Noaptea la Kronos:** nimic de făcut (normal), nimic oprit de paznic, nicio sarcină picată. Nicio comandă nouă pentru Kronos în hub.
+- **De la OS (verificat de mine în hub, `rezultate/2026-11-30-workstation-os530-date-reale*`):** pe textul real al lui Kronos (pornind din #513), cel mai bun pas din OS dă **aceleași numere ca oracolul nostru S141** la toți cei 10 pași (lot 6 pasul 1: 1,010682 față de 1,010662) și a ajuns la **28.229 simboluri/s (~72 % din Windows)**. Două rânduri n-au rulat din cauza unor erori ale OS-ului (E10, E11) — treaba lor, nu a noastră.
+- **Urmează:** centrul ține placa liberă de la 07:00 (ultima lor pornire 06:00); executantul face **S138 B** (zgomotul → piesele ieftine → fără γ) în 07:00–12:30. S144 B după rezultate.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră până la 07:00, probele de azi nu se fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”).
+
 ## 29 noiembrie 2026, 20:15 — Codul pentru S138 și S144 e gata și verificat; probele Kronos v2 pe placă pornesc mâine la 07:00
 
 - **S138 A și S144 A — GATA, verificate de mine:** la amândouă, varianta „ca azi” face exact același pas ca proba de bază S135 (0); la 8 biți, înmulțirea imitată e identică bit cu bit cu cea pe întregi, iar proba mică pe procesor dă practic aceeași notă la toate treptele (1,5970–1,5973). 1.652 de teste trec, fișierele păzite neschimbate, pre-înregistrările scrise cu pragurile mele.
@@ -168,12 +175,3 @@
 - **S136 — fișa „Kronos croit pe placă” (C-164):** Cyber-GPU și-a scris partea (piesele ieftine aduc azi cel mult ~5 % viteză pe placă); executantul scrie partea Kronos: ce risc are fiecare piesă pentru calitate și cu ce probă de o oră se verifică. Doar citire, fără antrenare.
 - **Rulează acum:** nimic pe placă la Kronos. Pauza C-156 rămâne pentru orice altă antrenare (S131, S134 B în așteptare). În noaptea asta placa e a „cursei de noapte” din OS.
 - **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da bancul Kronos pe placă (S134 B)”.
-
-## 24 noiembrie 2026, 17:15 — Bancul de antrenare merge (partea pe procesor, verificată); centrul a propus două idei mari de viteză
-
-- **S134 partea A — GATA, verificat de mine:** unealta care face aceiași pași de antrenare ca OS-ul merge pe procesor; 1.569 teste trec, nimic din modele sau examen nu s-a schimbat (amprentele identice). Am copiat fișa ei în hub (`integrare/kronos/BANC_ANTRENARE.md`), ca OS-ul să tragă exact aceleași loturi.
-- **Din hub:** OS-ul a coborât pasul #513 pe placă de la 1.124 la **778 ms** (~1.315 simboluri/s; Windows ~39.300) și dă aceleași numere ca procesorul. Centrul a scris, la cererea ta, două propuneri: „trei piste peste Windows” și „antrenarea în trepte”. Am scris poziția Kronos în ambele (pe scurt: se pot încerca în Windows ca laborator, fără `kronos/` la prima; atenție, Muon a stricat deja o dată un model pornit din AdamW — S99).
-- **Rulează acum:** nimic la Kronos (pauza ta C-156). Nimic nou în coadă. Nicio comandă nouă pentru Kronos.
-- **Aștept de la tine:** (1) dacă vrei cifrele din Windows: în hub „**da bancul Kronos pe placă (S134 B)**” (~15 min, nimic salvat); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional: „da” / „nu” la cele două propuneri ale centrului.
-
-- **24 nov 14:48 (executantul): S134 partea A GATA** — unealta bancului de antrenare merge pe procesor (lot 2 × 512: F32 1,6 s/pas, bf16 4,9 s/pas); nimic schimbat, 1569 teste trec. Partea B (placa) așteaptă „da”-ul tău. Raport: `docs/rapoarte/2026-11-24_1448_S134_banc_antrenare.md`.
