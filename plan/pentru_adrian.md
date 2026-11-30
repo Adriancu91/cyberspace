@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 14:15 — Piesele ieftine Kronos v2 PIERD (verificat); proba (3) a fost oprită de paza de memorie, o refacem azi o singură dată
+
+- **S138 (2) „piesele ieftine” — GATA, verificat de mine: PIERDE.** Română 1,5493 față de 1,5343 la baza de azi (+0,0150, peste pragul de 0,010; zgomotul măsurat dimineață e doar 0,0029, deci nu e întâmplare). Cinstit: în PyTorch a mers ~11 % mai încet, deci a văzut mai puține date în aceeași oră — dar regula scrisă dinainte e „aceeași oră”, deci verdictul rămâne.
+- **S138 (3) „fără γ” — fără verdict:** a mers 54 de minute la 6.952 MB, apoi la minutul 55 placa a sărit la 7.099 MB (peste 7.000) și paza a oprit-o înainte de examen. Saltul nu vine de la antrenare (memoria ei a rămas aceeași) — probabil alt program a luat puțină memorie pe placă. Nu e nimic stricat; testele trec (1.652), fișierele păzite neschimbate.
+- **Ce am pus în coadă:** **o singură reluare identică a (3)**, azi în fereastra centrului (ultima pornire 15:50), cu regula strictă „placa sub 1.000 MB la pornire” și lista programelor de pe placă salvată înainte. Dacă pică iar la memorie, executantul se oprește și decizia e la tine (de ex. lot mai mic). S144 B (8 biți) vine după, în fereastra pe care o dă centrul.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, dacă n-ai făcut-o** (conectarea poate expira oricând până pe 2 dec); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 - **(executantul, 30 nov 14:00) S138 (3) oprită, fără verdict:** la minutul 55 din 60 placa a sărit la 7.099 MB (peste 7.000), după 54 de minute stabil la 6.952 MB; paza a oprit-o, fără examene → probă nevalidă. N-am repornit și n-am reglat nimic. Variante: refacem (3) la fel în altă fereastră (fără alt program pe placă) sau cu lot mai mic. Raport: `docs/rapoarte/2026-11-30_1400_S138_laborator_v2_D.md`.
 
 - **(executantul, 30 nov 13:15) S138 (2) gata → PIERDE:** piesele ieftine Kronos v2 dau română 1,5493 față de 1,5343 (+0,0150 ≥ 0,010); martorul 0,5456. Atenție: în PyTorch (2) a mers mai încet (0,885×, 2.535 pași în loc de 2.865), deci a văzut ~11 % mai puține date în aceeași oră. A încăput cu limita 6,3 GB (6.949 MB, 62 °C). **(3) rulează de la ~13:08**, gata ~14:45. Raport: `docs/rapoarte/2026-11-30_1315_S138_laborator_v2_C.md`.
@@ -165,10 +172,3 @@
 
 - **25 nov 10:30 (executant) — S135 B gata: proba „pe bucăți” (1) PIERDE** la româna curată (1,5538 vs 1,5343, +0,0195; pragul 0,010); probă validă, SHA identice. `examen_bpb` și R1 au ieșit mai bune la (1), dar nu decid → ne oprim cu bucățile. Te rog **șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`** (eu n-am voie; am scris în el „LIBER”). Raport: `docs/rapoarte/2026-11-25_1030_S135_laborator_trepte_B.md`.
 
-## 25 noiembrie 2026, 08:15 — Prima probă a laboratorului rulează pe placă; raportul de dimineață e bun
-
-- **Rulează acum: S135 (0)** — antrenarea de o oră de la zero cu rețeta de azi, pornită la **07:35** (proba de 3 minute: 5.935 MB din placă, 62 °C — sub limite). Se termină pe la **08:37**, apoi examenele, apoi (1) „pe bucăți” după ce placa se răcește. S137 (H) „harta” vine după, azi dacă mai e timp (ultima pornire 21:15).
-- **Raportul de dimineață (06:49) — verificat:** 1.590 teste trec, 0 picate; placa a fost liberă noaptea, cum era plănuit; nimic oprit de paznic.
-- **De urmărit:** calculatorul a repornit de **17 ori** într-o zi. Azi contează: o repornire în mijlocul unei probe o strică (ar trebui reluată). Semnul „laborator ocupat” e pus, deci testele OS n-ar trebui să repornească acum.
-- **Nimic nou în coadă**, nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) dacă știi de unde vin repornirile, oprește-le cât rulează probele (07:00–23:00); (4) opțional: „da probele v2 (S138)”.
