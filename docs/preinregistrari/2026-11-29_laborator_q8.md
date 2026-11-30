@@ -111,3 +111,8 @@ probabil mai încet decât bf16 de azi, nu mai repede; viteza nu decide.
 - Rândurile în al doilea tabel din `docs/integrare_kronos/BANC_ANTRENARE.md` (cu coloana „pași” și durata).
 - Nu combin cu piesele v2 din S138; fiecare probă față de (0).
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Notă datată (30 nov 2026 18:37, înainte de pornirea lui B)
+
+30 nov: fereastra o dă centrul, fără limita de 23:00 (Adrian, hub DECIZII 30 nov 14:56); rămâne limita de 3 h de
+antrenare; paza 7.000 MB / 83 °C neschimbată. (Testul OS os-536 a rulat la 17:31:52; S144 B pornește după el.)
