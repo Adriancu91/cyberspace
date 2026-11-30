@@ -117,3 +117,44 @@ nvidia-smi arată peste 7.000 MB sau proba pică iar cu „out of memory” → 
 
 30 nov: (3) refăcută identic în `S138_3b`, după oprirea de la minutul 55 (7.099 MB, salt din afara PyTorch). Aceeași
 rețetă, sămânță, limită (`--memorie-max-gb 6.3`) și praguri; o singură reluare — dacă paza o oprește iar, nu mai încerc nimic.
+
+## Ce a ieșit
+
+*Adăugat la 2026-11-30 15:59, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Corect: probele laboratorului nu intră în jurnalul Kronos. Cifrele de mai jos sunt din `lucru/laborator/S138_<p>/rezultat.json`.)
+
+| | S135 (0) baza | (0′) `S138_0p` | (2) `S138_2` | (3) `S138_3b` (refăcută) |
+|---|---|---|---|---|
+| pași | 2.865 | 2.880 | 2.535 | 2.553 |
+| simboluri văzute | 140.820.480 | 141.557.760 | 124.600.320 | 125.485.056 |
+| simboluri/s, minutele 5–45 | 39.114,9 | 39.323,3 (1,005×) | 34.611,2 (0,885×) | 34.859,4 (0,891×) |
+| **română curat** | **1,5343** | **1,5314** | **1,5493** | **1,5522** |
+| `examen_bpb` | 0,5394 | 0,5412 | 0,5456 | 0,5478 |
+| R1 instrucțiuni | 42,07 | 28,62 | 39,42 | 40,23 |
+| memoria maximă (nvidia-smi) | 5.952 MB | 6.001 MB | 6.949 MB | 6.833 MB |
+| temperatura maximă | 65 °C | 63 °C | 62 °C | 62 °C |
+
+Prima încercare a (3) (`S138_3`, 13:03) a fost oprită de pază la minutul 55 (7.099 MB) → nevalidă, fără cifre; (3)
+de mai sus e reluarea identică aprobată de supraveghetor. SHA 21/21 neschimbate după fiecare probă (ultima verificare
+30 nov 16:00, `lucru/cascada/S138_proba/sha_dupa_B.json`). Nicio NaN.
+
+## Verdictul
+
+*Scris la 30 nov 2026, 16:10, strict după pragurile de mai sus.*
+
+- **(0′) zgomotul:** z = |1,5314 − 1,5343| = **0,0029** la română și |0,5412 − 0,5394| = **0,0018** la `examen_bpb`
+  → z < 0,010 → **„pragul e peste zgomot”**. Ghicirea mea (z ~0,006) a fost corectă ca sens.
+- **(2) piesele ieftine:** română 1,5493 ≥ 1,5443 → **PIERDE** (+0,0150). Validă.
+- **(3) + fără γ în straturi:** română 1,5522 ≥ 1,5443 → **PIERDE** (+0,0179). Validă (60 min, 6.833 MB < 7.000, 62 °C, fără NaN).
+- **Poarta lui Kronos v2:** **nicio probă nu CÂȘTIGĂ → poarta NU se deschide.** Nici „LA FEL” nu e: ambele pierd.
+- **Ce infirmă așteptările mele:** am ghicit LA FEL (~1,528 / ~1,531) — ambele au ieșit PIERDE; viteza (2) 0,885× și
+  (3) 0,891× < 0,98× → ghicirea despre viteză a fost greșită (în PyTorch pe Windows piesele încetinesc pasul). (3) față de
+  (2): +0,0029 — sub 0,010, deci γ-ul din straturi nici nu strica, nici nu ajuta vizibil.
+- **De ținut minte (nu schimbă verdictul):** la „aceeași oră de ceas” (2) și (3) au văzut ~11 % mai puține simboluri
+  decât (0), fiindcă pasul a fost mai lent în PyTorch; o parte din pierdere poate veni de aici. O probă „la același număr
+  de pași” ar despărți calitatea de viteză — decizia e a supraveghetorului / a lui Adrian.
