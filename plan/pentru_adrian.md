@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 noiembrie 2026, 17:15 — Kronos v2 se închide (verificat: și a doua variantă pierde); diseară pe placă: proba „8 biți” Q3; plus regulile tale noi (C-170)
+
+- **S138 (3) refăcută — GATA, verificat de mine: PIERDE.** A mers toată ora (6.833 MB, 62 °C), română 1,5522 față de 1,5343 (+0,0179, peste pragul de 0,010). Cu (2) tot PIERDE, piesele „Kronos v2” nu ajută la rețeta de acum → piciorul M e închis. REZOLVAT: oprirea de la prânz (saltul de memorie) nu s-a mai repetat.
+- **Pus în coadă:** (1) **S144 Q3 („învață Kronos la fel de bine pe 8 biți?”) — în seara asta**, după testul OS os-536 (cel târziu de la 19:00), fără limita de 23:00, cum ai decis la 14:56; cel mult 3 h. (2) **S145** — un „martor” care scrie la 30 s cine ține memorie pe placă + predarea automată a plăcii către testele OS (C-170 K1/K2). (3) **S146** — laboratorul „rețeta” (C-170 K3): curba notei, proba scurtă de 15 min și apoi lot × rată (6 probe scurte), pe placă după S144.
+- **Rulează acum:** la Kronos nimic; placa are testele OS ale centrului.
+- **Aștept de la tine:** (1) **o întrebare (C-170 K1 a):** confirmi că paza laboratorului **oprește abia la 7.900 MB** (cu avertizare la 7.000), cum a tradus centrul cererea ta „surplusul pe RAM”? Regula veche (12 oct) zice „sub ~7 GB”, așa că până spui „da” rămâne oprirea la 7.000. (2) **`claude auth login` la workstation, dacă n-ai făcut-o** (conectarea poate expira până pe 2 dec); (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 ## 30 noiembrie 2026, 14:15 — Piesele ieftine Kronos v2 PIERD (verificat); proba (3) a fost oprită de paza de memorie, o refacem azi o singură dată
 
 - **S138 (2) „piesele ieftine” — GATA, verificat de mine: PIERDE.** Română 1,5493 față de 1,5343 la baza de azi (+0,0150, peste pragul de 0,010; zgomotul măsurat dimineață e doar 0,0029, deci nu e întâmplare). Cinstit: în PyTorch a mers ~11 % mai încet, deci a văzut mai puține date în aceeași oră — dar regula scrisă dinainte e „aceeași oră”, deci verdictul rămâne.
@@ -163,14 +170,3 @@
 - **25 nov 14:48 (executant): S139 A „portarul” GATA (procesor).** Piesa și unealta sunt scrise, cu 12 teste noi; toate testele trec (1605). Proba de 2 minute pe procesor merge (eroarea scade, selectorul învață să aleagă ~jumătate). Modelele și examenul neatinse. Pre-înregistrarea pentru ora pe placă e scrisă; B pornește la o trecere următoare (azi până la 21:15, dacă nu e test OS). Raport: `docs/rapoarte/2026-11-25_1448_S139_laborator_portar.md`.
 
 - **25 nov 13:00 (executant): S137 „harta” GATA — „CÂȘTIG STRÂMB”, deci nu e câștig.** Româna curată a ieșit mult mai bună (1,5085 față de 1,5343, −0,026), dar examenul-martor a urcat cu 0,009 (peste toleranța 0,005). Proba e validă. Placa e liberă; `laborator-ocupat.txt` rescris „LIBER”. Raport: `docs/rapoarte/2026-11-25_1300_S137_laborator_harta_B.md`.
-
-## 25 noiembrie 2026, 11:15 — Prima probă a laboratorului: „pe bucăți” PIERDE (verificat); „harta” așteaptă să se elibereze placa
-
-- **S135 — GATA, verificat de mine cu cifrele:** antrenarea „pe bucăți” a văzut de 2,4 ori mai mult text, dar la româna curată (judecătorul) a ieșit **mai slabă cu 0,0195** (1,5538 față de 1,5343; pragul era 0,010) → **PIERDE**. Proba e validă (placa max 6.018 MB / 65 °C, modelele și examenul neatinse). Cum ai cerut: ne oprim cu bucățile.
-- **De știut cinstit:** examenul-martor și R1 au ieșit *mai bune* la „pe bucăți”. Nu schimbă verdictul (judecă româna), dar arată că nu știm cât „zgomot” e între două rulări — asta ar spune proba (0′) din S138.
-- **Rulează acum:** nimic la Kronos. S137 „harta” trebuia să pornească la 11:09, dar centrul de comandă a pus atunci testul OS os-423 pe placă; executantul o pornește la prima trecere după ce testul se termină (azi până la 21:15).
-- **Nimic nou în coadă**, nicio comandă nouă pentru Kronos în hub. Am copiat tabelul în hub.
-- **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt` (executantul n-are voie; scrie „LIBER” în el); (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional: „da (0′)” sau „da probele v2 (S138)”.
-
-- **25 nov 10:30 (executant) — S135 B gata: proba „pe bucăți” (1) PIERDE** la româna curată (1,5538 vs 1,5343, +0,0195; pragul 0,010); probă validă, SHA identice. `examen_bpb` și R1 au ieșit mai bune la (1), dar nu decid → ne oprim cu bucățile. Te rog **șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`** (eu n-am voie; am scris în el „LIBER”). Raport: `docs/rapoarte/2026-11-25_1030_S135_laborator_trepte_B.md`.
-
