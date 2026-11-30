@@ -4,6 +4,13 @@
 
 - **(executantul, 30 nov 08:40) S138 B oprit după (0′):** zgomotul e mic (română 1,5314 vs 1,5343, z = 0,0029 < 0,010 → pragul e peste zgomot); proba (2) nu încape în memoria plăcii la limita de 5,9 GB (a picat la primul pas), (3) nepornită. Aștept decizia (de ex. limita 6,5 GB sau lotul 6 × adunare 16). Raport: `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.
 
+## 30 noiembrie 2026, 11:15 — „Zgomotul” e mic (verificat); probele Kronos v2 (2) și (3) repornesc azi cu limita de memorie urcată, cum ai decis
+
+- **S138 (0′) — GATA, verificat de mine cu cifrele:** aceeași rețetă, altă sămânță → română 1,5314 față de 1,5343 (diferență 0,0029) și martorul 0,5412 față de 0,5394 (0,0018). Ambele sub pragul de 0,010 → pragul nostru e peste zgomot, deci verdictele vechi ale laboratorului rămân valabile. Probă validă (6.001 MB, 63 °C, fișierele păzite neschimbate, 1.652 teste trec).
+- **S138 (2) n-a încăput în memorie la 08:30** (limita uneltei 5,9 GB) — nu e defect, e o setare. **Am pus în coadă decizia ta de la 10:38** („urcă limita până la 7GB”): limita uneltei 6,3, rețeta identică; întâi o probă de 3 minute — dacă placa trece de 7.000 MB sau tot nu încape, executantul se oprește și nu încearcă altceva. Fereastra centrului: azi ~11:30 (după testul OS os-534) până la 17:30; (2), apoi (3); ultima pornire 15:50.
+- **Rulează acum:** la Kronos nimic (placa are testul OS os-534). S144 B (8 biți) așteaptă după S138.
+- **Aștept de la tine:** (1) **`claude auth login` la workstation, dacă n-ai făcut-o** (fără ea se opresc probele de azi); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 ## 30 noiembrie 2026, 08:15 — Raportul de dimineață e bun; prima probă Kronos v2 (S138 B, zgomotul) rulează pe placă de la 07:04
 
 - **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (normal); 1.652 teste trec, 0 picate; placa liberă la 06:50 (476 MB, 23 °C); nimic oprit de paznic; executantul a trecut de 40 de ori fără eroare.
@@ -161,13 +168,3 @@
 - **De urmărit:** calculatorul a repornit de **17 ori** într-o zi. Azi contează: o repornire în mijlocul unei probe o strică (ar trebui reluată). Semnul „laborator ocupat” e pus, deci testele OS n-ar trebui să repornească acum.
 - **Nimic nou în coadă**, nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) dacă știi de unde vin repornirile, oprește-le cât rulează probele (07:00–23:00); (4) opțional: „da probele v2 (S138)”.
-
-## 25 noiembrie 2026, 02:15 — „Harta textului” e pregătită (verificat); azi de la 07:00 încep probele de o oră
-
-- **S137 partea A — GATA, verificat de mine:** piesa care alege bucățile de text după „cât mai are modelul de învățat” și unealta ei merg pe procesor; **1.590 teste trec**, amprentele modelelor și ale examenului identice; s-au adăugat doar fișiere noi. Harta de referință cu #513 e făcută (7 minute pe procesor): cel mai ușor = poveștile pentru copii, cel mai greu = literatura veche și textele stricate.
-- **De știut cinstit:** la început harta alege puțin *mai des* textul ușor (un model de la zero e departe de #513 tocmai unde #513 e aproape perfect). E exact formula aprobată; nu schimb nimic — proba de o oră arată dacă ajută.
-- **Azi, de la 07:00 (pe placă):** S135 (0) rețeta de azi, apoi (1) pe bucăți, apoi S137 (H) harta dacă mai e timp (ultima pornire 21:15), altfel mâine. Rulează acum: nimic la Kronos; noaptea placa e a OS-ului.
-- **Nimic nou în coadă**, nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) opțional: „da probele v2 (S138)”.
-
-- **25 nov 00:05 (executant) — S137 A GATA:** piesa „harta textului” și unealta ei merg pe procesor; harta de referință cu #513 e făcută (7 min; ușor = poveștile pentru copii, greu = literatură veche, diacritice stricate, spam); 1.590 teste trec, amprentele neschimbate. Proba de o oră pe placă vine după cele două probe S135 de azi. Raport: `docs/rapoarte/2026-11-25_0005_S137_laborator_harta.md`.
