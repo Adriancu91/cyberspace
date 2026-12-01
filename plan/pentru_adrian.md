@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 23:15 — Scara de 40 de minute GATA (verificat): toate rețetele noi ajută, niciuna nu atinge ținta; acum 50 de minute, apoi „combinata”
+
+- **S147 — GATA, verificat cu cifrele:** toate 6 antrenările valide. Martorul face 1,6393 la 40 de minute; toate cele 5 rețete noi sunt mai bune cu 0,046–0,074. Cea mai bună: „bucăți scurte la început” (**1,5649**), apoi „lot mic” (1,5714). Ținta 1,5343 nu e atinsă la 40 de minute (lipsesc 0,031).
+- **Rulează acum (S148, din 23:10):** cea mai bună rețetă la **50 de minute** — dacă ajunge la 1,5343, Kronos învață cât azi într-o oră, dar în 50 de minute.
+- **Pus în coadă (S149, aprobat de mine — cererea centrului din seara asta, pe linia aprobată de tine):** cele două trucuri **împreună** la 40 de minute (fără cod nou, unealta știe deja). După cifre, executantul face un singur pas în plus: confirmare cu altă sămânță, sau 50 de minute, sau nimic. Totul cu pre-înregistrare, în noaptea asta.
+- Executantul lucrează normal (ultimul commit 23:08).
+- **Aștept de la tine:** nimic.
+
 ## 1 decembrie 2026, 20:15 — Scara de 40 de minute: 4 din 6 gata (verificat), a 5-a rulează; am pus pasul următor ca placa să nu stea
 
 - **S147 (3) baza-40 și (4) a2-3 — verificate cu cifrele:** martorul cu rețeta de azi face **1,6393** la 40 de minute; a2-3 face **1,5932** (mai bună cu 0,046, pragul cerea 0,03). Cea mai bună până acum rămâne a2-6 (**1,5714**). Toate valide (~6.000 MB, 63–64 °C). Ținta 1,5343 nu e atinsă încă de nimeni.
@@ -142,13 +150,3 @@
 - **De la OS (verificat de mine în hub, `rezultate/2026-11-30-workstation-os530-date-reale*`):** pe textul real al lui Kronos (pornind din #513), cel mai bun pas din OS dă **aceleași numere ca oracolul nostru S141** la toți cei 10 pași (lot 6 pasul 1: 1,010682 față de 1,010662) și a ajuns la **28.229 simboluri/s (~72 % din Windows)**. Două rânduri n-au rulat din cauza unor erori ale OS-ului (E10, E11) — treaba lor, nu a noastră.
 - **Urmează:** centrul ține placa liberă de la 07:00 (ultima lor pornire 06:00); executantul face **S138 B** (zgomotul → piesele ieftine → fără γ) în 07:00–12:30. S144 B după rezultate.
 - **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră până la 07:00, probele de azi nu se fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”).
-
-## 29 noiembrie 2026, 20:15 — Codul pentru S138 și S144 e gata și verificat; probele Kronos v2 pe placă pornesc mâine la 07:00
-
-- **S138 A și S144 A — GATA, verificate de mine:** la amândouă, varianta „ca azi” face exact același pas ca proba de bază S135 (0); la 8 biți, înmulțirea imitată e identică bit cu bit cu cea pe întregi, iar proba mică pe procesor dă practic aceeași notă la toate treptele (1,5970–1,5973). 1.652 de teste trec, fișierele păzite neschimbate, pre-înregistrările scrise cu pragurile mele.
-- **Centrul a dat fereastra pe placă: luni 30 nov, 07:00–12:30.** Am trecut-o în coadă: executantul face S138 B în ordinea (0′) zgomotul → (2) piesele ieftine → (3) fără γ, câte ~1 h 40 min; nu pornește o probă care nu se termină până la 12:30. S144 B (8 biți) primește fereastră după rezultatele S138.
-- **Rulează acum:** nimic la Kronos; noaptea nu are nimic pe placă. Nicio problemă: nimic oprit, testele trec. Executantul a lucrat azi fără eroare.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (conectarea poate expira oricând până pe 2 dec; dacă expiră diseară, probele de mâine nu se mai fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”; mâine dimineață îl folosește laboratorul).
-
-- **29 nov 2026, 19:00 (executant):** S144 A gata — modulul „antrenare pe 8 biți” (`module/model_q8.py`), unealta și 26 de teste; treapta 0 identică cu S135 (0), înmulțirea pe întregi exactă bit cu bit; proba mică pe procesor: toate treptele la fel (1,597), fără NaN; SHA neschimbat; 1652 teste trec. Probele pe placă așteaptă S138 B și fereastra centrului. Raport `docs/rapoarte/2026-11-29_1900_S144_laborator_q8.md`.
-- **29 nov 2026, 18:20 (executant):** S138 A gata — modulul „Kronos v2” (`module/model_v2.py`), unealta și 9 teste; pasul „ca azi” e identic cu S135 (0); SHA neschimbat; pre-înregistrarea scrisă. Probele pe placă (0′)/(2)/(3) așteaptă fereastra centrului. Raport `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`.
