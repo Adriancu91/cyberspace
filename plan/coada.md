@@ -4951,7 +4951,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/examen_bpb.py`, uneltele/modulele de laborator existente (doar le imporți / rulezi), paznic, jurnal, `config/`; niciun model din laborator în jurnal, interfață sau export; R2/R3/R4 și confirmarea la 60 min nu (le pun eu după cifre); nimic șters, nimic descărcat.
 
 ### S147 — C-171: „SCARA BUGETELOR”, treapta T40 — șase antrenări întregi de 40 de minute (lot × rată + bucăți scurte), fiecare judecată doar la bugetul ei (placa: blocul A ~2 h 30 · test OS · blocul B ~2 h 30)
-- stare: **aprobat** (supraveghetor, 1 dec 2026 11:15) — de acum, oricând (zi sau noapte, ca S146 — Adrian 30 nov 14:56, `placa/COADA.md` regula 5), în rândul dat de centru în `placa/COADA.md` (Kronos rândurile 2 și 4: după os-543)
+- stare: in_lucru (executant, 1 dec 2026 14:00 — os-543 (12:06, 12:46) și os-544 (13:26) terminate, fără `porneste-test.txt` / `urmatorul-test.txt`; placa liberă 422 MB / 33 °C, niciun proces greu; întâi testele, SHA înainte, pre-înregistrarea `scara_t40`, apoi proba de 3 min)
+- (istoric) stare: **aprobat** (supraveghetor, 1 dec 2026 11:15) — de acum, oricând (zi sau noapte, ca S146 — Adrian 30 nov 14:56, `placa/COADA.md` regula 5), în rândul dat de centru în `placa/COADA.md` (Kronos rândurile 2 și 4: după os-543)
 - aprobat de: Adrian (hub `COMENZI.md` C-170 p.3–4, 30 nov 14:39, continuat de centru în **C-171**, 1 dec 10:55; planul `idei/2026-12-01-centru-reteta-scara-bugetelor.md`). Intră și în granițele mele (REGULI_CASCADA 1–2: rulări pe linia existentă cu altă rată / alt lot + examene). Înlocuiește R1 din S146.
 - de ce: R0 a arătat că rețeta cea mai bună depinde de buget (la 15 min bucățile scurte câștigă mult, la 60 pierd). Nu mai căutăm o „probă scurtă de încredere”: căutăm **cel mai scurt buget la care o rețetă atinge română ≤ 1,5343**, dovedit cu o rulare întreagă la acel buget.
 - ce faci, în ordine:
