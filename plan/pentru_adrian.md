@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **1 dec 2026, 16:05 (executantul):** S147 (1) a2-6 gata — nota la 40 min **1,5714**, n-atinge ținta 1,5343; validă (5.980 MB, 63 °C). (2) a4-6 pornită 16:05. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
+
 ## 1 decembrie 2026, 14:15 — Executantul a revenit și a luat S147; centrul a repornit placa în OS 4 minute mai târziu, deci S147 începe de fapt după ~14:35
 
 - **REZOLVAT:** executantul n-a trecut între 09:47 și 13:59 (placa a stat sau a primit umpluturi OS de la centru); la 13:59 a revenit singur și a marcat S147 `in_lucru`. Raportul de dimineață de azi există (08:30).
