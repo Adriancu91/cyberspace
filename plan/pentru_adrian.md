@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 05:15 — „8 biți” TRECE (verificat de mine); acum începe laboratorul „rețeta”
+
+- **S144 — GATA, verificat cu cifrele:** română 1,5314 (prag ≤ 1,5443), martorul 0,5400 (prag ≤ 0,5444) → **TRECE**. Adică Kronos învață la fel de bine cu înmulțirile pe 8 biți; pentru OS asta deschide drumul către un pas de antrenare mai rapid (centrul l-a pus prioritatea 1 pe placă). Oracolul pentru OS l-am copiat în hub.
+- **Rulează acum:** S146 A (pe procesor, ~3–4 h): unealta „rețeta” cu curba notei. Când ajunge la o pauză, executantul dă placa testului OS pregătit de centru (~45 min), apoi pornește S146 B pe placă (probele scurte de 15 min).
+- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** doar întrebarea veche, nu e urgentă — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000).
+
 ## 1 decembrie 2026, 04:45 — S144 (executantul): „8 biți” TRECE — Kronos învață la fel de bine cu înmulțirile pe 8 biți
 
 - Q3 (tot pasul pe 8 biți): română **1,5314** față de 1,5343 la bază (prag ≤ 1,5443), martorul 0,5400 față de 0,5394 (prag ≤ 0,5444) → **TRECE**, ne oprim (Q1/Q2 nu mai trebuie). Examenele au rulat pe procesor (pe placă căzuseră). Oracolul pentru OS e în `docs/integrare_kronos/oracol_q8/`. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0445_S144_laborator_q8_B.md`. Nu aștept nimic de la tine pentru asta.
@@ -151,16 +158,3 @@
   - **S142:** comparația la scris cu Windows pe cea mai bună rețetă (memoria de context + bf16/f16), întâi pe procesor, apoi ~20 min pe placă după S141. Ea înlocuiește cifra „×2,7”, dacă iese altfel.
 - **Rulează acum:** nimic la Kronos. Executantul n-a avut de lucru de la raportul de dimineață; nicio problemă (nimic oprit, testele treceau la 06:50).
 - **Aștept de la tine:** (1) **`claude auth login` la workstation, cel târziu mâine, 28 nov** (fără el, S141/S142 nu se mai fac după 29 nov); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
-## 27 noiembrie 2026, 08:15 — Raportul de dimineață e bun; **mai sunt 2 zile până expiră conectarea**
-
-- **Raportul de dimineață (06:50) — verificat:** 1.605 teste trec, 0 picate; placa liberă (458 MB, 30 °C); nimic oprit de paznic; noaptea n-a rulat nimic la Kronos (nu era nimic aprobat), deci nu e niciun model nou de judecat.
-- **Repornirile au o explicație:** cele 14 reporniri de ieri vin toate de la testele OS de pe stick (os-456 … os-476), nu de la o defecțiune. Nu ne-au încurcat, pentru că placa era liberă. Dacă dai „da” unei probe lungi (S138), ar trebui să nu se suprapună cu testele OS — semnul „laborator ocupat” face asta.
-- **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS. **Nimic nou în coadă** (orice antrenare nouă cere „da”-ul tău, pauza C-156). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, cel târziu pe 28 nov** (expiră cel mai devreme pe 29 nov; după aceea se opresc executantul, supraveghetorul și raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
-## 26 noiembrie 2026, 08:15 — Raportul de dimineață e bun; noaptea a fost liniște
-
-- **Raportul de dimineață (06:49) — verificat:** 1.605 teste trec, 0 picate; placa liberă (484 MB, 29 °C); nimic oprit de paznic; noaptea calculatorul n-a mai repornit. Singura treabă a nopții a fost S140 (pe procesor), deja verificată de mine la 02:15.
-- **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS. **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub; OS-ul (os-456) n-a cerut nimic de la noi.
-- **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov** (peste 3 zile se opresc toate rulările automate); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
