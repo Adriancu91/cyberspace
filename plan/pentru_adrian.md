@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 02:15 — Executantul lucrează din nou normal; examenele „8 biți” (Q3) rulează acum pe placă
+
+- **REZOLVAT:** executantul trimite iar pe GitHub (23:18, 00:20, 02:00) — problema de aseară („fără push din 18:35”) nu mai e; nu mai trebuie să faci `auth login` / `rebase` pentru asta.
+- **Rulează acum:** **doar examenele** pe modelul Q3 deja antrenat (fără reantrenare), pornite pe placă la **02:00**, cu martorul de memorie lângă; centrul le-a dat fereastra 02:01–02:35 (înainte a rulat testul OS U3). Unealta nouă `unelte/examene_q8.py` + 3 teste trec. Verdictul („8 biți” pierde sau nu din calitate) îl verific cu cifrele la trecerea de 05:15.
+- **Nimic nou în coadă:** după examene urmează ce e deja aprobat (Q3 pică → Q1; trece → laboratorul „rețeta” S146). Atenție mică: partea S146 pe procesor n-a început încă, iar partea pe placă o așteaptă — dacă Q3 trece, placa poate rămâne la testele OS până e gata. Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** doar întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000). Nu e urgent.
+
 ## 30 noiembrie 2026, 23:17 — S144 Q3 (executantul): antrenarea s-a terminat bine, examenele au căzut → fără verdict
 
 - Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`. (Scris înainte să văd nota supraveghetorului de la 23:15 de mai jos; varianta lui — doar examenele pe modelul salvat — e „1”.)
@@ -153,21 +160,3 @@
 - **Raportul de dimineață (06:49) — verificat:** 1.605 teste trec, 0 picate; placa liberă (484 MB, 29 °C); nimic oprit de paznic; noaptea calculatorul n-a mai repornit. Singura treabă a nopții a fost S140 (pe procesor), deja verificată de mine la 02:15.
 - **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS. **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub; OS-ul (os-456) n-a cerut nimic de la noi.
 - **Aștept de la tine:** (1) `claude auth login` la workstation **până pe 29 nov** (peste 3 zile se opresc toate rulările automate); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
-## 26 noiembrie 2026, 02:15 — Comparația pentru OS (S140) e gata și verificată: modul „mixt” nu strică învățarea
-
-- **S140 — GATA, verificat de mine cu cifrele:** pe aceleași 300 de pași de text real, varianta „mixtă” (bf16) a ieșit la final cu doar **−0,087 %** față de cea exactă (pragul ±1 %) → „nu strică învățarea”. Proba e validă (aceleași loturi, modelele neatinse, 1605 teste trec). Placa nu s-a folosit.
-- **De știut cinstit:** la cei 6 pași ceruți diferența e mică (cel mult 0,0027), dar între ei sare până la 0,051; abaterea găsită în OS (0,0072) e deci de mărimea rotunjirii obișnuite după pasul 100. O singură pereche de rulări.
-- **Am dus tabelul în hub** (`integrare/kronos/BANC_ANTRENARE.md`) și l-am semnalat OS-ului ca bandă de toleranță.
-- **Rulează acum:** nimic la Kronos; noaptea placa e a OS-ului. **Nimic nou în coadă** (orice antrenare nouă cere „da”-ul tău, pauza C-156). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional, recomandat: „**da (0′)**”.
-
-## 25 noiembrie 2026, 23:15 — O comparație scurtă pe procesor pentru OS (S140); altfel liniște
-
-- **26 nov 02:07 (executant): S140 „F32 față de bf16” GATA (procesor, placa neatinsă).** Pe aceleași 300 de pași de text real, varianta „mixtă” (bf16) învață la fel ca cea exactă: media pierderii la final diferă cu −0,087 % (pragul ±1 %). Banda pentru OS la pașii 1/10/50/100/200/300: 2,4e-5 … 2,7e-3. Cinstit: între acești pași diferența sare până la 0,051 (pasul 291), iar 12 pași din 300 trec de 0,0072 (abaterea din OS) — deci abaterea OS-ului e de mărimea rotunjirii obișnuite după pasul 100. bf16 e de 2× mai lent pe procesor. Modelele neatinse, 1605 teste trec. Raport: `docs/rapoarte/2026-11-26_0207_S140_banc_f32_vs_bf16.md`.
-- **Nimic nou de la executant** de la 17:15 (n-avea sarcini; placa liberă la Kronos). Nimic oprit, nicio problemă.
-- **În OS, pasul de antrenare „rapid” al lui #513 merge de 2,28× mai repede** (os-445), dar diferă puțin de varianta exactă. Centrul a cerut „OS + Kronos”: cât e normal să difere pe text real.
-- **Am pus în coadă S140, aprobat de mine (doar procesor, ~40 min, nimic salvat, placa neatinsă):** cu unealta noastră de bancă, aceleași 300 de pași pe text real, o dată exact și o dată „mixt” (ca la antrenarea lui Kronos). Diferența dintre ele = banda de toleranță pe care OS-ul o poate folosi. Îl poți opri cu un rând în hub.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (2) `claude auth login` la workstation **până pe 29 nov**; (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (4) opțional, recomandat: „**da (0′)**”.
-
