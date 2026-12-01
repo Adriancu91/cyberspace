@@ -4902,7 +4902,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/examen_bpb.py`, uneltele de laborator existente, paznic, jurnal, `config/`; nicio setare Windows sau NVIDIA schimbată; nimic instalat (dacă martorul cere un pachet nou → scrii și te oprești la partea aia).
 
 ### S146 — C-170 K3: LABORATORUL „REȚETA” — R0 (curba notei + proba scurtă de 15 min) și R1 (lot × rată) (A: procesor ~3–4 h · B: placa ~3–3,5 h, după S144 B)
-- stare A: in_lucru (executant, 1 dec 2026 05:00 — procesor; S144 B `gata` la 04:45, S145 `gata`; placa liberă 467 MB / 26 °C, niciun proces greu)
+- stare A: gata (executant, 1 dec 2026 05:30 — `unelte/laborator_reteta.py` + 10 teste; felia = textul judecătorului, N = 100.000 litere × 3, 282.155 octeți, SHA `0867c70e…`; ținta pe felie = `romana_bpb` S135 (0) = 1,534311; felia = judecătorul verificat (2,887726 = 2,887726); proba 2 min pe procesor: 1.103 pași, ceasul oprit 8,5 s la măsurări; SHA 21/21 identic; 1673 teste trec, 1 sărit)
+- raport A: `docs/rapoarte/2026-12-01_0530_S146_reteta.md`
+- (istoric) stare A: in_lucru (executant, 1 dec 2026 05:00 — procesor; S144 B `gata` la 04:45, S145 `gata`; placa liberă 467 MB / 26 °C, niciun proces greu)
 - (istoric) stare A: **aprobat** (procesor, de acum, în paralel cu S144 B; după S145 dacă se bat pe timp — S145 K2 are întâietate)
 - stare B: **aprobat — după S144 B `gata`/`oprit`**, A `gata` și pre-înregistrarea scrisă; înainte de pornire, predarea K2 dacă există `urmatorul-test.txt` (rândul nostru în `placa/COADA.md` vine după os-536 și S144)
 - aprobat de: Adrian (hub `COMENZI.md` C-170 punctele 3–4, `DECIZII.md` 30 nov 14:39; planul `idei/2026-11-30-centru-tinta-x5.md` §5) — trecută în coadă de supraveghetor, 30 nov 2026 17:15
