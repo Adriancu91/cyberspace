@@ -85,6 +85,7 @@ Unealta: `unelte/laborator_trepte.py`; rezultatele în `lucru/laborator/S135_<re
 | (2) piesele ieftine (S138: ReLU² + fără deplasări + RMS cu γ; `--memorie-max-gb 6.3`) | 0 / 60 | 124.600.320 | 2.535 | **1,5493** | 0,5456 | 39,42 | 6.949 MB, 62 °C | **PIERDE** (română +0,0150 ≥ +0,010; z (0′) = 0,0029); viteza min 5–45 **34.611 simb/s = 0,885×** (0) → și ~11,5 % mai puțini pași (30 nov 08:30 nu încăpuse în 5,9 GB; rulată 11:36–12:42 cu 6,3 GB) |
 | (3) + fără γ (S138; `--memorie-max-gb 6.3`) | 0 / 55 (oprită) | 115.556.352 | 2.351 | — | — | — | **7.099 MB**, 61 °C | **NEVALIDĂ, fără verdict:** oprită de paza uneltei la minutul 55,0 (nvidia-smi 7.099 MB > 7.000 MB; PyTorch rezervat maxim tot 6.166 MB), fără examene; eroarea pe drum ~2,17–2,20 la min 55 (fără NaN); viteza min 5–45 35.024 simb/s = 0,895× (0) |
 | (3) refăcută (S138, identic; `S138_3b`) | 0 / 60 | 125.485.056 | 2.553 | **1,5522** | 0,5478 | 40,23 | 6.833 MB, 62 °C | **PIERDE** (română +0,0179 ≥ +0,010; cu 0,0029 mai slabă decât (2) = cât zgomotul (0′)); viteza min 5–45 **34.859 simb/s = 0,891×** (0); validă (60 min întregi, fără NaN, SHA 21/21); rulată 14:49–15:55 |
+| (Q3) 8 biți: înainte + dX + dW (S144; înmulțirile Linear din straturi pe întregi de 8 biți) | 0 / **după pași** (154,8 min) | 140.820.480 | 2.865 | **1,5314** | 0,5400 | 35,63 | 5.856 MB, 63 °C | **TRECE** poarta P-II (română −0,0029 ≤ 1,5443; `examen_bpb` +0,0006 ≤ 0,5444; z (0′) = 0,0029 → „la fel”); durata 2,58× (0) — rotunjirea imitată în PyTorch, nu viteza reală; examenele pe **procesor** (pe placă cuBLAS refuză `_int_mm` la 258 simboluri); validă (2.865 pași, fără NaN, SHA 21/21); rulată 30 nov 18:33–21:08 |
 
 - Judecătorul (româna curată) dă PIERDE; martorul `examen_bpb` și R1 sunt mai bune la (1) (−0,025, +18 puncte), dar nu
   decid. Pre-înregistrarea: `docs/preinregistrari/2026-11-25_laborator_trepte_k4.md`.
@@ -94,6 +95,10 @@ Unealta: `unelte/laborator_trepte.py`; rezultatele în `lucru/laborator/S135_<re
   examenele în modul cauzal (`sigmoid(r) > 0,5`); partea aleasă la română 38,9 % (validă: 35–65 %), potrivirea cu top-k
   88–89 %. Informativ top-k (nu decide): română 1,5229, `examen_bpb` 0,5370. Pre-înregistrarea:
   `docs/preinregistrari/2026-11-25_laborator_portar.md`.
+- (Q3) (S144, unealta `unelte/laborator_q8.py`, modulul `module/model_q8.py`, ieșirea `lucru/laborator/S144_Q3/`): același
+  program al ratei ca (0), dar după pași (încălzire 0–143, răcire 2.148–2.865). Examenele cu `unelte/examene_q8.py`.
+  Oracolul pentru OS (primii 10 pași Q3, lot 2, F32, procesor, din #513): `docs/integrare_kronos/oracol_q8/`.
+  Pre-înregistrarea: `docs/preinregistrari/2026-11-29_laborator_q8.md`.
 
 ## S140 — F32 vs bf16, 300 de pași (26 nov 2026, procesor, aceleași loturi)
 

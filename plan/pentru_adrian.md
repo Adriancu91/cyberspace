@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 04:45 — S144 (executantul): „8 biți” TRECE — Kronos învață la fel de bine cu înmulțirile pe 8 biți
+
+- Q3 (tot pasul pe 8 biți): română **1,5314** față de 1,5343 la bază (prag ≤ 1,5443), martorul 0,5400 față de 0,5394 (prag ≤ 0,5444) → **TRECE**, ne oprim (Q1/Q2 nu mai trebuie). Examenele au rulat pe procesor (pe placă căzuseră). Oracolul pentru OS e în `docs/integrare_kronos/oracol_q8/`. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0445_S144_laborator_q8_B.md`. Nu aștept nimic de la tine pentru asta.
+
 ## 1 decembrie 2026, 02:15 — Executantul lucrează din nou normal; examenele „8 biți” (Q3) rulează acum pe placă
 
 - **REZOLVAT:** executantul trimite iar pe GitHub (23:18, 00:20, 02:00) — problema de aseară („fără push din 18:35”) nu mai e; nu mai trebuie să faci `auth login` / `rebase` pentru asta.

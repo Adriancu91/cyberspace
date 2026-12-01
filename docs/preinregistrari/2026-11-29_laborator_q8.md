@@ -116,3 +116,41 @@ probabil mai încet decât bf16 de azi, nu mai repede; viteza nu decide.
 
 30 nov: fereastra o dă centrul, fără limita de 23:00 (Adrian, hub DECIZII 30 nov 14:56); rămâne limita de 3 h de
 antrenare; paza 7.000 MB / 83 °C neschimbată. (Testul OS os-536 a rulat la 17:31:52; S144 B pornește după el.)
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-01 04:34, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Laboratorul nu scrie în jurnal, cum era stabilit. Cifrele de mai jos sunt din `lucru/laborator/S144_Q3/progres.csv` și
+`lucru/laborator/S144_Q3/examene.json`.)
+
+## Verdictul (1 dec 2026 04:34)
+
+**Q3: TRECE** → poarta P-II e trecută cu totul și ne oprim aici (Q1 și Q2 nu se mai rulează).
+
+| | S135 (0) baza | Q3 (măsurat) | prag | ghicit |
+|---|---|---|---|---|
+| română curat | 1,5343 | **1,5314** (−0,0029) | ≤ 1,5443 ✓ | ~1,542 |
+| `examen_bpb` | 0,5394 | **0,5400** (+0,0006) | ≤ 0,5444 ✓ | ~0,542 |
+| R1 instrucțiuni (nu decide) | 42,07 | 35,63 | — | ~40 |
+| pași | 2.865 | 2.865 | exact 2.865 ✓ | |
+| durata antrenării pe placă | 60 min | 154,8 min (2,58×) | ≤ 3 h ✓ | ~85 min |
+| memoria maximă (nvidia-smi) | 5.952 MB | 5.856 MB, 63 °C | < 7.000 MB / 83 °C ✓ | ~6.100 MB |
+
+- **Pe ce dispozitiv:** antrenarea pe placă (RTX 3070 Ti, 30 nov 18:33–21:08). Examenele au căzut de două ori pe placă
+  (cuBLAS refuză `torch._int_mm` la o bucată de 258 de simboluri), deci au rulat **pe procesor** (1 dec 02:29–04:15,
+  `unelte/examene_q8.py --dispozitiv cpu`, aceeași treaptă 3, metoda `auto`; produsul întreg e exact, bit cu bit cu int64
+  după testul (b)).
+- **Validitate:** 2.865 de pași, aceleași loturi, română < 2,0, fără NaN, sub 7.000 MB / 83 °C, SHA 21/21 neschimbat
+  (`lucru/cascada/S144_proba/sha_dupa_examene.json`), `model.pt` neatins (SHA-256 `ed0d817a…`).
+- Zgomotul (0′) din S138 a fost z = 0,0029 < 0,010 → pragul e peste zgomot. Q3 iese la română cu exact cât zgomotul
+  **mai bine** decât baza, deci: „la fel”, nu „mai bine”.
+- **Ghicirea mea a fost greșită în două locuri:** calitatea a ieșit mai bună decât am ghicit (am ghicit ~+0,008 la română,
+  a ieșit −0,0029; „trece la limită” → trece larg), iar durata mult mai proastă (154,8 min față de ~85 min ghicite; în
+  PyTorch rotunjirea e imitată din operații separate — viteza reală pe 8 biți o măsoară OS-ul, nu noi).
+- Pragul „Q3 cu română ≤ 1,5363 → 8 biți nu costă practic nimic nici la dW” din „Ce ar infirma” e atins.
+- Oracolul pentru OS: `docs/integrare_kronos/oracol_q8/` (primii 10 pași Q3 pe lotul 2, F32, procesor, din #513).

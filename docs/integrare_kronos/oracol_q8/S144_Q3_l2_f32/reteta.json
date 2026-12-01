@@ -1,0 +1,90 @@
+{
+ "ce_este": "S144 B: oracolul pasului pe 8 biți (treapta Q3) pentru OS — rețeta oracolului S141 (bancul S134), din #513, cu înmulțirile Linear din straturi imitate pe întregi de 8 biți",
+ "model": {
+  "experiment": 513,
+  "fisier": "lucru/stocare/modele/experiment_513.pt",
+  "sha256": "605c4084f0a5db125b1e6c2c037b8e3d96abd17c1d62ec76efe439ecaba58b2c",
+  "clasa_salvata": "module.model_muon:ModelGPTConversatieMuon",
+  "retea_folosita": "module.model_q8:_GPTQ8",
+  "parametri": 98032128
+ },
+ "q8": {
+  "treapta_q8": 3,
+  "metoda_produs": "auto",
+  "ce_se_rotunjeste": "doar cele 4 înmulțiri Linear din fiecare strat (qkv, proiecția atenției, MLP sus, MLP jos); atenția (QK, AV), capul legat, normele, încorporările, deplasările și AdamW ca la bază",
+  "rotunjirea": "o scară pe rând, pe dimensiunea care NU se adună: s = max|rând|/127 (1 dacă rândul e zero), q = round_half_even(x/s) tăiat la [−127, 127]; produsul întreg exact; × s_X × s_W",
+  "treptele": "Q1 = înainte; Q2 = Q1 + dX = dY·W; Q3 = Q2 + dW = dYᵀ·X (scările pe coloana lui dY și a lui X)",
+  "modul": "module/model_q8.py"
+ },
+ "date": {
+  "amprenta": "2b2492ec78569c2b",
+  "sha256_tot": "560863a976b8d36ab1515ce5121868f994f2e2959591525d0060c9e14fb5d4af",
+  "tokenizer": {
+   "fisier": "date/ws/bpe_16384.json",
+   "sha256": "2fcb9937a02ae3fb23723399d8fb2fdbecad96b697e0c626109d53232974b546"
+  },
+  "simboluri": 1341190791,
+  "tip": "int16",
+  "bucati": 27,
+  "marime_bucata": 50000000,
+  "sursa": {
+   "fisier": "lucru/cache/simboluri_be12c6d88276d79d.pt",
+   "octeti": 2682383363
+  },
+  "director": "lucru/bucati/w2_amestec_be12"
+ },
+ "loturi": {
+  "cum": "ca la S141: g = torch.Generator().manual_seed(samanta); la fiecare pas pozitii = torch.randint(len(sir) − context − 1, (lot,), generator=g)",
+  "samanta": 1134,
+  "lot": 2,
+  "context": 512,
+  "pasi": 10
+ },
+ "pas": {
+  "optimizator": "AdamW",
+  "lr": 5e-05,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.1,
+  "amsgrad": false,
+  "taiere_gradient": 1.0,
+  "adunare_loturi": 1,
+  "rata": "constantă, fără încălzire",
+  "precizie": "f32",
+  "dropout": 0.0,
+  "ordinea": "zero_grad → înainte → cross_entropy(logits.float(), media pe toate pozițiile) → înapoi → clip_grad_norm_(1,0) (norma raportată = înainte de tăiere) → AdamW.step()",
+  "optimizator_citit_din_model": {
+   "clasa": "AdamW",
+   "lr": 5e-05,
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08,
+   "weight_decay": 0.1,
+   "amsgrad": false,
+   "optimizator_ales": "adamw"
+  }
+ },
+ "versiuni": {
+  "python": "3.12.10",
+  "pytorch": "2.14.1+cu132",
+  "numpy": "2.5.2",
+  "cuda_pytorch": "13.2",
+  "procesor": "Intel64 Family 6 Model 85 Stepping 7, GenuineIntel",
+  "sistem": "Windows-11-10.0.26300-SP0",
+  "fire_pytorch": 18
+ },
+ "salvat": "niciun model; nimic în jurnalul de experimente",
+ "loturi.i64": {
+  "sha256": "688fe9e9da0bfd073071a843df51c14027b527d54c782a0f5fedee2b037878ed",
+  "octeti": 160,
+  "forma": [
+   10,
+   2
+  ]
+ }
+}
