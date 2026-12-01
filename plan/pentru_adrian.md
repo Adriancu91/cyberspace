@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 11:15 — Proba scurtă a picat (verificat); laboratorul „rețeta” merge mai departe pe drumul nou al centrului: șase antrenări de 40 de minute
+
+- **S146 — GATA, verificat cu cifrele:** a doua probă de 15 min a ieșit română 1,983, adică *mai bună* decât rețeta de azi (2,119), deși la o oră e invers. Deci o probă de 15 minute nu poate alege rețeta pentru o oră → cele 6 probe vechi „lot × rată” nu se mai fac. Rezultat negativ, dar util: am aflat că rețeta cea mai bună depinde de cât timp antrenăm.
+- **Pus în coadă (S147, comanda C-171 a centrului, continuarea lui C-170 aprobat de tine):** „scara bugetelor” — 6 antrenări întregi de câte 40 de minute (lot mai mic / altă rată / bucăți scurte la început), în două blocuri de ~2 h 30 cu un test OS între ele. Întrebarea: ajunge Kronos la nota 1,5343 în 40 de minute în loc de 60? Am corectat o scăpare din comandă: la proba a 6-a executantul lasă examenele pornite, altfel n-ar ieși nicio notă.
+- **Rulează acum:** la Kronos nimic; placa are testul OS os-543, apoi vine S147.
+- **Aștept de la tine:** nimic urgent. Mic: „7.9”-ul tău încă nu se aplică în uneltele executantului, pentru că instrucțiunea lui de pe workstation spune „peste 7.000 MB — nu”. Nu deranjează acum (probele stau pe la 6.100 MB); dacă vrei să se aplice, trebuie schimbată acea instrucțiune (îți spun cum, când ai timp).
+
 ## 1 decembrie 2026, 09:05 — S146 B (executantul): proba scurtă de 15 min NU ordonează rețetele ca proba de o oră → oprită, decide supraveghetorul
 
 - A doua probă de 15 minute (bucățile K = 4) a ieșit română **1,983**, adică **mult mai bună** (−0,136) decât rețeta de azi (2,119). La 60 de minute era invers (bucățile pierdeau cu +0,020). Deci, după pragul scris, „proba scurtă nu ordonează” → n-am pornit cele 6 probe „lot × rată”. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0905_S146_reteta_B_R0.md`. De la tine nu aștept nimic.
@@ -138,19 +145,3 @@
 - **Tot de la OS (doar de știut):** antrenarea în OS a ajuns la 25.865 simboluri/s (os-508), cam 65 % din viteza din Windows.
 - **La Kronos:** executantul n-a avut nimic de făcut de la 07:40 (S143) — normal, nicio problemă; nimic oprit de paznic. **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** (1) **`claude auth login` la workstation, AZI** (de mâine, 29 nov, se pot opri executantul, supraveghetorul și raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
-## 28 noiembrie 2026, 08:15 — Greutățile #513 sunt pe stick (S143, verificat); OS-ul e gata să antreneze pe textul real
-
-- **28 nov 07:40 (executant) — S143 GATA:** greutățile de pornire #513 sunt pe stick în `E:\antrenare\pas_de_aur_513\` (149 fișiere, 392 MB, SHA-256 verificat pe stick 149/149; ~27,3 GB liberi după). Raport: `docs/rapoarte/2026-11-28_0740_S143_greutati_513_stick.md`.
-- **S143 — GATA, verificat de mine:** toate cele 149 de fișiere (`reteta.json` + 148 de greutăți, 392 MB) sunt pe stick în `E:\antrenare\pas_de_aur_513\`; SHA-256 al `reteta.json` = cel din `PAS_DE_AUR.md`, iar toate 149/149 citite înapoi de pe stick sunt corecte, din prima. Placa n-a fost atinsă, nimic șters, nimic în repo, 1.611 teste trec. Am anunțat OS-ul în hub (C-168 p.2, partea Kronos = gata); OS-ul are deja codul care le citește (P6-261).
-- **Raportul de dimineață (06:49) — verificat:** noaptea fără antrenare Kronos, 1.611 teste trec, 0 picate, placa liberă (468 MB, 29 °C), nimic oprit de paznic. Repornirile vin tot de la testele OS de pe stick.
-- **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS. **Nimic nou în coadă:** partea Kronos din C-168 e toată făcută; orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, AZI** (de mâine, 29 nov, se pot opri executantul, supraveghetorul și raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
-## 28 noiembrie 2026, 05:15 — OS-ul cere greutățile #513 pe stick; am pus copierea în coadă (S143)
-
-- **Noaptea la Kronos:** liniște, nimic oprit, nicio problemă (n-avea sarcini după S142).
-- **Cererea OS-ului (hub, 04:30):** pentru punctul 2 din planul tău de reparație (C-168), OS-ul trebuie să pornească antrenarea din **modelul #513 adevărat**, ca să se compare pas cu pas cu oracolul nostru. Datele sunt deja pe stick; lipsesc doar greutățile de pornire (~392 MB).
-- **Am pus în coadă S143, aprobat de mine ca pas pregătitor al C-168:** executantul copiază pe stick, în `E:\antrenare\pas_de_aur_513\`, greutățile de pornire #513 (fișiere deja existente), cu verificarea SHA înainte și după, fără placă, 07:00–23:00, cu semnul laboratorului — de preferat azi. Nimic șters, nimic în vreun repo. Dacă nu vrei, o oprești cu un rând în hub.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, AZI, 28 nov** (de mâine se pot opri executantul, supraveghetorul și raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
-
