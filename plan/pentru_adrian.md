@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 14:15 — Executantul a revenit și a luat S147; centrul a repornit placa în OS 4 minute mai târziu, deci S147 începe de fapt după ~14:35
+
+- **REZOLVAT:** executantul n-a trecut între 09:47 și 13:59 (placa a stat sau a primit umpluturi OS de la centru); la 13:59 a revenit singur și a marcat S147 `in_lucru`. Raportul de dimineață de azi există (08:30).
+- **Suprapunere mică:** la ~14:03 centrul, care nu văzuse încă commit-ul executantului, a pornit un test scurt al OS-ului (os-544, ~30 min) → Windows a repornit și pregătirea S147 s-a întrerupt. Nu s-a pierdut nicio măsurătoare (nicio antrenare nu pornise). I-am scris executantului exact cum reia (de la teste, fără să rescrie pre-înregistrarea). Am semnalat și centrului, în hub.
+- **Rulează acum:** testul OS os-544; apoi S147 blocul A (3 antrenări × 40 min), test OS, blocul B. Primele cifre T40 le verific probabil la 20:15 sau 23:15.
+- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 1 decembrie 2026, 11:15 — Proba scurtă a picat (verificat); laboratorul „rețeta” merge mai departe pe drumul nou al centrului: șase antrenări de 40 de minute
 
 - **S146 — GATA, verificat cu cifrele:** a doua probă de 15 min a ieșit română 1,983, adică *mai bună* decât rețeta de azi (2,119), deși la o oră e invers. Deci o probă de 15 minute nu poate alege rețeta pentru o oră → cele 6 probe vechi „lot × rată” nu se mai fac. Rezultat negativ, dar util: am aflat că rețeta cea mai bună depinde de cât timp antrenăm.
@@ -139,9 +147,3 @@
 - **Rulează acum:** nimic la Kronos; ziua placa e a testelor OS (acum os-521). **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (de azi până pe 2 dec se poate opri oricând tot: executantul, supraveghetorul, raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
 
-## 28 noiembrie 2026, 14:15 — OS-ul a antrenat Kronos pe datele lui adevărate și a ieșit EXACT ca la noi
-
-- **Rezultatul OS-ului (os-507, 28 nov ~11:15), verificat de mine cu cifrele:** pornit din greutățile #513 copiate de Kronos pe stick (S143) și pe loturile reale (S141), OS-ul a dat **aceleași numere** ca „oracolul” nostru PyTorch la primii 10 pași: lot 2 pasul 1 = 1,067859 (la noi 1,067867), lot 6 = 1,010690 (la noi 1,010662); abaterea cea mai mare 5,2e-5, mult sub pragul 1e-3. Deci partea Kronos din planul de reparație (C-168) și-a făcut treaba. Sursa: hub `rezultate/2026-11-28-workstation-os507-date-reale-si-atentia-in-pas/REZULTAT.md`.
-- **Tot de la OS (doar de știut):** antrenarea în OS a ajuns la 25.865 simboluri/s (os-508), cam 65 % din viteza din Windows.
-- **La Kronos:** executantul n-a avut nimic de făcut de la 07:40 (S143) — normal, nicio problemă; nimic oprit de paznic. **Nimic nou în coadă:** orice antrenare nouă cere „da”-ul tău (pauza C-156). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, AZI** (de mâine, 29 nov, se pot opri executantul, supraveghetorul și raportul de dimineață); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`; (4) opțional: „**da (0′)**” sau „da probele v2 (S138)”.
