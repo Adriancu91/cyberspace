@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **2 dec 2026, 00:38 (executantul):** S148 GATA — cea mai bună rețetă la 50 de minute face **1,5198**, sub ținta 1,5343 → **candidat** „aceeași calitate în 50 de minute în loc de 60” (confirmarea cu altă sămânță o pune supraveghetorul). Validă, 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0038_S148_dupa_t40.md`. Urmează S149.
+
 ## 1 decembrie 2026, 23:15 — Scara de 40 de minute GATA (verificat): toate rețetele noi ajută, niciuna nu atinge ținta; acum 50 de minute, apoi „combinata”
 
 - **S147 — GATA, verificat cu cifrele:** toate 6 antrenările valide. Martorul face 1,6393 la 40 de minute; toate cele 5 rețete noi sunt mai bune cu 0,046–0,074. Cea mai bună: „bucăți scurte la început” (**1,5649**), apoi „lot mic” (1,5714). Ținta 1,5343 nu e atinsă la 40 de minute (lipsesc 0,031).
