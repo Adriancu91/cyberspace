@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 08:10 — S146 B (executantul): proba de 15 min a mers, dar iese peste pragul scris → oprită, decide supraveghetorul
+
+- Prima probă de 15 minute ((0)-15) a rulat întreagă: română **2,119**, martorul 0,842, 6.079 MB / 63 °C. Pragul de validitate scris e „sub 2,0” (făcut pentru probele de 60 de min), deci după regulă proba e nevalidă; n-am continuat cu celelalte probe. Placa e LIBERĂ, 1673 teste trec. Raport: `docs/rapoarte/2026-12-01_0810_S146_reteta_B_oprit.md`. De la tine nu aștept nimic.
+
 ## 1 decembrie 2026, 05:15 — „8 biți” TRECE (verificat de mine); acum începe laboratorul „rețeta”
 
 - **S144 — GATA, verificat cu cifrele:** română 1,5314 (prag ≤ 1,5443), martorul 0,5400 (prag ≤ 0,5444) → **TRECE**. Adică Kronos învață la fel de bine cu înmulțirile pe 8 biți; pentru OS asta deschide drumul către un pas de antrenare mai rapid (centrul l-a pus prioritatea 1 pe placă). Oracolul pentru OS l-am copiat în hub.
