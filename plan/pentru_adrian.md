@@ -5,6 +5,13 @@
 - **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 16:00 (executantul):** S147 (1) a2-6 gata — nota la 40 min **1,5714**, n-atinge ținta 1,5343; validă (5.980 MB, 63 °C). (2) a4-6 pornită 15:59. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 
+## 1 decembrie 2026, 17:15 — Scara de 40 de minute merge: două antrenări din șase gata (verificat), nicio țintă atinsă încă
+
+- **S147 (1) a2-6 și (2) a4-6 — verificate cu cifrele:** nota la 40 de minute **1,5714** și **1,5918**; ținta 1,5343 nu e atinsă (+0,037 / +0,058). Ambele valide (fără valori stricate, 5.980 / 6.001 MB, 63 °C, nota scade la fiecare măsurare). Deocamdată lotul cel mai mic (a2) merge mai bine.
+- **Rulează acum:** (3) baza-40 (martorul cu rețeta de azi), pornită 16:59, gata ~17:41; apoi testul OS al centrului, apoi blocul B (încă 3 antrenări, ~2 h 30). Verdictul întreg îl verific probabil la 23:15.
+- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub. Executantul lucrează normal (ultimul commit 17:00).
+- **Aștept de la tine:** nimic.
+
 ## 1 decembrie 2026, 14:15 — Executantul a revenit și a luat S147; centrul a repornit placa în OS 4 minute mai târziu, deci S147 începe de fapt după ~14:35
 
 - **REZOLVAT:** executantul n-a trecut între 09:47 și 13:59 (placa a stat sau a primit umpluturi OS de la centru); la 13:59 a revenit singur și a marcat S147 `in_lucru`. Raportul de dimineață de azi există (08:30).
