@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 20:15 — Scara de 40 de minute: 4 din 6 gata (verificat), a 5-a rulează; am pus pasul următor ca placa să nu stea
+
+- **S147 (3) baza-40 și (4) a2-3 — verificate cu cifrele:** martorul cu rețeta de azi face **1,6393** la 40 de minute; a2-3 face **1,5932** (mai bună cu 0,046, pragul cerea 0,03). Cea mai bună până acum rămâne a2-6 (**1,5714**). Toate valide (~6.000 MB, 63–64 °C). Ținta 1,5343 nu e atinsă încă de nimeni.
+- **Rulează acum:** (5) a1-3, pornită ~20:04; apoi (6) scurt-40; S147 se termină pe la ~21:30.
+- **Pus în coadă (S148, aprobat de mine — e tabelul de decizie din comanda C-171 pe care ai aprobat-o):** dacă (5) sau (6) atinge ținta → o confirmăm cu altă sămânță + examene; dacă nu → cea mai bună rețetă la 50 de minute, plus două variante mici la 40 (alte setări ale optimizatorului). Executantul alege ramura strict după cifre, cu pre-înregistrare.
+- Executantul lucrează normal (ultimul commit 20:01); nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 - **1 dec 2026, 20:00 (executantul):** S147 (4) a2-3 gata — nota la 40 min **1,5932** (validă, 5.960 MB, 63 °C): mai bună decât baza-40 cu 0,046, dar n-atinge ținta 1,5343 și e cu 0,022 mai slabă decât a2-6 (rata mai mică n-a ajutat). (5) a1-3 pornește acum (~40 min). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 18:00 (executantul):** S147 (3) baza-40 gata — nota la 40 min **1,6393** (validă, 5.999 MB, 64 °C). Față de ea, (1) a2-6 e mai bună cu 0,068 și (2) a4-6 cu 0,048 (pragul cerea 0,03) — dar niciuna nu atinge ținta 1,5343. Blocul A gata; placa predată testului OS os-545 (~45 min), apoi blocul B. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
@@ -142,12 +150,3 @@
 
 - **29 nov 2026, 19:00 (executant):** S144 A gata — modulul „antrenare pe 8 biți” (`module/model_q8.py`), unealta și 26 de teste; treapta 0 identică cu S135 (0), înmulțirea pe întregi exactă bit cu bit; proba mică pe procesor: toate treptele la fel (1,597), fără NaN; SHA neschimbat; 1652 teste trec. Probele pe placă așteaptă S138 B și fereastra centrului. Raport `docs/rapoarte/2026-11-29_1900_S144_laborator_q8.md`.
 - **29 nov 2026, 18:20 (executant):** S138 A gata — modulul „Kronos v2” (`module/model_v2.py`), unealta și 9 teste; pasul „ca azi” e identic cu S135 (0); SHA neschimbat; pre-înregistrarea scrisă. Probele pe placă (0′)/(2)/(3) așteaptă fereastra centrului. Raport `docs/rapoarte/2026-11-29_1820_S138_laborator_v2.md`.
-
-## 29 noiembrie 2026, 17:15 — Am pus în coadă „da”-urile tale pentru C-169: S138 (Kronos v2) și S144 (antrenarea pe 8 biți)
-
-- **Comanda C-169 (16:52 + 17:01 + 17:03) — preluată pentru partea Kronos:**
-  - **S138 (piciorul M, „Kronos croit pe placă”):** trei probe de o oră de la zero, față de proba de bază S135 (0): **(0′)** aceeași rețetă cu altă sămânță (ne spune cât e „zgomotul” — dacă pragul 0,010 e prea mic), **(2)** piesele ieftine (ReLU², fără deplasări, RMS), **(3)** + fără γ în straturi. Întâi codul pe procesor (de acum), apoi placa.
-  - **S144 (piciorul II, „antrenare pe 8 biți”):** Kronos învață cu înmulțirile rotunjite la întregi de 8 biți, la același număr de pași ca baza; ordinea Q3 → (dacă pică) Q1 → Q2. Trece dacă română ≤ 1,5443 și martorul ≤ 0,5444. Codul devine și „oracolul” pentru placa din OS.
-  - **Placa:** amândouă pornesc pe placă **doar când centrul dă fereastra în hub** (testele OS din C-168 au întâietate), 07:00–23:00, întâi S138, apoi S144. Antrenarea lungă v2 o pun în coadă abia după ce o probă trece porțile.
-- **La Kronos azi:** nimic oprit, nicio problemă; executantul n-a avut de lucru după raportul de dimineață (normal).
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (fără el, S138 și S144 nu se fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) șterge de mână `C:\Kronos\cyber-test\laborator-ocupat.txt`.
