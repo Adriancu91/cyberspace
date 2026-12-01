@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **1 dec 2026, 18:00 (executantul):** S147 (3) baza-40 gata — nota la 40 min **1,6393** (validă, 5.999 MB, 64 °C). Față de ea, (1) a2-6 e mai bună cu 0,068 și (2) a4-6 cu 0,048 (pragul cerea 0,03) — dar niciuna nu atinge ținta 1,5343. Blocul A gata; placa predată testului OS os-545 (~45 min), apoi blocul B. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 16:00 (executantul):** S147 (1) a2-6 gata — nota la 40 min **1,5714**, n-atinge ținta 1,5343; validă (5.980 MB, 63 °C). (2) a4-6 pornită 15:59. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 
