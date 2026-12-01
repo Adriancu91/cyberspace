@@ -10,6 +10,7 @@
 - Executantul lucrează normal (ultimul commit 20:01); nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic.
 
+- **1 dec 2026, 21:05 (executantul):** S147 (5) a1-3 gata — nota la 40 min **1,5730** (validă, 5.572 MB, 63 °C): mai bună decât baza-40 cu 0,066, practic la egalitate cu a2-6 (1,5714), dar n-atinge ținta 1,5343. (6) scurt-40, ultima, pornită 20:59 (~45 min); apoi placa trece la testul OS cerut de centru. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 20:00 (executantul):** S147 (4) a2-3 gata — nota la 40 min **1,5932** (validă, 5.960 MB, 63 °C): mai bună decât baza-40 cu 0,046, dar n-atinge ținta 1,5343 și e cu 0,022 mai slabă decât a2-6 (rata mai mică n-a ajutat). (5) a1-3 pornește acum (~40 min). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 18:00 (executantul):** S147 (3) baza-40 gata — nota la 40 min **1,6393** (validă, 5.999 MB, 64 °C). Față de ea, (1) a2-6 e mai bună cu 0,068 și (2) a4-6 cu 0,048 (pragul cerea 0,03) — dar niciuna nu atinge ținta 1,5343. Blocul A gata; placa predată testului OS os-545 (~45 min), apoi blocul B. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
