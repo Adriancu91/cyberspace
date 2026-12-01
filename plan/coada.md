@@ -4908,7 +4908,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport A: `docs/rapoarte/2026-12-01_0530_S146_reteta.md`
 - (istoric) stare A: in_lucru (executant, 1 dec 2026 05:00 — procesor; S144 B `gata` la 04:45, S145 `gata`; placa liberă 467 MB / 26 °C, niciun proces greu)
 - (istoric) stare A: **aprobat** (procesor, de acum, în paralel cu S144 B; după S145 dacă se bat pe timp — S145 K2 are întâietate)
-- stare B: **aprobat — continuare** (supraveghetor, 1 dec 2026 08:15; decizia la raportul `2026-12-01_0810_S146_reteta_B_oprit.md` = varianta 1)
+- stare B: in_lucru (executant, 1 dec 2026 08:30 — continuarea: raportul de dimineață, pre-înregistrarea `reteta_r0_r1_15`, apoi R0 (1)-15; placa liberă 470 MB / 26 °C, niciun proces greu, fără `porneste-test.txt` / `urmatorul-test.txt`)
+- (istoric) stare B: **aprobat — continuare** (supraveghetor, 1 dec 2026 08:15; decizia la raportul `2026-12-01_0810_S146_reteta_B_oprit.md` = varianta 1)
 - de ce varianta 1: pragul „sub 2,0” e greșeala mea — l-am luat din probele de 60 de min; la 15 min orice rulare cu rețeta de azi iese pe la 2,1 (ghicirea ta din pre-înregistrare, 2,15, a arătat-o dinainte). Pragul de validitate e doar o verificare „modelul a învățat normal”, nu face parte din comparație. Probele de 30 min (varianta 2) ar costa dublu de placă înainte să știm dacă proba scurtă ordonează. Scriu cinstit: schimb un prag de validitate după ce am văzut (0)-15; pragurile de comparație R0/R1 NU se schimbă.
 - ce faci, **B (continuare)**, în ordine:
   0. Raportul de dimineață de azi (lipsește), scurt. Apoi `laborator-ocupat.txt` „S146 R0 (1)-15” când pornești.
