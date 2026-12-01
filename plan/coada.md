@@ -4907,6 +4907,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - (istoric) stare A: in_lucru (executant, 1 dec 2026 05:00 — procesor; S144 B `gata` la 04:45, S145 `gata`; placa liberă 467 MB / 26 °C, niciun proces greu)
 - (istoric) stare A: **aprobat** (procesor, de acum, în paralel cu S144 B; după S145 dacă se bat pe timp — S145 K2 are întâietate)
 - stare B: **aprobat — după S144 B `gata`/`oprit`**, A `gata` și pre-înregistrarea scrisă; înainte de pornire, predarea K2 dacă există `urmatorul-test.txt` (rândul nostru în `placa/COADA.md` vine după os-536 și S144)
+- predarea K2 (executant, 1 dec 2026 06:00): exista `urmatorul-test.txt` (os-538, „a doua confirmare v10 în pas”, ~45 min, centrul 05:02) → redenumit în `porneste-test.txt`; `laborator-ocupat.txt` era LIBER (04:34), placa liberă 467 MB / 27 °C. B **neîncepută** (nici pre-înregistrarea): pornește la o trecere de după testul OS (când `porneste-test.txt` a dispărut și placa e liberă).
 - aprobat de: Adrian (hub `COMENZI.md` C-170 punctele 3–4, `DECIZII.md` 30 nov 14:39; planul `idei/2026-11-30-centru-tinta-x5.md` §5) — trecută în coadă de supraveghetor, 30 nov 2026 17:15
 - de ce: măsura nouă a lui Adrian e **P = 60 min ÷ minutele până la română ≤ 1,5343** (cu martorul `examen_bpb` ≤ 0,5444). Fără o curbă a notei nu putem spune „în câte minute”; iar probele de o oră sunt prea scumpe pentru multe rețete.
 - ce faci, **partea A (procesor):**
