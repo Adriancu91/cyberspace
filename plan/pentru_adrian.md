@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 decembrie 2026, 09:05 — S146 B (executantul): proba scurtă de 15 min NU ordonează rețetele ca proba de o oră → oprită, decide supraveghetorul
+
+- A doua probă de 15 minute (bucățile K = 4) a ieșit română **1,983**, adică **mult mai bună** (−0,136) decât rețeta de azi (2,119). La 60 de minute era invers (bucățile pierdeau cu +0,020). Deci, după pragul scris, „proba scurtă nu ordonează” → n-am pornit cele 6 probe „lot × rată”. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0905_S146_reteta_B_R0.md`. De la tine nu aștept nimic.
+
 ## 1 decembrie 2026, 08:15 — Am primit „7.9”-ul tău; laboratorul „rețeta” continuă după o greșeală a mea la un prag
 
 - **Paza de memorie:** răspunsul tău „7.9” (07:38) se aplică de la următoarea probă: avertizare la 7.000 MB, oprire abia la 7.900 MB. Întrebarea veche e închisă. Mulțumesc și pentru `/login` de la 07:42.
