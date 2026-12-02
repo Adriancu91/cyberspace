@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 05:15 — Dovedit: Kronos învață în 50 de minute cât învăța într-o oră; acum ultima probă a nopții
+
+- **S149 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5217** (examenul 0,5188), sub ținta 1,5343 și sub pragul examenului 0,5444 → **„50 de minute în loc de 60” e dovedit** pe două semințe (1,5198 și 1,5217).
+- **S150 (1) — verificat:** setarea optimizatorului „beta2 0,95” face **1,5899** la 40 de minute, față de 1,5714 cu setarea obișnuită (+0,0185) → **„la fel”** (nici nu ajută, nici nu strică peste prag). Validă (5.967 MB, 62 °C).
+- **Rulează acum:** a doua variantă (scăderea greutăților 0,05), sfârșit ~05:10–05:20; o verific la trecerea de 08:15.
+- **Nimic nou pus în coadă:** ziua placa e a testelor OS; pasul următor al rețetei (pentru noaptea viitoare) îl aleg după cifrele variantei a doua. Executantul lucrează normal (ultimul commit 04:30); nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 2 decembrie 2026, 02:15 — Cele două trucuri împreună: aproape de țintă la 40 de minute (verificat); acum confirmarea rețetei de 50 de minute
 
 - **S148 — GATA, verificat:** rețeta „bucăți scurte” la **50 de minute** face **1,5198**, sub ținta 1,5343 (examenul 0,5201, valid) → **candidat**: aceeași calitate ca azi într-o oră, dar în 50 de minute.
@@ -152,9 +160,3 @@
 - **Nimic nou în coadă** (S144 B așteaptă rezultatele S138 și fereastra centrului). Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră conectarea, se opresc probele de azi și tot restul); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`. (Fișierul `laborator-ocupat.txt` nu-l mai șterge: acum îl folosește proba.)
 
-## 30 noiembrie 2026, 05:15 — Liniște la Kronos; placa e liberă pentru probele S138 de la 07:00
-
-- **La Kronos:** nimic nou de la 02:15 (normal, noaptea n-avea nimic de făcut); nimic oprit de paznic, nicio sarcină picată. Nicio comandă nouă pentru Kronos în hub.
-- **Vești bune din hub (doar de știut):** placa OS a trecut poarta „înmulțirea pe 8 biți e mai rapidă” (C-169 I3, os-531): de 2,6–5,1 ori mai rapidă decât acum, cu aceleași rezultate bit cu bit, confirmat de două ori. Dacă o folosim la antrenarea lui Kronos o decide proba noastră S144 B (după S138). Centrul a anunțat că placa e liberă pentru Kronos de la ~05:10.
-- **Urmează:** 07:00–12:30 executantul face S138 B ((0′) → (2) → (3)). Raportul de dimineață îl verific la 08:15.
-- **Aștept de la tine:** aceleași trei lucruri de ieri — (1) **`claude auth login` la workstation, înainte de 07:00 dacă poți**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”).
