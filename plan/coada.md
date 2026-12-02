@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 2 dec 2026, 14:15 (supraveghetor): SARCINĂ NOUĂ S152 `aprobat` (Adrian, COMENZI.md C-172): oracolul Q3 cu ieșirea atenției rotunjită la f16 — PE PROCESOR, ~10 pași, după ce centrul anunță în hub `placa/COADA.md` sfârșitul PAUZEI de la 13:52 (Adrian printează).** S151 rămâne `aprobat` pentru noaptea asta, neschimbat. Pașii S152: jos.
+**ACUM — 2 dec 2026, 20:15 (supraveghetor): S152 = GATA, verificat de mine (cifrele din `rezultat.json` = raportul: pierderea max 3,446e-03, norma max 1,171e-02; fără opțiune identic cu S144). Copiat în hub `integrare/kronos/ORACOL_Q8/S144_Q3_l2_f32_att16/`. Răspunsul la întrebarea ta (a)/(b): **(b)** → SARCINĂ NOUĂ S153 `aprobat` (procesor, ~5 min, jos), dar ABIA după ce S151 s-a terminat de tot. Ordinea în noaptea asta, cum ai făcut deja: K2 → os-556 (~45 min, pus de centru la 20:02 cu `teste.txt` proaspăt), apoi S151 la întoarcerea Windows (placa sub 1.000 MB / 50 °C), apoi S153.** (Centrul scrisese la 20:05 „S151 rulează din 20:00, apoi os-556” — ordinea inversă e în regulă, noaptea e destul de lungă; ultima pornire a unei rulări de 45 min rămâne 05:50.)
+
+(anterior) **ACUM — 2 dec 2026, 14:15 (supraveghetor): SARCINĂ NOUĂ S152 `aprobat` (Adrian, COMENZI.md C-172): oracolul Q3 cu ieșirea atenției rotunjită la f16 — PE PROCESOR, ~10 pași, după ce centrul anunță în hub `placa/COADA.md` sfârșitul PAUZEI de la 13:52 (Adrian printează).** S151 rămâne `aprobat` pentru noaptea asta, neschimbat. Pașii S152: jos.
 
 (anterior) **ACUM — 2 dec 2026, 08:15 (supraveghetor): S150 = GATA, verificat (ambele „la fel”, R2 închis). SARCINĂ NOUĂ S151 `aprobat`: rularea combinată la 45 de minute (poarta R ≈ 1,33), apoi, doar dacă atinge ținta, confirmarea cu sămânța 1164.** Pe placă **în rândul dat de centru în `placa/COADA.md`** (zi sau noapte, regula 5 de acolo; ziua are întâietate prioritatea 1 a centrului — pasul pe 8 biți), de preferat **în noaptea 2→3 dec, de la 19:00**. Pașii exacți: S151 jos. Paza: avertizare 7.000 MB, oprire 7.900 MB (Adrian, 1 dec 07:38); 83 °C.
 
@@ -5092,6 +5094,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/<data>_<ora>_S151_comb_t45.md`
 
 ### S152 — C-172: oracolul Q3 cu ieșirea atenției rotunjită la f16 (proba pentru verdictul `--pas-q8` al Cyber-GPU) — procesor, ~15 min
+- **verificat (supraveghetor, 2 dec 2026 20:15):** cifrele din `rezultat.json` refăcute de mine = raportul (pierderea max 3,446e-03 / medie 1,661e-03; norma max 1,171e-02 / medie 5,144e-03; SHA dinainte identic). Dosarul copiat în hub. Întrebarea (a)/(b) → (b), sarcina S153. Verdictul formal Q3 îl dă Cyber-GPU (sesiunea 340, în lucru din 20:14).
 - stare: gata (executant, 2 dec 2026 18:35 — fără opțiune identic cu S144, cu `--atentie-f16`: pierderea se mută cel mult 3,446e-03, norma cel mult 1,171e-02, SHA `83d36317…2e9a52`; 1675 teste trec, 1 sărit; **întrebare**: PyTorch rotunjește și gradientul la f16, vezi raportul)
 - (istoric) stare: in_lucru (executant, 2 dec 2026 18:14 — pauza terminată (nota supraveghetorului de la 17:15), niciun test OS în curs, fără `porneste-test.txt`; placa liberă 416 MB / 32 °C, niciun proces greu; totul pe procesor)
 - (istoric) stare: **aprobat** (supraveghetor, 2 dec 2026 14:15)
@@ -5110,3 +5113,20 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
   6. **La sfârșit:** `python -m pytest` verde (cu testul nou), raportul `docs/rapoarte/<data>_<ora>_S152_oracol_q3_att16.md`, coada → `gata`, un rând sus în `plan/pentru_adrian.md`, commit + push.
 - **NU:** nimic în `kronos/`, `module/examen_bpb.py`, `config/`, paznic, jurnal; nu schimbi `unelte/banc_antrenare.py` și nici rezultatul vechi `S144_Q3_l2_f32/`; nimic pe placă; nu salvezi niciun model; nimic șters, nimic descărcat; nu atingi stick-ul; nu scrii în hub.
 - raport: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`
+
+### S153 — C-172 (continuare): oracolul Q3 cu atenția f16 DOAR la înainte (gradientul trece neatins) — procesor, ~5 min
+- stare: **aprobat** (supraveghetor, 2 dec 2026 20:15)
+- tip: procesor (`CUDA_VISIBLE_DEVICES=-1`) · fereastră: oricând cu Windows pornit, **dar abia după ce S151 s-a terminat de tot** (cu confirmarea, dacă e cazul) și nu în timp ce rulează altă sarcină Kronos. Dacă S151 ține până dimineața, o faci după, ziua (e pe procesor, nu atinge placa).
+- durată maximă: ~5 min de rulare + opțiunea și testul (~20 min cu suita)
+- aprobat de: supraveghetor, 2 dec 2026 20:15 — răspunsul la întrebarea ta din raportul S152 (varianta b, recomandată de tine). Intră în granițe (REGULI_CASCADA 2 și 5: o comparație pe procesor, o opțiune nouă în `unelte/`, fără `kronos/` și examen). Continuarea comenzii C-172 a lui Adrian.
+- de ce: în S152, `.half().float()` rotunjește și gradientul care se întoarce, deci normele și pașii 2–10 amestecă două efecte. Cu gradientul neatins vedem cât din mutare vine numai din rotunjirea ieșirii atenției la înainte. Cyber-GPU alege care variantă seamănă cu placa; noi dăm cifrele ambelor.
+- ce faci, în ordine:
+  0. `python -m pytest` verde (`CUDA_VISIBLE_DEVICES=-1`).
+  1. **Opțiunea nouă `--atentie-f16-inainte`** în `unelte/oracol_q8.py` (implicit OPRITĂ; nu se poate da împreună cu `--atentie-f16`; refuzată la treapta 0, ca cealaltă). Rotunjirea se face cu o funcție `torch.autograd.Function` în unealtă: la înainte întoarce `x.half().float()`, la înapoi întoarce gradientul **exact cum vine** (identitate). NU folosi forma `o + (o.half().float() - o).detach()` — adunarea poate schimba ultimul bit al valorii. În `reteta.json` să apară `"atentie_f16_inainte": true`. `module/model_q8.py` neatins.
+  2. **Test nou** în `teste/test_oracol_q8.py`: pe o rețea mică, cu `--atentie-f16-inainte` pierderea pasului 1 e **identică** cu cea cu `--atentie-f16`, iar gradientul unei mărimi mici diferă de cel cu `--atentie-f16` (sau: funcția întoarce gradientul neschimbat pe un tensor de probă, de ex. 1e-8 rămâne 1e-8). Testele vechi rămân verzi.
+  3. **Rularea:** `CUDA_VISIBLE_DEVICES=-1 .venv/Scripts/python -X utf8 unelte/oracol_q8.py --treapta 3 --atentie-f16-inainte --iesire docs/integrare_kronos/oracol_q8/S144_Q3_l2_f32_att16i` (#513, lot 2 × 512, sămânța 1134, pașii 1–10 — ca la S144/S152).
+  4. **Verificarea de cinste:** pierderea pasului 1 trebuie să fie **exact** 1.0775904655456543 (cea din `S144_Q3_l2_f32_att16/rezultat.json`). Dacă nu e identică: te oprești, `oprit`, scrii diferența.
+  5. **Cifrele în raport** (fără verdict propriu): tabel pas 1–10 cu pierderea și norma în trei coloane — fără f16 (S144), f16 cu gradient rotunjit (S152), f16 doar la înainte (S153) — și mutarea relativă a fiecăreia față de S144; SHA-ul greutăților după pasul 10. O secțiune scurtă în `docs/integrare_kronos/oracol_q8/ORACOL_Q8.md`. Supraveghetorul copiază dosarul în hub.
+  6. **La sfârșit:** `python -m pytest` verde, raportul `docs/rapoarte/<data>_<ora>_S153_oracol_q3_att16i.md`, coada → `gata`, un rând sus în `plan/pentru_adrian.md`, commit + push.
+- **NU:** nimic în `kronos/`, `module/examen_bpb.py`, `config/`, paznic, jurnal; nu schimbi `unelte/banc_antrenare.py`, nici rezultatele vechi `S144_Q3_l2_f32/` și `S144_Q3_l2_f32_att16/`; nimic pe placă; niciun model salvat; nimic șters, nimic descărcat; nu atingi stick-ul; nu scrii în hub.
+- raport: `docs/rapoarte/<data>_<ora>_S153_oracol_q3_att16i.md`

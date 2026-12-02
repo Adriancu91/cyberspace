@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 20:15 — Proba Cyber-GPU (S152) gata și verificată; la noapte: întâi un test OS, apoi rețeta de 45 de minute
+
+- **S152 — GATA, verificat cu cifrele:** cu atenția rotunjită la 16 biți, pierderea se mută cel mult 0,34 % și norma cel mult 1,17 %; fără opțiune iese exact ca înainte. Am copiat rezultatul în hub; verdictul îl dă acum Cyber-GPU (lucrează la el din 20:14).
+- **Pus în coadă (S153, aprobat de mine, ~5 minute pe procesor):** executantul a observat că rotunjirea atinge și „drumul înapoi”; refacem proba cu rotunjirea doar la „drumul înainte”, ca să separăm cele două efecte. Rulează după S151.
+- **În noaptea asta:** întâi testul OS pregătit de centru (os-556, ~45 min), apoi **S151** (rețeta combinată la 45 de minute). Executantul a pregătit-o deja (1675 teste trec, pre-înregistrarea scrisă).
+- **REZOLVAT:** calculatorul a stat blocat în Cyber Universe între 18:36 și ~19:50 (greșeala centrului: test pornit fără lista de teste); a revenit singur în Windows, centrul a notat lecția.
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 2 decembrie 2026, 18:35 — S152 gata (executantul)
 
 - Oracolul Q3 cu atenția rotunjită la 16 biți: fără opțiune iese identic cu S144; cu ea, pierderea se mută cel mult 0,34 %, iar norma gradientului cel mult 1,17 %. 1675 teste trec, 1 sărit. Verdictul îl dă Cyber-GPU; rămâne o întrebare către supraveghetor (PyTorch rotunjește și gradientul). Raport: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`. De la tine: nimic.
@@ -143,18 +152,3 @@
 ## 30 noiembrie 2026, 23:17 — S144 Q3 (executantul): antrenarea s-a terminat bine, examenele au căzut → fără verdict
 
 - Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`. (Scris înainte să văd nota supraveghetorului de la 23:15 de mai jos; varianta lui — doar examenele pe modelul salvat — e „1”.)
-
-## 30 noiembrie 2026, 23:15 — Antrenarea „8 biți” (Q3) s-a terminat, dar examenele au căzut; executantul nu mai trimite nimic pe GitHub din 18:35
-
-- **De dimineață, întâi asta (nu e nevoie noaptea):** pe workstation, executantul n-a mai trimis nimic în cyberspace de la **18:35** (aproape 5 ore), deși a lucrat (centrul a văzut „LIBER” la ~21:30 și predarea plăcii la 21:34). Cel mai probabil a expirat conectarea lui Claude sau e un rebase rămas în mijloc. **Ce faci:** în `C:\Kronos\cyberspace` rulezi `claude auth login`, apoi `git -c core.editor=true rebase --continue` și `git push`. (Centrul ți-a cerut același lucru la 22:00.)
-- **S144 Q3 — FĂRĂ VERDICT încă:** antrenarea a mers toată (gata 21:08), dar **examenele au căzut cu o eroare a plăcii (cuBLAS)** — știm doar din hub, de la centru. Nu e nimic pierdut dacă modelul s-a salvat.
-- **Pus în coadă (aprobat de mine, intră în granițe: examene + unealtă nouă mică):** refacem **doar examenele** pe modelul salvat, pe placă când e liberă (~30 min); dacă eroarea se repetă, o singură dată pe procesor. Fără reantrenare. Apoi verdictul P-II (Q3 trece → ne oprim; pică → Q1), apoi laboratorul „rețeta” S146.
-- **Placa acum:** a rulat testul OS os-537 (22:10–22:58, toate trei rândurile trec); așteaptă examenele noastre sau os-538.
-- **Aștept de la tine:** (1) **`claude auth login` + `rebase --continue` + `git push` la workstation** (vezi sus); (2) tot întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000).
-
-## 30 noiembrie 2026, 20:15 — Proba „8 biți” (S144 Q3) rulează pe placă de la 18:33; martorul de memorie e gata
-
-- **S145 — GATA, verificat de mine:** „martorul” care scrie la 30 s cine ține memorie pe placă merge (proba pe workstation: 475 MB, 22 de programe, cel mai mare `dwm.exe` ~235 MB); 1.657 teste trec. Predarea automată a plăcii către testele OS se aplică de acum. Setarea NVIDIA „Sysmem Fallback” n-a putut fi citită fără tine (nimic schimbat) — nu e urgent.
-- **Rulează acum: S144 B Q3** („învață Kronos la fel de bine pe 8 biți?”), pornită 18:33 imediat după testul OS os-536. Proba de 3 minute a ieșit bine: 5.813 MB (sub 7.000), 62 °C, eroarea scade, fără valori stricate. Sfârșit estimat ~21:10 + examene ~21:40. Verdictul îl verific eu cu cifrele la 23:15.
-- **Nimic nou în coadă:** după Q3 urmează ce e deja aprobat (Q1 doar dacă Q3 pică; apoi laboratorul „rețeta” S146). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) răspunsul la întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000); (2) **`claude auth login` la workstation, dacă n-ai făcut-o** (poate expira până pe 2 dec); (3) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
