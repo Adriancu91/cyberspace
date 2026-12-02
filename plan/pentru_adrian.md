@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 08:15 — Noaptea s-a încheiat bine: „50 în loc de 60” rămâne dovedit, optimizatorul nu ajută; la noapte încercăm 45 de minute
+
+- **S150 — GATA, verificat cu cifrele:** și a doua setare a optimizatorului (scăderea greutăților 0,05) face **1,5721**, practic cât rețeta de bază (1,5714) → **„la fel”**. Deci nicio setare a optimizatorului nu ajută la 40 de minute; drumul ăsta e închis. Valide (5.967 MB, 62 °C, cele 21 de fișiere importante neschimbate).
+- **Raportul de dimineață** e la locul lui (06:51): 1673 teste trec, niciunul picat. Executantul lucrează normal (ultimul commit 06:38); acum n-are treabă pe placă, ziua placa e a testelor OS.
+- **Pus în coadă (S151, aprobat de mine — continuarea comenzii C-171 aprobate de tine):** rețeta „combinată” (cea mai aproape de țintă la 40 de minute, 1,5379) la **45 de minute**. Dacă ajunge la 1,5343 și se confirmă cu altă sămânță → Kronos învață cât într-o oră în **45 de minute** (×1,33). Pe placă la noapte, de la 19:00 (sau când îi dă centrul rândul).
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic. (Opțional, din raportul de dimineață, când ești la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 ## 2 decembrie 2026, 05:15 — Dovedit: Kronos învață în 50 de minute cât învăța într-o oră; acum ultima probă a nopții
 
 - **S149 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5217** (examenul 0,5188), sub ținta 1,5343 și sub pragul examenului 0,5444 → **„50 de minute în loc de 60” e dovedit** pe două semințe (1,5198 și 1,5217).
