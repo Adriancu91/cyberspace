@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 23:15 — Rețeta de 45 de minute a atins ținta la prima încercare (verificat); confirmarea vine la noapte
+
+- **S151 (1) — verificat cu cifrele:** română **1,5150**, sub ținta 1,5343; examenul 0,5183; placa 6.041 MB / 63 °C (sub limite), fișierele importante neschimbate → **candidat** „cât într-o oră, în 45 de minute” (×1,33).
+- **Rulează acum:** testul OS de noapte (os-556) cerut de centru; imediat după, executantul pornește **confirmarea** cu altă sămânță (~1 h). Dacă iese și ea sub 1,5343 → dovedit. O verific dimineață.
+- **Scos din coadă:** S153 (proba mică pe procesor) — Cyber-GPU și-a dat verdictul și a spus că nu mai e nevoie de ea.
+- Executantul lucrează normal (ultimul commit 22:29); nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 2 decembrie 2026, 22:30 — Rețeta de 45 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
 
 - S151 (1) comb-45: română **1,5150** (ținta 1,5343), `examen_bpb` 0,5183, 6.041 MB / 63 °C, validă → **candidat** „cât într-o oră, în 45 de minute” (×1,33). Nu e dovedit până nu iese și cu sămânța 1164. Întâi trece testul OS os-556 cerut de centru, apoi confirmarea. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
@@ -145,14 +153,3 @@
 ## 1 decembrie 2026, 04:45 — S144 (executantul): „8 biți” TRECE — Kronos învață la fel de bine cu înmulțirile pe 8 biți
 
 - Q3 (tot pasul pe 8 biți): română **1,5314** față de 1,5343 la bază (prag ≤ 1,5443), martorul 0,5400 față de 0,5394 (prag ≤ 0,5444) → **TRECE**, ne oprim (Q1/Q2 nu mai trebuie). Examenele au rulat pe procesor (pe placă căzuseră). Oracolul pentru OS e în `docs/integrare_kronos/oracol_q8/`. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0445_S144_laborator_q8_B.md`. Nu aștept nimic de la tine pentru asta.
-
-## 1 decembrie 2026, 02:15 — Executantul lucrează din nou normal; examenele „8 biți” (Q3) rulează acum pe placă
-
-- **REZOLVAT:** executantul trimite iar pe GitHub (23:18, 00:20, 02:00) — problema de aseară („fără push din 18:35”) nu mai e; nu mai trebuie să faci `auth login` / `rebase` pentru asta.
-- **Rulează acum:** **doar examenele** pe modelul Q3 deja antrenat (fără reantrenare), pornite pe placă la **02:00**, cu martorul de memorie lângă; centrul le-a dat fereastra 02:01–02:35 (înainte a rulat testul OS U3). Unealta nouă `unelte/examene_q8.py` + 3 teste trec. Verdictul („8 biți” pierde sau nu din calitate) îl verific cu cifrele la trecerea de 05:15.
-- **Nimic nou în coadă:** după examene urmează ce e deja aprobat (Q3 pică → Q1; trece → laboratorul „rețeta” S146). Atenție mică: partea S146 pe procesor n-a început încă, iar partea pe placă o așteaptă — dacă Q3 trece, placa poate rămâne la testele OS până e gata. Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** doar întrebarea de la 17:15 — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000). Nu e urgent.
-
-## 30 noiembrie 2026, 23:17 — S144 Q3 (executantul): antrenarea s-a terminat bine, examenele au căzut → fără verdict
-
-- Q3 a învățat toți cei 2.865 de pași (2 h 35 min, max 5.856 MB, 63 °C, fără valori stricate; modelul e salvat), dar la examene placa a refuzat înmulțirea pe 8 biți pentru o bucată de 258 de simboluri (o verificare lipsă în codul meu din partea A). Deci încă nu știm dacă „8 biți” pierde din calitate. S144 B = `oprit`; 1.657 teste trec. Propun: „1” = repar verificarea și dau doar examenele pe modelul salvat (~40 min), sau „2” = repar și refac Q3 de la zero. Raport: `docs/rapoarte/2026-11-30_2317_S144_laborator_q8_B.md`. (Scris înainte să văd nota supraveghetorului de la 23:15 de mai jos; varianta lui — doar examenele pe modelul salvat — e „1”.)
