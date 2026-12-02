@@ -1,6 +1,8 @@
 """S144 B: unealta oracolului Q8 (`unelte/oracol_q8.py`) — rețeaua Q8 copiată dintr-un `_GPT` și SHA-ul greutăților."""
 
+import pytest
 import torch
+import torch.nn.functional as F
 
 from module.model_gpt import _GPT
 from unelte.oracol_q8 import retea_q8_din, sha_greutati
@@ -39,3 +41,27 @@ def test_sha_greutati_se_schimba_la_o_greutate():
     assert s1["sha256"] != s2["sha256"]
     assert s1["pe_tensor"]["emb_token.weight"] == s2["pe_tensor"]["emb_token.weight"]
     assert s1["pe_tensor"]["ln.weight"] != s2["pe_tensor"]["ln.weight"]
+
+
+def test_atentie_f16_se_aplica_doar_cand_e_ceruta():
+    baza = _baza()
+    torch.manual_seed(7)
+    x = torch.randint(0, 64, (2, 24))
+    tinta = torch.randint(0, 64, (2, 24))
+
+    def pierdere(**optiuni) -> tuple[torch.Tensor, str]:
+        retea = retea_q8_din(baza, 3, **optiuni)
+        return F.cross_entropy(retea(x).float().reshape(-1, 64), tinta.reshape(-1)), sha_greutati(retea)["sha256"]
+
+    implicit, sha = pierdere()
+    fara, _ = pierdere(atentie_f16=False)
+    cu, sha_cu = pierdere(atentie_f16=True)
+    assert torch.equal(implicit, fara)
+    assert sha == sha_cu
+    assert not torch.equal(fara, cu)
+    assert abs(fara.item() - cu.item()) < 1e-2
+
+
+def test_atentie_f16_cere_treapta_peste_0():
+    with pytest.raises(ValueError):
+        retea_q8_din(_baza(), 0, atentie_f16=True)

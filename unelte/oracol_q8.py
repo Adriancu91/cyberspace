@@ -14,6 +14,10 @@ SHA-256 al greutăților: peste `retea.state_dict()` în ordinea cheilor (toate 
 legată de `emb_token.weight`), fiecare tensor ca F32 little-endian, contiguu, lipite una după alta; plus câte un SHA pe
 fiecare tensor.
 
+`--atentie-f16` (S152, implicit oprită): ieșirea atenției trece prin `o = o.half().float()` imediat înainte de
+`out_proj`, în fiecare strat; nimic altceva schimbat. Atenție: PyTorch rotunjește la f16 și gradientul care se întoarce
+prin `.half().float()` (cele sub ~3e-8 devin 0), deci NU e o trecere „ca prin identitate”.
+
     CUDA_VISIBLE_DEVICES=-1 python -X utf8 unelte/oracol_q8.py --treapta 3 --iesire docs/integrare_kronos/oracol_q8/S144_Q3_l2_f32
 """
 
@@ -32,6 +36,7 @@ RADACINA = Path(__file__).resolve().parents[1]
 if str(RADACINA) not in sys.path:
     sys.path.insert(0, str(RADACINA))
 
+from module.model_q8 import _BlocQ8, _GPTQ8  # noqa: E402
 from unelte import banc_antrenare as banc  # noqa: E402
 
 
@@ -48,9 +53,21 @@ def sha_greutati(retea: torch.nn.Module) -> dict[str, Any]:
                    "little-endian contiguu, lipite"}
 
 
-def retea_q8_din(retea: torch.nn.Module, treapta: int, metoda: str = "auto") -> torch.nn.Module:
-    """O rețea `_GPTQ8` cu aceleași dimensiuni ca `retea` (un `model_gpt._GPT` fără memorie) și greutățile ei copiate."""
-    from module.model_q8 import _GPTQ8
+class _BlocQ8AtentieF16(_BlocQ8):
+    """`_BlocQ8` cu ieșirea atenției rotunjită la f16 imediat înainte de `out_proj` (S152)."""
+
+    def _lin(self, x: torch.Tensor, w: torch.Tensor, b: torch.Tensor | None, jurnal: Any = None) -> torch.Tensor:
+        if w is self.atentie.out_proj.weight:
+            x = x.half().float()
+        return super()._lin(x, w, b, jurnal)
+
+
+def retea_q8_din(retea: torch.nn.Module, treapta: int, metoda: str = "auto",
+                 atentie_f16: bool = False) -> torch.nn.Module:
+    """O rețea `_GPTQ8` cu aceleași dimensiuni ca `retea` (un `model_gpt._GPT` fără memorie) și greutățile ei copiate.
+    `atentie_f16`: blocurile devin `_BlocQ8AtentieF16` (cere treapta ≥ 1; la treapta 0 blocul e cel de azi)."""
+    if atentie_f16 and treapta == 0:
+        raise ValueError("atentie_f16 cere treapta 1 | 2 | 3")
 
     if getattr(retea, "memorie", None) is not None:
         raise ValueError("rețeaua are memorie: nu se potrivește cu model_q8")
@@ -60,6 +77,9 @@ def retea_q8_din(retea: torch.nn.Module, treapta: int, metoda: str = "auto") -> 
                 n_capete=bloc.atentie.num_heads, n_emb=n_emb, context=retea.context, dropout=0.0,
                 treapta_q8=treapta, metoda_produs=metoda)
     q8.load_state_dict(retea.state_dict(), strict=True)
+    if atentie_f16:
+        for strat in q8.straturi:
+            strat.__class__ = _BlocQ8AtentieF16  # aceleași module și greutăți; doar `_lin` e altul
     return q8.float()
 
 
@@ -72,8 +92,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--samanta", type=int, default=banc.SAMANTA)
     p.add_argument("--experiment", type=int, default=banc.EXPERIMENT)
     p.add_argument("--bucati", default=banc.BUCATI)
+    p.add_argument("--atentie-f16", action="store_true", help="ieșirea atenției .half().float() înainte de out_proj")
     p.add_argument("--iesire", required=True)
     a = p.parse_args(argv)
+    if a.atentie_f16 and a.treapta == 0:
+        p.error("--atentie-f16 cere --treapta 1 | 2 | 3")
     iesire = Path(a.iesire)
     if iesire.exists():
         raise SystemExit(f"{iesire} există deja: nu scriu peste el")
@@ -93,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     optimizator_citit = verifica_optimizator_513(model)
     baza = model.retea.float()
     verifica_fara_dropout(baza)
-    retea = retea_q8_din(baza, a.treapta, a.metoda_produs)
+    retea = retea_q8_din(baza, a.treapta, a.metoda_produs, a.atentie_f16)
     sha_greutati_inainte = sha_greutati(retea)["sha256"]
     del model, baza
     date = DateBucati(str(RADACINA / a.bucati), str(RADACINA / banc.VALIDARE), str(RADACINA / banc.TOKENIZER))
@@ -115,10 +138,13 @@ def main(argv: list[str] | None = None) -> int:
         "model": {"experiment": fisa["id"], "fisier": cale_model.as_posix(), "sha256": sha_inainte,
                   "clasa_salvata": fisa["module"]["model"]["cale"], "retea_folosita": "module.model_q8:_GPTQ8",
                   "parametri": sum(t.numel() for t in retea.parameters())},
-        "q8": {"treapta_q8": a.treapta, "metoda_produs": a.metoda_produs,
+        "q8": {"treapta_q8": a.treapta, "metoda_produs": a.metoda_produs, "atentie_f16": a.atentie_f16,
                "ce_se_rotunjeste": "doar cele 4 înmulțiri Linear din fiecare strat (qkv, proiecția atenției, MLP sus, "
                                    "MLP jos); atenția (QK, AV), capul legat, normele, încorporările, deplasările și "
-                                   "AdamW ca la bază",
+                                   "AdamW ca la bază"
+                                   + ("; în plus (S152) ieșirea atenției: o = o.half().float() imediat înainte de "
+                                      "out_proj (PyTorch rotunjește la f16 și gradientul care se întoarce prin ea)"
+                                      if a.atentie_f16 else ""),
                "rotunjirea": "o scară pe rând, pe dimensiunea care NU se adună: s = max|rând|/127 (1 dacă rândul e "
                              "zero), q = round_half_even(x/s) tăiat la [−127, 127]; produsul întreg exact; × s_X × s_W",
                "treptele": "Q1 = înainte; Q2 = Q1 + dX = dY·W; Q3 = Q2 + dW = dYᵀ·X (scările pe coloana lui dY și a "
