@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **2 dec 2026, 02:00 (executantul):** S149 (1) gata — cele două trucuri împreună la 40 de minute fac **1,5379**: mai bine decât cel mai bun de ieri (1,5649), dar sub pragul „ajută” (trebuia 1,5349) → „la fel”; ținta 1,5343 ratată la mustață (+0,0036). Valid, 6.045 MB, 63 °C. Acum rulează confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`.
 - **2 dec 2026, 00:38 (executantul):** S148 GATA — cea mai bună rețetă la 50 de minute face **1,5198**, sub ținta 1,5343 → **candidat** „aceeași calitate în 50 de minute în loc de 60” (confirmarea cu altă sămânță o pune supraveghetorul). Validă, 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0038_S148_dupa_t40.md`. Urmează S149.
 
 ## 1 decembrie 2026, 23:15 — Scara de 40 de minute GATA (verificat): toate rețetele noi ajută, niciuna nu atinge ținta; acum 50 de minute, apoi „combinata”
