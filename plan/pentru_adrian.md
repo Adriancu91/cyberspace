@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 00:50 — Rețeta de 45 de minute e confirmată cu a doua sămânță (executantul)
+
+- S151 (2) conf-comb-45: română **1,5157** (ținta 1,5343), `examen_bpb` 0,5191 (pragul 0,5444), 6.038 MB / 64 °C, validă → **„R ≈ 1,33 confirmat”**: în 45 de minute se ajunge cât în 60. La teste, o dată a picat unul (o depășire de timp); suita reluată: 1675 trec, 1 sărit. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
+
 ## 2 decembrie 2026, 23:15 — Rețeta de 45 de minute a atins ținta la prima încercare (verificat); confirmarea vine la noapte
 
 - **S151 (1) — verificat cu cifrele:** română **1,5150**, sub ținta 1,5343; examenul 0,5183; placa 6.041 MB / 63 °C (sub limite), fișierele importante neschimbate → **candidat** „cât într-o oră, în 45 de minute” (×1,33).
