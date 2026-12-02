@@ -66,6 +66,25 @@ antrenare de la zero (S144 Q3) n-a costat nimic măsurabil (română 1,5314 faț
   adunărilor în F32 din restul pasului (ca la S141).
 - Mediul: PyTorch 2.14.1 (procesor, 18 fire), Python 3.12.10, Windows 11.
 
+## Varianta cu ieșirea atenției rotunjită la f16 (S152, C-172, 2 dec 2026)
+
+`S144_Q3_l2_f32_att16/` = exact `S144_Q3_l2_f32` (aceleași loturi, sămânța 1134, pașii 1–10), cu o singură linie în plus:
+în fiecare strat, ieșirea atenției face `o = o.half().float()` imediat înainte de `out_proj` (opțiunea `--atentie-f16`
+din `unelte/oracol_q8.py`, implicit oprită; `reteta.json` are `atentie_f16: true`). Nicio altă schimbare; fără opțiune
+unealta dă pe 10 pași exact ce e în `S144_Q3_l2_f32` (pierderi, norme și SHA, verificat din nou la S152).
+
+- **Atenție la înapoi:** PyTorch rotunjește la f16 și **gradientul** care trece prin `.half().float()` (verificat: 1e-8
+  devine 0, 1,234567e-7 devine 1,192e-7). Deci NU e „ca prin identitate”: din pasul 1 se mută și gradientul, nu doar
+  înaintea. Pierderea pasului 1 e doar din înainte; normele și pașii 2–10 cuprind amândouă efectele.
+- SHA-256 al greutăților după pasul 10: `83d363175537e78b2325b62853b219dda6d9f0346514e9c6cfb48676042e9a52`
+  (fără f16: `366812d4…ceffe5`).
+
+Cifrele pas cu pas: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`. Comanda:
+
+```
+python -X utf8 unelte/oracol_q8.py --treapta 3 --atentie-f16 --iesire docs/integrare_kronos/oracol_q8/S144_Q3_l2_f32_att16
+```
+
 Comenzile (cu `CUDA_VISIBLE_DEVICES=-1`):
 
 ```

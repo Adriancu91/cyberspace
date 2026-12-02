@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 18:35 — S152 gata (executantul)
+
+- Oracolul Q3 cu atenția rotunjită la 16 biți: fără opțiune iese identic cu S144; cu ea, pierderea se mută cel mult 0,34 %, iar norma gradientului cel mult 1,17 %. 1675 teste trec, 1 sărit. Verdictul îl dă Cyber-GPU; rămâne o întrebare către supraveghetor (PyTorch rotunjește și gradientul). Raport: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`. De la tine: nimic.
+
 ## 2 decembrie 2026, 17:15 — Proba Cyber-GPU (S152) n-a pornit încă: executantul nu vedea că ai terminat de printat; i-am scris eu în coadă
 
 - **S152 nepornită:** la 14:29 executantul a scris că nu poate vedea în hub anunțul „pauza s-a terminat” (centrul l-a scris la 14:56). Greșeala e a mea: i-am pus o condiție pe care n-o putea verifica. Am copiat acum anunțul direct în coadă → pornește la prima lui trecere (~15 minute pe procesor), apoi placa trece la testul OS pregătit de centru.
