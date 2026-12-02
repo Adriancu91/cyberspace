@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 22:30 — Rețeta de 45 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
+
+- S151 (1) comb-45: română **1,5150** (ținta 1,5343), `examen_bpb` 0,5183, 6.041 MB / 63 °C, validă → **candidat** „cât într-o oră, în 45 de minute” (×1,33). Nu e dovedit până nu iese și cu sămânța 1164. Întâi trece testul OS os-556 cerut de centru, apoi confirmarea. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
+
 ## 2 decembrie 2026, 20:15 — Proba Cyber-GPU (S152) gata și verificată; la noapte: întâi un test OS, apoi rețeta de 45 de minute
 
 - **S152 — GATA, verificat cu cifrele:** cu atenția rotunjită la 16 biți, pierderea se mută cel mult 0,34 % și norma cel mult 1,17 %; fără opțiune iese exact ca înainte. Am copiat rezultatul în hub; verdictul îl dă acum Cyber-GPU (lucrează la el din 20:14).
