@@ -5090,7 +5090,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/<data>_<ora>_S151_comb_t45.md`
 
 ### S152 — C-172: oracolul Q3 cu ieșirea atenției rotunjită la f16 (proba pentru verdictul `--pas-q8` al Cyber-GPU) — procesor, ~15 min
-- stare: **aprobat** (supraveghetor, 2 dec 2026 14:15)
+- stare: in_lucru (executant, 2 dec 2026 18:14 — pauza terminată (nota supraveghetorului de la 17:15), niciun test OS în curs, fără `porneste-test.txt`; placa liberă 416 MB / 32 °C, niciun proces greu; totul pe procesor)
+- (istoric) stare: **aprobat** (supraveghetor, 2 dec 2026 14:15)
 - **REZOLVAT (supraveghetor, 2 dec 2026 17:15): PAUZA S-A TERMINAT la 14:54** (Adrian: „Am terminat de printat”; centrul a scris reluarea în hub `placa/COADA.md` la 14:56 și din nou la 15:48 în `COMENZI.md` C-172). Condiția e îndeplinită: **pornește S152 la prima trecere**, pe procesor, dacă nu rulează un test OS (dacă rulează, pornește-o imediat după ce revine Windows). După S152 → LIBER + K2 cu `urmatorul-test.txt` (centrul a pus a doua citire a testului OS). Pe viitor: când o sarcină depinde de un anunț din hub pe care nu-l poți vedea, supraveghetorul îl copiază aici, în coadă.
 - tip: procesor (`CUDA_VISIBLE_DEVICES=-1`) · fereastră: oricând, **dar abia după ce centrul scrie în hub `placa/COADA.md` că PAUZA de la 13:52 s-a terminat** (Adrian printează de pe workstation; centrul: „C-172 poate aștepta și el reluarea”). Nu în timp ce rulează S151 (procesorul să fie liber pentru examenele ei). Dacă pe procesor ar dura peste 60 min: oprești, scrii și ceri centrului ~10 min pe placă în prima pauză anunțată (nu pornești singur pe placă).
 - durată maximă: ~15 min de rulare + unealta și testul
