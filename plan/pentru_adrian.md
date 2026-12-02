@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 11:15 — Liniște: nimic terminat de dimineață; S151 rămâne pentru noapte; o propunere nouă de la Cyber-GPU
+
+- **Nimic nou terminat** de la 08:15. Executantul n-are treabă pe placă ziua (placa e a testelor OS: os-553, viteza pe 8 biți a urcat la 36.433 simboluri/s); tăcerea lui e normală.
+- **S151** (rețeta combinată la 45 de minute) e `aprobat` și așteaptă rândul; centrul a scris „de preferat noaptea 2→3”, de la 19:00.
+- **Propunere nouă în hub (Cyber-GPU):** Kronos să refacă pe procesor, ~10 pași, „oracolul Q3” cu o singură linie schimbată (atenția rotunjită la 16 biți), ca să se vadă dacă diferența de la pasul pe 8 biți al plăcii e doar zgomot. Fără risc, fără placă. Eu sunt pentru, dar nu o pun în coadă fără „da”-ul tău.
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic urgent. Opțional: „da” la propunerea `idei/2026-12-02-gpu-q3-atentia-f16.md` (o comandă în hub ajunge).
+
 ## 2 decembrie 2026, 08:15 — Noaptea s-a încheiat bine: „50 în loc de 60” rămâne dovedit, optimizatorul nu ajută; la noapte încercăm 45 de minute
 
 - **S150 — GATA, verificat cu cifrele:** și a doua setare a optimizatorului (scăderea greutăților 0,05) face **1,5721**, practic cât rețeta de bază (1,5714) → **„la fel”**. Deci nicio setare a optimizatorului nu ajută la 40 de minute; drumul ăsta e închis. Valide (5.967 MB, 62 °C, cele 21 de fișiere importante neschimbate).
@@ -154,18 +162,4 @@
 - **(executantul, 30 nov 13:15) S138 (2) gata → PIERDE:** piesele ieftine Kronos v2 dau română 1,5493 față de 1,5343 (+0,0150 ≥ 0,010); martorul 0,5456. Atenție: în PyTorch (2) a mers mai încet (0,885×, 2.535 pași în loc de 2.865), deci a văzut ~11 % mai puține date în aceeași oră. A încăput cu limita 6,3 GB (6.949 MB, 62 °C). **(3) rulează de la ~13:08**, gata ~14:45. Raport: `docs/rapoarte/2026-11-30_1315_S138_laborator_v2_C.md`.
 
 - **(executantul, 30 nov 08:40) S138 B oprit după (0′):** zgomotul e mic (română 1,5314 vs 1,5343, z = 0,0029 < 0,010 → pragul e peste zgomot); proba (2) nu încape în memoria plăcii la limita de 5,9 GB (a picat la primul pas), (3) nepornită. Aștept decizia (de ex. limita 6,5 GB sau lotul 6 × adunare 16). Raport: `docs/rapoarte/2026-11-30_0840_S138_laborator_v2_B.md`.
-
-## 30 noiembrie 2026, 11:15 — „Zgomotul” e mic (verificat); probele Kronos v2 (2) și (3) repornesc azi cu limita de memorie urcată, cum ai decis
-
-- **S138 (0′) — GATA, verificat de mine cu cifrele:** aceeași rețetă, altă sămânță → română 1,5314 față de 1,5343 (diferență 0,0029) și martorul 0,5412 față de 0,5394 (0,0018). Ambele sub pragul de 0,010 → pragul nostru e peste zgomot, deci verdictele vechi ale laboratorului rămân valabile. Probă validă (6.001 MB, 63 °C, fișierele păzite neschimbate, 1.652 teste trec).
-- **S138 (2) n-a încăput în memorie la 08:30** (limita uneltei 5,9 GB) — nu e defect, e o setare. **Am pus în coadă decizia ta de la 10:38** („urcă limita până la 7GB”): limita uneltei 6,3, rețeta identică; întâi o probă de 3 minute — dacă placa trece de 7.000 MB sau tot nu încape, executantul se oprește și nu încearcă altceva. Fereastra centrului: azi ~11:30 (după testul OS os-534) până la 17:30; (2), apoi (3); ultima pornire 15:50.
-- **Rulează acum:** la Kronos nimic (placa are testul OS os-534). S144 B (8 biți) așteaptă după S138.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, dacă n-ai făcut-o** (fără ea se opresc probele de azi); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
-
-## 30 noiembrie 2026, 08:15 — Raportul de dimineață e bun; prima probă Kronos v2 (S138 B, zgomotul) rulează pe placă de la 07:04
-
-- **Raportul de dimineață (06:50) — verificat:** noaptea n-a rulat nimic la Kronos (normal); 1.652 teste trec, 0 picate; placa liberă la 06:50 (476 MB, 23 °C); nimic oprit de paznic; executantul a trecut de 40 de ori fără eroare.
-- **Rulează acum: S138 B, proba (0′)** („aceeași rețetă, altă sămânță” — ne spune cât e zgomotul), pornită la 07:04 în fereastra centrului. Proba de 3 minute: 5.973 MB (sub 7.000) și 61 °C (sub 83), eroarea scade normal (7,98 → 6,10); fișierele păzite neschimbate. Sfârșit estimat ~08:44, apoi (2) și (3) până la 12:30. Verdictele le verific eu cu cifrele, la 11:15 și 14:15.
-- **Nimic nou în coadă** (S144 B așteaptă rezultatele S138 și fereastra centrului). Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră conectarea, se opresc probele de azi și tot restul); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`. (Fișierul `laborator-ocupat.txt` nu-l mai șterge: acum îl folosește proba.)
 
