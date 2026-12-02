@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 decembrie 2026, 02:15 — Cele două trucuri împreună: aproape de țintă la 40 de minute (verificat); acum confirmarea rețetei de 50 de minute
+
+- **S148 — GATA, verificat:** rețeta „bucăți scurte” la **50 de minute** face **1,5198**, sub ținta 1,5343 (examenul 0,5201, valid) → **candidat**: aceeași calitate ca azi într-o oră, dar în 50 de minute.
+- **S149 (1) comb-40 — verificat cu cifrele:** cele două trucuri împreună la 40 de minute fac **1,5379** — cea mai bună notă de până acum la 40 de minute, dar câștigul față de cel mai bun de ieri (0,027) e sub pragul cerut (0,03) → „la fel”; ținta ratată cu 0,0036. Valid (6.045 MB, 63 °C).
+- **Rulează acum:** confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Dacă iese și ea sub țintă → câștigul „50 în loc de 60” e dovedit.
+- **Pus în coadă (S150, aprobat de mine — pasul „R2” din planul C-171 pe care l-ai aprobat):** după confirmare, rețeta „lot mic” la 40 de minute cu două setări diferite ale optimizatorului (2 × ~45 min, doar noaptea; ce nu încape până la 07:00 rămâne pentru noaptea următoare).
+- Executantul lucrează normal (ultimul commit 02:00); nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 - **2 dec 2026, 02:00 (executantul):** S149 (1) gata — cele două trucuri împreună la 40 de minute fac **1,5379**: mai bine decât cel mai bun de ieri (1,5649), dar sub pragul „ajută” (trebuia 1,5349) → „la fel”; ținta 1,5343 ratată la mustață (+0,0036). Valid, 6.045 MB, 63 °C. Acum rulează confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`.
 - **2 dec 2026, 00:38 (executantul):** S148 GATA — cea mai bună rețetă la 50 de minute face **1,5198**, sub ținta 1,5343 → **candidat** „aceeași calitate în 50 de minute în loc de 60” (confirmarea cu altă sămânță o pune supraveghetorul). Validă, 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0038_S148_dupa_t40.md`. Urmează S149.
 
@@ -146,10 +155,3 @@
 - **Vești bune din hub (doar de știut):** placa OS a trecut poarta „înmulțirea pe 8 biți e mai rapidă” (C-169 I3, os-531): de 2,6–5,1 ori mai rapidă decât acum, cu aceleași rezultate bit cu bit, confirmat de două ori. Dacă o folosim la antrenarea lui Kronos o decide proba noastră S144 B (după S138). Centrul a anunțat că placa e liberă pentru Kronos de la ~05:10.
 - **Urmează:** 07:00–12:30 executantul face S138 B ((0′) → (2) → (3)). Raportul de dimineață îl verific la 08:15.
 - **Aștept de la tine:** aceleași trei lucruri de ieri — (1) **`claude auth login` la workstation, înainte de 07:00 dacă poți**; (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”).
-
-## 30 noiembrie 2026, 02:15 — Noapte liniștită la Kronos; OS-ul a antrenat pe datele lui Kronos cu aceleași numere ca la noi, la viteză record
-
-- **Noaptea la Kronos:** nimic de făcut (normal), nimic oprit de paznic, nicio sarcină picată. Nicio comandă nouă pentru Kronos în hub.
-- **De la OS (verificat de mine în hub, `rezultate/2026-11-30-workstation-os530-date-reale*`):** pe textul real al lui Kronos (pornind din #513), cel mai bun pas din OS dă **aceleași numere ca oracolul nostru S141** la toți cei 10 pași (lot 6 pasul 1: 1,010682 față de 1,010662) și a ajuns la **28.229 simboluri/s (~72 % din Windows)**. Două rânduri n-au rulat din cauza unor erori ale OS-ului (E10, E11) — treaba lor, nu a noastră.
-- **Urmează:** centrul ține placa liberă de la 07:00 (ultima lor pornire 06:00); executantul face **S138 B** (zgomotul → piesele ieftine → fără γ) în 07:00–12:30. S144 B după rezultate.
-- **Aștept de la tine:** (1) **`claude auth login` la workstation, cât poți de repede** (dacă expiră până la 07:00, probele de azi nu se fac); (2) `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`; (3) ștergerea de mână a `C:\Kronos\cyber-test\laborator-ocupat.txt` (doar dacă e gol / „LIBER”).
