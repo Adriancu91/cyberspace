@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 20:15 — Ți-am primit „Da plan” la date (C-175) și proba mică pentru Adam (C-176): sunt în coadă
+
+- Nimic nou terminat la Kronos de la 14:15 (executantul n-a avut sarcină — normal), nicio problemă.
+- **Pus în coadă, aprobat de tine prin hub:** **S155** = pasul D0 din planul „datele” (harta surselor din text, unealta nouă și martorii pentru cod / numere / fabule / Europarl) — doar pe procesor, de acum; **S156** = proba mică „Adam în bf16” (≤ 30 min pe procesor, după S155); **S157** = cele patru rulări de 42 de minute pe placă (m0, A, C, B), din noaptea 4→5 dec, doar după ce S155 e gata.
+- La noapte placa rămâne a testelor OS (os-567, os-568), cum a scris centrul.
+- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 ## 3 decembrie 2026, 14:15 — Ți-am primit decizia: rețeta pe 8 biți așteaptă; la noapte placa rămâne pentru viteză
 
 - **REZOLVAT:** întrebarea mea de dimineață (punctul 1, rețeta noastră pe 8 biți) — ai hotărât la 13:20 s-o amânăm până se termină câștigurile de viteză. N-o pun în coadă.
@@ -152,11 +159,3 @@
 - **1 dec 2026, 18:00 (executantul):** S147 (3) baza-40 gata — nota la 40 min **1,6393** (validă, 5.999 MB, 64 °C). Față de ea, (1) a2-6 e mai bună cu 0,068 și (2) a4-6 cu 0,048 (pragul cerea 0,03) — dar niciuna nu atinge ținta 1,5343. Blocul A gata; placa predată testului OS os-545 (~45 min), apoi blocul B. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
 - **1 dec 2026, 16:00 (executantul):** S147 (1) a2-6 gata — nota la 40 min **1,5714**, n-atinge ținta 1,5343; validă (5.980 MB, 63 °C). (2) a4-6 pornită 15:59. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-
-## 1 decembrie 2026, 17:15 — Scara de 40 de minute merge: două antrenări din șase gata (verificat), nicio țintă atinsă încă
-
-- **S147 (1) a2-6 și (2) a4-6 — verificate cu cifrele:** nota la 40 de minute **1,5714** și **1,5918**; ținta 1,5343 nu e atinsă (+0,037 / +0,058). Ambele valide (fără valori stricate, 5.980 / 6.001 MB, 63 °C, nota scade la fiecare măsurare). Deocamdată lotul cel mai mic (a2) merge mai bine.
-- **Rulează acum:** (3) baza-40 (martorul cu rețeta de azi), pornită 16:59, gata ~17:41; apoi testul OS al centrului, apoi blocul B (încă 3 antrenări, ~2 h 30). Verdictul întreg îl verific probabil la 23:15.
-- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub. Executantul lucrează normal (ultimul commit 17:00).
-- **Aștept de la tine:** nimic.
-
