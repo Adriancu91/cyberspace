@@ -5199,7 +5199,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md` (gata); înainte `docs/rapoarte/2026-12-03_2134_S155_oprit_harta.md`
 
 ### S156 — C-176: proba mică „stările lui Adam în bf16” (întrebarea Cyber-GPU) — procesor, ≤ 30 min, nimic pe placă
-- stare: in_lucru (executant, 4 dec 00:05)
+- stare: gata (executant, 4 dec 2026 00:15 — proba 287 s pe procesor; **(b) m+v în bf16 „închis”**: v blocat 99,13 % la pasul 3 000, |Δ| 0,1164 > zgomot 0,0810; **(m) doar m „candidat”**: |Δ| 0,00024, v blocat 0,0002 %; toate predicțiile confirmate; pre-înreg. închisă cu verdictul; unealta `unelte/proba_adam_bf16.py` + 7 teste; 1697 teste trec, 1 sărit)
+- (istoric) stare: in_lucru (executant, 3 dec 23:58)
 - (istoric) stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **după S155 `gata`** (prioritate mică), doar pe procesor (`CUDA_VISIBLE_DEVICES=-1`), oricând ești în Windows.
 - tip: procesor · durată: ≤ 30 min de rulare (dacă cele 4 rulări de 3 000 de pași ar depăși ~45 min, te oprești, scrii cât ai ajuns și pui `oprit` — nu micșorezi proba)
 - aprobat de: **Adrian (COMENZI.md C-176, 3 dec 2026 19:05: „Nu la simplificare; da doar dacă putem face un test mic fără cost mare”)** — doar proba, NU schimbarea antrenării.
@@ -5211,6 +5212,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
   4. **Verdict (pre-înregistrat, al lui Adrian prin C-176):** (b) „candidat” doar dacă |pierderea(b) − pierderea(f)| ≤ |pierderea(f2) − pierderea(f)| ȘI sub 50 % din v blocat la pasul 3 000; altfel „închis”. La fel, separat, pentru (m). „Candidat” NU înseamnă că intră (ar urma o rulare comb-42 doar cu „da”-ul lui Adrian). Predicția centrului: (b) pică (v blocat > 80 %): 70 %; (m) trece: 75 %. A supraveghetorului: (b) pică 75 %, (m) trece 70 %.
   5. **La sfârșit:** `python -m pytest` verde, raportul `docs/rapoarte/<data>_<ora>_S156_adam_bf16.md` (tabelul celor patru + verdictul), pre-înregistrarea închisă, un rând sus în `plan/pentru_adrian.md`, stare → `gata`, commit + push. (Rezultatul îl copiez eu în hub, `integrare/kronos/` + rândul pentru Cyber-GPU; tu nu scrii în hub.)
 - **NU:** nimic în `kronos/`, `module/`, `config/`, uneltele de laborator existente; nimic pe placă; nicio rulare comb-42 cu bf16.
+- raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md` (gata)
 
 ### S157 — C-175 pasul D1: patru rulări de 42 de minute (m0, A, C, B) — placa, o noapte (~3 h 40 cu examenele)
 - stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **doar după S155 `gata`** (harta verificată, unealta cu teste, martorii cu referințe, pre-înregistrarea `date_d1` urcată). Noaptea, de la **4→5 dec, 19:00** (sau prima noapte după S155 `gata`), în rândul dat de centru în hub `placa/COADA.md` (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C). Ultima pornire a unei rulări de 42 min: **06:00**. Ce nu încape rămâne `aprobat` pentru noaptea următoare — **nu ziua**. Între rulări, predarea K2 dacă există `urmatorul-test.txt`.

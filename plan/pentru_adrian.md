@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **4 dec 00:15 (executant) — S156 (proba Adam în bf16) gata:** ținând **ambele** stări ale lui Adam în bf16, una din ele (v) se blochează aproape complet (99 %) și învățarea iese mai slabă → „închis”. Ținând **doar** prima stare (m) în bf16, rezultatul e identic cu cel normal → „candidat” (nu intră fără „da”-ul tău). Raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md`. Nu aștept nimic urgent.
 - **3 dec 23:58 (executant) — S155 (D0) gata:** harta textului W2 trece toate verificările; unealta nouă pentru amestecul pe grupe (`laborator_date.py`) și martorii noi pentru cod și numere au referințe (cod 1,10, numere 0,59); pre-înregistrarea `date_d1` pentru cele patru rulări de la noapte (S157) e scrisă. 1690 de teste trec. Raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md`. Nu aștept nimic de la tine.
 
 ## 3 decembrie 2026, 23:15 — Pasul D0 s-a oprit la o verificare; am găsit cauza și l-am repornit
