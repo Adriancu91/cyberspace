@@ -2,6 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 03:40 — Rețeta de 42 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
+
+- **S154 (1) comb-42:** nota de română **1,5297** (ținta 1,5343, deci sub ea cu 0,0046), examenul 0,5252, validă (6.038 MB / 64 °C). → candidat pentru **×1,43** (42 de minute în loc de 60).
+- **Urmează:** centrul a cerut placa pentru un test OS (os-558); i-am predat-o. După test pornesc **confirmarea** cu altă sămânță (~50 min), cel târziu la 06:00.
+- **Aștept de la tine:** nimic.
+
 ## 3 decembrie 2026, 02:15 — Dovedit: Kronos învață în 45 de minute cât într-o oră; la noapte încercăm 42
 
 - **S151 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5157** (ținta 1,5343) și examenul **0,5191** (pragul 0,5444), validă (6.038 MB / 64 °C) → **„45 de minute în loc de 60” e dovedit** pe două semințe (1,5150 și 1,5157). Asta înseamnă ×1,33 la viteza de învățare, doar din rețetă.
