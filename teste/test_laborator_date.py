@@ -1,0 +1,249 @@
+"""S155 (C-175 D0): harta surselor (regula „\\r\\n”), `unelte/laborator_date.py` (ponderi pe grupe, granițele, aceeași
+sămânță, fără --amestec = laborator_trepte) și felii fixe în `unelte/martori_date.py`."""
+
+from __future__ import annotations
+
+import json
+
+import numpy as np
+import pytest
+
+torch = pytest.importorskip("torch")
+
+from module.model_trepte import ModelTrepte  # noqa: E402
+from unelte import harta_surse_w2 as hs  # noqa: E402
+from unelte import laborator_date as ld  # noqa: E402
+from unelte import martori_date as md  # noqa: E402
+
+# --- harta: regula „\r\n” -------------------------------------------------------------------------------------------
+
+
+def test_numara_crlf_pe_surse_si_peste_felii(tmp_path):
+    cale = tmp_path / "a.txt"
+    a, b = b"ab\r\ncd\r\n\r\n", b"x\ry\r\n"
+    cale.write_bytes(a + b)
+    for felie in (1, 2, 3, 1 << 20):  # „\r\n” rupt între felii se numără o dată
+        assert hs.numara_crlf(cale, [len(a), len(b)], felie=felie) == [
+            {"octeti": len(a), "crlf": 3, "cr_singur": 0}, {"octeti": len(b), "crlf": 1, "cr_singur": 1}]
+    assert hs.tradu("a\r\nb\rc\n") == "a\nb\nc\n"
+
+
+def _harta_mica(tmp_path, sursa_a: str, sursa_b: str):
+    """Un W2 în miniatură: două surse (una cu „\\r\\n”), amestecul brut, simbolurile textului TRADUS (ca read_text)."""
+    from module.tokenizer_bpe import antreneaza_bpe
+
+    (tmp_path / "wikipedia_ro.txt").write_bytes(sursa_a.encode("utf-8"))
+    (tmp_path / "numere.txt").write_bytes(sursa_b.encode("utf-8"))
+    brut = (sursa_a + sursa_b).encode("utf-8")
+    (tmp_path / "antrenare.txt").write_bytes(brut)
+    (tmp_path / "info.json").write_text(json.dumps({"octeti": len(brut), "surse": {
+        "wikipedia_ro": {"octeti": len(sursa_a.encode("utf-8"))}, "numere": {"octeti": len(sursa_b.encode("utf-8"))}}}),
+        encoding="utf-8")
+    tradus = hs.tradu(sursa_a + sursa_b)
+    tok = antreneaza_bpe(tradus, marime=300)
+    tok.salveaza(tmp_path / "tok.json")
+    sim = np.array(tok.codifica(tradus), dtype="<i2")
+    (tmp_path / "b").mkdir()
+    sim.tofile(tmp_path / "b" / "b0.bin")
+    (tmp_path / "b" / "index.json").write_text(json.dumps({"tip": "int16", "ordine_octeti": "little", "sha256_tot": "x",
+                                                           "bucati": [{"fisier": "b0.bin", "inceput": 0,
+                                                                       "simboluri": len(sim)}]}), encoding="utf-8")
+    return hs.construieste(radacina=tmp_path, bucati_dir="b", amestec="antrenare.txt", info="info.json",
+                           tokenizer="tok.json", grupe={"wiki": ["wikipedia_ro"], "numere": ["numere"]},
+                           caractere=20, cale_surse=lambda s: tmp_path / f"{s}.txt")
+
+
+def test_harta_mica_cu_crlf_trece_dupa_regula_a(tmp_path):
+    a = "Ana are mere multe.\r\nBob are pere.\r\n" * 30
+    b = "Doi plus trei fac cinci.\n" * 30
+    h = _harta_mica(tmp_path, a, b)
+    v = h["verificari"]
+    assert v["toate_ok"], v
+    assert v["crlf_total"] == 60 and v["marime_minus_crlf"] == v["total_octeti_simboluri"]
+    wiki, numere = h["surse"]
+    assert wiki["crlf"] == 60 and numere["crlf"] == 0
+    assert wiki["simbol_sfarsit"] == numere["simbol_inceput"] and numere["simbol_sfarsit"] == h["simboluri_total"]
+    assert abs(h["grupe"]["wiki"]["parte_reala"] + h["grupe"]["numere"]["parte_reala"] - 1) < 1e-12
+
+
+def test_harta_mica_pica_la_cr_singur(tmp_path):
+    a = "Ana are mere.\rBob are pere.\n" * 30  # un „\r” singur: traducerea îl schimbă fără să scadă octeți
+    b = "Doi plus trei.\n" * 30
+    v = _harta_mica(tmp_path, a, b)["verificari"]
+    assert not v["fara_cr_singur"] and not v["toate_ok"]
+
+
+# --- laborator_date: ponderile și tragerea --------------------------------------------------------------------------
+
+# un șir de 1.000.000 de simboluri (marginile ferestrelor de 516 contează sub 0,1 puncte), cu o sursă mai scurtă decât
+# fereastra (720.000–720.100)
+INTERVALE = {"en": [[0, 400_000]], "wiki": [[400_000, 520_000]], "web": [[520_000, 610_000]],
+             "carti": [[610_000, 640_000]], "ro_alt": [[640_000, 700_000], [700_000, 720_000], [720_000, 720_100]],
+             "cod": [[720_100, 900_000], [900_000, 915_000]], "numere": [[915_000, 1_000_000]]}
+TOTAL = 1_000_000
+
+
+def _harta_falsa() -> dict:
+    grupe = {g: {"intervale": xs, "parte_reala": sum(b - a for a, b in xs) / TOTAL} for g, xs in INTERVALE.items()}
+    return {"grupe": grupe, "simboluri_total": TOTAL, "verificari": {"toate_ok": True}}
+
+
+def _trage_multe(tragere, n: int, samanta: int, lot: int = 1000):
+    g = torch.Generator().manual_seed(samanta)
+    pozitii, grupe = [], []
+    for _ in range(n // lot):
+        p, gi = tragere.trage(lot, g)
+        pozitii.append(p.numpy())
+        grupe.append(gi)
+    return np.concatenate(pozitii), np.concatenate(grupe)
+
+
+def test_ponderile_naturale_dau_partile_din_harta():
+    harta = _harta_falsa()
+    tragere = ld.TragereGrupe(INTERVALE, 516)
+    tragere.seteaza_ponderi(ld.citeste_amestec("natural", harta))
+    _, grupe = _trage_multe(tragere, 100_000, 3)
+    parti = ld.numaratoare(tragere.grupe, grupe)["parti"]
+    for g in ld.GRUPE:
+        assert abs(parti[g] - harta["grupe"][g]["parte_reala"]) <= 0.005, g
+
+
+def test_nicio_fereastra_peste_granita_unei_surse():
+    lungime = 516
+    tragere = ld.TragereGrupe(INTERVALE, lungime)
+    tragere.seteaza_ponderi({"en": 0.1, "wiki": 0.1, "web": 0.1, "carti": 0.1, "ro_alt": 0.3, "cod": 0.2, "numere": 0.1})
+    pozitii, grupe = _trage_multe(tragere, 50_000, 11)
+    surse = [(a, b, g) for g, xs in INTERVALE.items() for a, b in xs]
+    for p, gi in zip(pozitii, grupe):
+        g = ld.GRUPE[int(gi)]
+        assert any(a <= p and p + lungime <= b for a, b, gg in surse if gg == g), (p, g)
+    # sursa de 100 de simboluri (mai scurtă decât fereastra) nu dă nicio fereastră
+    assert not ((pozitii >= 720_000) & (pozitii < 720_100)).any()
+
+
+def test_aceeasi_samanta_aceleasi_ferestre():
+    t1, t2 = ld.TragereGrupe(INTERVALE, 516), ld.TragereGrupe(INTERVALE, 516)
+    for t in (t1, t2):
+        t.seteaza_ponderi(ld.citeste_amestec("natural", _harta_falsa()))
+    p1, g1 = _trage_multe(t1, 5000, 1163)
+    p2, g2 = _trage_multe(t2, 5000, 1163)
+    p3, _ = _trage_multe(t1, 5000, 1164)
+    assert np.array_equal(p1, p2) and np.array_equal(g1, g2) and not np.array_equal(p1, p3)
+
+
+def test_fara_amestec_partile_sunt_ale_tragerii_uniforme():
+    """Tragerea lui laborator_trepte (uniform pe șir) și „natural” dau aceleași părți pe grupe (± 0,5 puncte)."""
+    harta = _harta_falsa()
+    tragere = ld.TragereGrupe(INTERVALE, 516)
+    g = torch.Generator().manual_seed(5)
+    uniforme = torch.randint(TOTAL - 512 - 4, (100_000,), generator=g).numpy()
+    parti_u = ld.numaratoare(tragere.grupe, tragere.grupa_pozitiilor(uniforme, INTERVALE))["parti"]
+    tragere.seteaza_ponderi(ld.citeste_amestec("natural", harta))
+    _, grupe = _trage_multe(tragere, 100_000, 6)
+    parti_n = ld.numaratoare(tragere.grupe, grupe)["parti"]
+    for gr in ld.GRUPE:
+        assert abs(parti_u[gr] - parti_n[gr]) <= 0.005, gr
+
+
+def test_citeste_amestec():
+    harta = _harta_falsa()
+    p = ld.citeste_amestec("en=0.5,cod=0.25,numere=0.25", harta)
+    assert p["en"] == 0.5 and p["wiki"] == 0.0 and abs(sum(p.values()) - 1) < 1e-12
+    for gresit in ("en=0.5", "en=0.5,necunoscut=0.5", "en=1.5,cod=-0.5", "en"):
+        with pytest.raises(ValueError):
+            ld.citeste_amestec(gresit, harta)
+
+
+def test_al_doilea_amestec_de_la_minutul_de_schimb():
+    tragere = ld.TragereGrupe(INTERVALE, 516)
+    am = ld.Amestec(tragere, ld.citeste_amestec("en=1", _harta_falsa()), ld.citeste_amestec("cod=1", _harta_falsa()),
+                    secunde_schimb=60.0)
+    g = torch.Generator().manual_seed(1)
+    inainte = am.trage(200, g, 59.9).numpy()
+    dupa = am.trage(200, g, 60.0).numpy()
+    assert (inainte < 400_000).all() and ((dupa >= 720_100) & (dupa < 915_000)).all()
+    d = am.descriere()
+    assert d["faze"][0]["trase"]["pe_grupe"]["en"] == 200 and d["faze"][1]["trase"]["pe_grupe"]["cod"] == 200
+    assert d["trase_total"]["ferestre"] == 400
+
+
+def test_argumentele_cer_perechea_amestec_2_minut_schimb():
+    with pytest.raises(SystemExit):
+        ld.argumente(["--reteta", "0", "--iesire", "x", "--amestec", "natural", "--amestec-2", "natural"])
+    a = ld.argumente(["--reteta", "1", "--k", "4", "--minute-bucati", "1", "--iesire", "x"])
+    assert a.amestec is None and not a.martori
+
+
+# --- laborator_date: fără --amestec = bucla lui laborator_trepte ----------------------------------------------------
+
+MIC = {"n_straturi": 2, "n_capete": 2, "n_emb": 16, "context": 16, "lot": 3, "dispozitiv": "cpu", "samanta": 7,
+       "tokenizer": "litere", "rata_invatare": 1e-3}
+LITERE = list("abcdefghijklmnopqrstuvwxyz ")
+
+
+def _gata(cls, **setari):
+    m = cls(**{**MIC, **setari})
+    m.vocabular = list(LITERE) + ["�"]
+    m._pregateste_reteaua()
+    return m
+
+
+@pytest.mark.parametrize("k", [1, 4])
+def test_fara_amestec_aceleasi_greutati_ca_modeltrepte(k):
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    setari = {"adunare_loturi": 2, "pasi_max": 3, "k_bucata": k, "minute_bucati": 1e6 if k > 1 else 0.0}
+    azi = _gata(ModelTrepte, **setari)
+    r_azi = azi.bucla(sir, 1e9, samanta_loturi=5)
+    nou = _gata(ld.ModelDate, **setari)
+    r_nou = nou.bucla_date(sir, 1e9, trage=None, samanta_loturi=5)
+    assert r_nou["pasi"] == r_azi["pasi"] == 3
+    for f in ("bucati", "simboluri"):
+        assert r_nou["pe_faza"][f]["pasi"] == r_azi["pe_faza"][f]["pasi"]
+    assert r_nou["pierdere_finala"] == r_azi["pierdere_finala"]
+    for a, b in zip(azi.retea.parameters(), nou.retea.parameters()):
+        assert torch.equal(a, b)
+
+
+def test_cu_amestec_ferestrele_vin_din_tragere():
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    intervale = {g: [] for g in ld.GRUPE}
+    intervale["en"], intervale["cod"] = [[0, 1000]], [[1000, 3000]]
+    tragere = ld.TragereGrupe(intervale, 16 + 1)
+    am = ld.Amestec(tragere, {g: (1.0 if g == "cod" else 0.0) for g in ld.GRUPE})
+    m = _gata(ld.ModelDate, adunare_loturi=2, pasi_max=3)
+    r = m.bucla_date(sir, 1e9, trage=am.trage, samanta_loturi=5)
+    poz = torch.cat(m.pozitii_trase).numpy()
+    assert r["pasi"] == 3 and len(poz) == 3 * 2 * 3 and (poz >= 1000).all() and (poz + 17 <= 3000).all()
+    assert am.descriere()["trase_total"]["pe_grupe"]["cod"] == 18
+
+
+# --- martorii -------------------------------------------------------------------------------------------------------
+
+def test_feliile_martorilor_sunt_fixe_si_taiate_la_text_intreg(tmp_path):
+    from unelte.validari_text import SEPARATOR
+
+    texte = {"cod": ("def f():\n    return 1\n" + SEPARATOR + "\n") * 400, "fabule": "O vulpe.\r\nUn corb.\r\n" * 600}
+    validari = {}
+    for n, t in texte.items():
+        (tmp_path / f"{n}.txt").write_bytes(t.encode("utf-8"))
+        validari[n] = str(tmp_path / f"{n}.txt")
+    f1 = md.felii(2000, validari)
+    f2 = md.felii(2000, validari)
+    assert set(f1) == {"cod", "fabule", "numere"}
+    for n in f1:
+        assert f1[n]["sha256"] == f2[n]["sha256"] and 0 < f1[n]["caractere"] <= 2000
+    assert "\r" not in f1["fabule"]["text"] and f1["cod"]["text"].endswith("\n")
+    # numerele martorului nu sunt cele din antrenare (altă sămânță)
+    from unelte.numere_ws import text_numere
+
+    assert not text_numere(6000, samanta=0).startswith(f1["numere"]["text"][:200])
+
+
+def test_referintele_si_pragul():
+    mas = {"a": {"martori": {"cod": {"biti_pe_octet": 1.00}, "numere": {"biti_pe_octet": 0.50}}},
+           "b": {"martori": {"cod": {"biti_pe_octet": 1.02}, "numere": {"biti_pe_octet": 0.52}}}}
+    r = md.referinte(mas)
+    assert r["cod"]["referinta"] == pytest.approx(1.01) and r["cod"]["zgomot"] == pytest.approx(0.02)
+    assert r["cod"]["prag"] == pytest.approx(0.06) and r["numere"]["prag"] == pytest.approx(0.06)
+    mas["b"]["martori"]["cod"]["biti_pe_octet"] = 1.005
+    assert md.referinte(mas)["cod"]["prag"] == pytest.approx(0.03)
