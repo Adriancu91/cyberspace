@@ -5215,7 +5215,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md` (gata)
 
 ### S157 — C-175 pasul D1: patru rulări de 42 de minute (m0, A, C, B) — placa, o noapte (~3 h 40 cu examenele)
-- stare: in_lucru (executant, 4 dec 2026 00:36 — prima noapte după S155 `gata`; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, ultimul test OS folosit 3 dec 20:36; placa 413 MB / 28 °C, niciun proces greu; hub-ul nu e pe disc, deci `placa/COADA.md` necitit)
+- raport: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md` (în lucru)
+- stare: in_lucru (executant, 4 dec 2026 00:31 — prima noapte după S155 `gata`; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, ultimul test OS folosit 3 dec 20:36; placa 413 MB / 28 °C, niciun proces greu; hub-ul nu e pe disc, deci `placa/COADA.md` necitit)
+- progres (executant, 4 dec 2026 00:44): pasul 0 gata (SHA 21/21 identic cu `S155_proba/sha_dupa.json`; 1697 teste trec, 1 sărit); proba de 3 min bună (5.988 MB / 62 °C, eroarea 6,38 → 4,39); **m0 pornită 00:43:17** (`S157_m0`, procesul 11080; martor `S157_m0_martor` 20316), sfârșit ~01:35. `laborator-ocupat.txt` = „S157 m0”.
 - (istoric) stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **doar după S155 `gata`** (harta verificată, unealta cu teste, martorii cu referințe, pre-înregistrarea `date_d1` urcată). Noaptea, de la **4→5 dec, 19:00** (sau prima noapte după S155 `gata`), în rândul dat de centru în hub `placa/COADA.md` (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C). Ultima pornire a unei rulări de 42 min: **06:00**. Ce nu încape rămâne `aprobat` pentru noaptea următoare — **nu ziua**. Între rulări, predarea K2 dacă există `urmatorul-test.txt`.
 - tip: placă · durată: 4 × ~52 min cu examenele + proba de 3 min
 - aprobat de: **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)**, planul `idei/2026-12-03-centru-datele-D.md` §4–§5.
