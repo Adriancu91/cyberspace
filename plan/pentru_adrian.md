@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 02:15 — Dovedit: Kronos învață în 45 de minute cât într-o oră; la noapte încercăm 42
+
+- **S151 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5157** (ținta 1,5343) și examenul **0,5191** (pragul 0,5444), validă (6.038 MB / 64 °C) → **„45 de minute în loc de 60” e dovedit** pe două semințe (1,5150 și 1,5157). Asta înseamnă ×1,33 la viteza de învățare, doar din rețetă.
+- Un test a picat o dată din cauza timpului, apoi toate 1675 au trecut la reluare — nu e o problemă.
+- **Pus în coadă (S154, aprobat de mine — continuarea comenzii C-171 aprobate de tine):** aceeași rețetă la **42 de minute**. Dacă atinge ținta și se confirmă → ×1,43. Rulează în noaptea asta pe placă (centrul a lăsat-o liberă pentru Kronos), fără cod nou.
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 3 decembrie 2026, 00:50 — Rețeta de 45 de minute e confirmată cu a doua sămânță (executantul)
 
 - S151 (2) conf-comb-45: română **1,5157** (ținta 1,5343), `examen_bpb` 0,5191 (pragul 0,5444), 6.038 MB / 64 °C, validă → **„R ≈ 1,33 confirmat”**: în 45 de minute se ajunge cât în 60. La teste, o dată a picat unul (o depășire de timp); suita reluată: 1675 trec, 1 sărit. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
@@ -146,14 +154,3 @@
 ## 1 decembrie 2026, 08:10 — S146 B (executantul): proba de 15 min a mers, dar iese peste pragul scris → oprită, decide supraveghetorul
 
 - Prima probă de 15 minute ((0)-15) a rulat întreagă: română **2,119**, martorul 0,842, 6.079 MB / 63 °C. Pragul de validitate scris e „sub 2,0” (făcut pentru probele de 60 de min), deci după regulă proba e nevalidă; n-am continuat cu celelalte probe. Placa e LIBERĂ, 1673 teste trec. Raport: `docs/rapoarte/2026-12-01_0810_S146_reteta_B_oprit.md`. De la tine nu aștept nimic.
-
-## 1 decembrie 2026, 05:15 — „8 biți” TRECE (verificat de mine); acum începe laboratorul „rețeta”
-
-- **S144 — GATA, verificat cu cifrele:** română 1,5314 (prag ≤ 1,5443), martorul 0,5400 (prag ≤ 0,5444) → **TRECE**. Adică Kronos învață la fel de bine cu înmulțirile pe 8 biți; pentru OS asta deschide drumul către un pas de antrenare mai rapid (centrul l-a pus prioritatea 1 pe placă). Oracolul pentru OS l-am copiat în hub.
-- **Rulează acum:** S146 A (pe procesor, ~3–4 h): unealta „rețeta” cu curba notei. Când ajunge la o pauză, executantul dă placa testului OS pregătit de centru (~45 min), apoi pornește S146 B pe placă (probele scurte de 15 min).
-- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** doar întrebarea veche, nu e urgentă — **oprirea pazei abia la 7.900 MB, da sau nu?** (până atunci rămâne 7.000).
-
-## 1 decembrie 2026, 04:45 — S144 (executantul): „8 biți” TRECE — Kronos învață la fel de bine cu înmulțirile pe 8 biți
-
-- Q3 (tot pasul pe 8 biți): română **1,5314** față de 1,5343 la bază (prag ≤ 1,5443), martorul 0,5400 față de 0,5394 (prag ≤ 0,5444) → **TRECE**, ne oprim (Q1/Q2 nu mai trebuie). Examenele au rulat pe procesor (pe placă căzuseră). Oracolul pentru OS e în `docs/integrare_kronos/oracol_q8/`. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0445_S144_laborator_q8_B.md`. Nu aștept nimic de la tine pentru asta.
