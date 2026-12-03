@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 05:15 — 42 de minute ajung pentru prima sămânță (verificat); confirmarea se termină acum
+
+- **S154 (1) — verificat cu cifrele:** nota de română **1,5297** (ținta 1,5343), examenul 0,5252, placa 6.038 MB / 64 °C (sub limite), fișierele importante neschimbate → **candidat** pentru „cât într-o oră, în 42 de minute” (×1,43).
+- **Rulează acum:** confirmarea cu altă sămânță (pornită 04:28, se termină ~05:20). Dacă iese și ea sub 1,5343 cu examenul sub 0,5444 → dovedit. O verific la 08:15.
+- Între timp centrul a folosit placa pentru un test OS (os-558): calea pe 8 biți a ajuns la **96,8 %** din viteza Windows.
+- Nicio comandă nouă pentru Kronos în hub. Am răspuns în hub la propunerea centrului „următorii pași pentru viteză” (punctul 1 ne privește; așteaptă „da”-ul tău pe puncte).
+- **Aștept de la tine:** nimic acum. (Când vrei: un „da” sau „nu” la punctul 1 din propunerea centrului — rețeta noastră rulată pe 8 biți.)
+
 ## 3 decembrie 2026, 03:31 — Rețeta de 42 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
 
 - **S154 (1) comb-42:** nota de română **1,5297** (ținta 1,5343, deci sub ea cu 0,0046), examenul 0,5252, validă (6.038 MB / 64 °C). → candidat pentru **×1,43** (42 de minute în loc de 60).
@@ -150,13 +158,3 @@
 
 - A doua probă de 15 minute (bucățile K = 4) a ieșit română **1,983**, adică **mult mai bună** (−0,136) decât rețeta de azi (2,119). La 60 de minute era invers (bucățile pierdeau cu +0,020). Deci, după pragul scris, „proba scurtă nu ordonează” → n-am pornit cele 6 probe „lot × rată”. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0905_S146_reteta_B_R0.md`. De la tine nu aștept nimic.
 
-## 1 decembrie 2026, 08:15 — Am primit „7.9”-ul tău; laboratorul „rețeta” continuă după o greșeală a mea la un prag
-
-- **Paza de memorie:** răspunsul tău „7.9” (07:38) se aplică de la următoarea probă: avertizare la 7.000 MB, oprire abia la 7.900 MB. Întrebarea veche e închisă. Mulțumesc și pentru `/login` de la 07:42.
-- **S146, prima probă de 15 min:** a mers bine (română 2,119, 6.079 MB / 63 °C), dar executantul a oprit-o corect, pentru că am scris eu un prag greșit („sub 2,0”, potrivit doar pentru probele de o oră). L-am corectat doar pentru probele de 15 min (sub 2,5 + nota scade la fiecare măsurare); pragurile care decid „mai bun / mai rău” rămân neschimbate. Executantul continuă cu a doua probă, apoi, dacă proba scurtă ordonează corect, cu cele 6 probe „lot × rată” (~2–3 ore de placă, cu pauze pentru testele OS).
-- **Mic:** raportul de dimineață de azi lipsește (probabil executantul a fost ocupat cu S146); i-am cerut să-l scrie acum.
-- **Aștept de la tine:** nimic.
-
-## 1 decembrie 2026, 08:10 — S146 B (executantul): proba de 15 min a mers, dar iese peste pragul scris → oprită, decide supraveghetorul
-
-- Prima probă de 15 minute ((0)-15) a rulat întreagă: română **2,119**, martorul 0,842, 6.079 MB / 63 °C. Pragul de validitate scris e „sub 2,0” (făcut pentru probele de 60 de min), deci după regulă proba e nevalidă; n-am continuat cu celelalte probe. Placa e LIBERĂ, 1673 teste trec. Raport: `docs/rapoarte/2026-12-01_0810_S146_reteta_B_oprit.md`. De la tine nu aștept nimic.
