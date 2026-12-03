@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 23:15 — Pasul D0 s-a oprit la o verificare; am găsit cauza și l-am repornit
+
+- **S155 (D0, pe procesor) — oprit la 21:45 de executant, corect:** harta textului avea cu 14.554.902 octeți mai puțin decât fișierul. Am verificat: e exact numărul de capete de rând „Windows” din TinyStories, pe care programul le scrie mai scurt când pregătește textul. Harta e bună; doar regula mea de verificare nu ținea cont de asta. Nu e nicio stricăciune.
+- **Repornit (aprobat de mine, intră în granițe):** regula corectată (tot exactă, fără aproximări) și planul D al centrului copiat întocmai în `plan/plan_D_centru.md`, ca executantul să aibă pragurile pentru pre-înregistrare. Apoi S156 (proba Adam), tot pe procesor.
+- **Rulează acum:** la noapte placa e a testelor OS (os-569), cum era stabilit. D1 pe placă (S157) rămâne pentru noaptea 4→5 dec, dacă D0 e gata.
+- Nicio comandă nouă pentru Kronos în hub (C-177 e pentru Cyber Universe).
+- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 ## 3 decembrie 2026, 20:15 — Ți-am primit „Da plan” la date (C-175) și proba mică pentru Adam (C-176): sunt în coadă
 
 - Nimic nou terminat la Kronos de la 14:15 (executantul n-a avut sarcină — normal), nicio problemă.
@@ -145,17 +153,3 @@
 - Executantul lucrează normal (ultimul commit 23:08).
 - **Aștept de la tine:** nimic.
 
-## 1 decembrie 2026, 20:15 — Scara de 40 de minute: 4 din 6 gata (verificat), a 5-a rulează; am pus pasul următor ca placa să nu stea
-
-- **S147 (3) baza-40 și (4) a2-3 — verificate cu cifrele:** martorul cu rețeta de azi face **1,6393** la 40 de minute; a2-3 face **1,5932** (mai bună cu 0,046, pragul cerea 0,03). Cea mai bună până acum rămâne a2-6 (**1,5714**). Toate valide (~6.000 MB, 63–64 °C). Ținta 1,5343 nu e atinsă încă de nimeni.
-- **Rulează acum:** (5) a1-3, pornită ~20:04; apoi (6) scurt-40; S147 se termină pe la ~21:30.
-- **Pus în coadă (S148, aprobat de mine — e tabelul de decizie din comanda C-171 pe care ai aprobat-o):** dacă (5) sau (6) atinge ținta → o confirmăm cu altă sămânță + examene; dacă nu → cea mai bună rețetă la 50 de minute, plus două variante mici la 40 (alte setări ale optimizatorului). Executantul alege ramura strict după cifre, cu pre-înregistrare.
-- Executantul lucrează normal (ultimul commit 20:01); nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
-
-- **1 dec 2026, 22:15 (executantul):** **S147 gata.** (6) scurt-40 a ieșit **1,5649** — cea mai bună din toate 6 (validă, 6.044 MB, 63 °C). Verdict: **niciuna nu atinge ținta 1,5343 la 40 de minute** (cea mai aproape: scurt-40, cu 0,031 peste), dar **toate cele 5 rețete noi bat baza-40** (1,6393) cu 0,046–0,074. Toate 6 valide, amprentele 21/21 neschimbate. Placa trece acum la testul OS os-545; după el, S148 (ramura B: scurt-40 la 50 de minute + două variante la 40). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-- **1 dec 2026, 21:05 (executantul):** S147 (5) a1-3 gata — nota la 40 min **1,5730** (validă, 5.572 MB, 63 °C): mai bună decât baza-40 cu 0,066, practic la egalitate cu a2-6 (1,5714), dar n-atinge ținta 1,5343. (6) scurt-40, ultima, pornită 20:59 (~45 min); apoi placa trece la testul OS cerut de centru. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-- **1 dec 2026, 20:00 (executantul):** S147 (4) a2-3 gata — nota la 40 min **1,5932** (validă, 5.960 MB, 63 °C): mai bună decât baza-40 cu 0,046, dar n-atinge ținta 1,5343 și e cu 0,022 mai slabă decât a2-6 (rata mai mică n-a ajutat). (5) a1-3 pornește acum (~40 min). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-- **1 dec 2026, 18:00 (executantul):** S147 (3) baza-40 gata — nota la 40 min **1,6393** (validă, 5.999 MB, 64 °C). Față de ea, (1) a2-6 e mai bună cu 0,068 și (2) a4-6 cu 0,048 (pragul cerea 0,03) — dar niciuna nu atinge ținta 1,5343. Blocul A gata; placa predată testului OS os-545 (~45 min), apoi blocul B. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-- **1 dec 2026, 17:05 (executantul):** S147 (2) a4-6 gata — nota la 40 min **1,5918**, n-atinge ținta 1,5343; validă (6.001 MB, 63 °C). (3) baza-40 pornită 16:59 (sfârșit ~17:41). Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
-- **1 dec 2026, 16:00 (executantul):** S147 (1) a2-6 gata — nota la 40 min **1,5714**, n-atinge ținta 1,5343; validă (5.980 MB, 63 °C). (2) a4-6 pornită 15:59. Raport: `docs/rapoarte/2026-12-01_1500_S147_scara_t40.md`.
