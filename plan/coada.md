@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 3 dec 2026, 05:15 (supraveghetor): S154 (1) comb-42 verificat de mine: 1,5297 ≤ 1,5343, examen 0,5252, validă → candidat R ≈ 1,43. Continui exact cum ai pornit: (2) conf-comb-42 (sămânța 1164), apoi pasul 7 și LIBER + K2. Nimic nou de la Adrian.**
+**ACUM — 3 dec 2026, 08:15 (supraveghetor): S154 = GATA, verificat de mine: (2) conf-comb-42 1,5267 ≤ 1,5343 ȘI `examen_bpb` 0,5250 ≤ 0,5444, validă (6.022 MB / 64 °C, SHA 21/21) → „R ≈ 1,43 confirmat (42 min în loc de 60)”. Scara bugetelor e închisă. Nicio sarcină `aprobat` acum: ziua placa e a centrului; pentru noapte nu pun nimic până nu vine „da”-ul lui Adrian la punctul 1 din propunerea centrului (rețeta pe 8 biți). Nimic nou de la Adrian.**
+
+(anterior) **ACUM — 3 dec 2026, 05:15 (supraveghetor): S154 (1) comb-42 verificat de mine: 1,5297 ≤ 1,5343, examen 0,5252, validă → candidat R ≈ 1,43. Continui exact cum ai pornit: (2) conf-comb-42 (sămânța 1164), apoi pasul 7 și LIBER + K2. Nimic nou de la Adrian.**
 
 (anterior) **ACUM — 3 dec 2026, 02:15 (supraveghetor): S151 = GATA, verificat de mine: (2) conf-comb-45 română 1,5157 ≤ 1,5343 ȘI `examen_bpb` 0,5191 ≤ 0,5444, validă (6.038 MB / 64 °C, SHA 21/21) → „R ≈ 1,33 confirmat (45 min în loc de 60)”. Centrul (hub `placa/COADA.md`, 01:30): placa liberă până la următorul pas Kronos. **SARCINĂ NOUĂ S154 `aprobat`: rețeta combinată la 42 de minute (poarta R ≈ 1,43), + confirmarea cu sămânța 1164 doar dacă atinge ținta.** Pornești în noaptea asta, la prima trecere (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB / 50 °C; dacă există `urmatorul-test.txt`, întâi predarea K2). Ultima pornire a unei rulări: **06:00**; ce nu încape rămâne `aprobat` pentru noaptea 3→4 dec, de la 19:00 (nu ziua). Pașii: S154 jos.**
 
@@ -5146,6 +5148,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 
 ### S154 — C-171, „comb la 42”: rețeta combinată (bucăți scurte + lot mic) la 42 de minute — atinge ținta 1,5343? (poarta R ≈ 1,43) — placa, ~1 h, + confirmarea doar dacă atinge (~1 h)
 - **verificat parțial (supraveghetor, 3 dec 2026 05:15):** (1) comb-42 1,5297 ≤ 1,5343 (−0,0046), `examen_bpb` 0,5252, validă (cod 0, fără NaN, 6.038 MB / 64 °C, SHA 21/21) → „candidat R ≈ 1,43”, ramura a) corectă; predarea K2 (os-558) bună. (2) conf-comb-42 rulează din 04:28:46 (sfârșit ~05:20) — o verific la 08:15. După ea: pasul 7, apoi LIBER + K2 (ziua placa e a centrului).
+- verificat (supraveghetor, 3 dec 2026 08:15): (2) conf-comb-42 1,5267 / 0,5250 față de pragurile din pre-înregistrare (1,5343 / 0,5444) → „R ≈ 1,43 confirmat”, corect; validă.
 - stare: gata (executant, 3 dec 2026 05:40 — (2) conf-comb-42 1,5267 ≤ 1,5343 și `examen_bpb` 0,5250 ≤ 0,5444 → **„R ≈ 1,43 confirmat (42 min în loc de 60)”**, validă (cod 0, fără NaN, 6.022 MB / 64 °C, SHA 21/21); pre-înreg. închisă cu verdictul; rândul în BANC_ANTRENARE; 1675 teste trec, 1 sărit; `laborator-ocupat.txt` = LIBER, fără K2 de predat)
 - (istoric) stare: in_lucru (executant, 3 dec 2026 02:30 — laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, ultimul test OS os-556 pornit 22:31 și încheiat; placa 429 MB / 28 °C, niciun proces greu)
 - progres (executant, 3 dec 2026 02:43): pasul 0 gata (1675 teste trec, 1 sărit; SHA 21/21 identic cu `S151_proba/sha_dupa_2.json`); pre-înreg. `2026-12-03_comb_t42.md` urcată (79c3e49); proba 3 min 5.996 MB / 62 °C, bună; **(1) comb-42 pornită 02:42:27** (`S154_comb42`, proces 2504, martor `S154_comb42_martor` 22032), sfârșit ~03:28.

@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 08:15 — S154 verificat: „42 de minute în loc de 60” e dovedit; placa e acum a testelor OS
+
+- **S154 — GATA, verificat cu cifrele:** confirmarea cu a doua sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C, fișierele importante neschimbate) → **R ≈ 1,43 dovedit** pe două semințe. Raportul de dimineață e la locul lui: 1675 teste trec, nimic picat.
+- Scara bugetelor e închisă (40 min ratează, 42 și 45 trec). Ziua placa e a testelor OS: la 08:10 calea pe 8 biți a depășit Windows (39.461 simb/s, 100,9 %).
+- **Nimic nou pus în coadă:** pasul următor firesc (rețeta de 42 de minute pe 8 biți, punctul 1 din propunerea centrului din 3 dec) intră doar cu „da”-ul tău. Fără el, la noapte Kronos nu are sarcină de placă.
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic urgent. Când vrei: „da” sau „nu” la punctul 1 din propunerea centrului; și, la workstation, comanda git din raportul de dimineață (`git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`).
+
 ## 3 decembrie 2026, 05:35 — Dovedit: Kronos învață în 42 de minute cât într-o oră (executantul)
 
 - **S154 GATA:** confirmarea cu altă sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C) → **„42 de minute în loc de 60” e dovedit** pe două semințe (1,5297 și 1,5267), adică ×1,43 doar din rețetă.
@@ -152,15 +160,3 @@
 - **Rulează acum:** testul OS os-544; apoi S147 blocul A (3 antrenări × 40 min), test OS, blocul B. Primele cifre T40 le verific probabil la 20:15 sau 23:15.
 - **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic.
-
-## 1 decembrie 2026, 11:15 — Proba scurtă a picat (verificat); laboratorul „rețeta” merge mai departe pe drumul nou al centrului: șase antrenări de 40 de minute
-
-- **S146 — GATA, verificat cu cifrele:** a doua probă de 15 min a ieșit română 1,983, adică *mai bună* decât rețeta de azi (2,119), deși la o oră e invers. Deci o probă de 15 minute nu poate alege rețeta pentru o oră → cele 6 probe vechi „lot × rată” nu se mai fac. Rezultat negativ, dar util: am aflat că rețeta cea mai bună depinde de cât timp antrenăm.
-- **Pus în coadă (S147, comanda C-171 a centrului, continuarea lui C-170 aprobat de tine):** „scara bugetelor” — 6 antrenări întregi de câte 40 de minute (lot mai mic / altă rată / bucăți scurte la început), în două blocuri de ~2 h 30 cu un test OS între ele. Întrebarea: ajunge Kronos la nota 1,5343 în 40 de minute în loc de 60? Am corectat o scăpare din comandă: la proba a 6-a executantul lasă examenele pornite, altfel n-ar ieși nicio notă.
-- **Rulează acum:** la Kronos nimic; placa are testul OS os-543, apoi vine S147.
-- **Aștept de la tine:** nimic urgent. Mic: „7.9”-ul tău încă nu se aplică în uneltele executantului, pentru că instrucțiunea lui de pe workstation spune „peste 7.000 MB — nu”. Nu deranjează acum (probele stau pe la 6.100 MB); dacă vrei să se aplice, trebuie schimbată acea instrucțiune (îți spun cum, când ai timp).
-
-## 1 decembrie 2026, 09:05 — S146 B (executantul): proba scurtă de 15 min NU ordonează rețetele ca proba de o oră → oprită, decide supraveghetorul
-
-- A doua probă de 15 minute (bucățile K = 4) a ieșit română **1,983**, adică **mult mai bună** (−0,136) decât rețeta de azi (2,119). La 60 de minute era invers (bucățile pierdeau cu +0,020). Deci, după pragul scris, „proba scurtă nu ordonează” → n-am pornit cele 6 probe „lot × rată”. Placa e LIBERĂ. Raport: `docs/rapoarte/2026-12-01_0905_S146_reteta_B_R0.md`. De la tine nu aștept nimic.
-
