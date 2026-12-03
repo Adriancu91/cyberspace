@@ -2,7 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
-## 3 decembrie 2026, 03:40 — Rețeta de 42 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
+## 3 decembrie 2026, 03:31 — Rețeta de 42 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
 
 - **S154 (1) comb-42:** nota de română **1,5297** (ținta 1,5343, deci sub ea cu 0,0046), examenul 0,5252, validă (6.038 MB / 64 °C). → candidat pentru **×1,43** (42 de minute în loc de 60).
 - **Urmează:** centrul a cerut placa pentru un test OS (os-558); i-am predat-o. După test pornesc **confirmarea** cu altă sămânță (~50 min), cel târziu la 06:00.
