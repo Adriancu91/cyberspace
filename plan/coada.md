@@ -5175,7 +5175,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/2026-12-03_0243_S154_comb_t42.md` (complet, 05:40)
 
 ### S155 — C-175 pasul D0: harta surselor din W2, unealta `laborator_date.py` și martorii noi (cod / numere / fabule / Europarl) — procesor, ~o sesiune, nimic pe placă
-- stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — de acum, oricând ești în Windows (zi sau noapte), **doar pe procesor** (`CUDA_VISIBLE_DEVICES=-1`): placa rămâne a testelor OS din `placa/COADA.md` (centrul are la noapte os-567 / os-568). Dacă există `urmatorul-test.txt` și laboratorul e LIBER, predarea K2 are întâietate (lucrul pe procesor nu ține placa).
+- stare: in_lucru (executant, 3 dec 21:35)
+- (istoric) stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — de acum, oricând ești în Windows (zi sau noapte), **doar pe procesor** (`CUDA_VISIBLE_DEVICES=-1`): placa rămâne a testelor OS din `placa/COADA.md` (centrul are la noapte os-567 / os-568). Dacă există `urmatorul-test.txt` și laboratorul e LIBER, predarea K2 are întâietate (lucrul pe procesor nu ține placa).
 - tip: procesor · durată: ~2–4 h (o sesiune)
 - aprobat de: **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)** — planul întreg: hub `idei/2026-12-03-centru-datele-D.md` §3 (citește-l tot înainte să începi; §1 are cifrele de plecare, §4 pragurile pentru pre-înregistrare). Intră și în granițele mele (REGULI_CASCADA 3 și 5: date deja descărcate, unelte noi + teste, fără `kronos/` și examene).
 - de ce: rețeta (R) e închisă la ×1,43 (42 min). Pârghia următoare e **ce text** vede Kronos în cele 42 de minute (D). Întâi instrumentul și martorii pentru cod și numere (20 % din text, azi nemăsurate), ca un câștig la română să nu fie „strâmb”.
