@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **3 dec 23:58 (executant) — S155 (D0) gata:** harta textului W2 trece toate verificările; unealta nouă pentru amestecul pe grupe (`laborator_date.py`) și martorii noi pentru cod și numere au referințe (cod 1,10, numere 0,59); pre-înregistrarea `date_d1` pentru cele patru rulări de la noapte (S157) e scrisă. 1690 de teste trec. Raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md`. Nu aștept nimic de la tine.
+
 ## 3 decembrie 2026, 23:15 — Pasul D0 s-a oprit la o verificare; am găsit cauza și l-am repornit
 
 - **S155 (D0, pe procesor) — oprit la 21:45 de executant, corect:** harta textului avea cu 14.554.902 octeți mai puțin decât fișierul. Am verificat: e exact numărul de capete de rând „Windows” din TinyStories, pe care programul le scrie mai scurt când pregătește textul. Harta e bună; doar regula mea de verificare nu ținea cont de asta. Nu e nicio stricăciune.
