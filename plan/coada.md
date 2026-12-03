@@ -5199,7 +5199,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md` (gata); înainte `docs/rapoarte/2026-12-03_2134_S155_oprit_harta.md`
 
 ### S156 — C-176: proba mică „stările lui Adam în bf16” (întrebarea Cyber-GPU) — procesor, ≤ 30 min, nimic pe placă
-- stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **după S155 `gata`** (prioritate mică), doar pe procesor (`CUDA_VISIBLE_DEVICES=-1`), oricând ești în Windows.
+- stare: in_lucru (executant, 4 dec 00:05)
+- (istoric) stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **după S155 `gata`** (prioritate mică), doar pe procesor (`CUDA_VISIBLE_DEVICES=-1`), oricând ești în Windows.
 - tip: procesor · durată: ≤ 30 min de rulare (dacă cele 4 rulări de 3 000 de pași ar depăși ~45 min, te oprești, scrii cât ai ajuns și pui `oprit` — nu micșorezi proba)
 - aprobat de: **Adrian (COMENZI.md C-176, 3 dec 2026 19:05: „Nu la simplificare; da doar dacă putem face un test mic fără cost mare”)** — doar proba, NU schimbarea antrenării.
 - de ce: Cyber-GPU ar câștiga ≈ 1,4 ms pe pas ținând m și v ale lui AdamW în bf16, dar asta schimbă antrenarea. Proba spune dacă v „se blochează” (actualizarea sub treapta bf16).
