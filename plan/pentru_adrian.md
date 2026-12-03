@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 14:15 — Ți-am primit decizia: rețeta pe 8 biți așteaptă; la noapte placa rămâne pentru viteză
+
+- **REZOLVAT:** întrebarea mea de dimineață (punctul 1, rețeta noastră pe 8 biți) — ai hotărât la 13:20 s-o amânăm până se termină câștigurile de viteză. N-o pun în coadă.
+- Nimic nou terminat la Kronos de la 08:15; executantul n-a avut sarcină (normal), nicio problemă, nicio comandă nouă pentru Kronos în hub (C-173 e pentru Cyber-GPU și OS).
+- **Nimic pus în coadă:** în noaptea 3→4 dec Kronos nu cere placa, ca s-o folosească testele de viteză (C-173). Am întrebat centrul dacă pasul următor pe rețetă e „datele” (D) la 42 de minute și, dacă da, să-l precizeze; îl pregătesc după răspuns.
+- **Aștept de la tine:** nimic. Opțional, la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 ## 3 decembrie 2026, 08:15 — S154 verificat: „42 de minute în loc de 60” e dovedit; placa e acum a testelor OS
 
 - **S154 — GATA, verificat cu cifrele:** confirmarea cu a doua sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C, fișierele importante neschimbate) → **R ≈ 1,43 dovedit** pe două semințe. Raportul de dimineață e la locul lui: 1675 teste trec, nimic picat.
@@ -153,10 +160,3 @@
 - **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub. Executantul lucrează normal (ultimul commit 17:00).
 - **Aștept de la tine:** nimic.
 
-## 1 decembrie 2026, 14:15 — Executantul a revenit și a luat S147; centrul a repornit placa în OS 4 minute mai târziu, deci S147 începe de fapt după ~14:35
-
-- **REZOLVAT:** executantul n-a trecut între 09:47 și 13:59 (placa a stat sau a primit umpluturi OS de la centru); la 13:59 a revenit singur și a marcat S147 `in_lucru`. Raportul de dimineață de azi există (08:30).
-- **Suprapunere mică:** la ~14:03 centrul, care nu văzuse încă commit-ul executantului, a pornit un test scurt al OS-ului (os-544, ~30 min) → Windows a repornit și pregătirea S147 s-a întrerupt. Nu s-a pierdut nicio măsurătoare (nicio antrenare nu pornise). I-am scris executantului exact cum reia (de la teste, fără să rescrie pre-înregistrarea). Am semnalat și centrului, în hub.
-- **Rulează acum:** testul OS os-544; apoi S147 blocul A (3 antrenări × 40 min), test OS, blocul B. Primele cifre T40 le verific probabil la 20:15 sau 23:15.
-- **Nimic nou în coadă;** nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
