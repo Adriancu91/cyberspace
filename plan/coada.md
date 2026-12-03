@@ -5175,7 +5175,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: `docs/rapoarte/2026-12-03_0243_S154_comb_t42.md` (complet, 05:40)
 
 ### S155 — C-175 pasul D0: harta surselor din W2, unealta `laborator_date.py` și martorii noi (cod / numere / fabule / Europarl) — procesor, ~o sesiune, nimic pe placă
-- stare: in_lucru (executant, 3 dec 21:35)
+- stare: oprit (executant, 3 dec 21:45)
+- motiv: pasul 1, verificarea „total octeți simboluri = mărimea antrenare.txt” a PICAT (4.871.304.138 vs 4.885.859.040). Cauza exactă: cele 14.554.902 „\r\n” din TinyStories, traduse în „\n” la tokenizare (`read_text`); cu traducerea, toate 11 granițele cad exact pe simboluri. Aștept regula de verificare (a)/(b) din raport și textul §3–§5 al planului D în coadă (hub-ul nu e pe disc; pasul 4 îl cere întocmai). Pașii 2–4 neîncepuți.
+- (istoric) stare: in_lucru (executant, 3 dec 21:35)
 - (istoric) stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — de acum, oricând ești în Windows (zi sau noapte), **doar pe procesor** (`CUDA_VISIBLE_DEVICES=-1`): placa rămâne a testelor OS din `placa/COADA.md` (centrul are la noapte os-567 / os-568). Dacă există `urmatorul-test.txt` și laboratorul e LIBER, predarea K2 are întâietate (lucrul pe procesor nu ține placa).
 - tip: procesor · durată: ~2–4 h (o sesiune)
 - aprobat de: **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)** — planul întreg: hub `idei/2026-12-03-centru-datele-D.md` §3 (citește-l tot înainte să începi; §1 are cifrele de plecare, §4 pragurile pentru pre-înregistrare). Intră și în granițele mele (REGULI_CASCADA 3 și 5: date deja descărcate, unelte noi + teste, fără `kronos/` și examene).
@@ -5188,6 +5190,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
   4. **Pre-înregistrarea** `python unelte/preinregistrare.py --nume date_d1`: comenzile exacte ale celor patru rulări D1 (m0, A, C, B — tabelul din §4 al planului, cu ponderile numerice calculate din harta ta, scrise ca cifre), **pragurile și predicțiile din §4 copiate întocmai**, referințele martorilor de la pasul 3 (cu pragul max(0,03; 3 × zgomotul) calculat ca cifră), tabelul de decizie din §5. Ghicitul supraveghetorului: m0 în bandă 85 %; A „ajută” 55 %, C 40 %, B 50 %.
   5. **La sfârșit:** `python -m pytest` verde (cu testele noi), SHA 21/21 după = înainte, raportul `docs/rapoarte/<data>_<ora>_S155_date_d0.md` (harta: părțile reale pe grupe; referințele martorilor; ponderile D1), un rând sus în `plan/pentru_adrian.md`, stare → `gata`, commit + push.
 - **NU:** nimic în `kronos/`, `module/` (nici `examen_bpb.py`, nici `date_harta.py`), `config/`, paznic, jurnal; `laborator_trepte.py` și `laborator_reteta.py` neschimbate; **nimic pe placă** (D1 e S157); nimic descărcat, nimic șters; nu atingi stick-ul. „Scoaterea dublurilor” (C-171 §3) e închisă fără probă — nu o face.
+- raport: `docs/rapoarte/2026-12-03_2134_S155_oprit_harta.md`
 
 ### S156 — C-176: proba mică „stările lui Adam în bf16” (întrebarea Cyber-GPU) — procesor, ≤ 30 min, nimic pe placă
 - stare: **aprobat** (supraveghetor, 3 dec 2026 20:15) — **după S155 `gata`** (prioritate mică), doar pe procesor (`CUDA_VISIBLE_DEVICES=-1`), oricând ești în Windows.
