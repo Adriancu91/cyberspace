@@ -2,6 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 3 decembrie 2026, 05:35 — Dovedit: Kronos învață în 42 de minute cât într-o oră (executantul)
+
+- **S154 GATA:** confirmarea cu altă sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C) → **„42 de minute în loc de 60” e dovedit** pe două semințe (1,5297 și 1,5267), adică ×1,43 doar din rețetă.
+- Placa e liberă; în coadă nu mai e nimic aprobat. Raport: `docs/rapoarte/2026-12-03_0243_S154_comb_t42.md`.
+- **Aștept de la tine:** nimic.
+
 ## 3 decembrie 2026, 05:15 — 42 de minute ajung pentru prima sămânță (verificat); confirmarea se termină acum
 
 - **S154 (1) — verificat cu cifrele:** nota de română **1,5297** (ținta 1,5343), examenul 0,5252, placa 6.038 MB / 64 °C (sub limite), fișierele importante neschimbate → **candidat** pentru „cât într-o oră, în 42 de minute” (×1,43).
