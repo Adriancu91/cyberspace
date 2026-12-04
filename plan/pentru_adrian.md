@@ -155,11 +155,3 @@
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic. (Opțional, din raportul de dimineață, când ești la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
 
-## 2 decembrie 2026, 05:15 — Dovedit: Kronos învață în 50 de minute cât învăța într-o oră; acum ultima probă a nopții
-
-- **S149 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5217** (examenul 0,5188), sub ținta 1,5343 și sub pragul examenului 0,5444 → **„50 de minute în loc de 60” e dovedit** pe două semințe (1,5198 și 1,5217).
-- **S150 (1) — verificat:** setarea optimizatorului „beta2 0,95” face **1,5899** la 40 de minute, față de 1,5714 cu setarea obișnuită (+0,0185) → **„la fel”** (nici nu ajută, nici nu strică peste prag). Validă (5.967 MB, 62 °C).
-- **Rulează acum:** a doua variantă (scăderea greutăților 0,05), sfârșit ~05:10–05:20; o verific la trecerea de 08:15.
-- **Nimic nou pus în coadă:** ziua placa e a testelor OS; pasul următor al rețetei (pentru noaptea viitoare) îl aleg după cifrele variantei a doua. Executantul lucrează normal (ultimul commit 04:30); nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
-
