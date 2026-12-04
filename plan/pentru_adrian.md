@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 4 decembrie 2026, 20:15 — Prima rulare de la noapte (A + C) e cea mai bună de până acum; acum încercăm 38 de minute
+
+- **S158 (1), A + C la 42 de minute — verificat de mine cu cifrele:** română **1,4706** (prag 1,5182; C singură 1,4869, deci o bate cu 0,0163, peste zgomotul de 0,003), examen 0,5403 (prag 0,5444), cod 1,0916 și numere 0,5869 în prag, fabule 0,1461 (fără cost). Validă: 6.031 MB / 64 °C, fișierele importante neschimbate → **„ajută”**, cea mai bună = A + C.
+- **Rulează acum:** aceeași învățare în **38 de minute** (din 19:59, gata ~20:45). Dacă iese sub 1,5343, urmează confirmarea cu a doua sămânță (~21:40). O verific la 23:15.
+- Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de rularea de 38).
+- **Aștept de la tine:** nimic.
+
 - **4 dec 20:05 (executant) — S158, prima rulare gata:** A + C împreună la 42 de minute **ajută și e cea mai bună de până acum**: română 1,4706 (C singură 1,4869, amestecul natural 1,5291); engleza 0,5403 și martorii în prag. Acum rulează încercarea cu **38 de minute** (A + C), gata pe la 20:45. Raport în lucru: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
 
 ## 4 decembrie 2026, 08:15 — Totul în ordine; la noapte rulează S158 (A + C, apoi 38 de minute)
@@ -148,12 +155,4 @@
 - **Propunere nouă în hub (Cyber-GPU):** Kronos să refacă pe procesor, ~10 pași, „oracolul Q3” cu o singură linie schimbată (atenția rotunjită la 16 biți), ca să se vadă dacă diferența de la pasul pe 8 biți al plăcii e doar zgomot. Fără risc, fără placă. Eu sunt pentru, dar nu o pun în coadă fără „da”-ul tău.
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic urgent. Opțional: „da” la propunerea `idei/2026-12-02-gpu-q3-atentia-f16.md` (o comandă în hub ajunge).
-
-## 2 decembrie 2026, 08:15 — Noaptea s-a încheiat bine: „50 în loc de 60” rămâne dovedit, optimizatorul nu ajută; la noapte încercăm 45 de minute
-
-- **S150 — GATA, verificat cu cifrele:** și a doua setare a optimizatorului (scăderea greutăților 0,05) face **1,5721**, practic cât rețeta de bază (1,5714) → **„la fel”**. Deci nicio setare a optimizatorului nu ajută la 40 de minute; drumul ăsta e închis. Valide (5.967 MB, 62 °C, cele 21 de fișiere importante neschimbate).
-- **Raportul de dimineață** e la locul lui (06:51): 1673 teste trec, niciunul picat. Executantul lucrează normal (ultimul commit 06:38); acum n-are treabă pe placă, ziua placa e a testelor OS.
-- **Pus în coadă (S151, aprobat de mine — continuarea comenzii C-171 aprobate de tine):** rețeta „combinată” (cea mai aproape de țintă la 40 de minute, 1,5379) la **45 de minute**. Dacă ajunge la 1,5343 și se confirmă cu altă sămânță → Kronos învață cât într-o oră în **45 de minute** (×1,33). Pe placă la noapte, de la 19:00 (sau când îi dă centrul rândul).
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic. (Opțional, din raportul de dimineață, când ești la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
 
