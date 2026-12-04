@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **4 dec 20:05 (executant) — S158, prima rulare gata:** A + C împreună la 42 de minute **ajută și e cea mai bună de până acum**: română 1,4706 (C singură 1,4869, amestecul natural 1,5291); engleza 0,5403 și martorii în prag. Acum rulează încercarea cu **38 de minute** (A + C), gata pe la 20:45. Raport în lucru: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
+
 ## 4 decembrie 2026, 08:15 — Totul în ordine; la noapte rulează S158 (A + C, apoi 38 de minute)
 
 - Raportul de dimineață e la locul lui (06:50): noaptea S157 a ieșit bine (A, C, B toate ajută, C cea mai bună, 1,4869), **1697 de teste trec, niciunul picat**, placa liberă (441 MB / 25 °C).
