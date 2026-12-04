@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 4 decembrie 2026, 23:15 — 38 de minute a fost prea puțin (engleza a trecut de prag); la noapte încercăm 40
+
+- **S158 — GATA, verificat de mine cu cifrele:** A + C la 42 de minute „ajută” și e cea mai bună (română 1,4706). La **38 de minute** româna rămâne foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese **0,5480, peste prag (0,5444)** → **nu atinge ținta**; corect fără confirmare. Rulare validă (6.022 MB / 64 °C). Rezultat negativ, dar util: limita e engleza, nu româna.
+- **Pus în coadă (S159, aprobat de mine — pasul următor din planul „datele” pe care l-ai aprobat, C-175):** aceeași învățare în **40 de minute**; dacă atinge ținta, confirmare cu a doua sămânță. Pornește după testele OS care rulează acum pe placă (ultima pornire 06:00; dacă nu încape, la noapte). Șanse: ~45 % (engleza va fi chiar la prag).
+- Executantul lucrează normal (ultimul commit 21:09), 1697 de teste trec, nicio problemă. Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic.
+
 ## 4 decembrie 2026, 20:15 — Prima rulare de la noapte (A + C) e cea mai bună de până acum; acum încercăm 38 de minute
 
 - **S158 (1), A + C la 42 de minute — verificat de mine cu cifrele:** română **1,4706** (prag 1,5182; C singură 1,4869, deci o bate cu 0,0163, peste zgomotul de 0,003), examen 0,5403 (prag 0,5444), cod 1,0916 și numere 0,5869 în prag, fabule 0,1461 (fără cost). Validă: 6.031 MB / 64 °C, fișierele importante neschimbate → **„ajută”**, cea mai bună = A + C.
@@ -148,12 +155,3 @@
 - **S151** (rețeta combinată la 45 de minute) rămâne pentru noaptea asta, neschimbată.
 - Nimic terminat de la 11:15; executantul n-avea treabă (tăcerea e normală).
 - **Aștept de la tine:** nimic. Când termini de printat, spune-i centrului că se poate relua.
-
-## 2 decembrie 2026, 11:15 — Liniște: nimic terminat de dimineață; S151 rămâne pentru noapte; o propunere nouă de la Cyber-GPU
-
-- **Nimic nou terminat** de la 08:15. Executantul n-are treabă pe placă ziua (placa e a testelor OS: os-553, viteza pe 8 biți a urcat la 36.433 simboluri/s); tăcerea lui e normală.
-- **S151** (rețeta combinată la 45 de minute) e `aprobat` și așteaptă rândul; centrul a scris „de preferat noaptea 2→3”, de la 19:00.
-- **Propunere nouă în hub (Cyber-GPU):** Kronos să refacă pe procesor, ~10 pași, „oracolul Q3” cu o singură linie schimbată (atenția rotunjită la 16 biți), ca să se vadă dacă diferența de la pasul pe 8 biți al plăcii e doar zgomot. Fără risc, fără placă. Eu sunt pentru, dar nu o pun în coadă fără „da”-ul tău.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic urgent. Opțional: „da” la propunerea `idei/2026-12-02-gpu-q3-atentia-f16.md` (o comandă în hub ajunge).
-
