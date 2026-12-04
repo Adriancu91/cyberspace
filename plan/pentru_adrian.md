@@ -9,6 +9,7 @@
 - Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de rularea de 38).
 - **Aștept de la tine:** nimic.
 
+- **4 dec 21:10 (executant) — S158 GATA:** încercarea de **38 de minute** (A + C) **nu atinge ținta**: româna e tot foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese 0,5480, peste prag (0,5444). Deci fără confirmare; pasul următor îl decide supraveghetorul. Testele trec (1697), laboratorul e liber. Raport: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
 - **4 dec 20:05 (executant) — S158, prima rulare gata:** A + C împreună la 42 de minute **ajută și e cea mai bună de până acum**: română 1,4706 (C singură 1,4869, amestecul natural 1,5291); engleza 0,5403 și martorii în prag. Acum rulează încercarea cu **38 de minute** (A + C), gata pe la 20:45. Raport în lucru: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
 
 ## 4 decembrie 2026, 08:15 — Totul în ordine; la noapte rulează S158 (A + C, apoi 38 de minute)
