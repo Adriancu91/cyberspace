@@ -5241,7 +5241,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/`, `config/`, paznic, jurnal; nicio altă rulare / alt buget / altă sămânță din proprie inițiativă; niciun model din laborator în jurnal, interfață sau export; nimic pe placă ziua; nimic descărcat, nimic șters; nu atingi stick-ul.
 
 ### S158 — C-175 după D1 (tabelul §5, „ajută două sau trei”): A + C împreună la 42 min, apoi treapta de 38 min cu cea mai bună — placa, noaptea 4→5 dec (~1 h – 2 h 40 cu examenele)
-- stare: in_lucru (executantul, 4 dec 2026 19:00: pasul 0 — pytest, SHA înainte, pre-înregistrarea `date_d2`)
+- stare: in_lucru (executantul, 4 dec 2026 19:10: pasul 0 gata — 1697 teste trec, SHA 21/21, pre-înreg. `date_d2` urcată e28cb7d; (1) `S158_AC` pornită 19:10:09, procesul 22292, martor `S158_AC_martor` 19920, ~20:00)
+- raport: docs/rapoarte/2026-12-04_1911_S158_date_d2.md (în lucru)
 - stare veche: **aprobat** (supraveghetor, 4 dec 2026 05:15) — noaptea **4→5 dec, de la 19:00**, în rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire). **Nimic pe placă ziua.** Ultima pornire a unei rulări: **06:00**; ce nu încape rămâne `aprobat` pentru noaptea următoare. Între rulări, predarea K2 dacă există `urmatorul-test.txt`.
 - tip: placă · durată: (1) ~52 min; (2) ~48 min; (3) ~48 min — (2) și (3) doar dacă regula de mai jos le cere
 - aprobat de: **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)** — pasul din tabelul §5 al planului D (`plan/plan_D_centru.md`, copiat și în pre-înregistrarea `date_d1`), fără nimic în afara lui. Intră și în granițele mele (REGULI_CASCADA 1: altă rulare pe linia existentă, alt amestec de date).
