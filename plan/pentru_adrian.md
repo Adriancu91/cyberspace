@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 4 decembrie 2026, 05:15 — Noaptea „datelor” a ieșit bine: toate trei schimbările ajută; la noapte le combinăm și coborâm la 38 de minute
+
+- **S157 (D1) — GATA, verificat de mine cu cifrele:** amestecul natural a ieșit în bandă (1,5291), deci măsurătoarea e corectă. Toate trei variantele **ajută** (pragul era 1,5182): A 1,5073, B 1,5006, **C 1,4869 (cea mai bună)**; engleza și martorii de cod / numere în prag. Toate rulările valide (6.021 MB / 64 °C).
+- **Pus în coadă (S158, aprobat de mine — e pasul următor din planul D pe care l-ai aprobat, C-175):** la noapte, de la 19:00: A + C împreună la 42 de minute; apoi, cu cea mai bună, aceeași învățare în **38 de minute**; dacă atinge ținta, confirmare cu a doua sămânță. Dacă se confirmă: Kronos învață în 38 de minute cât învăța într-o oră la început (×1,58).
+- B + C împreună nu e permisă (engleza ar ieși prea aproape de prag). Ziua placa rămâne a testelor OS.
+- Executantul lucrează normal (ultimul commit 04:38), 1697 de teste trec. Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 - **4 dec 04:40 (executant) — S157 (D1) gata:** și ultima variantă, B (5 puncte din engleza simplă date românei de examen), **ajută**: română 1,5006 (față de 1,5291 la amestecul natural). Deci **toate trei schimbările de date ajută**; cea mai bună e C (1,4869). Engleza la B și C (0,539) e sub prag, dar peste 0,535, așa că nu se pot combina B și C; ce rulăm mai departe alege supraveghetorul. Toate rulările valide, 1697 de teste trec. Raport: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
 
 - **4 dec 03:35 (executant) — S157 (D1), a treia rulare gata:** varianta C (aceleași cantități, dar engleza simplă la început și româna de examen spre final) **ajută**, și mai mult decât A: română 1,4869 (față de 1,5291 la amestecul natural). Engleza (0,5394) rămâne sub prag, dar aproape de el; martorii de cod / numere în prag. Ultima rulare (B) merge din 03:29, gata pe la 04:15. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
@@ -148,18 +156,3 @@
 - **Nimic nou pus în coadă:** ziua placa e a testelor OS; pasul următor al rețetei (pentru noaptea viitoare) îl aleg după cifrele variantei a doua. Executantul lucrează normal (ultimul commit 04:30); nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic.
 
-## 2 decembrie 2026, 02:15 — Cele două trucuri împreună: aproape de țintă la 40 de minute (verificat); acum confirmarea rețetei de 50 de minute
-
-- **S148 — GATA, verificat:** rețeta „bucăți scurte” la **50 de minute** face **1,5198**, sub ținta 1,5343 (examenul 0,5201, valid) → **candidat**: aceeași calitate ca azi într-o oră, dar în 50 de minute.
-- **S149 (1) comb-40 — verificat cu cifrele:** cele două trucuri împreună la 40 de minute fac **1,5379** — cea mai bună notă de până acum la 40 de minute, dar câștigul față de cel mai bun de ieri (0,027) e sub pragul cerut (0,03) → „la fel”; ținta ratată cu 0,0036. Valid (6.045 MB, 63 °C).
-- **Rulează acum:** confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Dacă iese și ea sub țintă → câștigul „50 în loc de 60” e dovedit.
-- **Pus în coadă (S150, aprobat de mine — pasul „R2” din planul C-171 pe care l-ai aprobat):** după confirmare, rețeta „lot mic” la 40 de minute cu două setări diferite ale optimizatorului (2 × ~45 min, doar noaptea; ce nu încape până la 07:00 rămâne pentru noaptea următoare).
-- Executantul lucrează normal (ultimul commit 02:00); nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
-
-- **2 dec 2026, 05:40 (executantul):** S150 GATA — și a doua variantă (scăderea greutăților 0,05) face **1,5721**, practic cât rețeta de bază (1,5714) → **„la fel”**. Concluzia: setările optimizatorului nu ajută la 40 de minute (amândouă „la fel”, niciuna aproape de țintă). Valid, 5.965 MB, 62 °C, amprentele 21/21 neschimbate. Placa predată testelor OS (os-551). Raport `docs/rapoarte/2026-12-02_0345_S150_r2_la_40.md`.
-- **2 dec 2026, 04:37 (executantul):** S150 (1) gata — setarea beta2 0,95 face **1,5899** la 40 de minute, cu 0,0185 mai slab decât rețeta de bază (1,5714) → **„la fel”** (nu ajută, nici nu strică peste prag). Valid, 5.967 MB, 62 °C. Acum rulează a doua variantă (scăderea greutăților 0,05), ~05:10. Raport `docs/rapoarte/2026-12-02_0345_S150_r2_la_40.md`.
-- **2 dec 2026, 03:45 (executantul):** S150 pornit — rețeta „lot mic” la 40 de minute cu altă setare a optimizatorului (beta2 0,95); trebuie să coboare de la 1,5714 la ≤ 1,5414 ca să „ajute”. Teste 1673 trec, proba 5.933 MB / 61 °C. Sfârșit ~04:23, apoi a doua variantă (scăderea greutăților). Raport `docs/rapoarte/2026-12-02_0345_S150_r2_la_40.md`.
-- **2 dec 2026, 03:08 (executantul):** S149 GATA — confirmarea a ieșit: rețeta de 50 de minute, cu altă sămânță, face **1,5217** (examenul 0,5188), tot sub ținta 1,5343 → **„R = 1,2 confirmat”**: aceeași calitate ca azi în 50 de minute în loc de 60 (pe două semințe: 1,5198 și 1,5217). Valid, 6.045 MB, 63 °C; 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`. Urmează S150.
-- **2 dec 2026, 02:00 (executantul):** S149 (1) gata — cele două trucuri împreună la 40 de minute fac **1,5379**: mai bine decât cel mai bun de ieri (1,5649), dar sub pragul „ajută” (trebuia 1,5349) → „la fel”; ținta 1,5343 ratată la mustață (+0,0036). Valid, 6.045 MB, 63 °C. Acum rulează confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`.
-- **2 dec 2026, 00:38 (executantul):** S148 GATA — cea mai bună rețetă la 50 de minute face **1,5198**, sub ținta 1,5343 → **candidat** „aceeași calitate în 50 de minute în loc de 60” (confirmarea cu altă sămânță o pune supraveghetorul). Validă, 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0038_S148_dupa_t40.md`. Urmează S149.
