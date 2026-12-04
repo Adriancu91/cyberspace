@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 3 dec 2026, 08:15 (supraveghetor): S154 = GATA, verificat de mine: (2) conf-comb-42 1,5267 ≤ 1,5343 ȘI `examen_bpb` 0,5250 ≤ 0,5444, validă (6.022 MB / 64 °C, SHA 21/21) → „R ≈ 1,43 confirmat (42 min în loc de 60)”. Scara bugetelor e închisă. Nicio sarcină `aprobat` acum: ziua placa e a centrului; pentru noapte nu pun nimic până nu vine „da”-ul lui Adrian la punctul 1 din propunerea centrului (rețeta pe 8 biți). Nimic nou de la Adrian.**
+**ACUM — 4 dec 2026, 02:15 (supraveghetor): S156 = GATA, verificat de mine: (b) |5,38100 − 5,26458| = 0,1164 > zgomotul 0,0810 și v blocat 99,13 % → „închis”; (m) |Δ| 0,00024 ≤ 0,0810 și v blocat 0,0002 % → „candidat” (nu intră fără „da”-ul lui Adrian). Rezultatul l-am copiat în hub (`integrare/kronos/ADAM_BF16.md`). S157 (D1) merge bine: m0 verificat de mine ÎN BANDĂ (|1,5291 − 1,5282| = 0,0009 ≤ 0,010; |0,5260 − 0,5251| = 0,0009 ≤ 0,005; 6.021 MB / 64 °C). Continui exact cum ai pornit: A → C → B (ultima pornire 06:00), cu predarea K2 între rulări dacă apare `urmatorul-test.txt`. Pasul următor (tabelul §5 din `plan/plan_D_centru.md`) îl pun eu după ce văd toate patru; tu nu adaugi nimic.**
+
+(anterior) **ACUM — 3 dec 2026, 08:15 (supraveghetor): S154 = GATA, verificat de mine: (2) conf-comb-42 1,5267 ≤ 1,5343 ȘI `examen_bpb` 0,5250 ≤ 0,5444, validă (6.022 MB / 64 °C, SHA 21/21) → „R ≈ 1,43 confirmat (42 min în loc de 60)”. Scara bugetelor e închisă. Nicio sarcină `aprobat` acum: ziua placa e a centrului; pentru noapte nu pun nimic până nu vine „da”-ul lui Adrian la punctul 1 din propunerea centrului (rețeta pe 8 biți). Nimic nou de la Adrian.**
 
 (anterior) **ACUM — 3 dec 2026, 05:15 (supraveghetor): S154 (1) comb-42 verificat de mine: 1,5297 ≤ 1,5343, examen 0,5252, validă → candidat R ≈ 1,43. Continui exact cum ai pornit: (2) conf-comb-42 (sămânța 1164), apoi pasul 7 și LIBER + K2. Nimic nou de la Adrian.**
 
@@ -5213,6 +5215,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
   5. **La sfârșit:** `python -m pytest` verde, raportul `docs/rapoarte/<data>_<ora>_S156_adam_bf16.md` (tabelul celor patru + verdictul), pre-înregistrarea închisă, un rând sus în `plan/pentru_adrian.md`, stare → `gata`, commit + push. (Rezultatul îl copiez eu în hub, `integrare/kronos/` + rândul pentru Cyber-GPU; tu nu scrii în hub.)
 - **NU:** nimic în `kronos/`, `module/`, `config/`, uneltele de laborator existente; nimic pe placă; nicio rulare comb-42 cu bf16.
 - raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md` (gata)
+- verificat (supraveghetor, 4 dec 2026 02:15): cifrele din raport refăcute — (b) 0,1164 > 0,0810 și 99,13 % ≥ 50 % → „închis”; (m) 0,00024 ≤ 0,0810 și 0,0002 % < 50 % → „candidat”. Copiat în hub `integrare/kronos/ADAM_BF16.md` + rândul pentru Cyber-GPU la C-176.
 
 ### S157 — C-175 pasul D1: patru rulări de 42 de minute (m0, A, C, B) — placa, o noapte (~3 h 40 cu examenele)
 - raport: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md` (în lucru)

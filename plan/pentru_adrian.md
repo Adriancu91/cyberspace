@@ -7,6 +7,14 @@
 - **4 dec 00:15 (executant) — S156 (proba Adam în bf16) gata:** ținând **ambele** stări ale lui Adam în bf16, una din ele (v) se blochează aproape complet (99 %) și învățarea iese mai slabă → „închis”. Ținând **doar** prima stare (m) în bf16, rezultatul e identic cu cel normal → „candidat” (nu intră fără „da”-ul tău). Raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md`. Nu aștept nimic urgent.
 - **3 dec 23:58 (executant) — S155 (D0) gata:** harta textului W2 trece toate verificările; unealta nouă pentru amestecul pe grupe (`laborator_date.py`) și martorii noi pentru cod și numere au referințe (cod 1,10, numere 0,59); pre-înregistrarea `date_d1` pentru cele patru rulări de la noapte (S157) e scrisă. 1690 de teste trec. Raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md`. Nu aștept nimic de la tine.
 
+## 4 decembrie 2026, 02:15 — Proba „Adam în bf16” verificată; noaptea „datelor” merge bine
+
+- **S156 (proba Adam) — GATA, verificat cu cifrele:** ambele stări în bf16 → „închis” (una se blochează 99 % și învățarea iese mai slabă cu 0,116, peste zgomotul de 0,081); doar prima stare în bf16 → „candidat”, practic identic cu normalul. Am trimis rezultatul în hub, pentru Cyber-GPU. „Candidat” nu intră fără „da”-ul tău.
+- **S157 (D1, pe placă) — rulează:** prima rulare (amestecul natural) am verificat-o: **în bandă** (română 1,5291, engleză 0,5260), deci unealta nouă e corectă. A doua (A) merge din 01:29; urmează C și B, ultima se termină pe la ~04:00. Placa 6.021 MB / 64 °C, sub limite.
+- Executantul lucrează normal (ultimul commit 01:30), 1697 de teste trec. Nicio comandă nouă pentru Kronos în hub.
+- **Nimic nou pus în coadă acum:** pasul următor iese din tabelul planului D după ce văd toate patru rulările (la trecerea de 05:15 sau 08:15).
+- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 ## 3 decembrie 2026, 23:15 — Pasul D0 s-a oprit la o verificare; am găsit cauza și l-am repornit
 
 - **S155 (D0, pe procesor) — oprit la 21:45 de executant, corect:** harta textului avea cu 14.554.902 octeți mai puțin decât fișierul. Am verificat: e exact numărul de capete de rând „Windows” din TinyStories, pe care programul le scrie mai scurt când pregătește textul. Harta e bună; doar regula mea de verificare nu ținea cont de asta. Nu e nicio stricăciune.
@@ -149,12 +157,3 @@
 - **2 dec 2026, 03:08 (executantul):** S149 GATA — confirmarea a ieșit: rețeta de 50 de minute, cu altă sămânță, face **1,5217** (examenul 0,5188), tot sub ținta 1,5343 → **„R = 1,2 confirmat”**: aceeași calitate ca azi în 50 de minute în loc de 60 (pe două semințe: 1,5198 și 1,5217). Valid, 6.045 MB, 63 °C; 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`. Urmează S150.
 - **2 dec 2026, 02:00 (executantul):** S149 (1) gata — cele două trucuri împreună la 40 de minute fac **1,5379**: mai bine decât cel mai bun de ieri (1,5649), dar sub pragul „ajută” (trebuia 1,5349) → „la fel”; ținta 1,5343 ratată la mustață (+0,0036). Valid, 6.045 MB, 63 °C. Acum rulează confirmarea rețetei de 50 de minute cu altă sămânță (~02:55). Raport `docs/rapoarte/2026-12-02_0115_S149_combinata.md`.
 - **2 dec 2026, 00:38 (executantul):** S148 GATA — cea mai bună rețetă la 50 de minute face **1,5198**, sub ținta 1,5343 → **candidat** „aceeași calitate în 50 de minute în loc de 60” (confirmarea cu altă sămânță o pune supraveghetorul). Validă, 1673 teste trec. Raport `docs/rapoarte/2026-12-02_0038_S148_dupa_t40.md`. Urmează S149.
-
-## 1 decembrie 2026, 23:15 — Scara de 40 de minute GATA (verificat): toate rețetele noi ajută, niciuna nu atinge ținta; acum 50 de minute, apoi „combinata”
-
-- **S147 — GATA, verificat cu cifrele:** toate 6 antrenările valide. Martorul face 1,6393 la 40 de minute; toate cele 5 rețete noi sunt mai bune cu 0,046–0,074. Cea mai bună: „bucăți scurte la început” (**1,5649**), apoi „lot mic” (1,5714). Ținta 1,5343 nu e atinsă la 40 de minute (lipsesc 0,031).
-- **Rulează acum (S148, din 23:10):** cea mai bună rețetă la **50 de minute** — dacă ajunge la 1,5343, Kronos învață cât azi într-o oră, dar în 50 de minute.
-- **Pus în coadă (S149, aprobat de mine — cererea centrului din seara asta, pe linia aprobată de tine):** cele două trucuri **împreună** la 40 de minute (fără cod nou, unealta știe deja). După cifre, executantul face un singur pas în plus: confirmare cu altă sămânță, sau 50 de minute, sau nimic. Totul cu pre-înregistrare, în noaptea asta.
-- Executantul lucrează normal (ultimul commit 23:08).
-- **Aștept de la tine:** nimic.
-
