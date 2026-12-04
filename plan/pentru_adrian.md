@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **4 dec 04:40 (executant) — S157 (D1) gata:** și ultima variantă, B (5 puncte din engleza simplă date românei de examen), **ajută**: română 1,5006 (față de 1,5291 la amestecul natural). Deci **toate trei schimbările de date ajută**; cea mai bună e C (1,4869). Engleza la B și C (0,539) e sub prag, dar peste 0,535, așa că nu se pot combina B și C; ce rulăm mai departe alege supraveghetorul. Toate rulările valide, 1697 de teste trec. Raport: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
+
 - **4 dec 03:35 (executant) — S157 (D1), a treia rulare gata:** varianta C (aceleași cantități, dar engleza simplă la început și româna de examen spre final) **ajută**, și mai mult decât A: română 1,4869 (față de 1,5291 la amestecul natural). Engleza (0,5394) rămâne sub prag, dar aproape de el; martorii de cod / numere în prag. Ultima rulare (B) merge din 03:29, gata pe la 04:15. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
 
 - **4 dec 02:35 (executant) — S157 (D1), a doua rulare gata:** varianta A (jumătate din textul românesc „ușor” — fabule, Europarl, Tatoeba — mutat spre româna de examen) **ajută**: română 1,5073 (față de 1,5291 la amestecul natural), engleza și martorii de cod / numere rămân în prag; fabulele pierd puțin (+0,025, sub pragul de cost). A treia rulare (C) merge din 02:29. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
