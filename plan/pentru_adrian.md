@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **4 dec 02:35 (executant) — S157 (D1), a doua rulare gata:** varianta A (jumătate din textul românesc „ușor” — fabule, Europarl, Tatoeba — mutat spre româna de examen) **ajută**: română 1,5073 (față de 1,5291 la amestecul natural), engleza și martorii de cod / numere rămân în prag; fabulele pierd puțin (+0,025, sub pragul de cost). A treia rulare (C) merge din 02:29. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
+
 - **4 dec 01:35 (executant) — S157 (D1), prima din patru rulări gata:** m0 (amestecul natural) a ieșit **în bandă** (română 1,5291 față de 1,5282 așteptat; engleza 0,5260 față de 0,5251), deci unealta nouă e corectă. A doua rulare (A) merge de la 01:29. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
 
 - **4 dec 00:15 (executant) — S156 (proba Adam în bf16) gata:** ținând **ambele** stări ale lui Adam în bf16, una din ele (v) se blochează aproape complet (99 %) și învățarea iese mai slabă → „închis”. Ținând **doar** prima stare (m) în bf16, rezultatul e identic cu cel normal → „candidat” (nu intră fără „da”-ul tău). Raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md`. Nu aștept nimic urgent.
