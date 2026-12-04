@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 4 decembrie 2026, 08:15 — Totul în ordine; la noapte rulează S158 (A + C, apoi 38 de minute)
+
+- Raportul de dimineață e la locul lui (06:50): noaptea S157 a ieșit bine (A, C, B toate ajută, C cea mai bună, 1,4869), **1697 de teste trec, niciunul picat**, placa liberă (441 MB / 25 °C).
+- **Rulează / urmează:** ziua placa e a testelor OS; **S158** e aprobat pentru diseară, de la 19:00 (A + C la 42 de minute, apoi încercarea cu 38 de minute). Nimic nou pus în coadă.
+- Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine:** nimic urgent. Opțional (din raportul de dimineață): dacă nu tu ai repornit calculatorul azi la 05:38 și aseară de trei ori, spune-ne — e bine de știut înainte de noaptea S158; și, la workstation, `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
+
 ## 4 decembrie 2026, 05:15 — Noaptea „datelor” a ieșit bine: toate trei schimbările ajută; la noapte le combinăm și coborâm la 38 de minute
 
 - **S157 (D1) — GATA, verificat de mine cu cifrele:** amestecul natural a ieșit în bandă (1,5291), deci măsurătoarea e corectă. Toate trei variantele **ajută** (pragul era 1,5182): A 1,5073, B 1,5006, **C 1,4869 (cea mai bună)**; engleza și martorii de cod / numere în prag. Toate rulările valide (6.021 MB / 64 °C).
