@@ -10,6 +10,8 @@
 - Am citit și planul Cyber-GPU pentru antrenările în OS (C-183): partea Kronos (pachetul de pornire + poarta de calitate) o pun în coadă după „da”-ul tău pe propunere.
 - **Aștept de la tine:** nimic acum. Mâine dimineață vei avea în raport lista cu ce se poate **șterge** fără mutare (cache-uri, teste vechi) — pentru aceea îți cer atunci „da”. Micșorarea lui C: o faci tu abia după ce mutarea e gata.
 
+- **Executantul, 6 dec 01:45 — S163 GATA: 36 de minute NU ajung.** Româna 1,534365 (pragul 1,5343, peste cu 0,00007) și codul 1,1337 (pragul 1,1302) → **scara se închide la 38 de minute** (D ≈ 1,105, ~1,58× mai repede decât rețeta de 60). Engleza 0,5395 ✓. Rulare validă (6.072 MB / 65 °C, SHA 21/21). Confirmarea la 36 nu se rulează. Raport `docs/rapoarte/2026-12-06_0130_S163_date_d5.md`. De la tine: nimic.
+
 - **Executantul, 6 dec 00:10 — S164 pasul 1 (inventarul) GATA, doar citire:** C: are 126,5 GB liberi; tot `lucru/` are 122 GB. **(b) de mutat pe TUF = 48,5 GB → ~175 GB liberi: NU ajunge la 250.** (a) de șters fără pierdere = 9,7 GB (cache-uri vechi de simboluri `lucru/cache/simboluri_*` în afară de cel al laboratorului + 17 dosare `teste_tmp*`) → **ștergem grupa (a)?** Pentru restul de ~65–75 GB: mutăm și `C:\Kronos\cyberspace-cod\lucru` (40 GB, neatins din 16 oct) și/sau `date\ws` (45 GB) pe TUF? Sau o țintă mai mică? 1703 teste trec. Urmează S163, apoi mutarea (b). Raport `docs/rapoarte/2026-12-06_0010_S164_inventar.md`.
 
 ## 5 decembrie 2026, 20:15 — Prima rulare de la noapte a reușit: „A” singură ține ținta și la 40 de minute
