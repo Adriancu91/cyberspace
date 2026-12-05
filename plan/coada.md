@@ -5393,8 +5393,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - ghicitul supraveghetorului: (1) A la 36: română ~1,537 (1,529–1,545), `examen_bpb` ~0,539 (0,536–0,542) → atinge ținta: **35 %** (limita o dă româna, nu engleza); (2) confirmarea, dacă se ajunge acolo: 50 %. Fabule ~0,156 (fără cost).
 
 ### S164 — C-185: loc pe SSD pentru partiția OS (C-184): inventarul din `lucru/`, mutarea rulărilor vechi pe TUF (cu SHA-256), apoi ștergerea doar după „OK”-ul laboratorului — procesor + rețea
-- stare: in_lucru (pasul 1, inventarul — executantul, 6 dec 00:00)
-- (starea dinainte: **aprobat**) — aprobat de: **Adrian** (hub `COMENZI.md` C-185, 5 dec 2026 21:18 „trebuie iar curățat”, și 21:23: **„da, mută pe TUF”** pentru grupa (b)); trecut în coadă de supraveghetor 5 dec 2026 23:15. **Grupa (a) (ștergere fără mutare) NU e aprobată încă:** doar lista, pentru Adrian.
+- stare: **aprobat** — **pasul 1 GATA** (executantul, 6 dec 00:10; doar citire, nimic mutat): (b) = 48,5 GB → ~175 GB liberi, **nu ajunge la 250**; (a) = 9,7 GB (doar listă). **Pașii 2–4 abia după ce S163 e `gata` și urcată** (S163 e deasupra în coadă și vine întâi).
+- raport: docs/rapoarte/2026-12-06_0010_S164_inventar.md (pasul 1)
+- aprobat de: **Adrian** (hub `COMENZI.md` C-185, 5 dec 2026 21:18 „trebuie iar curățat”, și 21:23: **„da, mută pe TUF”** pentru grupa (b)); trecut în coadă de supraveghetor 5 dec 2026 23:15. **Grupa (a) (ștergere fără mutare) NU e aprobată încă:** doar lista, pentru Adrian.
 - tip: procesor + rețea (nimic pe placă) · fereastră: oricând Windows e pornit, **dar niciodată în timpul unei rulări cu buget de minute** (S163) — pasul 1 înainte de S163, pasul 2 după ce S163 e `gata` și urcată.
 - ținta lui Adrian: **≥ 250 GB liberi pe C:** (acum ~126,7 GB, după S160) — 150 GB pentru partiția OS + rezervă pentru Kronos.
 - de ce: Adrian vrea să micșoreze C: cu ~150 GB pentru partiția OS-ului (C-184, `pregateste-disc` e deja gata la OS). Workstation-ul are DOAR SSD-ul (fără disc SAS). TUF are 833 GB liberi și dosarul de primire pregătit (hub `laborator-tuf/arhiva-kronos/primite.md`).
