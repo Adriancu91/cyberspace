@@ -27,7 +27,7 @@
 - Kronos e conectat la centrul comun `Adriancu91/cyber-hub`, împreună cu Cyber Universe OS și suita office. ID-ul nostru: `kronos`.
 - **Supraveghetorul** ține hub-ul la zi: citește la fiecare trecere stările celorlalte proiecte și propunerile din `idei/`,
   rescrie `stare/kronos.md` și adaugă în `jurnal/kronos.md` când s-a schimbat ceva. Regulile complete: `REGULI.md` din hub.
-- **Executantul nu are nimic de făcut în hub** (lucrul lui pe placă nu se schimbă).
+- **Executantul scrie în hub doar `live/kronos.json`, pe ramura `kronos/live`, la ~60 s, doar cât rulează o antrenare (aprobat de Adrian, 5 decembrie 2026, S162 / C-182 a). Altceva nu scrie în hub.**
 - Nimic din hub nu schimbă granițele din `plan/REGULI_CASCADA.md`: o propunere de colaborare devine sarcină doar cu „da”-ul lui Adrian.
 - Niciun agent nu modifică codul altui proiect; niciun agent al altui proiect nu modifică acest repo.
 

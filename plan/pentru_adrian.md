@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **Executantul, 5 dec 14:34 — S162 oprit la probă:** unealta live și testele sunt gata (1703 teste trec), dar fără om nu pot lua tokenul GitHub, deci n-am scris nimic în hub. Două variante pentru tine în `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`. S160 merge la 19:00 fără ea.
+
 ## 5 decembrie 2026, 14:15 — Ai spus „Da” la starea live: executantul o pregătește azi
 
 - **S162 — aprobat de tine (12:25), trecut în coadă:** azi după-amiază, pe procesor (fără placă), executantul face unealta care trimite la fiecare minut, cât antrenează, un fișier mic cu progresul în hub (pe o ramură separată), pentru panoul tău; o încearcă 3 minute cu date false și scrie raportul. Dacă e gata înainte de 18:45, merge deja la noaptea S160; dacă nu, S160 pornește oricum la 19:00, fără ea.

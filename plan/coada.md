@@ -5330,7 +5330,10 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/`, `config/`; nu schimbi felul în care Task Scheduler pornește executantul; nu ștergi biletul de mână când rulează altă trecere; nimic pe placă.
 
 ### S162 — C-182 (a): starea antrenării la ~1 min în hub (`live/kronos.json`), pentru panoul live al lui Adrian — procesor, în timpul antrenărilor
-- stare: in_lucru (executant, 5 dec 2026 14:25)
+- stare: oprit (executant, 5 dec 2026 14:34; pașii 1–3 gata: CLAUDE.md, `unelte/live_hub.py`, `teste/test_live_hub.py`, 1703 teste trec, 1 sărit; proba din pasul 4 nefăcută, nimic scris în hub)
+- motiv: cere aprobarea lui Adrian: acces la tokenul GitHub pentru proba în hub (`git credential fill` și `printenv` cer aprobare în rularea fără om; neocolite). S160 merge la 19:00 fără unealta live.
+- raport: docs/rapoarte/2026-12-05_1434_S162_live_hub.md
+- (istoric) stare: in_lucru (executant, 5 dec 2026 14:25)
 - (istoric) stare: **aprobat** — aprobat de: **Adrian** (hub `DECIZII.md` 2026-12-05 12:25 și `COMENZI.md` C-182 (a): „Da”), trecut în coadă de supraveghetor 5 dec 2026 14:15. Procesor, **azi, 5 dec, cât placa e a testelor OS**; nu întârzie S160 (19:00).
 - (istoric) propus — necesită Adrian (supraveghetor, 5 dec 2026 11:15).
 - pași exacți (executant):
