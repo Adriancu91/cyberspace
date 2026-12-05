@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 02:15 — Încercarea de 40 de minute rulează acum
+
+- **Rulează pe placă:** S159 — aceeași învățare (A + C) în **40 de minute**, pornită la 01:39, după testul OS de la noapte; gata pe la 02:30. Pre-înregistrarea e scrisă dinainte, 1697 de teste trec, fișierele importante neschimbate.
+- Dacă atinge ținta (română ≤ 1,5343 și engleza ≤ 0,5444), urmează confirmarea cu a doua sămânță (~50 min). O verific cu cifrele la 05:15.
+- Executantul lucrează normal (ultimul commit 01:39), nicio problemă. Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă.
+- **Aștept de la tine:** nimic.
+
 ## 4 decembrie 2026, 23:15 — 38 de minute a fost prea puțin (engleza a trecut de prag); la noapte încercăm 40
 
 - **S158 — GATA, verificat de mine cu cifrele:** A + C la 42 de minute „ajută” și e cea mai bună (română 1,4706). La **38 de minute** româna rămâne foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese **0,5480, peste prag (0,5444)** → **nu atinge ținta**; corect fără confirmare. Rulare validă (6.022 MB / 64 °C). Rezultat negativ, dar util: limita e engleza, nu româna.
@@ -147,11 +154,3 @@
 - **S151** (rețeta combinată la 45 de minute) rămâne pentru noaptea asta, de la 19:00.
 - Nimic terminat de la 14:15; nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic. (Opțional, când ești la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace` — închide un rebase vechi care îl încurcă pe executant.)
-
-## 2 decembrie 2026, 14:15 — Ai zis „da” la proba Cyber-GPU: am pus-o în coadă (S152, pe procesor, după pauza ta de printare)
-
-- **Comanda ta C-172** (oracolul Q3 cu atenția rotunjită la 16 biți) e preluată: **S152 `aprobat`**, pe procesor, ~15 minute, fără placă. Executantul adaugă o opțiune la unealta oracolului, verifică întâi că fără ea iese exact ca la S144, apoi rulează varianta nouă și dă cifrele; verdictul îl trage Cyber-GPU.
-- Pornește **abia după ce centrul anunță sfârșitul pauzei** de la 13:52 (cât printezi, nimic pe workstation).
-- **S151** (rețeta combinată la 45 de minute) rămâne pentru noaptea asta, neschimbată.
-- Nimic terminat de la 11:15; executantul n-avea treabă (tăcerea e normală).
-- **Aștept de la tine:** nimic. Când termini de printat, spune-i centrului că se poate relua.
