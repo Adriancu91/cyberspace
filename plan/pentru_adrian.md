@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 05:15 — PROBLEMĂ: calculatorul workstation tace de la 02:46
+
+- **Ce se vede:** rularea S159 (A + C la 40 de minute) s-a terminat pe la 02:31; apoi placa a trecut la un test al OS-ului nostru, care a mers bine și s-a încheiat la 02:46. **De atunci, nimic de la workstation:** executantul nu a mai scris din 01:39 (peste 3 ore și jumătate, într-o noapte în care avea de scris rezultatele S159), iar OS-ul nostru nu a mai trimis nimic după 02:46. Cel mai probabil calculatorul nu s-a mai întors în Windows după test (sau s-a blocat).
+- **Rezultatul S159 nu-l știm încă** — e salvat pe calculator, dar nescris în GitHub. Nu e pierdut.
+- **Aștept de la tine:** când te uiți la workstation: dacă ecranul arată OS-ul nostru (text pe fond negru) sau meniul de pornire, ori e înghețat → repornește-l în **Windows**. Dacă e deja în Windows, deschide Claude Code și scrie-i: „citește plan/coada.md și continuă S159”. Restul merge singur (am lăsat în coadă instrucțiunile pentru executant).
+- Nimic nou pus în coadă; nicio comandă nouă pentru Kronos în hub. Ziua (08:00–18:00) placa e oricum a testelor OS, deci confirmarea S159, dacă e nevoie, se face la noapte.
+
 ## 5 decembrie 2026, 02:15 — Încercarea de 40 de minute rulează acum
 
 - **Rulează pe placă:** S159 — aceeași învățare (A + C) în **40 de minute**, pornită la 01:39, după testul OS de la noapte; gata pe la 02:30. Pre-înregistrarea e scrisă dinainte, 1697 de teste trec, fișierele importante neschimbate.
@@ -147,10 +154,3 @@
 
 - Oracolul Q3 cu atenția rotunjită la 16 biți: fără opțiune iese identic cu S144; cu ea, pierderea se mută cel mult 0,34 %, iar norma gradientului cel mult 1,17 %. 1675 teste trec, 1 sărit. Verdictul îl dă Cyber-GPU; rămâne o întrebare către supraveghetor (PyTorch rotunjește și gradientul). Raport: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`. De la tine: nimic.
 
-## 2 decembrie 2026, 17:15 — Proba Cyber-GPU (S152) n-a pornit încă: executantul nu vedea că ai terminat de printat; i-am scris eu în coadă
-
-- **S152 nepornită:** la 14:29 executantul a scris că nu poate vedea în hub anunțul „pauza s-a terminat” (centrul l-a scris la 14:56). Greșeala e a mea: i-am pus o condiție pe care n-o putea verifica. Am copiat acum anunțul direct în coadă → pornește la prima lui trecere (~15 minute pe procesor), apoi placa trece la testul OS pregătit de centru.
-- Între timp placa n-a stat: centrul a rulat un test OS (gata 16:40, viteza pe 8 biți 36.632 simboluri/s).
-- **S151** (rețeta combinată la 45 de minute) rămâne pentru noaptea asta, de la 19:00.
-- Nimic terminat de la 14:15; nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic. (Opțional, când ești la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace` — închide un rebase vechi care îl încurcă pe executant.)
