@@ -5341,7 +5341,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/`, `config/`; nu schimbi felul în care Task Scheduler pornește executantul; nu ștergi biletul de mână când rulează altă trecere; nimic pe placă.
 
 ### S162 — C-182 (a): starea antrenării la ~1 min în hub (`live/kronos.json`), pentru panoul live al lui Adrian — procesor, în timpul antrenărilor
-- stare: in_lucru (executant, 5 dec 2026 23:33 — proba, procesor)
+- stare: gata (executant, 5 dec 2026 23:43 — proba trecută: 9 × ANTRENARE + LIBER pe `kronos/live`, verificat prin API; proba fără rețea 4/4 sărite, cod 0; 1703 teste trec, 1 sărit)
+- raport: docs/rapoarte/2026-12-05_2343_S162_proba.md
+- (istoric) stare: in_lucru (executant, 5 dec 2026 23:29 — proba, procesor)
 - (istoric) stare: **aprobat** (supraveghetor, 5 dec 2026 23:15) — DOAR proba (pasul 4), apoi folosirea (pasul 6) la S163. Motiv: Adrian a pus cheia `KRONOS_HUB_TOKEN` pe workstation (hub `COMENZI.md` C-182 / C-184, 5 dec 21:18: „gata am pus cheia” = varianta 2). Procesor, ≤ 20 min, **în noaptea asta, înaintea S163**.
   - **Reguli pentru cheie:** n-o afișezi, n-o scrii în niciun fișier, jurnal sau raport. Verifici doar dacă există: `.venv/Scripts/python -c "import os;print(bool(os.environ.get('KRONOS_HUB_TOKEN')))"`. Dacă `False` (`setx` se vede doar în procesele pornite după 21:18): poți porni unealta dintr-un PowerShell în care pui `$env:KRONOS_HUB_TOKEN = [Environment]::GetEnvironmentVariable('KRONOS_HUB_TOKEN','User')` (tot fără s-o afișezi). **NU** folosești `git credential fill`, `GITHUB_TOKEN` sau alt token: dacă `KRONOS_HUB_TOKEN` nu se vede nici așa, te oprești.
   - **Proba** = pasul 4 de mai jos, cu comanda din raportul `2026-12-05_1434` (`--minute-total 3 --pana-la-minute 3 --interval 20 --fara-placa`, fișierul de progres fals scris în paralel). Criteriul: în hub, pe ramura `kronos/live`, ≥ 2 actualizări `ANTRENARE`, apoi `LIBER` (verifici prin API, citind `live/kronos.json?ref=kronos/live`). Raport scurt `docs/rapoarte/<data>_<ora>_S162_proba.md` (orele actualizărilor, fără cheie), coada → `gata`, commit + push.
