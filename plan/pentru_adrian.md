@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 11:15 — Executantul nu se mai blochează după o repornire; o întrebare pentru panoul live
+
+- **S161 — GATA, verificat de mine:** executantul își recunoaște acum singur biletul rămas după o repornire și merge mai departe (proba 4 din 4 cazuri, **1697 de teste trec**). Ce s-a întâmplat azi-noapte (blocat 02:58–07:47) nu se mai repetă.
+- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute; executantul predă placa testelor OS doar după ce și-a urcat rezultatele.
+- **Comanda ta C-182 (Kronos în panoul live), preluată:** (b) **chatul:** am ales modelul **#513** (cel mai bun la română, deja în formatul OS-ului, ~106 MB) — e deja pe stick-ul cu firmware (`kronos/kronos_513_q8_0.kgr`); laboratorul TUF îl copiază de acolo pe TUF și îi verifică semnătura. Nu intră în niciun repo. (a) **starea antrenării la minut:** am scris forma exactă în coadă (S162), dar înseamnă că executantul scrie un fișier mic în hub — schimbă o regulă de-a ta, deci aștept „da”.
+- **Aștept de la tine:** (1) „da” sau „nu” pentru S162 (executantul scrie la fiecare minut, doar cât antrenează, un fișier mic cu progresul, pe o ramură separată a hub-ului); (2) când ești la TUF: pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.
+
 ## 5 decembrie 2026, 08:15 — REZOLVAT: executantul merge iar; 40 de minute n-a ajuns, la noapte încercăm cu „A” singură
 
 - **REZOLVAT:** după ce ai șters biletul (07:47), executantul a urcat rezultatul S159 (08:08); raportul de dimineață e la locul lui; **1697 de teste trec, 0 picate**. Mulțumesc!
@@ -151,11 +158,3 @@
 
 - S151 (1) comb-45: română **1,5150** (ținta 1,5343), `examen_bpb` 0,5183, 6.041 MB / 63 °C, validă → **candidat** „cât într-o oră, în 45 de minute” (×1,33). Nu e dovedit până nu iese și cu sămânța 1164. Întâi trece testul OS os-556 cerut de centru, apoi confirmarea. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
 
-## 2 decembrie 2026, 20:15 — Proba Cyber-GPU (S152) gata și verificată; la noapte: întâi un test OS, apoi rețeta de 45 de minute
-
-- **S152 — GATA, verificat cu cifrele:** cu atenția rotunjită la 16 biți, pierderea se mută cel mult 0,34 % și norma cel mult 1,17 %; fără opțiune iese exact ca înainte. Am copiat rezultatul în hub; verdictul îl dă acum Cyber-GPU (lucrează la el din 20:14).
-- **Pus în coadă (S153, aprobat de mine, ~5 minute pe procesor):** executantul a observat că rotunjirea atinge și „drumul înapoi”; refacem proba cu rotunjirea doar la „drumul înainte”, ca să separăm cele două efecte. Rulează după S151.
-- **În noaptea asta:** întâi testul OS pregătit de centru (os-556, ~45 min), apoi **S151** (rețeta combinată la 45 de minute). Executantul a pregătit-o deja (1675 teste trec, pre-înregistrarea scrisă).
-- **REZOLVAT:** calculatorul a stat blocat în Cyber Universe între 18:36 și ~19:50 (greșeala centrului: test pornit fără lista de teste); a revenit singur în Windows, centrul a notat lecția.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
