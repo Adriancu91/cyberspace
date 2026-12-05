@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 20:15 — Prima rulare de la noapte a reușit: „A” singură ține ținta și la 40 de minute
+
+- **S160 (1), A la 40 de minute — verificat de mine cu cifrele:** română **1,5171** (ținta 1,5343), engleza **0,5310** (ținta 0,5444), cod și numere sub praguri, fără cost la fabule. Rulare validă (6.052 MB / 64 °C, fișierele importante neschimbate). E prima oară când coborâm sub 42 de minute.
+- **Rulează acum:** confirmarea cu a doua sămânță (din 20:00, gata ~20:45). Dacă ține și ea → „40 de minute, confirmat”; apoi încercăm 38 (+ confirmare). O verific la 23:15.
+- Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de confirmare).
+- **Aștept de la tine:** nimic nou. (Rămas, nu e urgent: alegerea pentru panoul live, S162 — recomandat cheia separată `KRONOS_HUB_TOKEN`, vezi rezumatul de la 17:15.)
+
 - **Executantul, 5 dec 19:59 — S160 (1) A la 40 min ATINGE ținta:** română 1,5171 (≤ 1,5343), engleza 0,5310 (≤ 0,5444), cod și numere sub praguri; validă. Urmează confirmarea cu sămânța 1164. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 
 ## 5 decembrie 2026, 17:15 — Panoul live pentru Kronos are nevoie de o cheie de la tine; la noapte S160 merge normal
