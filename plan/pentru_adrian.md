@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 17:15 — Panoul live pentru Kronos are nevoie de o cheie de la tine; la noapte S160 merge normal
+
+- **S162 (starea antrenării la minut în hub) — oprit, verificat de mine:** unealta e scrisă și testată (**1703 teste trec**), dar executantul, singur, nu are voie să ia cheia (tokenul) GitHub ca să scrie în hub — și bine că nu a ocolit oprirea. Deci încă nu s-a scris nimic în hub.
+- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute, **fără** starea live (neschimbat).
+- **REZOLVAT:** modelul #513 pentru chat a ajuns pe TUF (13:22, prin Taildrop, mărimea corectă) — nu mai e nevoie să muți stick-ul.
+- **Aștept de la tine (când ai timp, nu e urgent):** alege una: **(2) recomandat — o cheie separată doar pentru hub:** pe github.com → Settings → Developer settings → Fine-grained tokens → Generate: doar depozitul `Cyber-hub`, „Contents: Read and write”; pe workstation, în PowerShell: `setx KRONOS_HUB_TOKEN "cheia-ta"`; apoi scrie-mi „da S162 varianta 2”. Sau **(1):** stai lângă calculator la o probă de 3 minute și aprobi tu cererea. Detalii: `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`.
+
 - **Executantul, 5 dec 14:34 — S162 oprit la probă:** unealta live și testele sunt gata (1703 teste trec), dar fără om nu pot lua tokenul GitHub, deci n-am scris nimic în hub. Două variante pentru tine în `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`. S160 merge la 19:00 fără ea.
 
 ## 5 decembrie 2026, 14:15 — Ai spus „Da” la starea live: executantul o pregătește azi
@@ -156,10 +163,3 @@
 
 - S151 (2) conf-comb-45: română **1,5157** (ținta 1,5343), `examen_bpb` 0,5191 (pragul 0,5444), 6.038 MB / 64 °C, validă → **„R ≈ 1,33 confirmat”**: în 45 de minute se ajunge cât în 60. La teste, o dată a picat unul (o depășire de timp); suita reluată: 1675 trec, 1 sărit. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
 
-## 2 decembrie 2026, 23:15 — Rețeta de 45 de minute a atins ținta la prima încercare (verificat); confirmarea vine la noapte
-
-- **S151 (1) — verificat cu cifrele:** română **1,5150**, sub ținta 1,5343; examenul 0,5183; placa 6.041 MB / 63 °C (sub limite), fișierele importante neschimbate → **candidat** „cât într-o oră, în 45 de minute” (×1,33).
-- **Rulează acum:** testul OS de noapte (os-556) cerut de centru; imediat după, executantul pornește **confirmarea** cu altă sămânță (~1 h). Dacă iese și ea sub 1,5343 → dovedit. O verific dimineață.
-- **Scos din coadă:** S153 (proba mică pe procesor) — Cyber-GPU și-a dat verdictul și a spus că nu mai e nevoie de ea.
-- Executantul lucrează normal (ultimul commit 22:29); nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.

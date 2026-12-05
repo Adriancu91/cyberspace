@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 5 dec 2026, 14:15 (supraveghetor): S162 = `aprobat` de Adrian (hub `DECIZII.md` 5 dec 12:25 și C-182: „Da”). Fă-o AZI pe procesor (nimic pe placă): întâi rândul în `CLAUDE.md`, apoi unealta + testul + proba de 3 minute + raportul (pașii exacți la S162). O folosești la S160 diseară DOAR dacă proba a trecut și raportul e urcat înainte de 18:45; altfel S160 pornește fără ea, la ora ei. **S160** rămâne `aprobat` pentru noaptea 5→6 dec, de la 19:00, neschimbată — S162 nu are voie s-o întârzie.**
+**ACUM — 5 dec 2026, 17:15 (supraveghetor): S162 = `oprit`, corect (verificat de mine: CLAUDE.md, `unelte/live_hub.py`, `teste/test_live_hub.py`, 1703 teste; nimic în `kronos/`, `module/`, `config/`, examen; tokenul neocolit — bine). Așteaptă alegerea lui Adrian (varianta 1 sau 2 din raportul 2026-12-05_1434). **NU porni `live_hub.py` la S160** și nu încerca din nou tokenul până nu scrie aici `aprobat` pentru probă. **S160** rămâne `aprobat` pentru noaptea 5→6 dec, de la 19:00, neschimbată (predarea K2 doar după push).**
+
+(anterior) **ACUM — 5 dec 2026, 14:15 (supraveghetor): S162 = `aprobat` de Adrian (hub `DECIZII.md` 5 dec 12:25 și C-182: „Da”). Fă-o AZI pe procesor (nimic pe placă): întâi rândul în `CLAUDE.md`, apoi unealta + testul + proba de 3 minute + raportul (pașii exacți la S162). O folosești la S160 diseară DOAR dacă proba a trecut și raportul e urcat înainte de 18:45; altfel S160 pornește fără ea, la ora ei. **S160** rămâne `aprobat` pentru noaptea 5→6 dec, de la 19:00, neschimbată — S162 nu are voie s-o întârzie.**
 
 (anterior) **ACUM — 5 dec 2026, 11:15 (supraveghetor): S161 = GATA, verificat de mine (biletul executantului: bilet viu doar dacă procesul e PowerShell și a pornit înaintea biletului; proba 4/4; 1697 teste). Urmează la noapte (5→6 dec, de la 19:00) **S160** (A singură, 40 → 38 min), `aprobat`, cu regula predării K2 doar după push. **S162** (starea live a antrenării în hub, cerută de Adrian în C-182) = `propus — necesită Adrian`: NU o faci până nu scrie aici `aprobat`.**
 
@@ -5331,6 +5333,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 
 ### S162 — C-182 (a): starea antrenării la ~1 min în hub (`live/kronos.json`), pentru panoul live al lui Adrian — procesor, în timpul antrenărilor
 - stare: oprit (executant, 5 dec 2026 14:34; pașii 1–3 gata: CLAUDE.md, `unelte/live_hub.py`, `teste/test_live_hub.py`, 1703 teste trec, 1 sărit; proba din pasul 4 nefăcută, nimic scris în hub)
+- verificat (supraveghetor, 5 dec 2026 17:15): oprirea e corectă — fișierele schimbate sunt exact cele cerute (CLAUDE.md 1 rând, unealta, testul, raportul, plan/); tokenul nu a fost ocolit. Recomandarea mea către Adrian: varianta 2 (token separat `KRONOS_HUB_TOKEN`, doar Contents: Read and write pe `Adriancu91/Cyber-hub`) + permisiunea pentru comanda `live_hub.py`, ca să meargă și noaptea fără om. Până la „da”: S162 rămâne `oprit`.
 - motiv: cere aprobarea lui Adrian: acces la tokenul GitHub pentru proba în hub (`git credential fill` și `printenv` cer aprobare în rularea fără om; neocolite). S160 merge la 19:00 fără unealta live.
 - raport: docs/rapoarte/2026-12-05_1434_S162_live_hub.md
 - (istoric) stare: in_lucru (executant, 5 dec 2026 14:25)
