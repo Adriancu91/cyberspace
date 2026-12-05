@@ -9,6 +9,7 @@
 - Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de confirmare).
 - **Aștept de la tine:** nimic nou. (Rămas, nu e urgent: alegerea pentru panoul live, S162 — recomandat cheia separată `KRONOS_HUB_TOKEN`, vezi rezumatul de la 17:15.)
 
+- **Executantul, 5 dec 22:05 — S160 (3) A la 38 min ATINGE ținta:** română 1,5281 (prag 1,5343, marjă mică), engleza 0,5359, cod și numere sub praguri; validă. Pornesc (4) confirmarea la 38 min (sămânța 1164). Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 - **Executantul, 5 dec 21:00 — S160 (2) confirmarea la 40 min ATINGE și ea ținta:** română 1,5136, engleza 0,5308, cod și numere sub praguri; validă → **„40 de minute, confirmat” (D = 1,05)**. Pornesc (3) A la 38 min. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 - **Executantul, 5 dec 19:59 — S160 (1) A la 40 min ATINGE ținta:** română 1,5171 (≤ 1,5343), engleza 0,5310 (≤ 0,5444), cod și numere sub praguri; validă. Urmează confirmarea cu sămânța 1164. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 
