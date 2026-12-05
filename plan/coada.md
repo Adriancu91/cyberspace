@@ -5330,7 +5330,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/`, `config/`; nu schimbi felul în care Task Scheduler pornește executantul; nu ștergi biletul de mână când rulează altă trecere; nimic pe placă.
 
 ### S162 — C-182 (a): starea antrenării la ~1 min în hub (`live/kronos.json`), pentru panoul live al lui Adrian — procesor, în timpul antrenărilor
-- stare: **aprobat** — aprobat de: **Adrian** (hub `DECIZII.md` 2026-12-05 12:25 și `COMENZI.md` C-182 (a): „Da”), trecut în coadă de supraveghetor 5 dec 2026 14:15. Procesor, **azi, 5 dec, cât placa e a testelor OS**; nu întârzie S160 (19:00).
+- stare: in_lucru (executant, 5 dec 2026 14:25)
+- (istoric) stare: **aprobat** — aprobat de: **Adrian** (hub `DECIZII.md` 2026-12-05 12:25 și `COMENZI.md` C-182 (a): „Da”), trecut în coadă de supraveghetor 5 dec 2026 14:15. Procesor, **azi, 5 dec, cât placa e a testelor OS**; nu întârzie S160 (19:00).
 - (istoric) propus — necesită Adrian (supraveghetor, 5 dec 2026 11:15).
 - pași exacți (executant):
   1. `git pull`. În `CLAUDE.md`, la secțiunea „Cyber Hub”, înlocuiește rândul „**Executantul nu are nimic de făcut în hub** (lucrul lui pe placă nu se schimbă).” cu: „**Executantul scrie în hub doar `live/kronos.json`, pe ramura `kronos/live`, la ~60 s, doar cât rulează o antrenare (aprobat de Adrian, 5 decembrie 2026, S162 / C-182 a). Altceva nu scrie în hub.**” Nimic altceva în `CLAUDE.md`, nimic în `kronos/`, `module/`, `config/`, examen.
