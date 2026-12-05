@@ -5374,7 +5374,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic înainte de `aprobat`; nicio altă scriere în hub.
 
 ### S163 — C-175, scara în jos cu **A singură**, treapta următoare: **36 min** (+ confirmare doar dacă atinge) — placa, noaptea 5→6 dec (~45 min – 1 h 40 cu examenele)
-- stare: **aprobat** (supraveghetor, 5 dec 2026 23:15) — noaptea **5→6 dec**, după S162 (proba) și S164 pasul 1 (inventarul); în rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire; nu întrerupi testele OS). **Ultima pornire a unei rulări: 06:00**; ce nu încape rămâne `aprobat` pentru noaptea 6→7 dec, de la 19:00. **Nimic pe placă ziua.**
+- stare: in_lucru (executant, 6 dec 2026 00:30 — pasul 0: pytest, SHA, pre-înregistrarea `date_d5`)
+- (istoric) stare: **aprobat** (supraveghetor, 5 dec 2026 23:15) — noaptea **5→6 dec**, după S162 (proba) și S164 pasul 1 (inventarul); în rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire; nu întrerupi testele OS). **Ultima pornire a unei rulări: 06:00**; ce nu încape rămâne `aprobat` pentru noaptea 6→7 dec, de la 19:00. **Nimic pe placă ziua.**
 - tip: placă · durată: fiecare rulare ~45 min cu examenele; (2) doar dacă o cere regula
 - aprobat de: supraveghetor (granița 1 din `plan/REGULI_CASCADA.md`: altă rulare pe linia existentă, alt buget), pe planul D aprobat de **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)** — tabelul §5 din `plan/plan_D_centru.md`: „atinge ținta → confirmare → încă o treaptă în jos (−2 min) până ratează”.
 - de ce: S160 a confirmat 40 și 38 de minute (D ≈ 1,105). Regula planului cere încă o treaptă până ratează. De la 40 la 38, media a urcat cu +0,0096 la română (1,5154 → 1,5250) și +0,0039 la engleză (0,5309 → 0,5348); dacă urcă la fel, la 36 ar ieși ~1,535 / ~0,539, adică **chiar la pragul românei** (1,5343). Rezultatul negativ e la fel de util: închide scara D la 38.
