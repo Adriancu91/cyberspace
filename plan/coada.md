@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 5 dec 2026, 11:15 (supraveghetor): S161 = GATA, verificat de mine (biletul executantului: bilet viu doar dacă procesul e PowerShell și a pornit înaintea biletului; proba 4/4; 1697 teste). Urmează la noapte (5→6 dec, de la 19:00) **S160** (A singură, 40 → 38 min), `aprobat`, cu regula predării K2 doar după push. **S162** (starea live a antrenării în hub, cerută de Adrian în C-182) = `propus — necesită Adrian`: NU o faci până nu scrie aici `aprobat`.**
+**ACUM — 5 dec 2026, 14:15 (supraveghetor): S162 = `aprobat` de Adrian (hub `DECIZII.md` 5 dec 12:25 și C-182: „Da”). Fă-o AZI pe procesor (nimic pe placă): întâi rândul în `CLAUDE.md`, apoi unealta + testul + proba de 3 minute + raportul (pașii exacți la S162). O folosești la S160 diseară DOAR dacă proba a trecut și raportul e urcat înainte de 18:45; altfel S160 pornește fără ea, la ora ei. **S160** rămâne `aprobat` pentru noaptea 5→6 dec, de la 19:00, neschimbată — S162 nu are voie s-o întârzie.**
+
+(anterior) **ACUM — 5 dec 2026, 11:15 (supraveghetor): S161 = GATA, verificat de mine (biletul executantului: bilet viu doar dacă procesul e PowerShell și a pornit înaintea biletului; proba 4/4; 1697 teste). Urmează la noapte (5→6 dec, de la 19:00) **S160** (A singură, 40 → 38 min), `aprobat`, cu regula predării K2 doar după push. **S162** (starea live a antrenării în hub, cerută de Adrian în C-182) = `propus — necesită Adrian`: NU o faci până nu scrie aici `aprobat`.**
 
 (anterior) **ACUM — 5 dec 2026, 08:15 (supraveghetor): S159 = GATA, verificat de mine: `examen_bpb` 0,5466 > 0,5444 → corect „nu atinge ținta la 40”, fără confirmare (română 1,4802, cod / numere în prag, validă). Scara A + C e închisă: la A + C ținta ține doar la 42 min. Biletul `executant_coada.lock` rămas după repornirea de 02:47 a fost șters de Adrian (07:47); executantul merge iar. **Două sarcini noi `aprobat`:** **S161** (procesor, AZI ziua): repararea biletului din `unelte/executant_coada.ps1`, ca să nu se mai blocheze după o repornire; **S160** (placa, noaptea 5→6 dec, de la 19:00): scara în jos cu **A singură** (nu atinge engleza): 40 min (+ confirmare), apoi 38 min (+ confirmare). **REGULĂ NOUĂ (de acum, la toate sarcinile de placă):** predarea K2 (`urmatorul-test.txt` → `porneste-test.txt`) o faci **doar după ce rezultatele rulării tocmai încheiate sunt scrise, commit-uite și urcate (push)**; la ultima rulare a nopții, și după `pytest` și commit-ul final. Testul OS poate reporni calculatorul și te oprește la jumătate (așa s-a întâmplat la 02:47).**
 
@@ -5328,7 +5330,17 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic în `kronos/`, `module/`, `config/`; nu schimbi felul în care Task Scheduler pornește executantul; nu ștergi biletul de mână când rulează altă trecere; nimic pe placă.
 
 ### S162 — C-182 (a): starea antrenării la ~1 min în hub (`live/kronos.json`), pentru panoul live al lui Adrian — procesor, în timpul antrenărilor
-- stare: **propus — necesită Adrian** (supraveghetor, 5 dec 2026 11:15). E o schimbare a regulii din `CLAUDE.md` („Executantul nu are nimic de făcut în hub”) → doar cu „da”-ul lui Adrian. **NU o faci până nu scrie aici `aprobat`.**
+- stare: **aprobat** — aprobat de: **Adrian** (hub `DECIZII.md` 2026-12-05 12:25 și `COMENZI.md` C-182 (a): „Da”), trecut în coadă de supraveghetor 5 dec 2026 14:15. Procesor, **azi, 5 dec, cât placa e a testelor OS**; nu întârzie S160 (19:00).
+- (istoric) propus — necesită Adrian (supraveghetor, 5 dec 2026 11:15).
+- pași exacți (executant):
+  1. `git pull`. În `CLAUDE.md`, la secțiunea „Cyber Hub”, înlocuiește rândul „**Executantul nu are nimic de făcut în hub** (lucrul lui pe placă nu se schimbă).” cu: „**Executantul scrie în hub doar `live/kronos.json`, pe ramura `kronos/live`, la ~60 s, doar cât rulează o antrenare (aprobat de Adrian, 5 decembrie 2026, S162 / C-182 a). Altceva nu scrie în hub.**” Nimic altceva în `CLAUDE.md`, nimic în `kronos/`, `module/`, `config/`, examen.
+  2. `unelte/live_hub.py` + `teste/test_live_hub.py` după forma de mai jos (citirea rândului de progres, JSON-ul, „sare minutul” la eroare de rețea — testat fără rețea, cu un trimițător fals). Scrierea în hub: prin API-ul GitHub (`PUT repos/Adriancu91/Cyber-hub/contents/live/kronos.json?ref=kronos/live`, cu `sha`-ul curent), fără clonă; dacă ramura `kronos/live` nu există, o creezi o singură dată din `main` al hub-ului. Tokenul: cel deja folosit pentru push pe GitHub; **nu-l scrii în niciun fișier din repo**.
+  3. `python -m pytest` → toate trec.
+  4. Proba: un fișier de progres fals (3 minute, un rând nou la ~20 s), unealta pornită în fundal → în hub, pe `kronos/live`, apar ≥ 2 actualizări cu `"stare":"ANTRENARE"`, apoi una cu `"stare":"LIBER"`; o a doua probă cu rețeaua „căzută” (adresă greșită) → unealta nu se oprește și nu aruncă erori în afară.
+  5. Raport `docs/rapoarte/2026-12-05_<ora>_S162_live_hub.md` (ce ai schimbat, testele, proba cu orele actualizărilor), commit + push, rând scurt sus în `plan/pentru_adrian.md`.
+  6. **La S160:** pornești `live_hub.py` în fundal odată cu fiecare rulare și îl oprești după ea — DOAR dacă pașii 1–5 sunt gata și urcați înainte de 18:45. Dacă nu: S160 rulează fără el, la 19:00, iar S162 continuă mâine ziua.
+- criteriu „gata”: testele trec; proba arată actualizările în hub pe `kronos/live` și starea finală LIBER; proba fără rețea nu oprește nimic; raportul urcat.
+- dacă ceva pică (de ex. tokenul nu are drept de scriere în hub): nu ocolești — scrii în raport eroarea exactă și ce ar debloca, S162 = `oprit`, S160 merge normal.
 - tip: procesor (unealtă mică alături de antrenare; nimic pe placă în plus)
 - cerut de: Adrian (hub `COMENZI.md` C-182 (a), 5 dec 08:40) — forma exactă o propune supraveghetorul și o aprobă Adrian.
 - forma propusă:

@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 14:15 — Ai spus „Da” la starea live: executantul o pregătește azi
+
+- **S162 — aprobat de tine (12:25), trecut în coadă:** azi după-amiază, pe procesor (fără placă), executantul face unealta care trimite la fiecare minut, cât antrenează, un fișier mic cu progresul în hub (pe o ramură separată), pentru panoul tău; o încearcă 3 minute cu date false și scrie raportul. Dacă e gata înainte de 18:45, merge deja la noaptea S160; dacă nu, S160 pornește oricum la 19:00, fără ea.
+- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute (neschimbat).
+- În hub: la C-179 am confirmat ferestrele Windows pentru Kronos (noaptea 19:00–06:00, doar în nopțile cu antrenare).
+- Executantul: ultimul commit 10:20 (S161); ziua nu avea treabă pe placă — totul în regulă.
+- **Aștept de la tine:** nimic nou. (Rămas: când ești la TUF, pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.)
+
 ## 5 decembrie 2026, 11:15 — Executantul nu se mai blochează după o repornire; o întrebare pentru panoul live
 
 - **S161 — GATA, verificat de mine:** executantul își recunoaște acum singur biletul rămas după o repornire și merge mai departe (proba 4 din 4 cazuri, **1697 de teste trec**). Ce s-a întâmplat azi-noapte (blocat 02:58–07:47) nu se mai repetă.
@@ -153,8 +161,3 @@
 - **Scos din coadă:** S153 (proba mică pe procesor) — Cyber-GPU și-a dat verdictul și a spus că nu mai e nevoie de ea.
 - Executantul lucrează normal (ultimul commit 22:29); nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic.
-
-## 2 decembrie 2026, 22:30 — Rețeta de 45 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
-
-- S151 (1) comb-45: română **1,5150** (ținta 1,5343), `examen_bpb` 0,5183, 6.041 MB / 63 °C, validă → **candidat** „cât într-o oră, în 45 de minute” (×1,33). Nu e dovedit până nu iese și cu sămânța 1164. Întâi trece testul OS os-556 cerut de centru, apoi confirmarea. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
-
