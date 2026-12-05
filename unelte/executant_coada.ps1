@@ -20,14 +20,37 @@ function Scrie([string]$text) {
     Add-Content -Path $jurnal -Value ("[{0}] {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss"), $text) -Encoding utf8
 }
 
-# O singura rulare odata: daca blocarea e a unui proces care inca merge, ies.
+# Blocarea e "vie" doar daca procesul cu numarul din ea exista SI e un PowerShell SI a pornit inainte de ultima
+# scriere a fisierului (S161, 5 dec 2026: dupa o repornire, Windows poate da numarul vechi altui proces, de ex.
+# svchost). Daca StartTime nu se poate citi (acces refuzat), conteaza doar numele. Intoarce: "vie", "lipsa" sau
+# "straina:<nume>".
+function StareBlocare([string]$fisier) {
+    $vechi = (Get-Content $fisier -Raw).Trim()
+    if ($vechi -notmatch '^\d+$') { return "lipsa" }
+    $proces = Get-Process -Id ([int]$vechi) -ErrorAction SilentlyContinue
+    if (-not $proces) { return "lipsa" }
+    if ($proces.ProcessName -notin @("powershell", "pwsh")) { return "straina:" + $proces.ProcessName }
+    $pornit = $null
+    try { $pornit = $proces.StartTime } catch { $pornit = $null }
+    if ($pornit -and $pornit -gt (Get-Item $fisier).LastWriteTime.AddSeconds(5)) {
+        return "straina:" + $proces.ProcessName
+    }
+    return "vie"
+}
+
+# O singura rulare odata: daca blocarea e a executantului care inca merge, ies.
 if (Test-Path $blocare) {
     $vechi = (Get-Content $blocare -Raw).Trim()
-    if ($vechi -match '^\d+$' -and (Get-Process -Id ([int]$vechi) -ErrorAction SilentlyContinue)) {
+    $stare = StareBlocare $blocare
+    if ($stare -eq "vie") {
         Scrie "Ruleaza deja executantul (procesul $vechi); ies."
         exit 0
     }
-    Scrie "Blocarea veche ($vechi) nu mai e a nimanui; o iau eu."
+    if ($stare -like "straina:*") {
+        Scrie ("Blocarea veche ($vechi, acum " + $stare.Substring(8) + ") nu mai e a executantului; o iau eu.")
+    } else {
+        Scrie "Blocarea veche ($vechi) nu mai e a nimanui; o iau eu."
+    }
 }
 Set-Content -Path $blocare -Value $PID -Encoding ascii
 
