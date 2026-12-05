@@ -5374,7 +5374,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic înainte de `aprobat`; nicio altă scriere în hub.
 
 ### S163 — C-175, scara în jos cu **A singură**, treapta următoare: **36 min** (+ confirmare doar dacă atinge) — placa, noaptea 5→6 dec (~45 min – 1 h 40 cu examenele)
-- stare: in_lucru (executant, 6 dec 2026 00:30 — pasul 0: pytest, SHA, pre-înregistrarea `date_d5`)
+- stare: in_lucru (executant, 6 dec 2026 00:39 — pasul 0 GATA: 1703 teste trec, 1 sărit; SHA 21/21 = S160 `sha_dupa_t38_conf` → `lucru/cascada/S163_proba/sha_inainte.json`; pre-înregistrarea `2026-12-05_date_d5.md` urcată 684bae6. (1) `S163_A_t36` pornită 00:38:06, procesul 24340, martor `S163_A_t36_martor` 14984, starea live `S163_A_t36_live` 2136; sfârșit ~01:22)
 - (istoric) stare: **aprobat** (supraveghetor, 5 dec 2026 23:15) — noaptea **5→6 dec**, după S162 (proba) și S164 pasul 1 (inventarul); în rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire; nu întrerupi testele OS). **Ultima pornire a unei rulări: 06:00**; ce nu încape rămâne `aprobat` pentru noaptea 6→7 dec, de la 19:00. **Nimic pe placă ziua.**
 - tip: placă · durată: fiecare rulare ~45 min cu examenele; (2) doar dacă o cere regula
 - aprobat de: supraveghetor (granița 1 din `plan/REGULI_CASCADA.md`: altă rulare pe linia existentă, alt buget), pe planul D aprobat de **Adrian (COMENZI.md C-175, 3 dec 2026 19:05: „Da plan”)** — tabelul §5 din `plan/plan_D_centru.md`: „atinge ținta → confirmare → încă o treaptă în jos (−2 min) până ratează”.
