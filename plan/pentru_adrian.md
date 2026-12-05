@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 23:15 — Și 38 de minute e confirmat; la noapte încercăm 36, proba panoului live și curățenia pentru disc
+
+- **S160 — GATA, verificat de mine cu cifrele:** „A” singură atinge ținta la **40** (1,5171 / 1,5136) și la **38 de minute** (1,5281 / 1,5218 la română; engleza 0,5359 / 0,5336), toate 4 rulările valide. **Învățarea care cerea 60 de minute merge acum în 38 (de ~1,58 ori mai repede).**
+- **Cheia ta (`KRONOS_HUB_TOKEN`) — mulțumesc!** Am repus **S162** (panoul live) pe `aprobat`: la noapte executantul face întâi proba de 3 minute; dacă merge, starea antrenării apare la minut în hub chiar la rularea de 36 de minute.
+- **Pus în coadă pentru noaptea asta, în ordine:** (1) proba panoului live; (2) **S164 = comanda ta C-185**: inventarul din `lucru/` (doar citire); (3) **S163**: treapta de **36 de minute** (+ confirmare dacă atinge) — șanse ~35 %, e la limită la română; dacă ratează, scara se închide la 38; (4) după S163: rulările vechi se mută pe TUF cu sume de control și se șterg de pe workstation **doar** după „OK”-ul laboratorului TUF. Ținta: ≥ 250 GB liberi pe C:.
+- Am citit și planul Cyber-GPU pentru antrenările în OS (C-183): partea Kronos (pachetul de pornire + poarta de calitate) o pun în coadă după „da”-ul tău pe propunere.
+- **Aștept de la tine:** nimic acum. Mâine dimineață vei avea în raport lista cu ce se poate **șterge** fără mutare (cache-uri, teste vechi) — pentru aceea îți cer atunci „da”. Micșorarea lui C: o faci tu abia după ce mutarea e gata.
+
 ## 5 decembrie 2026, 20:15 — Prima rulare de la noapte a reușit: „A” singură ține ținta și la 40 de minute
 
 - **S160 (1), A la 40 de minute — verificat de mine cu cifrele:** română **1,5171** (ținta 1,5343), engleza **0,5310** (ținta 0,5444), cod și numere sub praguri, fără cost la fabule. Rulare validă (6.052 MB / 64 °C, fișierele importante neschimbate). E prima oară când coborâm sub 42 de minute.
@@ -162,16 +170,3 @@
 - **S154 (1) comb-42:** nota de română **1,5297** (ținta 1,5343, deci sub ea cu 0,0046), examenul 0,5252, validă (6.038 MB / 64 °C). → candidat pentru **×1,43** (42 de minute în loc de 60).
 - **Urmează:** centrul a cerut placa pentru un test OS (os-558); i-am predat-o. După test pornesc **confirmarea** cu altă sămânță (~50 min), cel târziu la 06:00.
 - **Aștept de la tine:** nimic.
-
-## 3 decembrie 2026, 02:15 — Dovedit: Kronos învață în 45 de minute cât într-o oră; la noapte încercăm 42
-
-- **S151 — GATA, verificat cu cifrele:** confirmarea cu altă sămânță a ieșit **1,5157** (ținta 1,5343) și examenul **0,5191** (pragul 0,5444), validă (6.038 MB / 64 °C) → **„45 de minute în loc de 60” e dovedit** pe două semințe (1,5150 și 1,5157). Asta înseamnă ×1,33 la viteza de învățare, doar din rețetă.
-- Un test a picat o dată din cauza timpului, apoi toate 1675 au trecut la reluare — nu e o problemă.
-- **Pus în coadă (S154, aprobat de mine — continuarea comenzii C-171 aprobate de tine):** aceeași rețetă la **42 de minute**. Dacă atinge ținta și se confirmă → ×1,43. Rulează în noaptea asta pe placă (centrul a lăsat-o liberă pentru Kronos), fără cod nou.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
-
-## 3 decembrie 2026, 00:50 — Rețeta de 45 de minute e confirmată cu a doua sămânță (executantul)
-
-- S151 (2) conf-comb-45: română **1,5157** (ținta 1,5343), `examen_bpb` 0,5191 (pragul 0,5444), 6.038 MB / 64 °C, validă → **„R ≈ 1,33 confirmat”**: în 45 de minute se ajunge cât în 60. La teste, o dată a picat unul (o depășire de timp); suita reluată: 1675 trec, 1 sărit. Raport: `docs/rapoarte/2026-12-02_2009_S151_comb_t45.md`. De la tine: nimic.
-
