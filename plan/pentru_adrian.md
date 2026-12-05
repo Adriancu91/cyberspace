@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 5 decembrie 2026, 08:15 — REZOLVAT: executantul merge iar; 40 de minute n-a ajuns, la noapte încercăm cu „A” singură
+
+- **REZOLVAT:** după ce ai șters biletul (07:47), executantul a urcat rezultatul S159 (08:08); raportul de dimineață e la locul lui; **1697 de teste trec, 0 picate**. Mulțumesc!
+- **S159 — GATA, verificat de mine cu cifrele:** A + C la 40 de minute: româna foarte bună (1,4802), dar engleza 0,5466, peste prag (0,5444) → **nu atinge ținta**. Rulare validă. Concluzie: amestecul A + C ține ținta doar la 42 de minute.
+- **Pus în coadă (aprobat de mine, în granițe):** **S161**, azi ziua, pe procesor: repar biletul executantului, ca o repornire să nu-l mai blocheze (varianta (b) din raportul de dimineață); plus o regulă nouă: executantul predă placa testelor OS **doar după** ce și-a urcat rezultatele (varianta (a)). **S160**, la noapte: aceeași scară, dar cu **A singură** (schimbarea care nu atinge engleza): 40 de minute + confirmare, apoi 38 + confirmare. Șanse bune (~70–85 %) să coborâm sub 42.
+- Am văzut C-179 (workstation pe OS-ul nostru): în hub am scris că Kronos are nevoie de Windows **noaptea, 19:00–06:00** (cât rulează antrenările), până se antrenează în OS.
+- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
+
 ## 5 decembrie 2026, 05:15 — PROBLEMĂ: calculatorul workstation tace de la 02:46
 
 - **Ce se vede:** rularea S159 (A + C la 40 de minute) s-a terminat pe la 02:31; apoi placa a trecut la un test al OS-ului nostru, care a mers bine și s-a încheiat la 02:46. **De atunci, nimic de la workstation:** executantul nu a mai scris din 01:39 (peste 3 ore și jumătate, într-o noapte în care avea de scris rezultatele S159), iar OS-ul nostru nu a mai trimis nimic după 02:46. Cel mai probabil calculatorul nu s-a mai întors în Windows după test (sau s-a blocat).
@@ -151,8 +159,3 @@
 - **REZOLVAT:** calculatorul a stat blocat în Cyber Universe între 18:36 și ~19:50 (greșeala centrului: test pornit fără lista de teste); a revenit singur în Windows, centrul a notat lecția.
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic.
-
-## 2 decembrie 2026, 18:35 — S152 gata (executantul)
-
-- Oracolul Q3 cu atenția rotunjită la 16 biți: fără opțiune iese identic cu S144; cu ea, pierderea se mută cel mult 0,34 %, iar norma gradientului cel mult 1,17 %. 1675 teste trec, 1 sărit. Verdictul îl dă Cyber-GPU; rămâne o întrebare către supraveghetor (PyTorch rotunjește și gradientul). Raport: `docs/rapoarte/2026-12-02_1828_S152_oracol_q3_att16.md`. De la tine: nimic.
-
