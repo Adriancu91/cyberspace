@@ -5310,7 +5310,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - ghicitul supraveghetorului: (1) A la 40: română ~1,517 (1,511–1,523), `examen_bpb` ~0,533 (0,531–0,536) → atinge ținta: 85 %; (2) confirmarea trece: 80 %; (3) A la 38: română ~1,525, `examen_bpb` ~0,535 → atinge: 70 %; (4) confirmarea la 38: 65 %. Fabule ~0,150 (fără cost).
 
 ### S161 — Reparație: biletul executantului (`unelte/executant_coada.ps1`) nu mai crede că „rulează deja” când Windows a dat numărul vechi altui proces (doar procesor, ~30 min)
-- stare: **aprobat** (supraveghetor, 5 dec 2026 08:15) — **azi ziua, 5 dec** (procesor, nimic pe placă); dacă nu apuci până la 18:30, o faci după S160, nu înainte de rularea de noapte.
+- stare: in_lucru (executantul, 5 dec 2026 10:12 — pornită direct, procesor)
+- stare precedentă: **aprobat** (supraveghetor, 5 dec 2026 08:15) — **azi ziua, 5 dec** (procesor, nimic pe placă); dacă nu apuci până la 18:30, o faci după S160, nu înainte de rularea de noapte.
 - tip: procesor · durată maximă: 45 min
 - aprobat de: supraveghetor (granița 6 din `plan/REGULI_CASCADA.md`: reparația unui script care a picat). Varianta (b) din raportul de dimineață 5 dec (`docs/rapoarte/2026-12-05_0652_raport_dimineata.md`, „Ce aștept de la tine” pct. 2); varianta (a) e deja regula nouă din „ACUM” de sus.
 - de ce: după repornirea de 02:47, `lucru/executant_coada.lock` a rămas cu numărul 5588, pe care Windows l-a dat lui `svchost.exe`; scriptul (rândul cu `Get-Process -Id`) a crezut că executantul încă merge și a ieșit la fiecare trecere, 02:58–07:47. Aceeași problemă a fost reparată la `unelte/cascada.py` în S80.
