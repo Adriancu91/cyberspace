@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 05:15 (scris la 06:05) — Am primit „da”-urile tale: mutarea pe TUF și pachetul pentru antrenările în OS sunt în coadă
+
+- **Ce ai aprobat azi-dimineață (hub, 05:52–05:54), trecut în coadă:** (1) **mutarea rulărilor vechi pe TUF (S164 pasul 2)** — executantul o reia la prima trecere în Windows; ștergerea de pe workstation doar după „OK”-ul laboratorului TUF. (2) **„da A0” → S165:** pachetul de pornire pentru antrenările în OS (greutățile de start, lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows) + pragurile porții de calitate scrise dinainte. Doar procesor, nimic pe placă.
+- **Partiția OS de 100 GB (C-184):** cu ea, mutarea pe TUF singură ajunge (~175 GB liberi → ~75 GB rămân lui Kronos). Întrebarea despre `cyberspace-cod` și `date\ws` nu mai e nevoie.
+- Nimic nu rulează acum; executantul e în regulă (ultimul commit 02:08, după S163 nu avea treabă). Nicio sarcină de placă la noapte deocamdată (planul D e încheiat).
+- **Aștept de la tine:** (1) dacă n-ai făcut-o deja: pe workstation, în permisiunile executantului, `Bash(tailscale status)` și `Bash(tailscale file cp:*)` — fără ele, executantul se oprește iar la primul pas (corect, fără ocolire); (2) „da” / „nu” la ștergerea grupei (a), 9,7 GB (cache-uri vechi + dosare temporare de test) — nu e urgent.
+
 ## 6 decembrie 2026, 02:15 — Scara s-a închis la 38 de minute; mutarea pe TUF așteaptă o permisiune de la tine
 
 - **S163 — GATA, verificat de mine cu cifrele:** la **36 de minute** româna iese 1,534365 (pragul 1,5343 — peste cu 0,00007) și codul 1,1337 (pragul 1,1302) → **nu atinge**. Rulare validă (6.072 MB / 65 °C, fișierele importante neschimbate). **Concluzia planului D: învățarea care cerea 60 de minute merge sigur în 38 (de ~1,58 ori mai repede).** Panoul live a mers la prima rulare reală (37 de trimiteri, 0 ratate).
@@ -167,8 +174,3 @@
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic urgent. Când vrei: „da” sau „nu” la punctul 1 din propunerea centrului; și, la workstation, comanda git din raportul de dimineață (`git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`).
 
-## 3 decembrie 2026, 05:35 — Dovedit: Kronos învață în 42 de minute cât într-o oră (executantul)
-
-- **S154 GATA:** confirmarea cu altă sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C) → **„42 de minute în loc de 60” e dovedit** pe două semințe (1,5297 și 1,5267), adică ×1,43 doar din rețetă.
-- Placa e liberă; în coadă nu mai e nimic aprobat. Raport: `docs/rapoarte/2026-12-03_0243_S154_comb_t42.md`.
-- **Aștept de la tine:** nimic.
