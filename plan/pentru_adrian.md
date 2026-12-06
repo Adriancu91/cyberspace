@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 01:59 — executantul: S164 pasul 2 (mutarea pe TUF) oprit, `tailscale` cere aprobare
+
+- Comanda `tailscale` e blocată de permisiuni în rularea fără om → n-am arhivat, trimis sau șters nimic. **Aștept:** permiți `Bash(tailscale status)` și `Bash(tailscale file cp:*)` executantului (recomandat), sau trimiți tu arhivele. Detalii: `docs/rapoarte/2026-12-06_0159_S164_oprit_tailscale.md`.
+
 ## 5 decembrie 2026, 23:15 — Și 38 de minute e confirmat; la noapte încercăm 36, proba panoului live și curățenia pentru disc
 
 - **S160 — GATA, verificat de mine cu cifrele:** „A” singură atinge ținta la **40** (1,5171 / 1,5136) și la **38 de minute** (1,5281 / 1,5218 la română; engleza 0,5359 / 0,5336), toate 4 rulările valide. **Învățarea care cerea 60 de minute merge acum în 38 (de ~1,58 ori mai repede).**
