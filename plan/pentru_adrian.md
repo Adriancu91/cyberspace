@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **6 dec 2026, 08:10 (executantul):** S166 `gata` — cele două permisiuni `tailscale` (status, file cp) adăugate în scriptul executantului, nimic altceva; ștergerea rămâne interzisă; 1712 teste trec. S164 pasul 2 + 3 se reia la pornirea următoare. Raport: `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`.
+
 ## 6 decembrie 2026, 07:15 — „da init” primit: S165 își face greutățile de start pe placă acum; permisiunile `tailscale` intră printr-o sarcină mică
 
 - **S165 (pachetul pentru antrenările în OS) — verificat de mine:** tot ce se putea face pe procesor e gata (lista textelor = exact cea din rulările reale, convertorul iese identic octet cu octet, 9 teste noi, **1712 teste trec**). Lipsea doar pornirea greutăților, care în Windows se face pe placă. **Ai dat „da init” la 07:14 → am pus-o `aprobat` acum** (câteva secunde, sub 1 GB; centrul ține placa liberă până termină). Apoi S165 e `gata`.

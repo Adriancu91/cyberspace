@@ -5400,7 +5400,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - ghicitul supraveghetorului: (1) A la 36: română ~1,537 (1,529–1,545), `examen_bpb` ~0,539 (0,536–0,542) → atinge ținta: **35 %** (limita o dă româna, nu engleza); (2) confirmarea, dacă se ajunge acolo: 50 %. Fabule ~0,156 (fără cost).
 
 ### S164 — C-185: loc pe SSD pentru partiția OS (C-184): inventarul din `lucru/`, mutarea rulărilor vechi pe TUF (cu SHA-256), apoi ștergerea doar după „OK”-ul laboratorului — procesor + rețea
-- stare: oprit — așteaptă **S166** (permisiunile `tailscale` în `unelte/executant_coada.ps1`). După S166 `gata` și urcată: **pasul 2 + 3 redevin `aprobat` singuri**, fără altă trecere a mea — le iei la trecerea următoare (scriptul nou se citește abia la pornirea următoare a executantului). Primul lucru tot `tailscale status`; dacă tot cere aprobare → `oprit`, fără ocolire. Pasul 2 **nu în timpul S165 pe placă**. (supraveghetor, 6 dec 2026 07:15)
+- stare: aprobat — pasul 2 + 3 `aprobat` (după S166; executant, 6 dec 2026 08:10: S166 `gata`, raport `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`; permisiunile se citesc la pornirea următoare a executantului)
+- (istoric) stare: oprit — așteaptă **S166** (permisiunile `tailscale` în `unelte/executant_coada.ps1`). După S166 `gata` și urcată: **pasul 2 + 3 redevin `aprobat` singuri**, fără altă trecere a mea — le iei la trecerea următoare (scriptul nou se citește abia la pornirea următoare a executantului). Primul lucru tot `tailscale status`; dacă tot cere aprobare → `oprit`, fără ocolire. Pasul 2 **nu în timpul S165 pe placă**. (supraveghetor, 6 dec 2026 07:15)
 - (istoric) stare: oprit — pasul 2 NEpornit nici la 6 dec 06:30 (executantul): `tailscale status` tot „This command requires approval”; nimic arhivat, trimis sau șters; trecut la S165.
 - motiv: cere aprobarea lui Adrian: permisiunile `Bash(tailscale status)` / `Bash(tailscale file cp:*)` încă lipsesc din setările rulării fără om
 - (istoric) stare: **aprobat — pasul 2 și pasul 3** (supraveghetor, 6 dec 2026 05:15/06:05) — Adrian a aprobat transferurile (hub `COMENZI.md` C-185, 6 dec 05:52: „da, aprob transferurile tailscale” = „da S164 pas 2”). **Primul lucru:** `tailscale status`. Dacă și acum comanda cere aprobare în rularea fără om (permisiunile `Bash(tailscale status)` / `Bash(tailscale file cp:*)` încă nepuse în setările tale) → înapoi la `oprit`, scrii de ce în raport, **fără ocolire** (nu altă comandă, nu alt program de trimis), și treci la S165. **Ținta nouă (Adrian, C-184, 6 dec 05:54): partiția OS = 100 GB, nu 150** → grupa (b) singură ajunge (~175 GB liberi după mutare); `C:\Kronos\cyberspace-cod` și `date\ws` NU se mută. Grupa (a) tot NEaprobată (doar listă).
@@ -5453,7 +5454,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: docs/rapoarte/<data>_<ora>_S165_pachet_os.md · pre-înregistrare: docs/preinregistrari/2026-12-06_k1_poarta.md
 
 ### S166 — C-185: permisiunile `tailscale` pentru executant (cele două rânduri din `$unelte` în `unelte/executant_coada.ps1`) — procesor, ~10 min
-- stare: in_lucru (executant, 6 dec 2026 08:00; S165 `oprit`, placa liberă 464 MB / 29 °C, nimic altceva în lucru)
+- stare: gata (executant, 6 dec 2026 08:10; un singur rând nou în `$unelte`: `"Bash(tailscale status*)", "Bash(tailscale file cp *)"`; `$interzise` neschimbat; sintaxa fără erori; 1712 teste trec, 1 sărit; `tailscale` nerulat)
+- (istoric) stare: in_lucru (executant, 6 dec 2026 08:00; S165 `oprit`, placa liberă 464 MB / 29 °C, nimic altceva în lucru)
 - (istoric) stare: **aprobat** (supraveghetor, 6 dec 2026 07:15) — **după S165 (init pe placă) `gata`** (sau imediat, dacă S165 se oprește). Procesor, oricând.
 - aprobat de: **Adrian** (hub `COMENZI.md` C-185, 6 dec 05:52: „da, aprob transferurile tailscale”) + nota centrului din C-185, 6 dec 06:10, care spune exact unde și ce se pune. În granițe și ca reparație de script (granița 6).
 - de ce: S164 s-a oprit de două ori (01:59, 06:29) fiindcă `tailscale status` cere aprobare. Executantul nu e o sarcină din aplicație, ci sarcina Windows care rulează `unelte/executant_coada.ps1` (`claude -p --allowedTools @unelte`); lista e în script, la `$unelte`.
@@ -5463,4 +5465,4 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
   3. `python -m pytest` verde.
   4. Raportul `docs/rapoarte/<data>_<ora>_S166_permisiuni_tailscale.md` (diff-ul întreg, sintaxa, testele), coada: S166 → `gata`, iar la S164 scrii „pasul 2 + 3 `aprobat` (după S166)”; rând sus în `plan/pentru_adrian.md`; commit + push.
 - **NU:** nicio altă permisiune (nici `rm`, nici `Remove-Item`, nici altă comandă de rețea); nimic schimbat în `$interzise`; nu rulezi `tailscale` în această sarcină (abia la S164, la pornirea următoare). Dacă pasul 3 (ștergerea după `OK`) va cere o permisiune nouă → te oprești la S164 și scrii; nu o adaugi singur.
-- raport: docs/rapoarte/<data>_<ora>_S166_permisiuni_tailscale.md
+- raport: docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md

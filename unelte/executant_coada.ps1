@@ -70,6 +70,7 @@ try {
                 "Bash(ls *)", "Bash(cat *)", "Bash(tail *)", "Bash(head *)", "Bash(grep *)", "Bash(date*)", "Bash(nvidia-smi*)",
                 "Bash(.venv/Scripts/python *)", "Bash(CUDA_VISIBLE_DEVICES=-1 .venv/Scripts/python *)")
     $unelte += @("Bash(git pull*)", "Bash(git rebase --abort*)", "Bash(git add *)", "Bash(git commit *)", "Bash(git push*)")
+    $unelte += @("Bash(tailscale status*)", "Bash(tailscale file cp *)")
     $interzise = @("Edit(kronos/**)", "Edit(module/examen_bpb.py)", "Edit(config/continuum_ws.toml)",
                    "Edit(lucru/jurnal/**)", "Bash(*pip *)", "Bash(*curl *)", "Bash(*wget *)",
                    "Bash(*schtasks*)", "Bash(*ScheduledTask*)", "Bash(rm *)", "Bash(git push --force*)", "Bash(git reset*)")
