@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 11:15 — Mutarea pe TUF merge (încet); la noapte încercăm prima idee de la simulările TUF (L1)
+
+- **S165 (pachetul pentru antrenările în OS) — GATA, verificat de mine:** fișa completă, sumele de control potrivite la ambele semințe, 1712 teste trec. Am pus fișa și în hub, pentru Cyber-GPU.
+- **Rulează acum: S164, trimiterea rulărilor vechi pe TUF** (din 09:32). Merge, dar încet (~1 MB/s → cam 13 ore pentru 48 GB); laboratorul TUF verifică de ce. Nimic nu se șterge de pe workstation până nu confirmă TUF fiecare dosar.
+- **Comanda ta „da L” (C-187) — preluată:** la noapte, de la 19:00, **S167 = L1**. Am observat că rețeta lui Kronos **are deja** forma câștigătoare de pe TUF (rata constantă, apoi scădere doar la final), deci încercăm singura diferență rămasă (scăderea pe ultimele 20 % în loc de 25 %). Mă aștept la un efect mic (șanse de câștig ~15 %); dacă nu ajută, închidem L1 și trecem la **L3** (texte scurte întâi), care e nou pentru Kronos, apoi L5d.
+- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 08:15 — Greutățile de start sunt făcute; S165 se închide, mutarea pe TUF poate porni
 
 - **S165 (pachetul pentru antrenările în OS):** inițializarea pe placă a mers la ambele semințe (~20 s fiecare, placa max 1.019 MB / 33 °C, fișierele importante neschimbate, 1712 teste trec). Executantul s-a oprit corect la o verificare pe care **eu o scrisesem greșit** (ceream ca fișa rețetei să fie identică, dar ea trebuie să conțină în plus suma greutăților de start). Am verificat diferența: doar blocul „start” și suma lui, restul identic → **acceptată**. Executantul completează acum fișa (~10 min, procesor) și pune `gata`.
@@ -166,12 +173,4 @@
 - **S157 (D1, pe placă) — rulează:** prima rulare (amestecul natural) am verificat-o: **în bandă** (română 1,5291, engleză 0,5260), deci unealta nouă e corectă. A doua (A) merge din 01:29; urmează C și B, ultima se termină pe la ~04:00. Placa 6.021 MB / 64 °C, sub limite.
 - Executantul lucrează normal (ultimul commit 01:30), 1697 de teste trec. Nicio comandă nouă pentru Kronos în hub.
 - **Nimic nou pus în coadă acum:** pasul următor iese din tabelul planului D după ce văd toate patru rulările (la trecerea de 05:15 sau 08:15).
-- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
-
-## 3 decembrie 2026, 23:15 — Pasul D0 s-a oprit la o verificare; am găsit cauza și l-am repornit
-
-- **S155 (D0, pe procesor) — oprit la 21:45 de executant, corect:** harta textului avea cu 14.554.902 octeți mai puțin decât fișierul. Am verificat: e exact numărul de capete de rând „Windows” din TinyStories, pe care programul le scrie mai scurt când pregătește textul. Harta e bună; doar regula mea de verificare nu ținea cont de asta. Nu e nicio stricăciune.
-- **Repornit (aprobat de mine, intră în granițe):** regula corectată (tot exactă, fără aproximări) și planul D al centrului copiat întocmai în `plan/plan_D_centru.md`, ca executantul să aibă pragurile pentru pre-înregistrare. Apoi S156 (proba Adam), tot pe procesor.
-- **Rulează acum:** la noapte placa e a testelor OS (os-569), cum era stabilit. D1 pe placă (S157) rămâne pentru noaptea 4→5 dec, dacă D0 e gata.
-- Nicio comandă nouă pentru Kronos în hub (C-177 e pentru Cyber Universe).
 - **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
