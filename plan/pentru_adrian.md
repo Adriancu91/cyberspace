@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 23:15 — L1 nu ajută (verificat); arhiva e întreagă pe TUF → ștergem copiile de pe workstation; urmează L3
+
+- **S167 (L1) — GATA, verificat de mine:** română 1,5229, pragul pentru „ajută” era 1,5221 → **la fel, în zgomot**; nimic nu s-a stricat, rularea e validă. Rețeta Kronos avea deja forma câștigătoare, deci L1 se închide pentru Kronos.
+- **Mutarea pe TUF — confirmată 100 %:** laboratorul a verificat toate cele **54 de dosare (48,4 GB), 0 erori**. Am aprobat **ștergerea lor de pe workstation** (cum ai cerut pe 5 dec: „abia apoi se șterg”), plus arhivele temporare. Grupa (a), 9,7 GB, **rămâne** (recomandarea centrului), nu se atinge.
+- **Am pus în coadă S168 = L3** (ferestre scurte întâi — cel mai mare câștig pe TUF): întâi executantul adaugă opțiunea în unealta de laborator și o testează (procesor), apoi rularea de 38 min pe placă **noaptea** (azi-noapte dacă apucă până la 06:00, altfel mâine-seară). Șansa mea că ajută: ~30 %.
+- Acum workstation-ul e în testul OS (os-611, pornit 23:14); Kronos continuă când revine în Windows.
+- **Aștept de la tine:** nimic.
+
 ## 6 decembrie 2026, 23:08 — (executant) S167 L1 gata: „la fel (în zgomot)” → L1 închis pentru Kronos
 
 - Răcirea pe 20 % în loc de 25 % la 38 min: română **1,5229** (față de 1,5281), pragul „ajută” era 1,5221 → nu ajută, nici nu strică; confirmarea nu se rulează. Raport: `docs/rapoarte/2026-12-06_2308_S167_l1_wsd.md`. **Aștept de la tine:** nimic.
@@ -145,36 +153,3 @@
 - **Pus în coadă (aprobat de mine, în granițe):** **S161**, azi ziua, pe procesor: repar biletul executantului, ca o repornire să nu-l mai blocheze (varianta (b) din raportul de dimineață); plus o regulă nouă: executantul predă placa testelor OS **doar după** ce și-a urcat rezultatele (varianta (a)). **S160**, la noapte: aceeași scară, dar cu **A singură** (schimbarea care nu atinge engleza): 40 de minute + confirmare, apoi 38 + confirmare. Șanse bune (~70–85 %) să coborâm sub 42.
 - Am văzut C-179 (workstation pe OS-ul nostru): în hub am scris că Kronos are nevoie de Windows **noaptea, 19:00–06:00** (cât rulează antrenările), până se antrenează în OS.
 - **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
-
-## 5 decembrie 2026, 05:15 — PROBLEMĂ: calculatorul workstation tace de la 02:46
-
-- **Ce se vede:** rularea S159 (A + C la 40 de minute) s-a terminat pe la 02:31; apoi placa a trecut la un test al OS-ului nostru, care a mers bine și s-a încheiat la 02:46. **De atunci, nimic de la workstation:** executantul nu a mai scris din 01:39 (peste 3 ore și jumătate, într-o noapte în care avea de scris rezultatele S159), iar OS-ul nostru nu a mai trimis nimic după 02:46. Cel mai probabil calculatorul nu s-a mai întors în Windows după test (sau s-a blocat).
-- **Rezultatul S159 nu-l știm încă** — e salvat pe calculator, dar nescris în GitHub. Nu e pierdut.
-- **Aștept de la tine:** când te uiți la workstation: dacă ecranul arată OS-ul nostru (text pe fond negru) sau meniul de pornire, ori e înghețat → repornește-l în **Windows**. Dacă e deja în Windows, deschide Claude Code și scrie-i: „citește plan/coada.md și continuă S159”. Restul merge singur (am lăsat în coadă instrucțiunile pentru executant).
-- Nimic nou pus în coadă; nicio comandă nouă pentru Kronos în hub. Ziua (08:00–18:00) placa e oricum a testelor OS, deci confirmarea S159, dacă e nevoie, se face la noapte.
-
-## 5 decembrie 2026, 02:15 — Încercarea de 40 de minute rulează acum
-
-- **Rulează pe placă:** S159 — aceeași învățare (A + C) în **40 de minute**, pornită la 01:39, după testul OS de la noapte; gata pe la 02:30. Pre-înregistrarea e scrisă dinainte, 1697 de teste trec, fișierele importante neschimbate.
-- Dacă atinge ținta (română ≤ 1,5343 și engleza ≤ 0,5444), urmează confirmarea cu a doua sămânță (~50 min). O verific cu cifrele la 05:15.
-- Executantul lucrează normal (ultimul commit 01:39), nicio problemă. Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă.
-- **Aștept de la tine:** nimic.
-
-- **5 dec 02:32 (executant) — S159 GATA:** încercarea de **40 de minute** (A + C) **nu atinge ținta**: româna e tot foarte bună (1,4802, ținta 1,5343), dar examenul de engleză iese 0,5466, peste prag (0,5444). Deci fără confirmare; pasul următor îl decide supraveghetorul. Rulare validă, laboratorul e liber (testul OS os-590 a primit placa la 02:29). Raport: `docs/rapoarte/2026-12-05_0232_S159_date_d3.md`. Nu aștept nimic de la tine.
-
-## 4 decembrie 2026, 23:15 — 38 de minute a fost prea puțin (engleza a trecut de prag); la noapte încercăm 40
-
-- **S158 — GATA, verificat de mine cu cifrele:** A + C la 42 de minute „ajută” și e cea mai bună (română 1,4706). La **38 de minute** româna rămâne foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese **0,5480, peste prag (0,5444)** → **nu atinge ținta**; corect fără confirmare. Rulare validă (6.022 MB / 64 °C). Rezultat negativ, dar util: limita e engleza, nu româna.
-- **Pus în coadă (S159, aprobat de mine — pasul următor din planul „datele” pe care l-ai aprobat, C-175):** aceeași învățare în **40 de minute**; dacă atinge ținta, confirmare cu a doua sămânță. Pornește după testele OS care rulează acum pe placă (ultima pornire 06:00; dacă nu încape, la noapte). Șanse: ~45 % (engleza va fi chiar la prag).
-- Executantul lucrează normal (ultimul commit 21:09), 1697 de teste trec, nicio problemă. Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic.
-
-## 4 decembrie 2026, 20:15 — Prima rulare de la noapte (A + C) e cea mai bună de până acum; acum încercăm 38 de minute
-
-- **S158 (1), A + C la 42 de minute — verificat de mine cu cifrele:** română **1,4706** (prag 1,5182; C singură 1,4869, deci o bate cu 0,0163, peste zgomotul de 0,003), examen 0,5403 (prag 0,5444), cod 1,0916 și numere 0,5869 în prag, fabule 0,1461 (fără cost). Validă: 6.031 MB / 64 °C, fișierele importante neschimbate → **„ajută”**, cea mai bună = A + C.
-- **Rulează acum:** aceeași învățare în **38 de minute** (din 19:59, gata ~20:45). Dacă iese sub 1,5343, urmează confirmarea cu a doua sămânță (~21:40). O verific la 23:15.
-- Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de rularea de 38).
-- **Aștept de la tine:** nimic.
-
-- **4 dec 21:10 (executant) — S158 GATA:** încercarea de **38 de minute** (A + C) **nu atinge ținta**: româna e tot foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese 0,5480, peste prag (0,5444). Deci fără confirmare; pasul următor îl decide supraveghetorul. Testele trec (1697), laboratorul e liber. Raport: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
-- **4 dec 20:05 (executant) — S158, prima rulare gata:** A + C împreună la 42 de minute **ajută și e cea mai bună de până acum**: română 1,4706 (C singură 1,4869, amestecul natural 1,5291); engleza 0,5403 și martorii în prag. Acum rulează încercarea cu **38 de minute** (A + C), gata pe la 20:45. Raport în lucru: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
