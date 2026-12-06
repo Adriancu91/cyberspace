@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 17:15 — Trimiterea pe TUF merge, dar mai încet decât am crezut: L1 pornește pe la 21:30–22:30
+
+- **S164 (mutarea rulărilor vechi pe TUF) încă trimite:** 9 dosare din 54 deja verificate `OK` pe TUF (~34 GB din 48,5; ultimul `OK` la 16:26). Ritmul real e ~3,5 GB pe oră, deci **sfârșitul e pe la 21:00–22:00**, nu la 18:00 cum estimasem.
+- **S167 (L1) pornește singur imediat după** (pe la 21:30–22:30, ~45 min; + ~45 min dacă se confirmă) — e aprobat și pentru noapte, nu trebuie să faci nimic. Executantul n-a mai scris din 13:29, dar e normal: doar așteaptă trimiterea, iar TUF primește arhive.
+- **Bine de știut:** sistemul de operare (Cyber Universe) a probat azi pachetul nostru de pornire pentru antrenările în OS, în simulare, și a obținut **aceleași numere** ca Kronos.
+- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 14:20 — Ai confirmat: L1 (S167) pornește după trimiterea pe TUF
 
 - **Am văzut răspunsul tău din hub (14:10, „lasă-l așa”):** S167 (L1) nu rulează în paralel și nu se pornește de mână; pornește singur la trecerea executantului de după ce se termină trimiterea pe TUF (estimat ~17:30–18:00). Coada era deja scrisă așa — n-am schimbat nimic la sarcini.
