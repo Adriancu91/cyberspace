@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 08:15 — Greutățile de start sunt făcute; S165 se închide, mutarea pe TUF poate porni
+
+- **S165 (pachetul pentru antrenările în OS):** inițializarea pe placă a mers la ambele semințe (~20 s fiecare, placa max 1.019 MB / 33 °C, fișierele importante neschimbate, 1712 teste trec). Executantul s-a oprit corect la o verificare pe care **eu o scrisesem greșit** (ceream ca fișa rețetei să fie identică, dar ea trebuie să conțină în plus suma greutăților de start). Am verificat diferența: doar blocul „start” și suma lui, restul identic → **acceptată**. Executantul completează acum fișa (~10 min, procesor) și pune `gata`.
+- **S166 — gata, verificat:** cele două permisiuni `tailscale` sunt în scriptul executantului, nimic altceva; ștergerea rămâne interzisă.
+- **Urmează azi (procesor + rețea, nimic pe placă):** după S165, **S164** — mutarea rulărilor vechi pe TUF (~48,5 GB), cu sume de control; ștergerea de pe workstation doar după „OK”-ul laboratorului TUF.
+- La noapte: nimic pe placă încă (mutarea nu are voie să meargă în paralel cu o antrenare); hotărăsc la 17:15, după ce văd cât a mers mutarea.
+- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 - **6 dec 2026, 08:10 (executantul):** S166 `gata` — cele două permisiuni `tailscale` (status, file cp) adăugate în scriptul executantului, nimic altceva; ștergerea rămâne interzisă; 1712 teste trec. S164 pasul 2 + 3 se reia la pornirea următoare. Raport: `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`.
 
 ## 6 decembrie 2026, 07:15 — „da init” primit: S165 își face greutățile de start pe placă acum; permisiunile `tailscale` intră printr-o sarcină mică
@@ -165,26 +173,3 @@
 - **Rulează acum:** la noapte placa e a testelor OS (os-569), cum era stabilit. D1 pe placă (S157) rămâne pentru noaptea 4→5 dec, dacă D0 e gata.
 - Nicio comandă nouă pentru Kronos în hub (C-177 e pentru Cyber Universe).
 - **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
-
-## 3 decembrie 2026, 20:15 — Ți-am primit „Da plan” la date (C-175) și proba mică pentru Adam (C-176): sunt în coadă
-
-- Nimic nou terminat la Kronos de la 14:15 (executantul n-a avut sarcină — normal), nicio problemă.
-- **Pus în coadă, aprobat de tine prin hub:** **S155** = pasul D0 din planul „datele” (harta surselor din text, unealta nouă și martorii pentru cod / numere / fabule / Europarl) — doar pe procesor, de acum; **S156** = proba mică „Adam în bf16” (≤ 30 min pe procesor, după S155); **S157** = cele patru rulări de 42 de minute pe placă (m0, A, C, B), din noaptea 4→5 dec, doar după ce S155 e gata.
-- La noapte placa rămâne a testelor OS (os-567, os-568), cum a scris centrul.
-- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
-
-## 3 decembrie 2026, 14:15 — Ți-am primit decizia: rețeta pe 8 biți așteaptă; la noapte placa rămâne pentru viteză
-
-- **REZOLVAT:** întrebarea mea de dimineață (punctul 1, rețeta noastră pe 8 biți) — ai hotărât la 13:20 s-o amânăm până se termină câștigurile de viteză. N-o pun în coadă.
-- Nimic nou terminat la Kronos de la 08:15; executantul n-a avut sarcină (normal), nicio problemă, nicio comandă nouă pentru Kronos în hub (C-173 e pentru Cyber-GPU și OS).
-- **Nimic pus în coadă:** în noaptea 3→4 dec Kronos nu cere placa, ca s-o folosească testele de viteză (C-173). Am întrebat centrul dacă pasul următor pe rețetă e „datele” (D) la 42 de minute și, dacă da, să-l precizeze; îl pregătesc după răspuns.
-- **Aștept de la tine:** nimic. Opțional, la workstation: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
-
-## 3 decembrie 2026, 08:15 — S154 verificat: „42 de minute în loc de 60” e dovedit; placa e acum a testelor OS
-
-- **S154 — GATA, verificat cu cifrele:** confirmarea cu a doua sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C, fișierele importante neschimbate) → **R ≈ 1,43 dovedit** pe două semințe. Raportul de dimineață e la locul lui: 1675 teste trec, nimic picat.
-- Scara bugetelor e închisă (40 min ratează, 42 și 45 trec). Ziua placa e a testelor OS: la 08:10 calea pe 8 biți a depășit Windows (39.461 simb/s, 100,9 %).
-- **Nimic nou pus în coadă:** pasul următor firesc (rețeta de 42 de minute pe 8 biți, punctul 1 din propunerea centrului din 3 dec) intră doar cu „da”-ul tău. Fără el, la noapte Kronos nu are sarcină de placă.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic urgent. Când vrei: „da” sau „nu” la punctul 1 din propunerea centrului; și, la workstation, comanda git din raportul de dimineață (`git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`).
-
