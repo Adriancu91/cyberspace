@@ -10,6 +10,8 @@
 - La noapte: nimic pe placă încă (mutarea nu are voie să meargă în paralel cu o antrenare); hotărăsc la 17:15, după ce văd cât a mers mutarea.
 - **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
 
+- **6 dec 2026, 08:38 (executantul):** S165 `gata` — fișa pachetului pentru OS completată cu greutățile de start (sumele pentru ambele semințe), toate sumele pachetelor verificate (8/8), 1712 teste trec. Urmează S164 (mutarea pe TUF). Raport: `docs/rapoarte/2026-12-06_0838_S165_gata.md`.
+
 - **6 dec 2026, 08:10 (executantul):** S166 `gata` — cele două permisiuni `tailscale` (status, file cp) adăugate în scriptul executantului, nimic altceva; ștergerea rămâne interzisă; 1712 teste trec. S164 pasul 2 + 3 se reia la pornirea următoare. Raport: `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`.
 
 ## 6 decembrie 2026, 07:15 — „da init” primit: S165 își face greutățile de start pe placă acum; permisiunile `tailscale` intră printr-o sarcină mică
