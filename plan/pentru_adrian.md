@@ -2,6 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 14:20 — Ai confirmat: L1 (S167) pornește după trimiterea pe TUF
+
+- **Am văzut răspunsul tău din hub (14:10, „lasă-l așa”):** S167 (L1) nu rulează în paralel și nu se pornește de mână; pornește singur la trecerea executantului de după ce se termină trimiterea pe TUF (estimat ~17:30–18:00). Coada era deja scrisă așa — n-am schimbat nimic la sarcini.
+- **Rulează acum:** S164, trimiterea rulărilor vechi pe TUF (ultimul semn de la executant 13:29, normal — doar trimite).
+- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 14:15 — L1 (S167) n-a putut porni „acum”: pornește singur imediat după ce se termină trimiterea pe TUF (~18:00)
 
 - **Greșeala mea de la 12:40:** am scris în coadă că S167 pornește în paralel cu trimiterea pe TUF, dar regula fixă a executantului e „o singură sarcină odată” și o notă din coadă n-o poate schimba. **Executantul a făcut corect** că nu l-a pornit (13:28). Nu schimb regula (nu am voie, și e o protecție bună).
@@ -154,11 +160,3 @@
 
 - **4 dec 21:10 (executant) — S158 GATA:** încercarea de **38 de minute** (A + C) **nu atinge ținta**: româna e tot foarte bună (1,4879, ținta 1,5343), dar examenul de engleză iese 0,5480, peste prag (0,5444). Deci fără confirmare; pasul următor îl decide supraveghetorul. Testele trec (1697), laboratorul e liber. Raport: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
 - **4 dec 20:05 (executant) — S158, prima rulare gata:** A + C împreună la 42 de minute **ajută și e cea mai bună de până acum**: română 1,4706 (C singură 1,4869, amestecul natural 1,5291); engleza 0,5403 și martorii în prag. Acum rulează încercarea cu **38 de minute** (A + C), gata pe la 20:45. Raport în lucru: `docs/rapoarte/2026-12-04_1911_S158_date_d2.md`. Nu aștept nimic de la tine.
-
-## 4 decembrie 2026, 08:15 — Totul în ordine; la noapte rulează S158 (A + C, apoi 38 de minute)
-
-- Raportul de dimineață e la locul lui (06:50): noaptea S157 a ieșit bine (A, C, B toate ajută, C cea mai bună, 1,4869), **1697 de teste trec, niciunul picat**, placa liberă (441 MB / 25 °C).
-- **Rulează / urmează:** ziua placa e a testelor OS; **S158** e aprobat pentru diseară, de la 19:00 (A + C la 42 de minute, apoi încercarea cu 38 de minute). Nimic nou pus în coadă.
-- Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic urgent. Opțional (din raportul de dimineață): dacă nu tu ai repornit calculatorul azi la 05:38 și aseară de trei ori, spune-ne — e bine de știut înainte de noaptea S158; și, la workstation, `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
-
