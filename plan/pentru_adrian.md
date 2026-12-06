@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 02:15 — Scara s-a închis la 38 de minute; mutarea pe TUF așteaptă o permisiune de la tine
+
+- **S163 — GATA, verificat de mine cu cifrele:** la **36 de minute** româna iese 1,534365 (pragul 1,5343 — peste cu 0,00007) și codul 1,1337 (pragul 1,1302) → **nu atinge**. Rulare validă (6.072 MB / 65 °C, fișierele importante neschimbate). **Concluzia planului D: învățarea care cerea 60 de minute merge sigur în 38 (de ~1,58 ori mai repede).** Panoul live a mers la prima rulare reală (37 de trimiteri, 0 ratate).
+- **S164 (curățenia pentru disc) — oprit, corect:** executantul nu are voie, singur, să ruleze `tailscale` (trimiterea pe TUF) și n-a ocolit oprirea. Nimic arhivat, trimis sau șters; pe C: tot ~126 GB liberi.
+- **Nimic nou pus pe placă:** planul D e încheiat. Pasul următor mare (antrenările în OS, C-183 A0 — doar pe procesor) așteaptă „da”-ul tău pe propunerea din hub. Nicio comandă nouă pentru Kronos în hub.
+- **Aștept de la tine (pentru disc, când ai timp):** (1) pe workstation, în permisiunile executantului („Kronos executant coada”), adaugi `Bash(tailscale status)` și `Bash(tailscale file cp:*)`, apoi scrii în hub „da S164 pas 2” — sau, dacă preferi, „trimit eu” (îți pregătește arhivele și comanda exactă); (2) „da” / „nu” la ștergerea grupei (a), 9,7 GB (cache-uri vechi + dosare temporare de test); (3) chiar cu (a) + (b) ajungem doar la ~185 GB liberi, nu 250: muți și `C:\Kronos\cyberspace-cod` (40 GB, neatins din 16 oct) și/sau partea veche din `date\ws` (45 GB; rămâne ce folosesc uneltele, de ex. tokenizerul) pe TUF, sau alegi o țintă mai mică (de ex. partiția OS de 100 GB în loc de 150)?
+- (opțional) „da” la C-183 A0 (pachetul de pornire pentru antrenările în OS).
+
 ## 6 decembrie 2026, 01:59 — executantul: S164 pasul 2 (mutarea pe TUF) oprit, `tailscale` cere aprobare
 
 - Comanda `tailscale` e blocată de permisiuni în rularea fără om → n-am arhivat, trimis sau șters nimic. **Aștept:** permiți `Bash(tailscale status)` și `Bash(tailscale file cp:*)` executantului (recomandat), sau trimiți tu arhivele. Detalii: `docs/rapoarte/2026-12-06_0159_S164_oprit_tailscale.md`.
@@ -163,18 +171,4 @@
 
 - **S154 GATA:** confirmarea cu altă sămânță a ieșit **1,5267** (ținta 1,5343) și examenul **0,5250** (pragul 0,5444), validă (6.022 MB / 64 °C) → **„42 de minute în loc de 60” e dovedit** pe două semințe (1,5297 și 1,5267), adică ×1,43 doar din rețetă.
 - Placa e liberă; în coadă nu mai e nimic aprobat. Raport: `docs/rapoarte/2026-12-03_0243_S154_comb_t42.md`.
-- **Aștept de la tine:** nimic.
-
-## 3 decembrie 2026, 05:15 — 42 de minute ajung pentru prima sămânță (verificat); confirmarea se termină acum
-
-- **S154 (1) — verificat cu cifrele:** nota de română **1,5297** (ținta 1,5343), examenul 0,5252, placa 6.038 MB / 64 °C (sub limite), fișierele importante neschimbate → **candidat** pentru „cât într-o oră, în 42 de minute” (×1,43).
-- **Rulează acum:** confirmarea cu altă sămânță (pornită 04:28, se termină ~05:20). Dacă iese și ea sub 1,5343 cu examenul sub 0,5444 → dovedit. O verific la 08:15.
-- Între timp centrul a folosit placa pentru un test OS (os-558): calea pe 8 biți a ajuns la **96,8 %** din viteza Windows.
-- Nicio comandă nouă pentru Kronos în hub. Am răspuns în hub la propunerea centrului „următorii pași pentru viteză” (punctul 1 ne privește; așteaptă „da”-ul tău pe puncte).
-- **Aștept de la tine:** nimic acum. (Când vrei: un „da” sau „nu” la punctul 1 din propunerea centrului — rețeta noastră rulată pe 8 biți.)
-
-## 3 decembrie 2026, 03:31 — Rețeta de 42 de minute atinge ținta la prima sămânță; mai trebuie confirmată (executantul)
-
-- **S154 (1) comb-42:** nota de română **1,5297** (ținta 1,5343, deci sub ea cu 0,0046), examenul 0,5252, validă (6.038 MB / 64 °C). → candidat pentru **×1,43** (42 de minute în loc de 60).
-- **Urmează:** centrul a cerut placa pentru un test OS (os-558); i-am predat-o. După test pornesc **confirmarea** cu altă sămânță (~50 min), cel târziu la 06:00.
 - **Aștept de la tine:** nimic.
