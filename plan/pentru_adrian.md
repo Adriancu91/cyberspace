@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 23:08 — (executant) S167 L1 gata: „la fel (în zgomot)” → L1 închis pentru Kronos
+
+- Răcirea pe 20 % în loc de 25 % la 38 min: română **1,5229** (față de 1,5281), pragul „ajută” era 1,5221 → nu ajută, nici nu strică; confirmarea nu se rulează. Raport: `docs/rapoarte/2026-12-06_2308_S167_l1_wsd.md`. **Aștept de la tine:** nimic.
+
 ## 6 decembrie 2026, 20:15 — Trimiterea pe TUF e aproape gata (~22:00); L1 pornește imediat după
 
 - **S164 (mutarea rulărilor vechi pe TUF):** 33 de dosare din 54 verificate `OK` pe TUF, **~45,3 GB din 48,5**, niciun EȘEC. Rămân 21 de dosare mici (~3 GB, cam 5 min fiecare) → **sfârșit pe la 22:00**.
