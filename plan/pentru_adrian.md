@@ -2,6 +2,11 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 06:50 — executantul: S164 oprit iar (`tailscale`); S165 aproape gata, lipsesc greutățile de start (cer placa)
+
+- **S164:** `tailscale status` tot cere aprobare (permisiunile încă nu sunt puse) → `oprit`, nimic trimis. Raport `docs/rapoarte/2026-12-06_0630_S164_oprit_tailscale_iar.md`.
+- **S165:** lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows, testele, pragurile și fișa pentru OS sunt gata (verificat: aceleași texte ca rulările reale). **Lipsesc greutățile de start:** în Windows ele se fac pe placă, iar pe procesor ies altfel. **Aștept „da, init pe placă S165”** (câteva secunde pe placă, sub 1 GB). Raport `docs/rapoarte/2026-12-06_0650_S165_pachet_os.md`.
+
 ## 6 decembrie 2026, 05:15 (scris la 06:05) — Am primit „da”-urile tale: mutarea pe TUF și pachetul pentru antrenările în OS sunt în coadă
 
 - **Ce ai aprobat azi-dimineață (hub, 05:52–05:54), trecut în coadă:** (1) **mutarea rulărilor vechi pe TUF (S164 pasul 2)** — executantul o reia la prima trecere în Windows; ștergerea de pe workstation doar după „OK”-ul laboratorului TUF. (2) **„da A0” → S165:** pachetul de pornire pentru antrenările în OS (greutățile de start, lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows) + pragurile porții de calitate scrise dinainte. Doar procesor, nimic pe placă.

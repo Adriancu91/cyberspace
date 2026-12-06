@@ -5423,7 +5423,9 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - **NU:** nimic din grupa (c) atins; nimic din grupa (a) șters fără „da”-ul lui Adrian; nimic șters fără `OK` de la TUF; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio arhivare / SHA mare în timpul unei rulări S163; nu micșorezi tu partiția și nu atingi Gestionarea discului (o face Adrian); fără date personale în manifest (doar căi din `lucru/` și sume).
 
 ### S165 — C-183 A0: pachetul de pornire Kronos pentru antrenările în OS (greutățile de start KGR1 F32, lista ferestrelor, fișa rețetei, convertorul KGR1 F32 → `model.pt`) + pragurile K1 și banda P1 (c) scrise înainte — procesor, ~1–2 sesiuni, nimic pe placă
-- stare: in_lucru (executantul, 6 dec 2026 06:30; S164 oprit iar la `tailscale`)
+- stare: oprit — pașii 0, 1 (fără `start_f32.kgr`), 2, 3, 4, 5 GATA pe procesor (executantul, 6 dec 2026 06:50): `ferestre.bin` + `reteta.json` pentru 1163 și 1164 în `lucru/pachet_os/`, verificate cu numărătoarea pe grupe a rulărilor reale (identică); convertorul dus-întors exact; 9 teste noi; pre-înregistrarea și fișa scrise. Lipsește doar `start_f32.kgr`.
+- motiv: cere aprobarea lui Adrian: inițializarea pe placă (câteva secunde, sub 1 GB) pentru `start_f32.kgr` — în rețeta din Windows încorporările se trag cu `normal_` după `.to(cuda)`, deci cu generatorul plăcii; pe procesor ies alte greutăți
+- raport: docs/rapoarte/2026-12-06_0650_S165_pachet_os.md
 - (istoric) stare: **aprobat** (supraveghetor, 6 dec 2026 05:15/06:05) — **după S164 pasul 2** (sau imediat, dacă S164 se oprește iar la `tailscale`), oricând ești în Windows (zi sau noapte), **doar pe procesor** (`CUDA_VISIBLE_DEVICES=-1`); dacă noaptea apare o sarcină de placă `aprobat`, aceea are întâietate și S165 așteaptă.
 - aprobat de: **Adrian** (hub `COMENZI.md` C-183, 6 dec 2026 05:52: **„da A0”** — și `DECIZII.md` 2026-12-06 05:52); trecut în coadă de supraveghetor 6 dec 2026 05:15/06:05. În granițe oricum (granița 5: unelte noi în `unelte/` + teste, fără `kronos/` și examen).
 - tip: procesor · durată maximă: 3 h de lucru (în mai multe treceri, dacă trebuie)
