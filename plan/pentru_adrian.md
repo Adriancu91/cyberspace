@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 20:15 — Trimiterea pe TUF e aproape gata (~22:00); L1 pornește imediat după
+
+- **S164 (mutarea rulărilor vechi pe TUF):** 33 de dosare din 54 verificate `OK` pe TUF, **~45,3 GB din 48,5**, niciun EȘEC. Rămân 21 de dosare mici (~3 GB, cam 5 min fiecare) → **sfârșit pe la 22:00**.
+- **S167 (L1) pornește singur după aceea** (pe la 22:00–23:00, ~45 min; + ~45 min dacă se confirmă). Executantul n-a scris din 13:32 — normal, doar așteaptă trimiterea.
+- **Ai cerut (18:11) ca „smear” (R4) să fie testat întâi pe TUF împreună cu L1/L3/L5d** — laboratorul rulează asta acum (#94, ~6 ore). Ne ajută: dacă L3 sau L5d nu aduc nimic în combinație, îți propun să sărim una și câștigăm o noapte.
+- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 17:15 — Trimiterea pe TUF merge, dar mai încet decât am crezut: L1 pornește pe la 21:30–22:30
 
 - **S164 (mutarea rulărilor vechi pe TUF) încă trimite:** 9 dosare din 54 deja verificate `OK` pe TUF (~34 GB din 48,5; ultimul `OK` la 16:26). Ritmul real e ~3,5 GB pe oră, deci **sfârșitul e pe la 21:00–22:00**, nu la 18:00 cum estimasem.
