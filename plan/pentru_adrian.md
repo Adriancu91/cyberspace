@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 12:40 — Am primit „Da acum”: L1 pornește ziua, nu la 19:00
+
+- **S167 (L1, răcirea pe 20 %) — mutată pe ACUM**, cum ai cerut în hub (C-187, 12:34). Executantul o ia la următoarea trecere (cel târziu în ~30 min): întâi testele și pre-înregistrarea, apoi rularea de 38 de minute (~45 min cu examenele); a doua rulare (confirmarea) doar dacă prima ajută. Restul regulilor neschimbate.
+- **Mutarea pe TUF (S164) continuă în paralel**, cum ai ales (C-185, varianta 1; gata pe la 23:00–00:00). Am adăugat o regulă: **după L1, testul OS (os-611) nu pornește cât încă se trimite**, pentru că ar reporni calculatorul și ar opri trimiterea.
+- Executantul e în regulă (ultimul commit 09:29; de atunci doar trimite, fără altă treabă).
+- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 11:15 — Mutarea pe TUF merge (încet); la noapte încercăm prima idee de la simulările TUF (L1)
 
 - **S165 (pachetul pentru antrenările în OS) — GATA, verificat de mine:** fișa completă, sumele de control potrivite la ambele semințe, 1712 teste trec. Am pus fișa și în hub, pentru Cyber-GPU.
@@ -166,11 +173,3 @@
 
 - **4 dec 00:15 (executant) — S156 (proba Adam în bf16) gata:** ținând **ambele** stări ale lui Adam în bf16, una din ele (v) se blochează aproape complet (99 %) și învățarea iese mai slabă → „închis”. Ținând **doar** prima stare (m) în bf16, rezultatul e identic cu cel normal → „candidat” (nu intră fără „da”-ul tău). Raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md`. Nu aștept nimic urgent.
 - **3 dec 23:58 (executant) — S155 (D0) gata:** harta textului W2 trece toate verificările; unealta nouă pentru amestecul pe grupe (`laborator_date.py`) și martorii noi pentru cod și numere au referințe (cod 1,10, numere 0,59); pre-înregistrarea `date_d1` pentru cele patru rulări de la noapte (S157) e scrisă. 1690 de teste trec. Raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md`. Nu aștept nimic de la tine.
-
-## 4 decembrie 2026, 02:15 — Proba „Adam în bf16” verificată; noaptea „datelor” merge bine
-
-- **S156 (proba Adam) — GATA, verificat cu cifrele:** ambele stări în bf16 → „închis” (una se blochează 99 % și învățarea iese mai slabă cu 0,116, peste zgomotul de 0,081); doar prima stare în bf16 → „candidat”, practic identic cu normalul. Am trimis rezultatul în hub, pentru Cyber-GPU. „Candidat” nu intră fără „da”-ul tău.
-- **S157 (D1, pe placă) — rulează:** prima rulare (amestecul natural) am verificat-o: **în bandă** (română 1,5291, engleză 0,5260), deci unealta nouă e corectă. A doua (A) merge din 01:29; urmează C și B, ultima se termină pe la ~04:00. Placa 6.021 MB / 64 °C, sub limite.
-- Executantul lucrează normal (ultimul commit 01:30), 1697 de teste trec. Nicio comandă nouă pentru Kronos în hub.
-- **Nimic nou pus în coadă acum:** pasul următor iese din tabelul planului D după ce văd toate patru rulările (la trecerea de 05:15 sau 08:15).
-- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
