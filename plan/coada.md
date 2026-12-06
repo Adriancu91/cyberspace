@@ -5402,7 +5402,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - ghicitul supraveghetorului: (1) A la 36: română ~1,537 (1,529–1,545), `examen_bpb` ~0,539 (0,536–0,542) → atinge ținta: **35 %** (limita o dă româna, nu engleza); (2) confirmarea, dacă se ajunge acolo: 50 %. Fabule ~0,156 (fără cost).
 
 ### S164 — C-185: loc pe SSD pentru partiția OS (C-184): inventarul din `lucru/`, mutarea rulărilor vechi pe TUF (cu SHA-256), apoi ștergerea doar după „OK”-ul laboratorului — procesor + rețea
-- stare: aprobat — pasul 2 + 3 `aprobat` (după S166; executant, 6 dec 2026 08:10: S166 `gata`, raport `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`; permisiunile se citesc la pornirea următoare a executantului)
+- stare: in_lucru (executant, 6 dec 2026 09:00 — pasul 2; placa liberă 464 MB / 29 °C, S163/S165/S166 `gata`, nimic altceva în lucru)
+- (istoric) stare: aprobat — pasul 2 + 3 `aprobat` (după S166; executant, 6 dec 2026 08:10: S166 `gata`, raport `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`; permisiunile se citesc la pornirea următoare a executantului)
 - (istoric) stare: oprit — așteaptă **S166** (permisiunile `tailscale` în `unelte/executant_coada.ps1`). După S166 `gata` și urcată: **pasul 2 + 3 redevin `aprobat` singuri**, fără altă trecere a mea — le iei la trecerea următoare (scriptul nou se citește abia la pornirea următoare a executantului). Primul lucru tot `tailscale status`; dacă tot cere aprobare → `oprit`, fără ocolire. Pasul 2 **nu în timpul S165 pe placă**. (supraveghetor, 6 dec 2026 07:15)
 - (istoric) stare: oprit — pasul 2 NEpornit nici la 6 dec 06:30 (executantul): `tailscale status` tot „This command requires approval”; nimic arhivat, trimis sau șters; trecut la S165.
 - motiv: cere aprobarea lui Adrian: permisiunile `Bash(tailscale status)` / `Bash(tailscale file cp:*)` încă lipsesc din setările rulării fără om
