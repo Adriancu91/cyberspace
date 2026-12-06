@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 07:15 — „da init” primit: S165 își face greutățile de start pe placă acum; permisiunile `tailscale` intră printr-o sarcină mică
+
+- **S165 (pachetul pentru antrenările în OS) — verificat de mine:** tot ce se putea face pe procesor e gata (lista textelor = exact cea din rulările reale, convertorul iese identic octet cu octet, 9 teste noi, **1712 teste trec**). Lipsea doar pornirea greutăților, care în Windows se face pe placă. **Ai dat „da init” la 07:14 → am pus-o `aprobat` acum** (câteva secunde, sub 1 GB; centrul ține placa liberă până termină). Apoi S165 e `gata`.
+- **S164 (mutarea pe TUF):** am găsit unde se pun permisiunile (nota centrului de la 06:10): în scriptul executantului, nu în aplicație. Am pus **S166** (aprobat cu „da”-ul tău de la 05:52): executantul adaugă exact cele două permisiuni `tailscale` (nimic altceva; ștergerea rămâne interzisă), apoi la pornirea următoare reia S164. **Nu mai trebuie să faci tu nimic pe workstation.**
+- Executantul e în regulă (ultimul commit 06:50, raportul de dimineață scris). Nimic nou pe placă la noapte deocamdată.
+- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 06:50 — executantul: S164 oprit iar (`tailscale`); S165 aproape gata, lipsesc greutățile de start (cer placa)
 
 - **S164:** `tailscale status` tot cere aprobare (permisiunile încă nu sunt puse) → `oprit`, nimic trimis. Raport `docs/rapoarte/2026-12-06_0630_S164_oprit_tailscale_iar.md`.
