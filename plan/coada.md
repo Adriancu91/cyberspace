@@ -5453,7 +5453,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - raport: docs/rapoarte/<data>_<ora>_S165_pachet_os.md · pre-înregistrare: docs/preinregistrari/2026-12-06_k1_poarta.md
 
 ### S166 — C-185: permisiunile `tailscale` pentru executant (cele două rânduri din `$unelte` în `unelte/executant_coada.ps1`) — procesor, ~10 min
-- stare: **aprobat** (supraveghetor, 6 dec 2026 07:15) — **după S165 (init pe placă) `gata`** (sau imediat, dacă S165 se oprește). Procesor, oricând.
+- stare: in_lucru (executant, 6 dec 2026 08:00; S165 `oprit`, placa liberă 464 MB / 29 °C, nimic altceva în lucru)
+- (istoric) stare: **aprobat** (supraveghetor, 6 dec 2026 07:15) — **după S165 (init pe placă) `gata`** (sau imediat, dacă S165 se oprește). Procesor, oricând.
 - aprobat de: **Adrian** (hub `COMENZI.md` C-185, 6 dec 05:52: „da, aprob transferurile tailscale”) + nota centrului din C-185, 6 dec 06:10, care spune exact unde și ce se pune. În granițe și ca reparație de script (granița 6).
 - de ce: S164 s-a oprit de două ori (01:59, 06:29) fiindcă `tailscale status` cere aprobare. Executantul nu e o sarcină din aplicație, ci sarcina Windows care rulează `unelte/executant_coada.ps1` (`claude -p --allowedTools @unelte`); lista e în script, la `$unelte`.
 - ce faci:
