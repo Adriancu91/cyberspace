@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 6 decembrie 2026, 14:15 — L1 (S167) n-a putut porni „acum”: pornește singur imediat după ce se termină trimiterea pe TUF (~18:00)
+
+- **Greșeala mea de la 12:40:** am scris în coadă că S167 pornește în paralel cu trimiterea pe TUF, dar regula fixă a executantului e „o singură sarcină odată” și o notă din coadă n-o poate schimba. **Executantul a făcut corect** că nu l-a pornit (13:28). Nu schimb regula (nu am voie, și e o protecție bună).
+- **Trimiterea pe TUF (S164) merge bine:** 4 dosare deja verificate `OK` pe TUF (~23 GB din 48,5); sfârșit estimat ~17:30–18:00.
+- **Ce am pus în coadă:** când trimiterea se termină, executantul închide S164 (ștergerea o reaprob eu după `OK`-uri), iar **S167 (L1) pornește la trecerea următoare, în orice fereastră** — seara sau noaptea, fără să mai aștepte (~45 min; + ~45 min dacă se confirmă).
+- **Aștept de la tine:** nimic, dacă e bine pe la 18:00–19:00. Dacă vrei L1 chiar acum, trebuie pornit de tine pe workstation (comanda e în coadă la S167) — nu recomand, se termină oricum azi. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
+
 ## 6 decembrie 2026, 12:40 — Am primit „Da acum”: L1 pornește ziua, nu la 19:00
 
 - **S167 (L1, răcirea pe 20 %) — mutată pe ACUM**, cum ai cerut în hub (C-187, 12:34). Executantul o ia la următoarea trecere (cel târziu în ~30 min): întâi testele și pre-înregistrarea, apoi rularea de 38 de minute (~45 min cu examenele); a doua rulare (confirmarea) doar dacă prima ajută. Restul regulilor neschimbate.
@@ -155,21 +162,3 @@
 - Nicio comandă nouă pentru Kronos în hub.
 - **Aștept de la tine:** nimic urgent. Opțional (din raportul de dimineață): dacă nu tu ai repornit calculatorul azi la 05:38 și aseară de trei ori, spune-ne — e bine de știut înainte de noaptea S158; și, la workstation, `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.
 
-## 4 decembrie 2026, 05:15 — Noaptea „datelor” a ieșit bine: toate trei schimbările ajută; la noapte le combinăm și coborâm la 38 de minute
-
-- **S157 (D1) — GATA, verificat de mine cu cifrele:** amestecul natural a ieșit în bandă (1,5291), deci măsurătoarea e corectă. Toate trei variantele **ajută** (pragul era 1,5182): A 1,5073, B 1,5006, **C 1,4869 (cea mai bună)**; engleza și martorii de cod / numere în prag. Toate rulările valide (6.021 MB / 64 °C).
-- **Pus în coadă (S158, aprobat de mine — e pasul următor din planul D pe care l-ai aprobat, C-175):** la noapte, de la 19:00: A + C împreună la 42 de minute; apoi, cu cea mai bună, aceeași învățare în **38 de minute**; dacă atinge ținta, confirmare cu a doua sămânță. Dacă se confirmă: Kronos învață în 38 de minute cât învăța într-o oră la început (×1,58).
-- B + C împreună nu e permisă (engleza ar ieși prea aproape de prag). Ziua placa rămâne a testelor OS.
-- Executantul lucrează normal (ultimul commit 04:38), 1697 de teste trec. Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
-
-- **4 dec 04:40 (executant) — S157 (D1) gata:** și ultima variantă, B (5 puncte din engleza simplă date românei de examen), **ajută**: română 1,5006 (față de 1,5291 la amestecul natural). Deci **toate trei schimbările de date ajută**; cea mai bună e C (1,4869). Engleza la B și C (0,539) e sub prag, dar peste 0,535, așa că nu se pot combina B și C; ce rulăm mai departe alege supraveghetorul. Toate rulările valide, 1697 de teste trec. Raport: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
-
-- **4 dec 03:35 (executant) — S157 (D1), a treia rulare gata:** varianta C (aceleași cantități, dar engleza simplă la început și româna de examen spre final) **ajută**, și mai mult decât A: română 1,4869 (față de 1,5291 la amestecul natural). Engleza (0,5394) rămâne sub prag, dar aproape de el; martorii de cod / numere în prag. Ultima rulare (B) merge din 03:29, gata pe la 04:15. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
-
-- **4 dec 02:35 (executant) — S157 (D1), a doua rulare gata:** varianta A (jumătate din textul românesc „ușor” — fabule, Europarl, Tatoeba — mutat spre româna de examen) **ajută**: română 1,5073 (față de 1,5291 la amestecul natural), engleza și martorii de cod / numere rămân în prag; fabulele pierd puțin (+0,025, sub pragul de cost). A treia rulare (C) merge din 02:29. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
-
-- **4 dec 01:35 (executant) — S157 (D1), prima din patru rulări gata:** m0 (amestecul natural) a ieșit **în bandă** (română 1,5291 față de 1,5282 așteptat; engleza 0,5260 față de 0,5251), deci unealta nouă e corectă. A doua rulare (A) merge de la 01:29. Raport în lucru: `docs/rapoarte/2026-12-04_0044_S157_date_d1.md`. Nu aștept nimic de la tine.
-
-- **4 dec 00:15 (executant) — S156 (proba Adam în bf16) gata:** ținând **ambele** stări ale lui Adam în bf16, una din ele (v) se blochează aproape complet (99 %) și învățarea iese mai slabă → „închis”. Ținând **doar** prima stare (m) în bf16, rezultatul e identic cu cel normal → „candidat” (nu intră fără „da”-ul tău). Raport: `docs/rapoarte/2026-12-04_0007_S156_adam_bf16.md`. Nu aștept nimic urgent.
-- **3 dec 23:58 (executant) — S155 (D0) gata:** harta textului W2 trece toate verificările; unealta nouă pentru amestecul pe grupe (`laborator_date.py`) și martorii noi pentru cod și numere au referințe (cod 1,10, numere 0,59); pre-înregistrarea `date_d1` pentru cele patru rulări de la noapte (S157) e scrisă. 1690 de teste trec. Raport: `docs/rapoarte/2026-12-03_2341_S155_date_d0.md`. Nu aștept nimic de la tine.
