@@ -16,6 +16,10 @@ Grupele (harta `lucru/laborator/harta_surse_w2.json`, scrisă de `unelte/harta_s
   se înmulțește cu `context / context_treaptă` (simbolurile pe pas rămân aceleași), `adunare` neschimbată; începuturile se
   trag ca fără opțiune (aceeași margine `context + k`), doar fereastra e tăiată la `context_treaptă + 1` (simboluri) sau
   `+ K` (bucăți). Fără opțiune: totul exact ca înainte (testat bit cu bit).
+- opțional (S169, C-187 L5d) `--qk-norm`: în fiecare strat, Q și K trec printr-un RMSNorm(d_cap) învățat (pornit la 1,
+  comun capetelor stratului) înainte de atenție; atenția refolosește greutățile lui `nn.MultiheadAttention`
+  (`in_proj_*`, `out_proj`). Parametrii noi intră în același AdamW; restul greutăților de început rămân identice.
+  Modelul salvat are în plus `straturi.<i>.qn/kn` (se încarcă doar cu `ModelDate(qk_norm=True)`). Fără opțiune: exact ca înainte.
 
 În `rezultat.json`, în plus față de `laborator_trepte`: `amestec` (ponderile cerute, pe faze) și `trase` (câte ferestre
 din fiecare grupă și părțile lor efective, pe faze și în total). Modelul DOAR în `<iesire>/model.pt` (nu în jurnal,
@@ -47,7 +51,9 @@ if str(RADACINA) not in sys.path:
 
 import numpy as np  # noqa: E402
 import torch  # noqa: E402
+import torch.nn.functional as F  # noqa: E402
 
+from module.model_gpt import _Bloc  # noqa: E402
 from module.model_trepte import ModelTrepte  # noqa: E402
 from unelte import laborator_trepte as lt  # noqa: E402
 
@@ -201,10 +207,67 @@ def fereastra_treptei(lot: int, context: int, c: int, k: int, faza: str) -> tupl
     return lot * context // c, c + (k if faza == "bucati" else 1)
 
 
+def atentie_qk(atentie: torch.nn.MultiheadAttention, h: torch.Tensor,
+               qn: torch.nn.Module | None = None, kn: torch.nn.Module | None = None) -> torch.Tensor:
+    """Atenția cauzală cu ACELEAȘI greutăți ca `nn.MultiheadAttention` (`in_proj_weight`, `in_proj_bias`, `out_proj`);
+    opțional Q și K normate (RMSNorm pe fiecare cap, S169 / C-187 L5d). Fără `qn`/`kn` = aceeași atenție ca modulul."""
+    lot, t, e = h.shape
+    capete = atentie.num_heads
+    d = e // capete
+    q, k, v = F.linear(h, atentie.in_proj_weight, atentie.in_proj_bias).chunk(3, dim=-1)
+    q, k, v = (z.view(lot, t, capete, d).transpose(1, 2) for z in (q, k, v))
+    if qn is not None and kn is not None:
+        q, k = qn(q), kn(k)
+    y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+    return atentie.out_proj(y.transpose(1, 2).reshape(lot, t, e))
+
+
+class _BlocQK(_Bloc):
+    """Blocul lui ModelGPT cu Q și K normate (straturile `qn`, `kn` se adaugă de `pune_qk_norm`); restul neschimbat."""
+
+    qn: torch.nn.RMSNorm
+    kn: torch.nn.RMSNorm
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        x = x + atentie_qk(self.atentie, self.ln1(x), self.qn, self.kn)
+        return x + self.mlp(self.ln2(x))
+
+
+def pune_qk_norm(retea: torch.nn.Module) -> int:
+    """Fiecare `_Bloc` primește o pereche RMSNorm(d_cap) pentru Q și K (greutăți 1, eps implicit, comune capetelor
+    stratului) și atenția de mai sus. Nu consumă numere aleatoare. Întoarce numărul de parametri noi."""
+    noi = 0
+    for strat in retea.straturi:  # type: ignore[union-attr]
+        if not isinstance(strat, _Bloc):
+            raise TypeError(f"strat neașteptat: {type(strat).__name__}")
+        if strat.atentie.dropout > 0:
+            raise ValueError("--qk-norm cere dropout 0 în atenție")
+        d = strat.atentie.embed_dim // strat.atentie.num_heads
+        disp = strat.atentie.in_proj_weight.device
+        strat.qn = torch.nn.RMSNorm(d, device=disp)
+        strat.kn = torch.nn.RMSNorm(d, device=disp)
+        strat.__class__ = _BlocQK
+        noi += 2 * d
+    return noi
+
+
 class ModelDate(ModelTrepte):
     """ModelTrepte cu bucla lui (aceeași rată după ceas, aceleași faze, același pas), dar cu ferestrele trase de
-    `trage(lot, generator, secunde)` și, opțional, ferestre scurte întâi (`trepte`). Clasa e doar a uneltei (nu e modul
-    înregistrat)."""
+    `trage(lot, generator, secunde)` și, opțional, ferestre scurte întâi (`trepte`) și Q/K normate (`qk_norm`, S169).
+    Clasa e doar a uneltei (nu e modul înregistrat)."""
+
+    def __init__(self, qk_norm: bool = False, **setari: Any) -> None:
+        super().__init__(**setari)
+        self.qk_norm = bool(qk_norm)
+        self.parametri_qk_norm = 0
+
+    def _construieste(self) -> None:
+        """Rețeaua ca la ModelTrepte; cu `qk_norm`, straturile primesc normarea lui Q și K ÎNAINTE de AdamW (care se
+        face în `_pregateste_reteaua`, după), deci `qn`/`kn` intră în același optimizator."""
+        super()._construieste()
+        if self.qk_norm:
+            assert self.retea is not None
+            self.parametri_qk_norm = pune_qk_norm(self.retea)
 
     def pas_optimizator(self, loturi: list[torch.Tensor], faza: str, rata: float | None = None) -> dict[str, float]:
         """Ca la ModelTrepte; doar pe ferestre mai scurte decât contextul (faza „simboluri”) lungimea se ia din
@@ -399,6 +462,8 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--martori", action="store_true", help="la sfârșit, martorii din unelte/martori_date.py")
     p.add_argument("--ferestre-trepte", default=None,
                    help="S168: „128:0.2,256:0.6” = ferestre scurte întâi, după ceas (fără: ferestrele întregi)")
+    p.add_argument("--qk-norm", action="store_true",
+                   help="S169: RMSNorm pe Q și K în fiecare strat (fără: atenția de azi, bit cu bit)")
     return p
 
 
@@ -448,7 +513,7 @@ def main(argv: list[str] | None = None) -> int:
     setari = lt.setari_model(a)
     trepte = citeste_trepte(a.ferestre_trepte, setari["context"], setari["k_bucata"]) \
         if a.ferestre_trepte is not None else None
-    model = ModelDate(**setari)
+    model = ModelDate(qk_norm=a.qk_norm, **setari)
     date = DateBucati(str(RADACINA / lt.BUCATI), str(RADACINA / lt.VALIDARE), str(RADACINA / lt.TOKENIZER))
     model.tok = TokenizerBPE.incarca(model.cale_tokenizer)
     sir = model._sirul(date)
@@ -497,6 +562,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"S155 laboratorul datelor: rețeta ({a.reteta}), {a.minute} min, K = {setari['k_bucata']}, amestec "
           f"{ponderi_1 or 'ca laborator_trepte'}{f' → {ponderi_2} de la minutul {a.minut_schimb}' if ponderi_2 else ''}, "
           f"{f'ferestre în trepte {trepte}, ' if trepte else ''}"
+          f"{f'QK-norm (+{model.parametri_qk_norm} parametri), ' if a.qk_norm else ''}"
           f"{sum(t.numel() for t in model.retea.parameters()):,} parametri, {a.dispozitiv}", flush=True)
     try:
         bucla = model.bucla_date(sir, a.minute * 60.0, trage=amestec.trage if amestec else None,
@@ -523,6 +589,7 @@ def main(argv: list[str] | None = None) -> int:
             "trepte": [{"context": c, "pana_la_fractiunea": f, "pana_la_minutul": round(f * a.minute, 4)}
                        for c, f in trepte],
             "pe_treapta": bucla.get("pe_treapta")},
+        "qk_norm": a.qk_norm, "parametri_qk_norm": model.parametri_qk_norm,
         "placa_inainte": smi_inainte, "bucla": bucla, "placa_max_nvidia_smi": placa_max if pe_placa else None,
     }
     if pe_placa:

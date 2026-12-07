@@ -323,6 +323,143 @@ def test_treptele_schimba_exact_la_20_si_60_la_suta_din_ceas(monkeypatch):
     assert {lot for _, lot in vazute} == {12, 6, 3}
 
 
+# --- S169: Q și K normate (--qk-norm) ------------------------------------------------------------------------------
+
+def _fara_qk(nume: str) -> bool:
+    return ".qn." not in nume and ".kn." not in nume
+
+
+@pytest.mark.parametrize("k", [1, 4])
+def test_fara_qk_norm_exact_ca_azi_bit_cu_bit(monkeypatch, k):
+    """(i) `qk_norm=False` = ModelTrepte, bit cu bit (aceeași sămânță → aceleași greutăți după câțiva pași, ambele faze)."""
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    setari = {"adunare_loturi": 2, "pasi_max": 4, "k_bucata": k, "minute_bucati": (0.05 if k > 1 else 0.0)}
+    azi = _gata(ModelTrepte, **setari)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(1.0))
+    r_azi = azi.bucla(sir, 1e9, samanta_loturi=5)
+    nou = _gata(ld.ModelDate, qk_norm=False, **setari)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(1.0))
+    r_nou = nou.bucla_date(sir, 1e9, trage=None, samanta_loturi=5)
+    assert all(type(s) is ld._Bloc for s in nou.retea.straturi) and nou.parametri_qk_norm == 0
+    assert r_nou["pe_faza"] == r_azi["pe_faza"] and r_nou["pierdere_finala"] == r_azi["pierdere_finala"]
+    if k > 1:
+        assert r_azi["pe_faza"]["bucati"]["pasi"] >= 1 and r_azi["pe_faza"]["simboluri"]["pasi"] >= 1
+    na, nn_ = list(azi.retea.named_parameters()), list(nou.retea.named_parameters())
+    assert [n for n, _ in na] == [n for n, _ in nn_]
+    for (_, a), (_, b) in zip(na, nn_):
+        assert torch.equal(a, b)
+    assert ld.argumente(["--reteta", "1", "--k", "4", "--minute-bucati", "1", "--iesire", "x"]).qk_norm is False
+    assert ld.argumente(["--reteta", "1", "--k", "4", "--minute-bucati", "1", "--iesire", "x", "--qk-norm"]).qk_norm
+
+
+def test_calea_noua_fara_normare_da_atentia_lui_multiheadattention():
+    """(ii) `atentie_qk` fără qn/kn = `nn.MultiheadAttention` cu masca cauzală (Q/K/V și capetele tăiate corect)."""
+    torch.manual_seed(3)
+    bloc = ld._Bloc(48, 4, 20, 0.0)
+    for p in bloc.parameters():  # greutăți ne-banale (bias-urile pornesc la 0)
+        torch.nn.init.normal_(p, 0.0, 0.2)
+    h = torch.randn(3, 20, 48)
+    for t in (1, 7, 20):
+        asteptat, _ = bloc.atentie(h[:, :t], h[:, :t], h[:, :t], attn_mask=bloc.masca[:t, :t], need_weights=False)
+        assert torch.allclose(ld.atentie_qk(bloc.atentie, h[:, :t]), asteptat, atol=1e-5), t
+
+
+def test_cu_qk_norm_greutatile_de_inceput_si_optimizatorul():
+    """(iii) greutățile de început (în afară de qn/kn) = cele fără opțiune; qn/kn pornesc la 1, primesc gradient și sunt
+    în AdamW; numărul de parametri noi = 2 × d_cap × straturi."""
+    fara = _gata(ld.ModelDate)
+    cu = _gata(ld.ModelDate, qk_norm=True)
+    d_cap = MIC["n_emb"] // MIC["n_capete"]
+    assert cu.parametri_qk_norm == 2 * d_cap * MIC["n_straturi"]
+    assert sum(p.numel() for p in cu.retea.parameters()) == \
+        sum(p.numel() for p in fara.retea.parameters()) + cu.parametri_qk_norm
+    p_fara = dict(fara.retea.named_parameters())
+    p_cu = dict(cu.retea.named_parameters())
+    assert {n for n in p_cu if _fara_qk(n)} == set(p_fara)
+    for n, p in p_fara.items():
+        assert torch.equal(p, p_cu[n]), n
+    noi = [p for n, p in p_cu.items() if not _fara_qk(n)]
+    assert len(noi) == 2 * MIC["n_straturi"] and all(torch.equal(p, torch.ones(d_cap)) for p in noi)
+    in_optimizator = {id(p) for g in cu.optimizator.param_groups for p in g["params"]}
+    assert all(id(p) in in_optimizator for p in p_cu.values())
+    assert all(type(s) is ld._BlocQK for s in cu.retea.straturi)
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    fereastra = torch.stack([sir[i : i + 17] for i in (0, 100, 200)])
+    cu.optimizator.zero_grad()
+    cu.pierdere_simboluri(fereastra[:, :16], fereastra[:, 1:]).backward()
+    assert all(p.grad is not None and p.grad.abs().sum() > 0 for p in noi)
+    cu.pas_optimizator([fereastra], "simboluri", 1e-2)
+    assert any(not torch.equal(p, torch.ones(d_cap)) for p in noi)
+    # normarea chiar schimbă ieșirea (față de același model fără ea)
+    with torch.no_grad():
+        assert not torch.allclose(_gata(ld.ModelDate, qk_norm=True).retea(fereastra[:, :16]),
+                                  fara.retea(fereastra[:, :16]))
+
+
+def test_cu_qk_norm_cauzalitatea_pe_simboluri_si_pe_bucati():
+    """(iv) schimbarea simbolului (sau a bucății) de la poziția j nu schimbă ieșirile pozițiilor < j."""
+    m = _gata(ld.ModelDate, qk_norm=True, k_bucata=4)
+    for p in m.retea.parameters():
+        torch.nn.init.normal_(p, 1.0, 0.3) if p.dim() == 1 else torch.nn.init.normal_(p, 0.0, 0.3)
+    m.retea.eval()
+    x = torch.randint(len(LITERE), (2, 16), generator=torch.Generator().manual_seed(1))
+    b = torch.randint(len(LITERE), (2, 4, 4), generator=torch.Generator().manual_seed(2))
+    with torch.no_grad():
+        for j in (1, 5, 15):
+            y = x.clone()
+            y[:, j] = (y[:, j] + 1) % len(LITERE)
+            a, c = m.retea(x), m.retea(y)
+            assert torch.allclose(a[:, :j], c[:, :j], atol=1e-6) and not torch.allclose(a[:, j], c[:, j])
+        for j in (1, 3):
+            e = b.clone()
+            e[:, j] = (e[:, j] + 1) % len(LITERE)
+            a, c = m.retea.inainte_bucati(b), m.retea.inainte_bucati(e)
+            assert torch.allclose(a[:, :j], c[:, :j], atol=1e-6) and not torch.allclose(a[:, j], c[:, j])
+
+
+@pytest.mark.parametrize("faza_bucla", ["bucati", "simboluri"])
+def test_qk_norm_merge_cu_ferestrele_in_trepte(monkeypatch, faza_bucla):
+    """(v) `qk_norm` + treptele: aceleași forme ale loturilor (12 × … / 6 × … / 3 × …, ca 48 × 129 / 24 × 257 /
+    12 × 513 la mărimea reală), fără NaN; la mărimea reală formele vin din `fereastra_treptei` (testat mai sus)."""
+    k = 4
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    m = _gata(ld.ModelDate, qk_norm=True, adunare_loturi=2, k_bucata=k,
+              minute_bucati=(1e6 if faza_bucla == "bucati" else 0.0))
+    forme: list[tuple[str, tuple[int, ...]]] = []
+    pas_vechi = m.pas_optimizator
+
+    def pas_spion(loturi, faza, rata=None):
+        forme.extend((faza, tuple(f.shape)) for f in loturi)
+        return pas_vechi(loturi, faza, rata)
+
+    monkeypatch.setattr(m, "pas_optimizator", pas_spion)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(0.25))
+    inainte = [p.detach().clone() for n, p in m.retea.named_parameters() if not _fara_qk(n)]
+    r = m.bucla_date(sir, 30.0, trage=None, samanta_loturi=5, trepte=ld.citeste_trepte("4:0.2,8:0.6", 16, k))
+    plus = k if faza_bucla == "bucati" else 1
+    assert set(forme) == {(faza_bucla, (12, 4 + plus)), (faza_bucla, (6, 8 + plus)), (faza_bucla, (3, 16 + plus))}
+    assert r["oprit"] is None and np.isfinite(r["pierdere_finala"])
+    dupa = [p for n, p in m.retea.named_parameters() if not _fara_qk(n)]
+    assert any(not torch.equal(a, b) for a, b in zip(inainte, dupa))  # qn/kn se învață și pe bucăți / pe trepte
+
+
+def test_qk_norm_salvat_se_incarca_inapoi(tmp_path):
+    """Modelul salvat are qn/kn; `ModelDate(qk_norm=True)` îl încarcă înapoi cu aceleași ieșiri."""
+    m = _gata(ld.ModelDate, qk_norm=True)
+    with torch.no_grad():
+        for n, p in m.retea.named_parameters():
+            if not _fara_qk(n):
+                p.mul_(1.5)
+    cale = m.salveaza(str(tmp_path / "model"))
+    doi = ld.ModelDate(**{**MIC, "qk_norm": True})
+    doi.incarca(cale)
+    x = torch.randint(len(LITERE), (2, 16), generator=torch.Generator().manual_seed(1))
+    m.retea.eval()
+    doi.retea.eval()
+    with torch.no_grad():
+        assert torch.equal(m.retea(x), doi.retea(x))
+
+
 # --- martorii -------------------------------------------------------------------------------------------------------
 
 def test_feliile_martorilor_sunt_fixe_si_taiate_la_text_intreg(tmp_path):
