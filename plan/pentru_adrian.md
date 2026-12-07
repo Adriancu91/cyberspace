@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 01:15 — (executant) S169 L5d (QK-norm peste L3): „la fel (în zgomot)”
+
+- La 38 min, cu L3: română **1,4964** (față de 1,5008 doar cu L3; pragul „ajută” era 1,4948), nimic stricat, martorii puțin mai buni. Confirmarea nu se rulează: **L5d nu mai adaugă nimic peste L3; C-187 e închisă**. Raport: `docs/rapoarte/2026-12-08_0115_S169_l5d_qknorm.md`. **Aștept de la tine:** nimic acum.
+
 ## 7 decembrie 2026, 23:15 — L3 confirmat (verificat); urmează ultima idee, L5d
 
 - **S168 (L3, „ferestre scurte întâi”) — GATA, verificat de mine cifră cu cifră:** româna 1,5008 și 1,5052 pe cele două semințe (înainte 1,5281 / 1,5218; pragurile 1,5221 / 1,5188), engleza, codul, numerele și fabulele toate mai bune. Cel mai mare câștig de până acum la 38 min (în medie −0,022). Placa max 6.055 MB / 64 °C, teste 1718 trec.
