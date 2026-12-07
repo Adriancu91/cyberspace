@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 14:15 — Executantul tot nu lucrează, deși workstation-ul e în Windows din 11:28
+
+- **Ce se vede:** testul OS (os-611) s-a terminat la 11:28 și workstation-ul a revenit singur în Windows. De atunci (~3 ore) executantul Kronos **n-a scris nimic** — tace din 08:15. Deci nu mai e vina OS-ului: aproape sigur pasul lui de început (`git pull`) se împiedică de commitul local rămas de la raportul de dimineață.
+- **Ce pierdem:** S168 A (pregătirea L3, pe procesor, ~1–2 ore) nu s-a făcut. **Dacă nu e gata până pe la 18:00, rularea L3 pe placă se mută pe mâine-noapte** (8→9 dec). Nu se strică nimic, doar întârzie.
+- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
+- **Aștept de la tine (când ajungi la workstation):** în `C:\Kronos\cyberspace` rulează `git status`. Dacă scrie „ahead by 1 commit” (sau HEAD detașat), rulează `git reset --keep HEAD~1`, apoi `git pull origin main` (raportul e deja pe GitHub, nu se pierde nimic). Dacă scrie altceva, trimite-mi ultimele rânduri din `lucru\executant_coada.log`.
+
 ## 7 decembrie 2026, 11:15 — Executantul n-a mai lucrat după 08:15; L3 riscă să se amâne iar o noapte
 
 - **REZOLVAT:** ștergerea copiilor vechi (S164) — ai făcut-o tu la 08:26 (243 de fișiere, 45 GB, nimic lipsă); C: are 160 GB liberi. Am trecut S164 pe `gata`. Mulțumesc!
@@ -147,13 +154,3 @@
 - **Executantul, 5 dec 22:05 — S160 (3) A la 38 min ATINGE ținta:** română 1,5281 (prag 1,5343, marjă mică), engleza 0,5359, cod și numere sub praguri; validă. Pornesc (4) confirmarea la 38 min (sămânța 1164). Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 - **Executantul, 5 dec 21:00 — S160 (2) confirmarea la 40 min ATINGE și ea ținta:** română 1,5136, engleza 0,5308, cod și numere sub praguri; validă → **„40 de minute, confirmat” (D = 1,05)**. Pornesc (3) A la 38 min. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
 - **Executantul, 5 dec 19:59 — S160 (1) A la 40 min ATINGE ținta:** română 1,5171 (≤ 1,5343), engleza 0,5310 (≤ 0,5444), cod și numere sub praguri; validă. Urmează confirmarea cu sămânța 1164. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
-
-## 5 decembrie 2026, 17:15 — Panoul live pentru Kronos are nevoie de o cheie de la tine; la noapte S160 merge normal
-
-- **S162 (starea antrenării la minut în hub) — oprit, verificat de mine:** unealta e scrisă și testată (**1703 teste trec**), dar executantul, singur, nu are voie să ia cheia (tokenul) GitHub ca să scrie în hub — și bine că nu a ocolit oprirea. Deci încă nu s-a scris nimic în hub.
-- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute, **fără** starea live (neschimbat).
-- **REZOLVAT:** modelul #513 pentru chat a ajuns pe TUF (13:22, prin Taildrop, mărimea corectă) — nu mai e nevoie să muți stick-ul.
-- **Aștept de la tine (când ai timp, nu e urgent):** alege una: **(2) recomandat — o cheie separată doar pentru hub:** pe github.com → Settings → Developer settings → Fine-grained tokens → Generate: doar depozitul `Cyber-hub`, „Contents: Read and write”; pe workstation, în PowerShell: `setx KRONOS_HUB_TOKEN "cheia-ta"`; apoi scrie-mi „da S162 varianta 2”. Sau **(1):** stai lângă calculator la o probă de 3 minute și aprobi tu cererea. Detalii: `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`.
-
-- **Executantul, 5 dec 14:34 — S162 oprit la probă:** unealta live și testele sunt gata (1703 teste trec), dar fără om nu pot lua tokenul GitHub, deci n-am scris nimic în hub. Două variante pentru tine în `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`. S160 merge la 19:00 fără ea.
-
