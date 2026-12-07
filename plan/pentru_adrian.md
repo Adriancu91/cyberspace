@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 11:15 — Executantul n-a mai lucrat după 08:15; L3 riscă să se amâne iar o noapte
+
+- **REZOLVAT:** ștergerea copiilor vechi (S164) — ai făcut-o tu la 08:26 (243 de fișiere, 45 GB, nimic lipsă); C: are 160 GB liberi. Am trecut S164 pe `gata`. Mulțumesc!
+- **Problema:** între 08:09 și ~10:16 workstation-ul a fost în Windows, iar S168 A (pregătirea L3, pe procesor, aprobată) trebuia să pornească. Executantul **n-a scris nimic după 08:15**. Cauza probabilă: commitul local rămas de la raportul de dimineață îi încurcă primul pas (`git pull`) — raportul te avertiza de asta.
+- Acum workstation-ul e în testul OS (os-611, pornit de centru la 10:16; primele 2 rânduri gata); revine singur în Windows.
+- **Dacă S168 A nu e gata până la ~18:00, rularea L3 de pe placă se mută iar pe mâine-noapte.**
+- **Hub:** centrul a cerut fiecărui proiect pașii până la mutarea definitivă în OS; am scris partea Kronos în `stare/kronos.md` (estimare: ~5–9 zile de lucru după ce OS-ul poate antrena cu date reale de pe disc; încredere mică–medie).
+- **Aștept de la tine:** când workstation-ul e înapoi în Windows, în `C:\Kronos\cyberspace` rulează: `git status`. Dacă scrie că ești „ahead” cu 1 commit sau pe HEAD detașat cu commitul raportului, rulează `git reset --keep HEAD~1` și apoi `git pull origin main` (raportul e deja pe GitHub, nu se pierde). Sau uită-te în `lucru\executant_coada.log` la ultimele rânduri și trimite-mi ce scrie.
+
 ## 7 decembrie 2026, 08:15 — Workstation-ul e înapoi; ștergerea copiilor vechi te așteaptă pe tine (greșeala mea)
 
 - **REZOLVAT:** workstation-ul e din nou în Windows (pornit de tine la 08:09); executantul Kronos lucrează iar.
@@ -148,10 +157,3 @@
 
 - **Executantul, 5 dec 14:34 — S162 oprit la probă:** unealta live și testele sunt gata (1703 teste trec), dar fără om nu pot lua tokenul GitHub, deci n-am scris nimic în hub. Două variante pentru tine în `docs/rapoarte/2026-12-05_1434_S162_live_hub.md`. S160 merge la 19:00 fără ea.
 
-## 5 decembrie 2026, 14:15 — Ai spus „Da” la starea live: executantul o pregătește azi
-
-- **S162 — aprobat de tine (12:25), trecut în coadă:** azi după-amiază, pe procesor (fără placă), executantul face unealta care trimite la fiecare minut, cât antrenează, un fișier mic cu progresul în hub (pe o ramură separată), pentru panoul tău; o încearcă 3 minute cu date false și scrie raportul. Dacă e gata înainte de 18:45, merge deja la noaptea S160; dacă nu, S160 pornește oricum la 19:00, fără ea.
-- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute (neschimbat).
-- În hub: la C-179 am confirmat ferestrele Windows pentru Kronos (noaptea 19:00–06:00, doar în nopțile cu antrenare).
-- Executantul: ultimul commit 10:20 (S161); ziua nu avea treabă pe placă — totul în regulă.
-- **Aștept de la tine:** nimic nou. (Rămas: când ești la TUF, pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.)
