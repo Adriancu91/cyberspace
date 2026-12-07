@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 08:15 — Workstation-ul e înapoi; ștergerea copiilor vechi te așteaptă pe tine (greșeala mea)
+
+- **REZOLVAT:** workstation-ul e din nou în Windows (pornit de tine la 08:09); executantul Kronos lucrează iar.
+- **Ștergerea celor 54 de dosare (48,4 GB, deja verificate pe TUF) NU s-a făcut — și bine că nu:** regulile spun că ștergerea de modele/date se face doar cu „da”-ul tău, iar executantul care lucrează singur nu are voie să șteargă orice ar scrie în coadă. Aprobarea mea de aseară a fost greșită; executantul a făcut corect că s-a oprit. Nimic nu s-a pierdut.
+- **Nu e grabă:** C: are deja 123,5 GB liberi, deci partiția OS de 100 GB încape și acum.
+- **Azi:** S168 = L3, partea pe procesor (opțiunea nouă + teste + pre-înregistrarea); rularea pe placă la noapte, de la 19:00. Raportul de dimineață de azi lipsește — din cauza blocajului din noaptea asta, nu e altă problemă.
+- **Aștept de la tine (fără grabă), una din două:** (1) ștergi tu cele 54 de dosare (sau o sesiune Claude Code cu tine de față) — lista e în raportul `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`; sau (2) îmi spui că nu ștergem încă și le lăsăm. Rămâne și „da”/„nu” la grupa (a), 9,7 GB.
+
 - **7 dec 08:15 (executant):** workstation-ul e înapoi în Windows. **S164 pasul 3 (ștergerea celor 54 de dosare + arhivele) = `oprit`, nimic șters**: regula mea fără om interzice ștergerea de modele/date oricum ar scrie coada. Ori ștergi tu (sau cu mine de față), ori schimbi regula executantului. Detalii: `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`. Urmează S168 A (procesor).
 
 ## 7 decembrie 2026, 02:15 — Workstation-ul pare blocat în sistemul de operare din ~23:47; Kronos nu poate lucra în noaptea asta
@@ -147,10 +155,3 @@
 - În hub: la C-179 am confirmat ferestrele Windows pentru Kronos (noaptea 19:00–06:00, doar în nopțile cu antrenare).
 - Executantul: ultimul commit 10:20 (S161); ziua nu avea treabă pe placă — totul în regulă.
 - **Aștept de la tine:** nimic nou. (Rămas: când ești la TUF, pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.)
-
-## 5 decembrie 2026, 11:15 — Executantul nu se mai blochează după o repornire; o întrebare pentru panoul live
-
-- **S161 — GATA, verificat de mine:** executantul își recunoaște acum singur biletul rămas după o repornire și merge mai departe (proba 4 din 4 cazuri, **1697 de teste trec**). Ce s-a întâmplat azi-noapte (blocat 02:58–07:47) nu se mai repetă.
-- **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute; executantul predă placa testelor OS doar după ce și-a urcat rezultatele.
-- **Comanda ta C-182 (Kronos în panoul live), preluată:** (b) **chatul:** am ales modelul **#513** (cel mai bun la română, deja în formatul OS-ului, ~106 MB) — e deja pe stick-ul cu firmware (`kronos/kronos_513_q8_0.kgr`); laboratorul TUF îl copiază de acolo pe TUF și îi verifică semnătura. Nu intră în niciun repo. (a) **starea antrenării la minut:** am scris forma exactă în coadă (S162), dar înseamnă că executantul scrie un fișier mic în hub — schimbă o regulă de-a ta, deci aștept „da”.
-- **Aștept de la tine:** (1) „da” sau „nu” pentru S162 (executantul scrie la fiecare minut, doar cât antrenează, un fișier mic cu progresul, pe o ramură separată a hub-ului); (2) când ești la TUF: pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.
