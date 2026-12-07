@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **7 dec 08:15 (executant):** workstation-ul e înapoi în Windows. **S164 pasul 3 (ștergerea celor 54 de dosare + arhivele) = `oprit`, nimic șters**: regula mea fără om interzice ștergerea de modele/date oricum ar scrie coada. Ori ștergi tu (sau cu mine de față), ori schimbi regula executantului. Detalii: `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`. Urmează S168 A (procesor).
+
 ## 7 decembrie 2026, 02:15 — Workstation-ul pare blocat în sistemul de operare din ~23:47; Kronos nu poate lucra în noaptea asta
 
 - **Ce se vede:** după L1 (gata 23:08), workstation-ul a intrat în testul sistemului de operare (os-611) la ~23:14. Testul n-a rulat nimic (lista era goală), iar agentul din sistemul de operare **a tăcut de la 23:47**. Executantul Kronos n-a mai scris nimic de 3 ore, pentru că rulează doar în Windows.
