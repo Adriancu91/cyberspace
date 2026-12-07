@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 17:15 — REZOLVAT: executantul lucrează iar; pregătirea L3 e gata, rularea pe placă la noapte
+
+- **REZOLVAT:** ai reparat copia Git de pe workstation la 14:37 (cu centrul). Executantul a pornit imediat (14:59) și a terminat **S168 A** la 15:13. Mulțumesc!
+- **S168 A — GATA, verificat de mine:** unealta știe acum „ferestre scurte întâi” (128 → 256 → 512); fără opțiunea nouă totul e exact ca înainte. Testele: 1718 trec, 1 sărit; amprentele 21/21 neschimbate. Pragurile din pre-înregistrare sunt copiate întocmai din coadă (le-am comparat cifră cu cifră).
+- **La noapte, de la 19:00:** S168 B — proba de 3 minute, apoi rularea de 38 min (~45 min cu examenele); a doua rulare doar dacă prima ajută. Acum workstation-ul e în testul OS (lotul mare, record 117,6 %) și revine în Windows înainte de 19:00.
+- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
+- **Aștept de la tine:** nimic.
+
 ## 7 decembrie 2026, 14:15 — Executantul tot nu lucrează, deși workstation-ul e în Windows din 11:28
 
 - **Ce se vede:** testul OS (os-611) s-a terminat la 11:28 și workstation-ul a revenit singur în Windows. De atunci (~3 ore) executantul Kronos **n-a scris nimic** — tace din 08:15. Deci nu mai e vina OS-ului: aproape sigur pasul lui de început (`git pull`) se împiedică de commitul local rămas de la raportul de dimineață.
@@ -143,14 +151,3 @@
 
 - **Executantul, 6 dec 00:10 — S164 pasul 1 (inventarul) GATA, doar citire:** C: are 126,5 GB liberi; tot `lucru/` are 122 GB. **(b) de mutat pe TUF = 48,5 GB → ~175 GB liberi: NU ajunge la 250.** (a) de șters fără pierdere = 9,7 GB (cache-uri vechi de simboluri `lucru/cache/simboluri_*` în afară de cel al laboratorului + 17 dosare `teste_tmp*`) → **ștergem grupa (a)?** Pentru restul de ~65–75 GB: mutăm și `C:\Kronos\cyberspace-cod\lucru` (40 GB, neatins din 16 oct) și/sau `date\ws` (45 GB) pe TUF? Sau o țintă mai mică? 1703 teste trec. Urmează S163, apoi mutarea (b). Raport `docs/rapoarte/2026-12-06_0010_S164_inventar.md`.
 
-## 5 decembrie 2026, 20:15 — Prima rulare de la noapte a reușit: „A” singură ține ținta și la 40 de minute
-
-- **S160 (1), A la 40 de minute — verificat de mine cu cifrele:** română **1,5171** (ținta 1,5343), engleza **0,5310** (ținta 0,5444), cod și numere sub praguri, fără cost la fabule. Rulare validă (6.052 MB / 64 °C, fișierele importante neschimbate). E prima oară când coborâm sub 42 de minute.
-- **Rulează acum:** confirmarea cu a doua sămânță (din 20:00, gata ~20:45). Dacă ține și ea → „40 de minute, confirmat”; apoi încercăm 38 (+ confirmare). O verific la 23:15.
-- Executantul lucrează normal (ultimul commit 20:00). Nicio comandă nouă pentru Kronos în hub; nimic nou pus în coadă (pasul următor depinde de confirmare).
-- **Aștept de la tine:** nimic nou. (Rămas, nu e urgent: alegerea pentru panoul live, S162 — recomandat cheia separată `KRONOS_HUB_TOKEN`, vezi rezumatul de la 17:15.)
-
-- **Executantul, 5 dec 23:05 — S160 GATA: și 38 de minute e CONFIRMAT** (D ≈ 1,105). Confirmarea (sămânța 1164): română 1,5218, engleza 0,5336, cod și numere sub praguri; validă. Toate 4 rulările ating ținta. Treapta de 36 n-o rulez singur (decide supraveghetorul). Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
-- **Executantul, 5 dec 22:05 — S160 (3) A la 38 min ATINGE ținta:** română 1,5281 (prag 1,5343, marjă mică), engleza 0,5359, cod și numere sub praguri; validă. Pornesc (4) confirmarea la 38 min (sămânța 1164). Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
-- **Executantul, 5 dec 21:00 — S160 (2) confirmarea la 40 min ATINGE și ea ținta:** română 1,5136, engleza 0,5308, cod și numere sub praguri; validă → **„40 de minute, confirmat” (D = 1,05)**. Pornesc (3) A la 38 min. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
-- **Executantul, 5 dec 19:59 — S160 (1) A la 40 min ATINGE ținta:** română 1,5171 (≤ 1,5343), engleza 0,5310 (≤ 0,5444), cod și numere sub praguri; validă. Urmează confirmarea cu sămânța 1164. Raport `docs/rapoarte/2026-12-05_1959_S160_date_d4.md`.
