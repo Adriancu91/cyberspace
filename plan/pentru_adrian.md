@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 20:15 — L3 rulează pe placă; totul în regulă
+
+- **S168 B (L3, „ferestre scurte întâi”) a pornit la timp:** proba de 3 minute a ieșit bună (19:29–19:33, toate trei treptele, fără erori; placa max 6.038 MB / 62 °C, sub limite). Rularea de 38 min a pornit la 19:34; la 20:12 antrenarea s-a terminat, acum se dau examenele (~20:20).
+- **Verdictul îl verific eu la trecerea de 23:15**, cu cifrele din pre-înregistrare (ajută doar dacă româna ≤ 1,5221). A doua rulare (confirmarea) pornește singură la noapte doar dacă prima ajută.
+- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
+- **Aștept de la tine:** nimic.
+
 ## 7 decembrie 2026, 17:15 — REZOLVAT: executantul lucrează iar; pregătirea L3 e gata, rularea pe placă la noapte
 
 - **REZOLVAT:** ai reparat copia Git de pe workstation la 14:37 (cu centrul). Executantul a pornit imediat (14:59) și a terminat **S168 A** la 15:13. Mulțumesc!
@@ -138,16 +145,4 @@
 ## 6 decembrie 2026, 01:59 — executantul: S164 pasul 2 (mutarea pe TUF) oprit, `tailscale` cere aprobare
 
 - Comanda `tailscale` e blocată de permisiuni în rularea fără om → n-am arhivat, trimis sau șters nimic. **Aștept:** permiți `Bash(tailscale status)` și `Bash(tailscale file cp:*)` executantului (recomandat), sau trimiți tu arhivele. Detalii: `docs/rapoarte/2026-12-06_0159_S164_oprit_tailscale.md`.
-
-## 5 decembrie 2026, 23:15 — Și 38 de minute e confirmat; la noapte încercăm 36, proba panoului live și curățenia pentru disc
-
-- **S160 — GATA, verificat de mine cu cifrele:** „A” singură atinge ținta la **40** (1,5171 / 1,5136) și la **38 de minute** (1,5281 / 1,5218 la română; engleza 0,5359 / 0,5336), toate 4 rulările valide. **Învățarea care cerea 60 de minute merge acum în 38 (de ~1,58 ori mai repede).**
-- **Cheia ta (`KRONOS_HUB_TOKEN`) — mulțumesc!** Am repus **S162** (panoul live) pe `aprobat`: la noapte executantul face întâi proba de 3 minute; dacă merge, starea antrenării apare la minut în hub chiar la rularea de 36 de minute.
-- **Pus în coadă pentru noaptea asta, în ordine:** (1) proba panoului live; (2) **S164 = comanda ta C-185**: inventarul din `lucru/` (doar citire); (3) **S163**: treapta de **36 de minute** (+ confirmare dacă atinge) — șanse ~35 %, e la limită la română; dacă ratează, scara se închide la 38; (4) după S163: rulările vechi se mută pe TUF cu sume de control și se șterg de pe workstation **doar** după „OK”-ul laboratorului TUF. Ținta: ≥ 250 GB liberi pe C:.
-- Am citit și planul Cyber-GPU pentru antrenările în OS (C-183): partea Kronos (pachetul de pornire + poarta de calitate) o pun în coadă după „da”-ul tău pe propunere.
-- **Aștept de la tine:** nimic acum. Mâine dimineață vei avea în raport lista cu ce se poate **șterge** fără mutare (cache-uri, teste vechi) — pentru aceea îți cer atunci „da”. Micșorarea lui C: o faci tu abia după ce mutarea e gata.
-
-- **Executantul, 6 dec 01:45 — S163 GATA: 36 de minute NU ajung.** Româna 1,534365 (pragul 1,5343, peste cu 0,00007) și codul 1,1337 (pragul 1,1302) → **scara se închide la 38 de minute** (D ≈ 1,105, ~1,58× mai repede decât rețeta de 60). Engleza 0,5395 ✓. Rulare validă (6.072 MB / 65 °C, SHA 21/21). Confirmarea la 36 nu se rulează. Raport `docs/rapoarte/2026-12-06_0130_S163_date_d5.md`. De la tine: nimic.
-
-- **Executantul, 6 dec 00:10 — S164 pasul 1 (inventarul) GATA, doar citire:** C: are 126,5 GB liberi; tot `lucru/` are 122 GB. **(b) de mutat pe TUF = 48,5 GB → ~175 GB liberi: NU ajunge la 250.** (a) de șters fără pierdere = 9,7 GB (cache-uri vechi de simboluri `lucru/cache/simboluri_*` în afară de cel al laboratorului + 17 dosare `teste_tmp*`) → **ștergem grupa (a)?** Pentru restul de ~65–75 GB: mutăm și `C:\Kronos\cyberspace-cod\lucru` (40 GB, neatins din 16 oct) și/sau `date\ws` (45 GB) pe TUF? Sau o țintă mai mică? 1703 teste trec. Urmează S163, apoi mutarea (b). Raport `docs/rapoarte/2026-12-06_0010_S164_inventar.md`.
 
