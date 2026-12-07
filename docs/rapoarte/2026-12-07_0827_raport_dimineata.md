@@ -63,5 +63,6 @@ Noaptea asta n-a fost examen de conversație. Ultimele examene de conversație s
 4. Opțional, rămase de la zilele trecute:
    - calculatorul tot nu e pe nicio ramură Git („HEAD detașat”, din 17 noiembrie). Din cauza asta, actualizarea automată de la începutul raportului (`git pull`) a dat iar eroare azi;
    - fișierul rătăcit `--help` din rădăcina proiectului se poate șterge.
+5. **Adăugat la 08:30, de la mine:** am urcat raportul pe GitHub (b8fe219) fără să ating copia locală, dar înainte de asta făcusem din greșeală și un commit local cu același raport (peste 2ee88c1). Comanda care l-ar scoate (`git reset --keep HEAD~1`) cere aprobare, așa că l-am lăsat. Dacă actualizarea executantului (`git pull`) se împiedică de el, rulează în `C:\Kronos\cyberspace`: `git reset --keep HEAD~1`, apoi `git pull origin main`. Raportul nu se pierde, pentru că e deja pe GitHub.
 
 Nimic nu arată stricat în Kronos: rularea din noapte e validă și niciun test n-a picat. Singura problemă e că workstation-ul a rămas blocat în sistemul de operare.
