@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 02:15 — Workstation-ul pare blocat în sistemul de operare din ~23:47; Kronos nu poate lucra în noaptea asta
+
+- **Ce se vede:** după L1 (gata 23:08), workstation-ul a intrat în testul sistemului de operare (os-611) la ~23:14. Testul n-a rulat nimic (lista era goală), iar agentul din sistemul de operare **a tăcut de la 23:47**. Executantul Kronos n-a mai scris nimic de 3 ore, pentru că rulează doar în Windows.
+- **Ce pierdem:** ștergerea copiilor vechi (S164 pasul 3) și L3 (S168) așteaptă. L3 pe placă poate porni până la 06:00; dacă nu, merge mâine-seară de la 19:00 — nu se strică nimic, doar întârzie o zi.
+- **Bine de știut:** laboratorul TUF a terminat combinațiile (#94, 2 semințe): „smear” (R4) **nu** ajută → scos; ordinea rămâne **L3, apoi L5d** (câștig mic, opțional).
+- **Aștept de la tine:** când ești la calculator, uită-te la workstation: dacă e tot în sistemul de operare (sau înghețat), **repornește-l în Windows**. Atât; executantul continuă singur.
+
 ## 6 decembrie 2026, 23:15 — L1 nu ajută (verificat); arhiva e întreagă pe TUF → ștergem copiile de pe workstation; urmează L3
 
 - **S167 (L1) — GATA, verificat de mine:** română 1,5229, pragul pentru „ajută” era 1,5221 → **la fel, în zgomot**; nimic nu s-a stricat, rularea e validă. Rețeta Kronos avea deja forma câștigătoare, deci L1 se închide pentru Kronos.
@@ -145,11 +152,3 @@
 - **La noapte (de la 19:00):** S160 — învățarea cu „A” singură în 40, apoi 38 de minute; executantul predă placa testelor OS doar după ce și-a urcat rezultatele.
 - **Comanda ta C-182 (Kronos în panoul live), preluată:** (b) **chatul:** am ales modelul **#513** (cel mai bun la română, deja în formatul OS-ului, ~106 MB) — e deja pe stick-ul cu firmware (`kronos/kronos_513_q8_0.kgr`); laboratorul TUF îl copiază de acolo pe TUF și îi verifică semnătura. Nu intră în niciun repo. (a) **starea antrenării la minut:** am scris forma exactă în coadă (S162), dar înseamnă că executantul scrie un fișier mic în hub — schimbă o regulă de-a ta, deci aștept „da”.
 - **Aștept de la tine:** (1) „da” sau „nu” pentru S162 (executantul scrie la fiecare minut, doar cât antrenează, un fișier mic cu progresul, pe o ramură separată a hub-ului); (2) când ești la TUF: pune stick-ul cu firmware în TUF, ca laboratorul să copieze modelul #513 pentru chat.
-
-## 5 decembrie 2026, 08:15 — REZOLVAT: executantul merge iar; 40 de minute n-a ajuns, la noapte încercăm cu „A” singură
-
-- **REZOLVAT:** după ce ai șters biletul (07:47), executantul a urcat rezultatul S159 (08:08); raportul de dimineață e la locul lui; **1697 de teste trec, 0 picate**. Mulțumesc!
-- **S159 — GATA, verificat de mine cu cifrele:** A + C la 40 de minute: româna foarte bună (1,4802), dar engleza 0,5466, peste prag (0,5444) → **nu atinge ținta**. Rulare validă. Concluzie: amestecul A + C ține ținta doar la 42 de minute.
-- **Pus în coadă (aprobat de mine, în granițe):** **S161**, azi ziua, pe procesor: repar biletul executantului, ca o repornire să nu-l mai blocheze (varianta (b) din raportul de dimineață); plus o regulă nouă: executantul predă placa testelor OS **doar după** ce și-a urcat rezultatele (varianta (a)). **S160**, la noapte: aceeași scară, dar cu **A singură** (schimbarea care nu atinge engleza): 40 de minute + confirmare, apoi 38 + confirmare. Șanse bune (~70–85 %) să coborâm sub 42.
-- Am văzut C-179 (workstation pe OS-ul nostru): în hub am scris că Kronos are nevoie de Windows **noaptea, 19:00–06:00** (cât rulează antrenările), până se antrenează în OS.
-- **Aștept de la tine:** nimic. (Opțional, rămas: `git -c core.editor=true rebase --continue` în `C:\Kronos\cyberspace`.)
