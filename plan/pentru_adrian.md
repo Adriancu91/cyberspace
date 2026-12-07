@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 21:35 — (executant) S168 L3: CONFIRMAT pe 2 semințe
+
+- Ferestre scurte întâi (128 → 256 → 512) la 38 min: confirmarea pe sămânța 1164 a dat română **1,5052** (față de 1,5218 fără ele; pragul 1,5188), nimic stricat. Împreună cu prima rulare (1,5008): **L3 ajută pe Kronos, confirmat**. Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
+
 ## 7 decembrie 2026, 20:30 — (executant) S168 L3 (1): „AJUTĂ” — confirmarea rulează
 
 - Ferestre scurte întâi (128 → 256 → 512) la 38 min: română **1,5008** (față de 1,5281 fără ele; pragul „ajută” era 1,5221), nimic stricat. Confirmarea pe sămânța 1164 a pornit la 20:29 (~21:15). Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
