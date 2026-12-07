@@ -217,6 +217,112 @@ def test_cu_amestec_ferestrele_vin_din_tragere():
     assert am.descriere()["trase_total"]["pe_grupe"]["cod"] == 18
 
 
+# --- S168: ferestrele în trepte (--ferestre-trepte) ----------------------------------------------------------------
+
+class _Ceas:
+    """Ceas simulat pentru `time.perf_counter`: fiecare citire avansează cu `pas` secunde."""
+
+    def __init__(self, pas: float) -> None:
+        self.t, self.pas = 0.0, pas
+
+    def __call__(self) -> float:
+        self.t += self.pas
+        return self.t
+
+
+@pytest.mark.parametrize("k", [1, 4])
+def test_fara_trepte_exact_ca_azi_bit_cu_bit(monkeypatch, k):
+    """(i) `trepte=None` (și pasul suprascris în ModelDate) = ModelTrepte: aceleași ferestre, aceleași greutăți."""
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    setari = {"adunare_loturi": 2, "pasi_max": 4, "k_bucata": k, "minute_bucati": (0.05 if k > 1 else 0.0)}
+    # ceas simulat (1 s pe citire), bucăți 3 s: primul pas pe bucăți, apoi pe simboluri (ambele faze)
+    azi = _gata(ModelTrepte, **setari)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(1.0))
+    r_azi = azi.bucla(sir, 1e9, samanta_loturi=5)
+    nou = _gata(ld.ModelDate, **setari)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(1.0))
+    r_nou = nou.bucla_date(sir, 1e9, trage=None, samanta_loturi=5, trepte=None)
+    assert "pe_treapta" not in r_nou and r_nou["pe_faza"] == r_azi["pe_faza"]
+    if k > 1:
+        assert r_azi["pe_faza"]["bucati"]["pasi"] >= 1 and r_azi["pe_faza"]["simboluri"]["pasi"] >= 1
+    assert r_nou["pasi"] == r_azi["pasi"] == 4 and r_nou["simboluri_vazute"] == r_azi["simboluri_vazute"]
+    assert r_nou["pierdere_finala"] == r_azi["pierdere_finala"]
+    for a, b in zip(azi.retea.parameters(), nou.retea.parameters()):
+        assert torch.equal(a, b)
+    # și argumentele: fără opțiune, nimic nou în afară de cheia goală
+    assert ld.argumente(["--reteta", "1", "--k", "4", "--minute-bucati", "1", "--iesire", "x"]).ferestre_trepte is None
+
+
+def test_forma_loturilor_pe_trepte_la_marimea_reala():
+    """(ii) lot 12, context 512, K 4: 48 × 129 / 24 × 257 / 12 × 513 (simboluri), + K la bucăți; simboluri pe pas egale."""
+    asteptat = {("simboluri", 128): (48, 129), ("simboluri", 256): (24, 257), ("simboluri", 512): (12, 513),
+                ("bucati", 128): (48, 132), ("bucati", 256): (24, 260), ("bucati", 512): (12, 516)}
+    for (faza, c), forma in asteptat.items():
+        lot, lung = ld.fereastra_treptei(12, 512, c, 4, faza)
+        assert (lot, lung) == forma
+        assert lot * c == 12 * 512
+    assert ld.citeste_trepte("128:0.2,256:0.6", 512, 4) == [(128, 0.2), (256, 0.6)]
+    for gresit in ("128", "100:0.2", "512:0.2", "256:0.2,128:0.6", "128:0.6,256:0.2", "128:0", "128:1.5", "130:0.2", ""):
+        with pytest.raises(ValueError):
+            ld.citeste_trepte(gresit, 512, 4)
+    with pytest.raises(SystemExit):
+        ld.argumente(["--reteta", "1", "--k", "4", "--minute-bucati", "1", "--iesire", "x", "--ferestre-trepte", "100:0.2"])
+
+
+@pytest.mark.parametrize("faza_bucla", ["bucati", "simboluri"])
+def test_forma_loturilor_in_bucla_si_simbolurile_pe_pas(monkeypatch, faza_bucla):
+    """(ii) în buclă (model mic: context 16, lot 3, K 4, treptele 4 → 8 → 16): forma fiecărui lot pe treaptă și pe fază,
+    simbolurile pe pas = adunare × lot × context, fără NaN."""
+    k = 4
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    m = _gata(ld.ModelDate, adunare_loturi=2, k_bucata=k, minute_bucati=(1e6 if faza_bucla == "bucati" else 0.0))
+    forme: list[tuple[str, tuple[int, ...]]] = []
+    pas_vechi = m.pas_optimizator
+
+    def pas_spion(loturi, faza, rata=None):
+        forme.extend((faza, tuple(f.shape)) for f in loturi)
+        return pas_vechi(loturi, faza, rata)
+
+    monkeypatch.setattr(m, "pas_optimizator", pas_spion)
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(0.25))
+    r = m.bucla_date(sir, 30.0, trage=None, samanta_loturi=5, trepte=ld.citeste_trepte("4:0.2,8:0.6", 16, k))
+    plus = k if faza_bucla == "bucati" else 1
+    permise = {(faza_bucla, (12, 4 + plus)), (faza_bucla, (6, 8 + plus)), (faza_bucla, (3, 16 + plus))}
+    assert set(forme) == permise  # toate trei treptele, doar formele lor
+    pe_t = r["pe_treapta"]
+    assert set(pe_t) == {"4", "8", "16"} and all(t["pasi"] > 0 for t in pe_t.values())
+    for t in pe_t.values():
+        assert t["simboluri"] == t["pasi"] * 2 * 3 * 16 and t[f"pasi_{faza_bucla}"] == t["pasi"]
+    assert r["simboluri_vazute"] == r["pasi"] * 2 * 3 * 16 == sum(t["simboluri"] for t in pe_t.values())
+    assert r["oprit"] is None and np.isfinite(r["pierdere_finala"])
+
+
+def test_treptele_schimba_exact_la_20_si_60_la_suta_din_ceas(monkeypatch):
+    """(iii) contextul după ceas: < 20 % → 128, < 60 % → 256, apoi 512; în buclă (ceas simulat) fiecare pas e pe
+    treapta ceasului de la începutul lui (lotul tras spune treapta)."""
+    trepte = [(128, 0.2), (256, 0.6)]
+    buget = 38 * 60.0
+    for secunde, c in ((0.0, 128), (0.2 * buget - 1e-9, 128), (0.2 * buget, 256), (0.6 * buget - 1e-9, 256),
+                       (0.6 * buget, 512), (buget, 512)):
+        assert ld.context_dupa_ceas(trepte, secunde, buget, 512) == c, secunde
+    assert ld.context_dupa_ceas(None, 0.0, buget, 512) == 512
+
+    sir = torch.randint(len(LITERE), (3000,), generator=torch.Generator().manual_seed(9))
+    m = _gata(ld.ModelDate, adunare_loturi=1, k_bucata=4, minute_bucati=1e6)
+    vazute: list[tuple[float, int]] = []
+
+    def trage(lot, generator, secunde):
+        vazute.append((secunde, lot))
+        return torch.randint(3000 - 16 - 4, (lot,), generator=generator)
+
+    monkeypatch.setattr(ld.time, "perf_counter", _Ceas(0.1))
+    m.bucla_date(sir, 20.0, trage=trage, samanta_loturi=5, trepte=ld.citeste_trepte("4:0.2,8:0.6", 16, 4))
+    assert vazute
+    for secunde, lot in vazute:
+        assert lot == (12 if secunde < 4.0 else 6 if secunde < 12.0 else 3), (secunde, lot)
+    assert {lot for _, lot in vazute} == {12, 6, 3}
+
+
 # --- martorii -------------------------------------------------------------------------------------------------------
 
 def test_feliile_martorilor_sunt_fixe_si_taiate_la_text_intreg(tmp_path):

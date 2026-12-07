@@ -11,6 +11,11 @@ Grupele (harta `lucru/laborator/harta_surse_w2.json`, scrisă de `unelte/harta_s
   start); fereastra (context + k simboluri) nu trece granița unei surse. Grupele lipsă din `--amestec` au ponderea 0;
   suma ponderilor trebuie să fie 1 (± 1e-6);
 - opțional `--amestec-2 …` și `--minut-schimb M`: de la minutul M (pe ceasul buclei) se trage după al doilea amestec.
+- opțional (S168, C-187 L3) `--ferestre-trepte 128:0.2,256:0.6`: ferestre SCURTE întâi, după ceasul buclei (ca rata și
+  faza): context 128 cât timp ceasul e sub 20 % din buget, 256 sub 60 %, apoi contextul întreg. Pe fiecare treaptă lotul
+  se înmulțește cu `context / context_treaptă` (simbolurile pe pas rămân aceleași), `adunare` neschimbată; începuturile se
+  trag ca fără opțiune (aceeași margine `context + k`), doar fereastra e tăiată la `context_treaptă + 1` (simboluri) sau
+  `+ K` (bucăți). Fără opțiune: totul exact ca înainte (testat bit cu bit).
 
 În `rezultat.json`, în plus față de `laborator_trepte`: `amestec` (ponderile cerute, pe faze) și `trase` (câte ferestre
 din fiecare grupă și părțile lor efective, pe faze și în total). Modelul DOAR în `<iesire>/model.pt` (nu în jurnal,
@@ -154,16 +159,84 @@ def numaratoare(grupe: list[str], indici: np.ndarray) -> dict[str, Any]:
             "parti": {g: (int(n[i]) / total if total else 0.0) for i, g in enumerate(grupe)}}
 
 
+# --- ferestrele în trepte (S168) -------------------------------------------------------------------------------------
+
+def citeste_trepte(text: str, context: int, k: int = 1) -> list[tuple[int, float]]:
+    """„128:0.2,256:0.6” → [(128, 0.2), (256, 0.6)]: contextul treptei cât timp ceasul e sub fracțiunea din buget.
+    Contextele cresc, sunt mai mici decât contextul întreg, îl împart exact (lotul × context / c e întreg) și se împart
+    la K (faza pe bucăți); fracțiunile cresc strict, în (0, 1]."""
+    trepte: list[tuple[int, float]] = []
+    for bucata in text.split(","):
+        if not bucata.strip():
+            continue
+        if ":" not in bucata:
+            raise ValueError(f"„{bucata}”: scrie context:fracțiune (ex. 128:0.2)")
+        c_text, f_text = (x.strip() for x in bucata.split(":", 1))
+        c, f = int(c_text), float(f_text)
+        if not 0 < c < context or context % c != 0:
+            raise ValueError(f"contextul treptei {c} trebuie să fie mai mic decât {context} și să-l împartă exact")
+        if k > 1 and c % k != 0:
+            raise ValueError(f"contextul treptei {c} trebuie să se împartă la K = {k}")
+        if not (0.0 < f <= 1.0) or not math.isfinite(f):
+            raise ValueError(f"fracțiunea {f_text} trebuie să fie în (0, 1]")
+        if trepte and (c <= trepte[-1][0] or f <= trepte[-1][1]):
+            raise ValueError("treptele trebuie să crească: context și fracțiune, de la stânga la dreapta")
+        trepte.append((c, f))
+    if not trepte:
+        raise ValueError("--ferestre-trepte fără nicio treaptă")
+    return trepte
+
+
+def context_dupa_ceas(trepte: list[tuple[int, float]] | None, secunde: float, buget_secunde: float,
+                      context: int) -> int:
+    """Contextul treptei în care e ceasul: prima treaptă cu secunde < fracțiune × buget; după ultima, contextul întreg."""
+    for c, f in trepte or []:
+        if secunde < f * buget_secunde:
+            return c
+    return context
+
+
+def fereastra_treptei(lot: int, context: int, c: int, k: int, faza: str) -> tuple[int, int]:
+    """(lotul efectiv, lungimea ferestrei) pe treapta c: lotul × context / c, fereastra c + K (bucăți) sau c + 1."""
+    return lot * context // c, c + (k if faza == "bucati" else 1)
+
+
 class ModelDate(ModelTrepte):
     """ModelTrepte cu bucla lui (aceeași rată după ceas, aceleași faze, același pas), dar cu ferestrele trase de
-    `trage(lot, generator, secunde)`. Clasa e doar a uneltei (nu e modul înregistrat)."""
+    `trage(lot, generator, secunde)` și, opțional, ferestre scurte întâi (`trepte`). Clasa e doar a uneltei (nu e modul
+    înregistrat)."""
+
+    def pas_optimizator(self, loturi: list[torch.Tensor], faza: str, rata: float | None = None) -> dict[str, float]:
+        """Ca la ModelTrepte; doar pe ferestre mai scurte decât contextul (faza „simboluri”) lungimea se ia din
+        fereastră (`fereastra.size(1) − 1`). Cu ferestrele întregi se cheamă exact pasul de acolo."""
+        ctx = self.setari["context"]
+        if faza != "simboluri" or all(int(f.size(1)) == ctx + 1 for f in loturi):
+            return super().pas_optimizator(loturi, faza, rata)
+        assert self.retea is not None and self.optimizator is not None
+        if rata is not None:
+            for grup in self.optimizator.param_groups:
+                grup["lr"] = rata
+        self.optimizator.zero_grad(set_to_none=True)
+        total = 0.0
+        for fereastra in loturi:
+            n = int(fereastra.size(1)) - 1
+            if not 0 < n <= ctx:
+                raise ValueError(f"fereastra de {n + 1} simboluri nu încape în contextul {ctx}")
+            loss = self.pierdere_simboluri(fereastra[:, :n], fereastra[:, 1 : n + 1])
+            (loss / len(loturi)).backward()
+            total += loss.item()
+        norma = torch.nn.utils.clip_grad_norm_(self.retea.parameters(), 1.0)
+        self.optimizator.step()
+        return {"pierdere": total / len(loturi), "norma_gradient": float(norma)}
 
     def bucla_date(self, sir: Any, buget_secunde: float,
                    trage: Callable[[int, torch.Generator, float], torch.Tensor] | None = None,
                    samanta_loturi: int | None = None,
                    la_fiecare: Callable[[dict[str, Any]], str | None] | None = None,
-                   secunde_intre_semnale: float = 60.0) -> dict[str, Any]:
-        """Copia lui `ModelTrepte.bucla`; `trage=None` = exact tragerea de acolo (`torch.randint`)."""
+                   secunde_intre_semnale: float = 60.0,
+                   trepte: list[tuple[int, float]] | None = None) -> dict[str, Any]:
+        """Copia lui `ModelTrepte.bucla`; `trage=None` = exact tragerea de acolo (`torch.randint`); `trepte=None` =
+        ferestrele întregi (exact ca acolo)."""
         assert self.retea is not None and self.optimizator is not None
         ctx, k = self.setari["context"], self.k_bucata
         lungime = len(sir)
@@ -181,13 +254,21 @@ class ModelDate(ModelTrepte):
         rata = self.rata_invatare
         pasi = 0
         self.pozitii_trase: list[torch.Tensor] = []
+        ctx_acum = context_dupa_ceas(trepte, 0.0, buget_secunde, ctx)
+        pe_treapta: dict[str, dict[str, Any]] = {}
+        if trepte:
+            for c in [c for c, _ in trepte] + [ctx]:
+                pe_treapta[str(c)] = {"lot": fereastra_treptei(self.lot, ctx, c, k, "simboluri")[0], "pasi": 0,
+                                      "pasi_bucati": 0, "pasi_simboluri": 0, "simboluri": 0, "secunde": 0.0,
+                                      "prima_secunda": None}
 
         def stare(secunde: float, faza: str) -> dict[str, Any]:
             return {"secunde": secunde, "faza": faza, "pasi": pasi, "rata": rata,
                     "pasi_bucati": pe_faza["bucati"]["pasi"], "pasi_simboluri": pe_faza["simboluri"]["pasi"],
                     "simboluri_vazute": pe_faza["bucati"]["simboluri"] + pe_faza["simboluri"]["simboluri"],
                     "pierdere": (sum(pierderi_recente) / len(pierderi_recente)) if pierderi_recente else float("nan"),
-                    "pierdere_ultim_pas": ultim["pierdere"], "norma_gradient": ultim["norma_gradient"]}
+                    "pierdere_ultim_pas": ultim["pierdere"], "norma_gradient": ultim["norma_gradient"],
+                    "context": ctx_acum}
 
         faza = "bucati" if prag_bucati > 0 else "simboluri"
         while True:
@@ -195,13 +276,14 @@ class ModelDate(ModelTrepte):
             if acum >= buget_secunde or (self.pasi_max and pasi >= self.pasi_max):
                 break
             faza = "bucati" if acum < prag_bucati else "simboluri"
-            lung = ctx + (k if faza == "bucati" else 1)
+            ctx_acum = context_dupa_ceas(trepte, acum, buget_secunde, ctx)
+            lot_ef, lung = fereastra_treptei(self.lot, ctx, ctx_acum, k, faza)
             loturi = []
             for _ in range(self.adunare_loturi):
                 if trage is None:
-                    pozitii = torch.randint(lungime - ctx - k, (self.lot,), generator=generator)
+                    pozitii = torch.randint(lungime - ctx - k, (lot_ef,), generator=generator)
                 else:
-                    pozitii = trage(self.lot, generator, acum)
+                    pozitii = trage(lot_ef, generator, acum)
                 self.pozitii_trase.append(pozitii)
                 loturi.append(torch.stack([torch.as_tensor(sir[int(p) : int(p) + lung]) for p in pozitii])
                               .to(self.dispozitiv, torch.long))
@@ -209,9 +291,19 @@ class ModelDate(ModelTrepte):
             t0 = time.perf_counter()
             ultim = self.pas_optimizator(loturi, faza, rata)
             pasi += 1
+            simboluri_pas = self.adunare_loturi * lot_ef * ctx_acum
+            durata_pas = time.perf_counter() - t0
             pe_faza[faza]["pasi"] += 1
-            pe_faza[faza]["simboluri"] += self.adunare_loturi * self.lot * ctx
-            pe_faza[faza]["secunde"] += time.perf_counter() - t0
+            pe_faza[faza]["simboluri"] += simboluri_pas
+            pe_faza[faza]["secunde"] += durata_pas
+            if trepte:
+                t = pe_treapta[str(ctx_acum)]
+                t["pasi"] += 1
+                t[f"pasi_{faza}"] += 1
+                t["simboluri"] += simboluri_pas
+                t["secunde"] += durata_pas
+                if t["prima_secunda"] is None:
+                    t["prima_secunda"] = round(acum, 3)
             pierderi_recente.append(ultim["pierdere"])
             if not math.isfinite(ultim["pierdere"]):
                 oprit = f"pierderea nu e un număr finit la pasul {pasi} (faza {faza})"
@@ -232,9 +324,12 @@ class ModelDate(ModelTrepte):
         secunde = time.perf_counter() - start
         if la_fiecare is not None and oprit is None and pierderi_recente:
             la_fiecare(stare(secunde, faza))
-        return {"pasi": pasi, "secunde_bucla": round(secunde, 2), "pe_faza": pe_faza,
-                "simboluri_vazute": pe_faza["bucati"]["simboluri"] + pe_faza["simboluri"]["simboluri"],
-                "pierdere_finala": ultim["pierdere"], "rata_la_final": rata, "oprit": oprit}
+        r = {"pasi": pasi, "secunde_bucla": round(secunde, 2), "pe_faza": pe_faza,
+             "simboluri_vazute": pe_faza["bucati"]["simboluri"] + pe_faza["simboluri"]["simboluri"],
+             "pierdere_finala": ultim["pierdere"], "rata_la_final": rata, "oprit": oprit}
+        if trepte:
+            r["pe_treapta"] = pe_treapta
+        return r
 
 
 class Amestec:
@@ -302,6 +397,8 @@ def parser() -> argparse.ArgumentParser:
     p.add_argument("--amestec-2", default=None)
     p.add_argument("--minut-schimb", type=float, default=None)
     p.add_argument("--martori", action="store_true", help="la sfârșit, martorii din unelte/martori_date.py")
+    p.add_argument("--ferestre-trepte", default=None,
+                   help="S168: „128:0.2,256:0.6” = ferestre scurte întâi, după ceas (fără: ferestrele întregi)")
     return p
 
 
@@ -313,6 +410,11 @@ def argumente(argv: list[str] | None = None) -> argparse.Namespace:
         raise SystemExit("--amestec-2 și --minut-schimb merg împreună")
     if a.amestec_2 is not None and a.amestec is None:
         raise SystemExit("--amestec-2 cere --amestec")
+    if a.ferestre_trepte is not None:
+        try:
+            citeste_trepte(a.ferestre_trepte, a.context, a.k if a.reteta == 1 else 1)
+        except ValueError as e:
+            raise SystemExit(f"--ferestre-trepte: {e}") from e
     return a
 
 
@@ -344,6 +446,8 @@ def main(argv: list[str] | None = None) -> int:
     from unelte.banc_antrenare import versiuni
 
     setari = lt.setari_model(a)
+    trepte = citeste_trepte(a.ferestre_trepte, setari["context"], setari["k_bucata"]) \
+        if a.ferestre_trepte is not None else None
     model = ModelDate(**setari)
     date = DateBucati(str(RADACINA / lt.BUCATI), str(RADACINA / lt.VALIDARE), str(RADACINA / lt.TOKENIZER))
     model.tok = TokenizerBPE.incarca(model.cale_tokenizer)
@@ -360,7 +464,7 @@ def main(argv: list[str] | None = None) -> int:
     pe_placa = a.dispozitiv == "cuda"
     placa_max = {"memorie_mb": 0.0, "temperatura": 0.0}
     fisier_csv = (iesire / "progres.csv").open("w", newline="", encoding="utf-8")
-    scriitor = csv.DictWriter(fisier_csv, fieldnames=lt.COLOANE)
+    scriitor = csv.DictWriter(fisier_csv, fieldnames=lt.COLOANE + (["context"] if trepte else []))
     scriitor.writeheader()
 
     def placa_acum() -> dict[str, float] | None:
@@ -372,14 +476,18 @@ def main(argv: list[str] | None = None) -> int:
 
     def la_fiecare(s: dict[str, Any]) -> str | None:
         smi = placa_acum()
-        scriitor.writerow({"minut": round(s["secunde"] / 60, 2), "secunde": round(s["secunde"], 1), "faza": s["faza"],
-                           "pasi": s["pasi"], "pasi_bucati": s["pasi_bucati"], "pasi_simboluri": s["pasi_simboluri"],
-                           "simboluri_vazute": s["simboluri_vazute"], "eroare": round(s["pierdere"], 5),
-                           "eroare_ultim_pas": round(s["pierdere_ultim_pas"], 5),
-                           "norma_gradient": round(s["norma_gradient"], 4), "rata": f"{s['rata']:.3e}",
-                           "memorie_mb": smi["memorie_mb"] if smi else "", "temperatura": smi["temperatura"] if smi else ""})
+        rand = {"minut": round(s["secunde"] / 60, 2), "secunde": round(s["secunde"], 1), "faza": s["faza"],
+                "pasi": s["pasi"], "pasi_bucati": s["pasi_bucati"], "pasi_simboluri": s["pasi_simboluri"],
+                "simboluri_vazute": s["simboluri_vazute"], "eroare": round(s["pierdere"], 5),
+                "eroare_ultim_pas": round(s["pierdere_ultim_pas"], 5),
+                "norma_gradient": round(s["norma_gradient"], 4), "rata": f"{s['rata']:.3e}",
+                "memorie_mb": smi["memorie_mb"] if smi else "", "temperatura": smi["temperatura"] if smi else ""}
+        if trepte:
+            rand["context"] = s["context"]
+        scriitor.writerow(rand)
         fisier_csv.flush()
-        print(f"[{s['secunde'] / 60:6.2f} min] {s['faza']:9s} pași {s['pasi']:6d}  eroare {s['pierdere']:.4f}  "
+        treapta = f"ctx {s['context']:4d} " if trepte else ""
+        print(f"[{s['secunde'] / 60:6.2f} min] {s['faza']:9s} {treapta}pași {s['pasi']:6d}  eroare {s['pierdere']:.4f}  "
               f"{(smi or {}).get('memorie_mb', '-')} MB {(smi or {}).get('temperatura', '-')} °C", flush=True)
         return verifica(smi)
 
@@ -388,11 +496,12 @@ def main(argv: list[str] | None = None) -> int:
     smi_inainte = citeste() if pe_placa else None
     print(f"S155 laboratorul datelor: rețeta ({a.reteta}), {a.minute} min, K = {setari['k_bucata']}, amestec "
           f"{ponderi_1 or 'ca laborator_trepte'}{f' → {ponderi_2} de la minutul {a.minut_schimb}' if ponderi_2 else ''}, "
+          f"{f'ferestre în trepte {trepte}, ' if trepte else ''}"
           f"{sum(t.numel() for t in model.retea.parameters()):,} parametri, {a.dispozitiv}", flush=True)
     try:
         bucla = model.bucla_date(sir, a.minute * 60.0, trage=amestec.trage if amestec else None,
                                  samanta_loturi=a.samanta, la_fiecare=la_fiecare,
-                                 secunde_intre_semnale=a.secunde_intre_randuri)
+                                 secunde_intre_semnale=a.secunde_intre_randuri, trepte=trepte)
     finally:
         fisier_csv.close()
     if amestec is not None:
@@ -409,6 +518,11 @@ def main(argv: list[str] | None = None) -> int:
         "date": {**date.descriere(), "director": lt.BUCATI, "harta": a.harta,
                  "nota": "doar textul W2 (amestecul W2 tokenizat), fără conversații și fără hrană"},
         "ponderi_naturale": ponderi_naturale(harta), "amestec": desc_amestec,
+        "ferestre_trepte": None if not trepte else {
+            "cerute": a.ferestre_trepte,
+            "trepte": [{"context": c, "pana_la_fractiunea": f, "pana_la_minutul": round(f * a.minute, 4)}
+                       for c, f in trepte],
+            "pe_treapta": bucla.get("pe_treapta")},
         "placa_inainte": smi_inainte, "bucla": bucla, "placa_max_nvidia_smi": placa_max if pe_placa else None,
     }
     if pe_placa:
@@ -434,6 +548,8 @@ def main(argv: list[str] | None = None) -> int:
     (iesire / "rezultat.json").write_text(json.dumps(rezultat, ensure_ascii=False, indent=1), encoding="utf-8")
     ex = rezultat.get("examene") or {}
     print(json.dumps({"iesire": iesire.as_posix(), "pasi": bucla["pasi"], "simboluri_vazute": bucla["simboluri_vazute"],
+                      **({"pe_treapta": {c: {"pasi": t["pasi"], "simboluri": t["simboluri"]}
+                                         for c, t in bucla["pe_treapta"].items()}} if trepte else {}),
                       "pierdere_finala": bucla["pierdere_finala"], "oprit": bucla["oprit"],
                       "trase": desc_amestec["trase_total"]["parti"],
                       "romana_bpb": (ex.get("romana") or {}).get("romana_bpb"),
