@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 7 decembrie 2026, 23:15 — L3 confirmat (verificat); urmează ultima idee, L5d
+
+- **S168 (L3, „ferestre scurte întâi”) — GATA, verificat de mine cifră cu cifră:** româna 1,5008 și 1,5052 pe cele două semințe (înainte 1,5281 / 1,5218; pragurile 1,5221 / 1,5188), engleza, codul, numerele și fabulele toate mai bune. Cel mai mare câștig de până acum la 38 min (în medie −0,022). Placa max 6.055 MB / 64 °C, teste 1718 trec.
+- **Acum:** workstation-ul e în testul OS os-624 (pornit de centru la 22:15, cu „da”-ul tău); revine singur în Windows.
+- **Pus în coadă (S169, aprobat de tine prin C-187):** ultima idee din cele trei, **L5d (QK-norm)**, pusă **peste L3**, ca să aflăm dacă mai adaugă ceva. Întâi pregătirea pe procesor, apoi rularea pe placă noaptea (chiar azi-noapte dacă pregătirea e gata până pe la 04:30, altfel mâine-seară). Mă aștept la „la fel” (câștig mic).
+- **Aștept de la tine:** nimic acum. După S169 te voi întreba dacă L3 (și poate L5d) intră în rețeta de bază a lui Kronos.
+
 ## 7 decembrie 2026, 21:35 — (executant) S168 L3: CONFIRMAT pe 2 semințe
 
 - Ferestre scurte întâi (128 → 256 → 512) la 38 min: confirmarea pe sămânța 1164 a dat română **1,5052** (față de 1,5218 fără ele; pragul 1,5188), nimic stricat. Împreună cu prima rulare (1,5008): **L3 ajută pe Kronos, confirmat**. Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
@@ -134,23 +141,3 @@
 
 - **S164:** `tailscale status` tot cere aprobare (permisiunile încă nu sunt puse) → `oprit`, nimic trimis. Raport `docs/rapoarte/2026-12-06_0630_S164_oprit_tailscale_iar.md`.
 - **S165:** lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows, testele, pragurile și fișa pentru OS sunt gata (verificat: aceleași texte ca rulările reale). **Lipsesc greutățile de start:** în Windows ele se fac pe placă, iar pe procesor ies altfel. **Aștept „da, init pe placă S165”** (câteva secunde pe placă, sub 1 GB). Raport `docs/rapoarte/2026-12-06_0650_S165_pachet_os.md`.
-
-## 6 decembrie 2026, 05:15 (scris la 06:05) — Am primit „da”-urile tale: mutarea pe TUF și pachetul pentru antrenările în OS sunt în coadă
-
-- **Ce ai aprobat azi-dimineață (hub, 05:52–05:54), trecut în coadă:** (1) **mutarea rulărilor vechi pe TUF (S164 pasul 2)** — executantul o reia la prima trecere în Windows; ștergerea de pe workstation doar după „OK”-ul laboratorului TUF. (2) **„da A0” → S165:** pachetul de pornire pentru antrenările în OS (greutățile de start, lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows) + pragurile porții de calitate scrise dinainte. Doar procesor, nimic pe placă.
-- **Partiția OS de 100 GB (C-184):** cu ea, mutarea pe TUF singură ajunge (~175 GB liberi → ~75 GB rămân lui Kronos). Întrebarea despre `cyberspace-cod` și `date\ws` nu mai e nevoie.
-- Nimic nu rulează acum; executantul e în regulă (ultimul commit 02:08, după S163 nu avea treabă). Nicio sarcină de placă la noapte deocamdată (planul D e încheiat).
-- **Aștept de la tine:** (1) dacă n-ai făcut-o deja: pe workstation, în permisiunile executantului, `Bash(tailscale status)` și `Bash(tailscale file cp:*)` — fără ele, executantul se oprește iar la primul pas (corect, fără ocolire); (2) „da” / „nu” la ștergerea grupei (a), 9,7 GB (cache-uri vechi + dosare temporare de test) — nu e urgent.
-
-## 6 decembrie 2026, 02:15 — Scara s-a închis la 38 de minute; mutarea pe TUF așteaptă o permisiune de la tine
-
-- **S163 — GATA, verificat de mine cu cifrele:** la **36 de minute** româna iese 1,534365 (pragul 1,5343 — peste cu 0,00007) și codul 1,1337 (pragul 1,1302) → **nu atinge**. Rulare validă (6.072 MB / 65 °C, fișierele importante neschimbate). **Concluzia planului D: învățarea care cerea 60 de minute merge sigur în 38 (de ~1,58 ori mai repede).** Panoul live a mers la prima rulare reală (37 de trimiteri, 0 ratate).
-- **S164 (curățenia pentru disc) — oprit, corect:** executantul nu are voie, singur, să ruleze `tailscale` (trimiterea pe TUF) și n-a ocolit oprirea. Nimic arhivat, trimis sau șters; pe C: tot ~126 GB liberi.
-- **Nimic nou pus pe placă:** planul D e încheiat. Pasul următor mare (antrenările în OS, C-183 A0 — doar pe procesor) așteaptă „da”-ul tău pe propunerea din hub. Nicio comandă nouă pentru Kronos în hub.
-- **Aștept de la tine (pentru disc, când ai timp):** (1) pe workstation, în permisiunile executantului („Kronos executant coada”), adaugi `Bash(tailscale status)` și `Bash(tailscale file cp:*)`, apoi scrii în hub „da S164 pas 2” — sau, dacă preferi, „trimit eu” (îți pregătește arhivele și comanda exactă); (2) „da” / „nu” la ștergerea grupei (a), 9,7 GB (cache-uri vechi + dosare temporare de test); (3) chiar cu (a) + (b) ajungem doar la ~185 GB liberi, nu 250: muți și `C:\Kronos\cyberspace-cod` (40 GB, neatins din 16 oct) și/sau partea veche din `date\ws` (45 GB; rămâne ce folosesc uneltele, de ex. tokenizerul) pe TUF, sau alegi o țintă mai mică (de ex. partiția OS de 100 GB în loc de 150)?
-- (opțional) „da” la C-183 A0 (pachetul de pornire pentru antrenările în OS).
-
-## 6 decembrie 2026, 01:59 — executantul: S164 pasul 2 (mutarea pe TUF) oprit, `tailscale` cere aprobare
-
-- Comanda `tailscale` e blocată de permisiuni în rularea fără om → n-am arhivat, trimis sau șters nimic. **Aștept:** permiți `Bash(tailscale status)` și `Bash(tailscale file cp:*)` executantului (recomandat), sau trimiți tu arhivele. Detalii: `docs/rapoarte/2026-12-06_0159_S164_oprit_tailscale.md`.
-
