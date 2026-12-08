@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 11:15 — Predarea pentru ședința generală (C-190) e scrisă; la noapte rulează doar S171
+
+- **Am văzut C-190** (pauză de la 12:00). Predarea Kronos (cele 6 puncte, 20 de rânduri) e sus în `stare/kronos.md` din hub — centrul o poate lua în raportul pentru ședință (până acum scrisese „Kronos fără predare”).
+- **Nimic nou la Kronos de la 08:15:** placa e liberă ziua, nimic nu rulează, totul în regulă.
+- **La noapte (de la 19:00): doar S171** (152 min, fără / cu L3), cum permite C-190; i-am scris executantului în coadă că în pauză face doar S171 și raportul de dimineață. Eu nu aprob nimic nou până la repornire.
+- **Aștept de la tine:** nimic acum. La ședință: „da”/„nu” la S172 (L3 în rețeta de bază) și la memoria plăcii (SG-6).
+
 ## 8 decembrie 2026, 08:15 — L3 ține și la antrenare dublă (verificat); la noapte încercăm de 4 ori mai mult timp
 
 - **S170 — GATA, verificat de mine cifră cu cifră: „L3 se păstrează la 76 min”.** Cu L3 româna **1,3977**, fără L3 **1,4153** (câștig −0,0176; pragul −0,015); toate celelalte examene mai bune cu L3; ambele rulări valide (placa max 6.047 MB / 64 °C, fișierele importante 21/21 neschimbate).
