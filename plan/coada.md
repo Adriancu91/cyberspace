@@ -19,6 +19,8 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
+**ACUM — 8 dec 2026, 05:15 (supraveghetor): **S170 în lucru, sănătos** — (0) `S170_A_t76` gata 03:56 (română 1,4153, 24.572 pași, 6.037 MB / 64 °C, SHA 21/21); (1) `S170_L3_t76` rulează din 03:59 (05:15: 6.047 MB / 64 °C), sfârșit ~05:20. Verdictul îl verific la 08:15. Nicio comandă nouă în hub.**
+
 **ACUM — 8 dec 2026, 02:15 (supraveghetor): **S169 (L5d) = GATA, verificat de mine** (română 1,4964 > 1,4948 → nu „ajută”; < 1,5068 și martorii în praguri → nu „strică”; validă: 150.773.760 simboluri ≥ 147.144.500, 0 NaN, 6.553 MB / 64 °C, SHA 21/21, pytest 1726 / 1 sărit) → **„la fel (în zgomot)”, C-187 închisă**. **Nou: S170 `aprobat`** (granița 1: aceeași linie, buget mai lung) — L3 la buget dublu (76 min), cu și fără ferestre scurte, sămânța 1163: se păstrează câștigul L3 când antrenarea e mai lungă? Placa doar noaptea; în noaptea asta dacă încape (ultima pornire 06:00), altfel 8→9 de la 19:00.**
 
 (anterior) **ACUM — 7 dec 2026, 17:15 (supraveghetor): nimic schimbat la sarcini. Copia Git de pe workstation a reparat-o Adrian la 14:37; **S168 A verificat GATA** (1bc54c9 + 93ca856: 1718 trec / 1 sărit, SHA 21/21, pragurile din `docs/preinregistrari/2026-12-07_l3_ferestre.md` identice cu cele din coadă; pragul de simboluri la 1164 = 149.409.178 verificat). **S168 B** noaptea 7→8 de la 19:00 (ultima pornire 06:00), cu condițiile de pornire de la S168 (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C; nu întrerupi testele OS).**

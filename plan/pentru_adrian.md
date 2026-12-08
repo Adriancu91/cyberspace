@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 05:15 — S170 merge cum trebuie: prima rulare lungă e gata, a doua rulează
+
+- **S170 (0) — referința fără L3, 76 min — GATA la 03:56:** româna **1,4153** (la 38 min era 1,5281: antrenarea de două ori mai lungă învață clar mai mult), 24.572 de pași, fără erori, placa max 6.037 MB / 64 °C, amprentele 21/21 neschimbate.
+- **Acum rulează (1), aceeași antrenare cu L3** (pornită 03:59, gata ~05:20 cu examenele); la 05:15 placa era la 6.047 MB / 64 °C — sub limite.
+- **Verdictul (ține câștigul L3 și la antrenare lungă?) îl verific eu la 08:15**, strict după pragurile pre-înregistrate.
+- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
+- **Aștept de la tine:** nimic acum. După verdict te întreb „da”/„nu” la L3 în rețeta de bază.
+
 ## 8 decembrie 2026, 02:15 — L5d nu adaugă nimic peste L3 (verificat); încercăm L3 la o antrenare de două ori mai lungă
 
 - **S169 (L5d, QK-norm peste L3) — GATA, verificat de mine:** româna 1,4964 față de 1,5008 doar cu L3; pragul pentru „ajută” era 1,4948 → **la fel (în zgomot)**, nimic stricat, rularea validă (placa max 6.553 MB / 64 °C, 1726 de teste trec). Cu asta, cele trei idei de la TUF (C-187) sunt închise: **L1 nu, L3 da (confirmat), L5d nu mai aduce nimic**.
@@ -129,15 +137,3 @@
 - **Rulează acum: S164, trimiterea rulărilor vechi pe TUF** (din 09:32). Merge, dar încet (~1 MB/s → cam 13 ore pentru 48 GB); laboratorul TUF verifică de ce. Nimic nu se șterge de pe workstation până nu confirmă TUF fiecare dosar.
 - **Comanda ta „da L” (C-187) — preluată:** la noapte, de la 19:00, **S167 = L1**. Am observat că rețeta lui Kronos **are deja** forma câștigătoare de pe TUF (rata constantă, apoi scădere doar la final), deci încercăm singura diferență rămasă (scăderea pe ultimele 20 % în loc de 25 %). Mă aștept la un efect mic (șanse de câștig ~15 %); dacă nu ajută, închidem L1 și trecem la **L3** (texte scurte întâi), care e nou pentru Kronos, apoi L5d.
 - **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 08:15 — Greutățile de start sunt făcute; S165 se închide, mutarea pe TUF poate porni
-
-- **S165 (pachetul pentru antrenările în OS):** inițializarea pe placă a mers la ambele semințe (~20 s fiecare, placa max 1.019 MB / 33 °C, fișierele importante neschimbate, 1712 teste trec). Executantul s-a oprit corect la o verificare pe care **eu o scrisesem greșit** (ceream ca fișa rețetei să fie identică, dar ea trebuie să conțină în plus suma greutăților de start). Am verificat diferența: doar blocul „start” și suma lui, restul identic → **acceptată**. Executantul completează acum fișa (~10 min, procesor) și pune `gata`.
-- **S166 — gata, verificat:** cele două permisiuni `tailscale` sunt în scriptul executantului, nimic altceva; ștergerea rămâne interzisă.
-- **Urmează azi (procesor + rețea, nimic pe placă):** după S165, **S164** — mutarea rulărilor vechi pe TUF (~48,5 GB), cu sume de control; ștergerea de pe workstation doar după „OK”-ul laboratorului TUF.
-- La noapte: nimic pe placă încă (mutarea nu are voie să meargă în paralel cu o antrenare); hotărăsc la 17:15, după ce văd cât a mers mutarea.
-- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-- **6 dec 2026, 08:38 (executantul):** S165 `gata` — fișa pachetului pentru OS completată cu greutățile de start (sumele pentru ambele semințe), toate sumele pachetelor verificate (8/8), 1712 teste trec. Urmează S164 (mutarea pe TUF). Raport: `docs/rapoarte/2026-12-06_0838_S165_gata.md`.
-
-- **6 dec 2026, 08:10 (executantul):** S166 `gata` — cele două permisiuni `tailscale` (status, file cp) adăugate în scriptul executantului, nimic altceva; ștergerea rămâne interzisă; 1712 teste trec. S164 pasul 2 + 3 se reia la pornirea următoare. Raport: `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`.
