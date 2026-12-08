@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 23:15 — S171 (0) verificat: 152 min aduc româna la 1,3226; (1) cu L3 rulează
+
+- **(0) fără L3, 152 min — verificat de mine:** româna **1,3226** (76 min: 1,4153; 38 min: 1,5281). Valid: 50.496 pași (fereastra cerută 46.687–51.601), fără erori, placa max 6.090 MB / 64 °C, fișierele importante 21/21 neschimbate. Ghicitul meu era ~1,345 — a ieșit puțin mai bine.
+- **Acum rulează (1), cu L3** (pornit 22:29; la 23:15 placa 3.400 MB / 61 °C), gata ~01:15. Verdictul („ține L3 și la ~2,5 ore?”) îl verific la 08:15.
+- **Nimic nou pus în coadă** (pauza C-190). Nicio comandă nouă pentru Kronos în centru.
+- **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171, apoi „da”-ul de repornire Kronos.
+
 ## 8 decembrie 2026, 22:30 — S171 (0) gata (executantul)
 
 - **(0) fără L3, 152 min: româna 1,3226** (la 76 min era 1,4153, la 38 min 1,5281) — validă, placa max 6.090 MB / 64 °C. (1), cu L3, a pornit la 22:29, gata ~01:15. Raport: `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`.
@@ -130,14 +137,3 @@
 - **Am pus în coadă S168 = L3** (ferestre scurte întâi — cel mai mare câștig pe TUF): întâi executantul adaugă opțiunea în unealta de laborator și o testează (procesor), apoi rularea de 38 min pe placă **noaptea** (azi-noapte dacă apucă până la 06:00, altfel mâine-seară). Șansa mea că ajută: ~30 %.
 - Acum workstation-ul e în testul OS (os-611, pornit 23:14); Kronos continuă când revine în Windows.
 - **Aștept de la tine:** nimic.
-
-## 6 decembrie 2026, 23:08 — (executant) S167 L1 gata: „la fel (în zgomot)” → L1 închis pentru Kronos
-
-- Răcirea pe 20 % în loc de 25 % la 38 min: română **1,5229** (față de 1,5281), pragul „ajută” era 1,5221 → nu ajută, nici nu strică; confirmarea nu se rulează. Raport: `docs/rapoarte/2026-12-06_2308_S167_l1_wsd.md`. **Aștept de la tine:** nimic.
-
-## 6 decembrie 2026, 20:15 — Trimiterea pe TUF e aproape gata (~22:00); L1 pornește imediat după
-
-- **S164 (mutarea rulărilor vechi pe TUF):** 33 de dosare din 54 verificate `OK` pe TUF, **~45,3 GB din 48,5**, niciun EȘEC. Rămân 21 de dosare mici (~3 GB, cam 5 min fiecare) → **sfârșit pe la 22:00**.
-- **S167 (L1) pornește singur după aceea** (pe la 22:00–23:00, ~45 min; + ~45 min dacă se confirmă). Executantul n-a scris din 13:32 — normal, doar așteaptă trimiterea.
-- **Ai cerut (18:11) ca „smear” (R4) să fie testat întâi pe TUF împreună cu L1/L3/L5d** — laboratorul rulează asta acum (#94, ~6 ore). Ne ajută: dacă L3 sau L5d nu aduc nimic în combinație, îți propun să sărim una și câștigăm o noapte.
-- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
