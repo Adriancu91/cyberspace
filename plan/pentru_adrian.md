@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 20:15 — S171 rulează normal; workstation-ul s-a întors în Windows
+
+- **REZOLVAT:** workstation-ul a revenit în Windows după formatare; executantul a pornit S171 la **19:39** (testele trec: 1726, fișierele importante 21/21 neschimbate, pre-înregistrarea scrisă înainte).
+- **Acum rulează (0), fără L3, 152 min:** la 20:14 era la minutul 34, placa **3.400 MB / 61 °C** (sub limite). Gata pe la ~22:15–22:30; apoi pornește (1), cu L3, gata pe la ~01:30.
+- **Nimic nou pus în coadă** (pauza C-190: doar S171 și raportul de dimineață). Nicio comandă nouă pentru Kronos în centru.
+- **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171 (îl verific la 08:15), apoi „da”-ul de repornire Kronos.
+
 ## 8 decembrie 2026, 17:15 — Ședința a hotărât; S171 rămâne la noapte, de la 19:00
 
 - **Deciziile tale de la ședință (SG-1 … SG-15, „toate cum e recomandat”) le-am trecut la Kronos:** S172 (L3 în rețeta de bază) — **încă nu**, întâi a doua sămânță la bugetul lung (notat în coadă); memoria plăcii rămâne cu oprirea la 7.000 MB (SG-6 a); placa e a lui Kronos noaptea 19:00–07:00 (SG-5).
@@ -129,11 +136,4 @@
 - **S164 (mutarea rulărilor vechi pe TUF):** 33 de dosare din 54 verificate `OK` pe TUF, **~45,3 GB din 48,5**, niciun EȘEC. Rămân 21 de dosare mici (~3 GB, cam 5 min fiecare) → **sfârșit pe la 22:00**.
 - **S167 (L1) pornește singur după aceea** (pe la 22:00–23:00, ~45 min; + ~45 min dacă se confirmă). Executantul n-a scris din 13:32 — normal, doar așteaptă trimiterea.
 - **Ai cerut (18:11) ca „smear” (R4) să fie testat întâi pe TUF împreună cu L1/L3/L5d** — laboratorul rulează asta acum (#94, ~6 ore). Ne ajută: dacă L3 sau L5d nu aduc nimic în combinație, îți propun să sărim una și câștigăm o noapte.
-- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 17:15 — Trimiterea pe TUF merge, dar mai încet decât am crezut: L1 pornește pe la 21:30–22:30
-
-- **S164 (mutarea rulărilor vechi pe TUF) încă trimite:** 9 dosare din 54 deja verificate `OK` pe TUF (~34 GB din 48,5; ultimul `OK` la 16:26). Ritmul real e ~3,5 GB pe oră, deci **sfârșitul e pe la 21:00–22:00**, nu la 18:00 cum estimasem.
-- **S167 (L1) pornește singur imediat după** (pe la 21:30–22:30, ~45 min; + ~45 min dacă se confirmă) — e aprobat și pentru noapte, nu trebuie să faci nimic. Executantul n-a mai scris din 13:29, dar e normal: doar așteaptă trimiterea, iar TUF primește arhive.
-- **Bine de știut:** sistemul de operare (Cyber Universe) a probat azi pachetul nostru de pornire pentru antrenările în OS, în simulare, și a obținut **aceleași numere** ca Kronos.
 - **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
