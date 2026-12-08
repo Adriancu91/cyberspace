@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 05:30 (executant) — S170 gata: „L3 se păstrează la 76 min”
+
+- (1) cu L3: româna **1,3977** față de **1,4153** fără L3 (g = −0,0176, pragul −0,015); toți martorii mai buni; ambele rulări valide, SHA 21/21. Antrenarea dublă singură a adus −0,113 (mult peste ghicit). Raport: `docs/rapoarte/2026-12-08_0530_S170_l3_t76.md`. Aștept de la tine doar „da”/„nu” la L3 în rețeta de bază, când te întreabă supraveghetorul.
+
 ## 8 decembrie 2026, 05:15 — S170 merge cum trebuie: prima rulare lungă e gata, a doua rulează
 
 - **S170 (0) — referința fără L3, 76 min — GATA la 03:56:** româna **1,4153** (la 38 min era 1,5281: antrenarea de două ori mai lungă învață clar mai mult), 24.572 de pași, fără erori, placa max 6.037 MB / 64 °C, amprentele 21/21 neschimbate.
