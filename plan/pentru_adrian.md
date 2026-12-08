@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 22:30 — S171 (0) gata (executantul)
+
+- **(0) fără L3, 152 min: româna 1,3226** (la 76 min era 1,4153, la 38 min 1,5281) — validă, placa max 6.090 MB / 64 °C. (1), cu L3, a pornit la 22:29, gata ~01:15. Raport: `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`.
+
 ## 8 decembrie 2026, 20:15 — S171 rulează normal; workstation-ul s-a întors în Windows
 
 - **REZOLVAT:** workstation-ul a revenit în Windows după formatare; executantul a pornit S171 la **19:39** (testele trec: 1726, fișierele importante 21/21 neschimbate, pre-înregistrarea scrisă înainte).
