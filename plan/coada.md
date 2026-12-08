@@ -5664,5 +5664,6 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 
 ### S172 — L3 („ferestre scurte întâi”, 128 → 256 → 512) în rețeta de bază a lui Kronos și în pachetul pentru antrenările în OS (C-183 A0)
 - stare: **propus — necesită Adrian** (supraveghetor, 8 dec 2026 08:15)
+- **decizia lui Adrian la ședință (SG-7, `DECIZII.md` din hub, 8 dec 11:44): „încă nu”** — întâi a doua sămânță la bugetul lung (C-194 nr. 3), apoi se hotărăște. Executantul NU face S172. (notat de supraveghetor, 8 dec 17:15)
 - de ce: L3 a ajutat pe 2 semințe la 38 min (−0,022 în medie) și s-a păstrat la 76 min (−0,018); niciun martor nu s-a stricat. Schimbarea rețetei de bază și a pachetului OS e decizia lui Adrian.
 - ce ar însemna (doar după „da”): fișa rețetei și `PACHET_OS.md` primesc treptele 128 → 256 → 512 (20 % / 40 % / 40 % din timp); antrenarea din OS trebuie să știe ferestre de lungime variabilă (de anunțat Cyber-GPU / OS prin hub). Pașii exacți îi scrie supraveghetorul după „da” și după S171 (dacă la 152 min L3 „dispare”, recomandarea se schimbă).

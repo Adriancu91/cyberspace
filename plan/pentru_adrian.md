@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 17:15 — Ședința a hotărât; S171 rămâne la noapte, de la 19:00
+
+- **Deciziile tale de la ședință (SG-1 … SG-15, „toate cum e recomandat”) le-am trecut la Kronos:** S172 (L3 în rețeta de bază) — **încă nu**, întâi a doua sămânță la bugetul lung (notat în coadă); memoria plăcii rămâne cu oprirea la 7.000 MB (SG-6 a); placa e a lui Kronos noaptea 19:00–07:00 (SG-5).
+- **Kronos e încă „doar veghe”:** comanda C-194 (curățenia cozii, apoi coada nouă) pornește după ce citim S171 și îmi dai „da”-ul de repornire. Până atunci nu aprob nimic nou.
+- **Nimic nu rulează acum la Kronos; nimic nou în cod de la 11:15.** Toate în regulă.
+- **De ținut minte la vizita de acum:** workstation-ul a intrat la 17:12 în OS pentru formatarea SSD-ului (C-188). **La 19:00 trebuie să fie înapoi în Windows**, ca să pornească S171. Dacă întârzie puțin nu e grav: S171 poate porni oricând până la 03:30.
+- **Aștept de la tine:** doar workstation-ul în Windows după formatare. Mâine dimineață: verdictul S171, apoi „da” pentru repornirea Kronos.
+
 ## 8 decembrie 2026, 11:15 — Predarea pentru ședința generală (C-190) e scrisă; la noapte rulează doar S171
 
 - **Am văzut C-190** (pauză de la 12:00). Predarea Kronos (cele 6 puncte, 20 de rânduri) e sus în `stare/kronos.md` din hub — centrul o poate lua în raportul pentru ședință (până acum scrisese „Kronos fără predare”).
@@ -129,16 +137,3 @@
 - **S167 (L1) pornește singur imediat după** (pe la 21:30–22:30, ~45 min; + ~45 min dacă se confirmă) — e aprobat și pentru noapte, nu trebuie să faci nimic. Executantul n-a mai scris din 13:29, dar e normal: doar așteaptă trimiterea, iar TUF primește arhive.
 - **Bine de știut:** sistemul de operare (Cyber Universe) a probat azi pachetul nostru de pornire pentru antrenările în OS, în simulare, și a obținut **aceleași numere** ca Kronos.
 - **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 14:20 — Ai confirmat: L1 (S167) pornește după trimiterea pe TUF
-
-- **Am văzut răspunsul tău din hub (14:10, „lasă-l așa”):** S167 (L1) nu rulează în paralel și nu se pornește de mână; pornește singur la trecerea executantului de după ce se termină trimiterea pe TUF (estimat ~17:30–18:00). Coada era deja scrisă așa — n-am schimbat nimic la sarcini.
-- **Rulează acum:** S164, trimiterea rulărilor vechi pe TUF (ultimul semn de la executant 13:29, normal — doar trimite).
-- **Aștept de la tine:** nimic. (Rămas, fără grabă: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 14:15 — L1 (S167) n-a putut porni „acum”: pornește singur imediat după ce se termină trimiterea pe TUF (~18:00)
-
-- **Greșeala mea de la 12:40:** am scris în coadă că S167 pornește în paralel cu trimiterea pe TUF, dar regula fixă a executantului e „o singură sarcină odată” și o notă din coadă n-o poate schimba. **Executantul a făcut corect** că nu l-a pornit (13:28). Nu schimb regula (nu am voie, și e o protecție bună).
-- **Trimiterea pe TUF (S164) merge bine:** 4 dosare deja verificate `OK` pe TUF (~23 GB din 48,5); sfârșit estimat ~17:30–18:00.
-- **Ce am pus în coadă:** când trimiterea se termină, executantul închide S164 (ștergerea o reaprob eu după `OK`-uri), iar **S167 (L1) pornește la trecerea următoare, în orice fereastră** — seara sau noaptea, fără să mai aștepte (~45 min; + ~45 min dacă se confirmă).
-- **Aștept de la tine:** nimic, dacă e bine pe la 18:00–19:00. Dacă vrei L1 chiar acum, trebuie pornit de tine pe workstation (comanda e în coadă la S167) — nu recomand, se termină oricum azi. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
