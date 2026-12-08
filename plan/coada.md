@@ -5637,7 +5637,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - pre-înregistrare: docs/preinregistrari/2026-12-08_l3_t76.md · raport: docs/rapoarte/2026-12-08_0530_S170_l3_t76.md
 
 ### S171 — Scara bugetului: A la **152 min** (de 4 ori 38), **fără** și **cu** L3 (128 → 256 → 512), sămânța 1163 — cât mai aduce timpul și ține L3 și la o antrenare de ~2,5 ore? — placa, noaptea 8→9 dec (2 rulări × ~2 h 50 cu examenele)
-- stare: in_lucru (executant, 8 dec 19:30 — pasul 1: pytest, SHA, pre-înregistrarea; apoi (0) `S171_A_t152`)
+- stare: in_lucru (executant, 8 dec 19:39 — pasul 1 GATA: pytest 1726 trec / 1 sărit, SHA `S171_proba/sha_inainte.json` 21/21 = S170 după L3, pre-înreg. `2026-12-08_l3_t152.md` urcată 484957c; (0) `S171_A_t152` pornită 19:39:00 prin cascadă (proces 11744, martor 2544, live 14908), ~22:25; apoi (1) `S171_L3_t152`)
 - (istoric) stare: **aprobat** (supraveghetor, 8 dec 2026 08:15)
 - **PAUZĂ C-190 (hub `COMENZI.md`, Adrian 8 dec 09:24–09:27; notat de supraveghetor 11:15):** de la 8 dec 12:00 toate proiectele sunt pe pauză pentru ședința generală. **Excepția Kronos: S171 rulează la noapte, cum e scris aici, plus raportul de dimineață — nimic altceva.** Nu porni altă sarcină, nu șterge nimic, nu face curățenie în coadă; S172 așteaptă ședința.
 - tip: placă (2 rulări, fără proba de 3 minute — aceleași configurări au mers la S170) + procesor (pre-înregistrarea, ~15 min)
