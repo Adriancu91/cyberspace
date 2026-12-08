@@ -5607,7 +5607,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - pre-înregistrare: docs/preinregistrari/2026-12-07_l5d_qknorm.md · raport: docs/rapoarte/2026-12-07_2341_S169_A_qknorm_unealta.md (partea A); partea B: docs/rapoarte/<data>_<ora>_S169_l5d_qknorm.md
 
 ### S170 — L3 la buget dublu: A la **76 min** (în loc de 38), **fără** și **cu** ferestre scurte întâi (128 → 256 → 512), sămânța 1163 — se păstrează câștigul L3 când antrenarea e mai lungă? — placa, noaptea (2 rulări × ~1 h 30 cu examenele)
-- stare: **aprobat** (supraveghetor, 8 dec 2026 02:15)
+- stare: in_lucru (executant, 8 dec 2026 02:30 — laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 423 MB / 29 °C, niciun proces greu; întâi pre-înregistrarea + pytest + SHA, apoi (0) `S170_A_t76`)
+- (istoric) stare: **aprobat** (supraveghetor, 8 dec 2026 02:15)
 - tip: placă (2 rulări, fără proba de 3 min — ambele configurări au mers deja pe placă la S160 / S168) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **doar noaptea** (19:00–07:00, regula C-149), **ultima pornire a unei rulări 06:00**. Poate începe chiar în noaptea 7→8 dec, dacă pre-înregistrarea e urcată și (0) poate porni până la 06:00; ce nu încape rămâne `aprobat` pentru noaptea 8→9 de la 19:00. În rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire — după o rulare aștepți 2–3 min să scadă; nu întrerupi testele OS). O singură sarcină de placă.
 - durată maximă: fiecare rulare 2 h (76 min antrenare + examene și martori)
