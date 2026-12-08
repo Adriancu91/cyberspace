@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 08:15 — L3 ține și la antrenare dublă (verificat); la noapte încercăm de 4 ori mai mult timp
+
+- **S170 — GATA, verificat de mine cifră cu cifră: „L3 se păstrează la 76 min”.** Cu L3 româna **1,3977**, fără L3 **1,4153** (câștig −0,0176; pragul −0,015); toate celelalte examene mai bune cu L3; ambele rulări valide (placa max 6.047 MB / 64 °C, fișierele importante 21/21 neschimbate).
+- **Surpriza:** doar dublarea timpului a coborât româna de la 1,5281 la 1,4153 — de 4–5 ori mai mult decât orice truc. Ghicitul meu (~1,505) a fost mult prea prudent.
+- **Raportul de dimineață e la locul lui**; noaptea a fost curată. Un test a picat în rularea completă (`test_clientul_din_afara_primeste_403`, eroare de conexiune) dar trece singur — e cel instabil cunoscut, nu e o problemă nouă.
+- **Pus în coadă (S171, aprobat de mine — aceeași linie de model, doar mai mult timp):** la noapte de la 19:00, două rulări de **152 min** (de 4 ori 38), fără și cu L3: cât mai aduce timpul și dacă L3 mai ajută la ~2,5 ore. Gata pe la ~01:00.
+- **Aștept de la tine:** „da” sau „nu” la **L3 în rețeta de bază a lui Kronos și în pachetul pentru antrenările din OS** (S172 în coadă). Rezultatele de până acum spun „da”; poți și să aștepți S171 (mâine dimineață) și decizi atunci.
+
 ## 8 decembrie 2026, 05:30 (executant) — S170 gata: „L3 se păstrează la 76 min”
 
 - (1) cu L3: româna **1,3977** față de **1,4153** fără L3 (g = −0,0176, pragul −0,015); toți martorii mai buni; ambele rulări valide, SHA 21/21. Antrenarea dublă singură a adus −0,113 (mult peste ghicit). Raport: `docs/rapoarte/2026-12-08_0530_S170_l3_t76.md`. Aștept de la tine doar „da”/„nu” la L3 în rețeta de bază, când te întreabă supraveghetorul.
@@ -127,17 +135,3 @@
 - **Trimiterea pe TUF (S164) merge bine:** 4 dosare deja verificate `OK` pe TUF (~23 GB din 48,5); sfârșit estimat ~17:30–18:00.
 - **Ce am pus în coadă:** când trimiterea se termină, executantul închide S164 (ștergerea o reaprob eu după `OK`-uri), iar **S167 (L1) pornește la trecerea următoare, în orice fereastră** — seara sau noaptea, fără să mai aștepte (~45 min; + ~45 min dacă se confirmă).
 - **Aștept de la tine:** nimic, dacă e bine pe la 18:00–19:00. Dacă vrei L1 chiar acum, trebuie pornit de tine pe workstation (comanda e în coadă la S167) — nu recomand, se termină oricum azi. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 12:40 — Am primit „Da acum”: L1 pornește ziua, nu la 19:00
-
-- **S167 (L1, răcirea pe 20 %) — mutată pe ACUM**, cum ai cerut în hub (C-187, 12:34). Executantul o ia la următoarea trecere (cel târziu în ~30 min): întâi testele și pre-înregistrarea, apoi rularea de 38 de minute (~45 min cu examenele); a doua rulare (confirmarea) doar dacă prima ajută. Restul regulilor neschimbate.
-- **Mutarea pe TUF (S164) continuă în paralel**, cum ai ales (C-185, varianta 1; gata pe la 23:00–00:00). Am adăugat o regulă: **după L1, testul OS (os-611) nu pornește cât încă se trimite**, pentru că ar reporni calculatorul și ar opri trimiterea.
-- Executantul e în regulă (ultimul commit 09:29; de atunci doar trimite, fără altă treabă).
-- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 11:15 — Mutarea pe TUF merge (încet); la noapte încercăm prima idee de la simulările TUF (L1)
-
-- **S165 (pachetul pentru antrenările în OS) — GATA, verificat de mine:** fișa completă, sumele de control potrivite la ambele semințe, 1712 teste trec. Am pus fișa și în hub, pentru Cyber-GPU.
-- **Rulează acum: S164, trimiterea rulărilor vechi pe TUF** (din 09:32). Merge, dar încet (~1 MB/s → cam 13 ore pentru 48 GB); laboratorul TUF verifică de ce. Nimic nu se șterge de pe workstation până nu confirmă TUF fiecare dosar.
-- **Comanda ta „da L” (C-187) — preluată:** la noapte, de la 19:00, **S167 = L1**. Am observat că rețeta lui Kronos **are deja** forma câștigătoare de pe TUF (rata constantă, apoi scădere doar la final), deci încercăm singura diferență rămasă (scăderea pe ultimele 20 % în loc de 25 %). Mă aștept la un efect mic (șanse de câștig ~15 %); dacă nu ajută, închidem L1 și trecem la **L3** (texte scurte întâi), care e nou pentru Kronos, apoi L5d.
-- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
