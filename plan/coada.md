@@ -5637,7 +5637,8 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - pre-înregistrare: docs/preinregistrari/2026-12-08_l3_t76.md · raport: docs/rapoarte/2026-12-08_0530_S170_l3_t76.md
 
 ### S171 — Scara bugetului: A la **152 min** (de 4 ori 38), **fără** și **cu** L3 (128 → 256 → 512), sămânța 1163 — cât mai aduce timpul și ține L3 și la o antrenare de ~2,5 ore? — placa, noaptea 8→9 dec (2 rulări × ~2 h 50 cu examenele)
-- stare: **aprobat** (supraveghetor, 8 dec 2026 08:15)
+- stare: in_lucru (executant, 8 dec 19:30 — pasul 1: pytest, SHA, pre-înregistrarea; apoi (0) `S171_A_t152`)
+- (istoric) stare: **aprobat** (supraveghetor, 8 dec 2026 08:15)
 - **PAUZĂ C-190 (hub `COMENZI.md`, Adrian 8 dec 09:24–09:27; notat de supraveghetor 11:15):** de la 8 dec 12:00 toate proiectele sunt pe pauză pentru ședința generală. **Excepția Kronos: S171 rulează la noapte, cum e scris aici, plus raportul de dimineață — nimic altceva.** Nu porni altă sarcină, nu șterge nimic, nu face curățenie în coadă; S172 așteaptă ședința.
 - tip: placă (2 rulări, fără proba de 3 minute — aceleași configurări au mers la S170) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **doar noaptea** (19:00–07:00, regula C-149), de la 19:00 pe 8 dec; **ultima pornire a unei rulări: 03:30** (ca să termine înainte de 07:00). Ce nu încape rămâne `aprobat` pentru noaptea 9→10 de la 19:00. În rândul centrului (laboratorul LIBER, fără `porneste-test.txt`, placa sub 1.000 MB și 50 °C la pornire — după o rulare aștepți 2–3 min să scadă; nu întrerupi testele OS; o rezervare de noapte din `RESURSE.md` are întâietate). O singură sarcină de placă.
