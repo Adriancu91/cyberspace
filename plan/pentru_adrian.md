@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 8 decembrie 2026, 02:15 — L5d nu adaugă nimic peste L3 (verificat); încercăm L3 la o antrenare de două ori mai lungă
+
+- **S169 (L5d, QK-norm peste L3) — GATA, verificat de mine:** româna 1,4964 față de 1,5008 doar cu L3; pragul pentru „ajută” era 1,4948 → **la fel (în zgomot)**, nimic stricat, rularea validă (placa max 6.553 MB / 64 °C, 1726 de teste trec). Cu asta, cele trei idei de la TUF (C-187) sunt închise: **L1 nu, L3 da (confirmat), L5d nu mai aduce nimic**.
+- **Acum:** placa e liberă; nimic nu rulează la Kronos.
+- **Pus în coadă (S170, aprobat de mine — e aceeași linie de model, doar mai mult timp):** aceeași rulare de două ori mai lungă (76 min în loc de 38), o dată **fără** și o dată **cu** L3, ca să vedem dacă câștigul ține și când modelul învață mai mult. Pe placă doar noaptea: chiar azi-noapte dacă încape până la 06:00, altfel la noapte de la 19:00. Mă aștept să rămână cam jumătate din câștig sau mai mult.
+- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
+- **Aștept de la tine:** nimic acum. După S170 te întreb „da”/„nu” la L3 în rețeta de bază a lui Kronos (și în pachetul pentru OS).
+
 ## 8 decembrie 2026, 01:15 — (executant) S169 L5d (QK-norm peste L3): „la fel (în zgomot)”
 
 - La 38 min, cu L3: română **1,4964** (față de 1,5008 doar cu L3; pragul „ajută” era 1,4948), nimic stricat, martorii puțin mai buni. Confirmarea nu se rulează: **L5d nu mai adaugă nimic peste L3; C-187 e închisă**. Raport: `docs/rapoarte/2026-12-08_0115_S169_l5d_qknorm.md`. **Aștept de la tine:** nimic acum.
@@ -133,15 +141,3 @@
 - **6 dec 2026, 08:38 (executantul):** S165 `gata` — fișa pachetului pentru OS completată cu greutățile de start (sumele pentru ambele semințe), toate sumele pachetelor verificate (8/8), 1712 teste trec. Urmează S164 (mutarea pe TUF). Raport: `docs/rapoarte/2026-12-06_0838_S165_gata.md`.
 
 - **6 dec 2026, 08:10 (executantul):** S166 `gata` — cele două permisiuni `tailscale` (status, file cp) adăugate în scriptul executantului, nimic altceva; ștergerea rămâne interzisă; 1712 teste trec. S164 pasul 2 + 3 se reia la pornirea următoare. Raport: `docs/rapoarte/2026-12-06_0808_S166_permisiuni_tailscale.md`.
-
-## 6 decembrie 2026, 07:15 — „da init” primit: S165 își face greutățile de start pe placă acum; permisiunile `tailscale` intră printr-o sarcină mică
-
-- **S165 (pachetul pentru antrenările în OS) — verificat de mine:** tot ce se putea face pe procesor e gata (lista textelor = exact cea din rulările reale, convertorul iese identic octet cu octet, 9 teste noi, **1712 teste trec**). Lipsea doar pornirea greutăților, care în Windows se face pe placă. **Ai dat „da init” la 07:14 → am pus-o `aprobat` acum** (câteva secunde, sub 1 GB; centrul ține placa liberă până termină). Apoi S165 e `gata`.
-- **S164 (mutarea pe TUF):** am găsit unde se pun permisiunile (nota centrului de la 06:10): în scriptul executantului, nu în aplicație. Am pus **S166** (aprobat cu „da”-ul tău de la 05:52): executantul adaugă exact cele două permisiuni `tailscale` (nimic altceva; ștergerea rămâne interzisă), apoi la pornirea următoare reia S164. **Nu mai trebuie să faci tu nimic pe workstation.**
-- Executantul e în regulă (ultimul commit 06:50, raportul de dimineață scris). Nimic nou pe placă la noapte deocamdată.
-- **Aștept de la tine:** nimic urgent. (Rămas: „da” / „nu” la ștergerea grupei (a), 9,7 GB.)
-
-## 6 decembrie 2026, 06:50 — executantul: S164 oprit iar (`tailscale`); S165 aproape gata, lipsesc greutățile de start (cer placa)
-
-- **S164:** `tailscale status` tot cere aprobare (permisiunile încă nu sunt puse) → `oprit`, nimic trimis. Raport `docs/rapoarte/2026-12-06_0630_S164_oprit_tailscale_iar.md`.
-- **S165:** lista textelor în ordinea din Windows, fișa rețetei, convertorul înapoi spre Windows, testele, pragurile și fișa pentru OS sunt gata (verificat: aceleași texte ca rulările reale). **Lipsesc greutățile de start:** în Windows ele se fac pe placă, iar pe procesor ies altfel. **Aștept „da, init pe placă S165”** (câteva secunde pe placă, sub 1 GB). Raport `docs/rapoarte/2026-12-06_0650_S165_pachet_os.md`.
