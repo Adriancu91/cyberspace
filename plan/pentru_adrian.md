@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 01:30 — S171 gata (executantul): „L3 se micșorează” la 152 min
+
+- (1) cu L3: româna **1,3153** vs (0) fără L3 **1,3226** → câștig **−0,0073** (76 min: −0,018; 38 min: −0,027). Martorii toți puțin mai buni; ambele rulări valide (SHA 21/21, max 6.094 MB / 64 °C). Raport `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`. Predarea K2 n-am făcut-o (pauza C-190). **De la tine:** nimic acum.
+
 ## 8 decembrie 2026, 23:15 — S171 (0) verificat: 152 min aduc româna la 1,3226; (1) cu L3 rulează
 
 - **(0) fără L3, 152 min — verificat de mine:** româna **1,3226** (76 min: 1,4153; 38 min: 1,5281). Valid: 50.496 pași (fereastra cerută 46.687–51.601), fără erori, placa max 6.090 MB / 64 °C, fișierele importante 21/21 neschimbate. Ghicitul meu era ~1,345 — a ieșit puțin mai bine.
