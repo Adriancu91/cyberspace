@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+**10 dec 00:40 (executant):** S174 (0) gata și **validă la limită** (96.007 pași, minimul 95.942) — română **1,2539**, cu −0,069 față de 152 min → „timpul încă aduce mult”. (1) cu L3 pornită 00:29, gata ~05:35. Raport: `docs/rapoarte/2026-12-10_0040_S174_t304.md`.
+
 ## 9 decembrie 2026, 23:15 — S174 merge, dar prima rulare iese probabil la limită cu pașii
 
 - **S174 (0), 5 ore fără L3, rulează curat:** la 23:15 minutul 245 din 304, placa 6.046 MB / 64 °C (sub limite), se termină ~00:14; apoi pornește rularea cu L3 (~00:20 → ~05:30).
