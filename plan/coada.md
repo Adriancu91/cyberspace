@@ -31,7 +31,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S174 — NOAPTE PLINĂ 9→10 dec: bugetul următor, 304 min (~5 h), fără și cu L3, sămânța 1163 — cât mai aduce timpul și mai ajută L3 la ~5 ore?
-- stare: **aprobat** (supraveghetor, 9 dec 2026 17:15)
+- stare: **in_lucru** (executant, 9 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 449 MB / 29 °C; întâi pasul 1, pre-înregistrarea)
+- (anterior) stare: aprobat (supraveghetor, 9 dec 2026 17:15)
 - tip: placă (2 rulări × ~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 9→10, de la 19:00** (după ce S173 e raportată). Ultima pornire a oricărei rulări noaptea: **01:45** (să se termine până la 07:00). Ce nu încape noaptea rămâne `aprobat` pentru ziua de 10 dec, **09:00–18:30** (ultima pornire ziua **13:15**).
 - condițiile de pornire (la fiecare rulare): laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt` noi, placa sub 1.000 MB și 50 °C; o rezervare din `RESURSE.md` are întâietate. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS (C-196 / `RESURSE.md`).
