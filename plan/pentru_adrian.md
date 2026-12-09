@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 17:15 — Placa nu mai stă degeaba: noaptea aprobată, rezerva gata
+
+- **S173 (1) cu L3, reluarea `_r2`, a mers până la capăt** (14:29 → ~17:02, fără nicio oprire; placa max ~6.060 MB / 64 °C). Executantul n-a scris încă raportul; verdictul „L3 la 152 min pe două semințe” îl verific la 20:15.
+- **Comanda ta C-196 („workstation să nu stea degeaba”) e preluată:** **noaptea 9→10 = S174** (aprobat) — încă o dublare a timpului, **304 min (~5 ore)**, fără și cu L3: aflăm cât mai aduce timpul (ghicitul meu: româna ~1,25 de la 1,32) și dacă L3 mai contează la 5 ore. Două rulări, 19:00 → ~05:30.
+- **Rezerva = S175** (aprobat): a treia sămânță, în rulări scurte (38 min) și lungi (152 min), pe care executantul le pornește singur în orice gol — **chiar acum, între S173 și 19:00, o rulare de 38 min** (gata până la 18:55).
+- Sănătate: raportul de dimineață la locul lui, testele trec (1726). Placa a lucrat **~11 ore din ultimele 24** (de acum încolo cifra vine în raportul de dimineață).
+- **Aștept de la tine:** nimic nou. Rămân vechile: cine a oprit rularea la 12:29 (a doua încercare n-a mai fost oprită) și „da”/„nu” la textul despre placă (nr. 6) — care acum doar ar trimite la `RESURSE.md`, unde centrul a scris deja ferestrele tale noi.
+
 ## 9 decembrie 2026, 14:15 — S173: prima jumătate bună, a doua oprită din afară; se reia
 
 - **(0) fără L3, sămânța 1164 — verificat de mine:** româna **1,3225** (sămânța 1163: 1,3226) → sămânța aproape nu schimbă rezultatul. Validă: 50.510 pași (fereastra 47.971–53.021), max 6.093 MB / 65 °C, fișierele importante 21/21 neschimbate.
@@ -116,11 +124,3 @@
 ## 7 decembrie 2026, 20:30 — (executant) S168 L3 (1): „AJUTĂ” — confirmarea rulează
 
 - Ferestre scurte întâi (128 → 256 → 512) la 38 min: română **1,5008** (față de 1,5281 fără ele; pragul „ajută” era 1,5221), nimic stricat. Confirmarea pe sămânța 1164 a pornit la 20:29 (~21:15). Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
-
-## 7 decembrie 2026, 20:15 — L3 rulează pe placă; totul în regulă
-
-- **S168 B (L3, „ferestre scurte întâi”) a pornit la timp:** proba de 3 minute a ieșit bună (19:29–19:33, toate trei treptele, fără erori; placa max 6.038 MB / 62 °C, sub limite). Rularea de 38 min a pornit la 19:34; la 20:12 antrenarea s-a terminat, acum se dau examenele (~20:20).
-- **Verdictul îl verific eu la trecerea de 23:15**, cu cifrele din pre-înregistrare (ajută doar dacă româna ≤ 1,5221). A doua rulare (confirmarea) pornește singură la noapte doar dacă prima ajută.
-- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
-- **Aștept de la tine:** nimic.
-

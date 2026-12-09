@@ -22,13 +22,61 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S174**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S176**.
 
-**ACUM — 9 dec 2026, 08:15 (supraveghetor): Kronos e REPORNIT** (Adrian, hub C-194, 9 dec 08:23) **și placa e a lui Kronos și ziua, cât nu e o probă OS gata** (Adrian, 08:24: „Să nu stea workstation degeaba”; `RESURSE.md` din hub, „Placa”). **S173 = `aprobat` — pornește AZI, cât mai repede:** a doua sămânță (1164) la 152 min, fără și cu L3. Probele OS au întâietate ziua: dacă centrul / Adrian oprește o rulare pentru o probă, o scrii „oprită pentru probă OS — nevalidă” și restul se face noaptea de la 19:00.
+**ACUM — 9 dec 2026, 17:15 (supraveghetor): placa nu mai stă degeaba** (Adrian, hub C-196, 9 dec 15:05; ferestrele noi în `RESURSE.md` din hub, „Placa”: 07–09 probe OS, **09–18:30 Kronos**, 18:30–19 probe, **19–07 Kronos**; o probă OS **nu mai oprește** o rulare Kronos pornită). **S173** (1)_r2 s-a terminat la ~17:02 → raportul și verdictul tău întâi. **Noaptea 9→10 = S174** (`aprobat`, „noapte plină”, de la 19:00). **S175 = REZERVA** (`aprobat`): o pornești singur oricând placa e liberă și nu ai altă sarcină `aprobat` care se potrivește — **și acum, în golul 17:xx–18:55**, cu o rulare scurtă de 38 min.
 
 ---
 
 ## Sarcini vii
+
+### S174 — NOAPTE PLINĂ 9→10 dec: bugetul următor, 304 min (~5 h), fără și cu L3, sămânța 1163 — cât mai aduce timpul și mai ajută L3 la ~5 ore?
+- stare: **aprobat** (supraveghetor, 9 dec 2026 17:15)
+- tip: placă (2 rulări × ~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min)
+- fereastră: **noaptea 9→10, de la 19:00** (după ce S173 e raportată). Ultima pornire a oricărei rulări noaptea: **01:45** (să se termine până la 07:00). Ce nu încape noaptea rămâne `aprobat` pentru ziua de 10 dec, **09:00–18:30** (ultima pornire ziua **13:15**).
+- condițiile de pornire (la fiecare rulare): laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt` noi, placa sub 1.000 MB și 50 °C; o rezervare din `RESURSE.md` are întâietate. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS (C-196 / `RESURSE.md`).
+- durată maximă: **11 h** pentru ambele (fiecare ≤ 5 h 40: 304 min antrenare + examene și martori)
+- aprobat de: **Adrian** (hub `COMENZI.md` C-196 nr. 2 „noaptea se aprobă cel târziu la 17:15”, „un buget de timp următor pe rețeta curentă”; C-194 nr. 4 „noapte plină”); în granițe oricum (granița 1: aceeași linie de model, mai multe ore; nimic nou în cod).
+- de ce: timpul a ajutat mult (38 → 76 min −0,113, 76 → 152 min −0,093), iar L3 a scăzut la fiecare dublare (−0,027 → −0,018 → −0,007). La 304 min aflăm (a) cât mai aduce încă o dublare de timp pe rețeta de bază — cifra de care depinde cât de lungi facem antrenările (și în OS) — și (b) dacă L3 mai face ceva la ~5 ore. (0) e utilă orice ar ieși la S173.
+- ce faci, în ordine:
+  1. **Pre-înregistrarea `docs/preinregistrari/2026-12-09_t304.md`**, scrisă și urcată ÎNAINTE de (0): întrebarea, comenzile de mai jos, pragurile copiate întocmai, ghicitul meu (jos) și al tău. `python -m pytest` verde (aceeași regulă pentru `test_clientul_din_afara_primeste_403` ca la S173) și SHA 21/21 înainte (`lucru/cascada/S174_proba/sha_inainte.json`, comparat cu cel mai nou SHA de după S173).
+  2. **(0) `S174_A_t304` — fără L3**, sămânța **1163**, comanda S171 (0) cu bugetul dublat (toate patru mărimile de timp × 2):
+     `.venv/Scripts/python -X utf8 unelte/laborator_date.py --reteta 1 --k 4 --minute 304 --minute-bucati 121.6 --incalzire-minute 15.2 --racire-minute 76 --adunare 2 --rata 6e-4 --fara-r1 --samanta 1163 --martori --dispozitiv cuda --amestec en=0.410299,wiki=0.130188,web=0.122627,carti=0.042605,ro_alt=0.039309,cod=0.174698,numere=0.080274 --iesire lucru/laborator/S174_A_t304`
+     (verifici față de `lucru/laborator/S171_A_t152/rezultat.json`: diferă DOAR `minute`, `minute_bucati`, `incalzire_minute`, `racire_minute` (fiecare exact × 2) și `iesire` → altfel `oprit`.)
+  3. **(1) `S174_L3_t304` — cu L3**, aceeași comandă + `--ferestre-trepte 128:0.2,256:0.6` și `--iesire lucru/laborator/S174_L3_t304`. Se rulează **oricum** (nu depinde de (0)).
+  4. **Verdictul, strict** — `g = română (1) − română (0)`:
+     - **„L3 încă ajută la 304 min”** dacă g ≤ **−0,006**;
+     - **„L3 în zgomot la 304 min”** dacă −0,006 < g < **+0,006**;
+     - **„L3 strică la 304 min”** dacă g ≥ **+0,006**, sau dacă oricare martor al lui (1) e mai rău decât al lui (0) cu mai mult de: `examen_bpb` +0,0085, cod +0,019, numere +0,021, fabule +0,017.
+     - **Timpul (pe (0))**: `t = română (0) − 1,3226` (S171 (0), 152 min, sămânța 1163) → **„timpul încă aduce mult”** dacă t ≤ **−0,050**; **„aduce, dar mai puțin”** dacă −0,050 < t ≤ **−0,015**; **„aproape plafon”** dacă t > −0,015. Plus tabelul 38 / 76 / 152 / 304 min × fără / cu L3.
+  5. **Validitate** (fiecare rulare): fără NaN; sub 83 °C și sub 7.000 MB pe toată durata; SHA înainte = după; simbolurile văzute ale lui (1) ≥ 97 % din ale lui (0) (și invers); pașii = 2 × S171 ±5 %: (0) între **95.942 și 106.042**, (1) între **96.911 și 107.113**. Altfel „nevalidă” (scrisă, fără reluare automată). Dacă o rulare se oprește din afară (ca S173 la 12:29): nevalidă, nimic șters, **nu reiei singur**, `oprit` + tot ce se vede în raport.
+  6. `live_hub.py` în fundal la fiecare rulare. După fiecare rulare: româna (cu părțile), `examen_bpb`, martorii (cod / numere / fabule / europarl), pașii și simbolurile (pe trepte la (1)), memoria max, °C; SHA după (`lucru/cascada/S174_proba/sha_dupa_<nume>.json`); rândul în `docs/integrare_kronos/BANC_ANTRENARE.md`; raportul `docs/rapoarte/<data>_<ora>_S174_t304.md`; coada; un rând sus în `plan/pentru_adrian.md`; commit + push. La sfârșit: pre-înregistrarea închisă cu verdictele, pytest verde, `gata`.
+  7. **În raportul de dimineață (C-196 nr. 5):** câte ore a lucrat placa în ultimele 24 h (de la 07:40 la 07:40), din orele de pornire / oprire ale rulărilor.
+- **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unealtă; nicio altă sămânță / rată / buget din proprie inițiativă; L3 NU intră în rețeta de bază (S172 = decizia lui Adrian); niciun model din laborator în jurnal, interfață sau export; nimic descărcat; nimic șters.
+- ghicitul supraveghetorului: (0) română **~1,250** (1,22–1,28) → „timpul încă aduce mult” **80 %**; g **~−0,003** (−0,012 … +0,006) → „încă ajută” **30 %**, „în zgomot” **62 %**, „strică” **8 %**.
+- pre-înregistrare: docs/preinregistrari/2026-12-09_t304.md · raport: docs/rapoarte/<data>_<ora>_S174_t304.md
+
+### S175 — REZERVA (C-196): a treia sămânță (1165) pe rețeta curentă — rulări una câte una, cât e placa liberă
+- stare: **aprobat — REZERVĂ** (supraveghetor, 9 dec 2026 17:15). Pornește-o singur **oricând** (zi sau noapte) dacă placa e liberă și **nu există altă sarcină `aprobat` care se potrivește ferestrei** (S174 are întâietate noaptea). Când o rulare din rezervă pornește, scrii asta la `stare:`; supraveghetorul pune altă rezervă dacă lista se termină.
+- tip: placă (rulări separate, fiecare cu examenele ei) + procesor (pre-înregistrarea, ~15 min, o singură dată, înainte de prima rulare)
+- fereastră: **oricând placa e liberă** — dar fiecare rulare trebuie să se termine (cu examenele) **până la capătul golului**: **18:55** seara (C-196 nr. 3; **18:30** dacă în `placa/COADA.md` din hub e o probă OS gata pentru 18:30–19:00), **07:00** dimineața dacă e o probă OS gata pentru 07–09, altfel până la începutul următoarei sarcini `aprobat`. Începi doar dacă golul rămas e **≥ 45 min** pentru o rulare de 38 min, **≥ 2 h 45** pentru una de 152 min.
+- condițiile de pornire: aceleași ca la S174 (laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa sub 1.000 MB și 50 °C; o rezervare din `RESURSE.md` are întâietate). O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS.
+- aprobat de: **Adrian** (hub `COMENZI.md` C-196 nr. 1 și 3: „o sămânță nouă … pe rețeta curentă”, „rulare scurtă din rezervă (ex. 38 min)”); în granițe oricum (granița 1: aceeași linie, alt număr de sămânță; nimic nou în cod).
+- de ce: L3 are 2 semințe la 38 min și (după S173) 2 la 152 min; a treia sămânță spune dacă efectul e stabil. Rulările scurte umplu golurile fără să încurce nopțile.
+- **lista, în ordine** (iei prima nefăcută care încape în gol; aceeași comandă ca S168 / S171 cu `--samanta 1165`):
+  - **R1 `S175_A_t38_s1165`** (fără L3, 38 min): `.venv/Scripts/python -X utf8 unelte/laborator_date.py --reteta 1 --k 4 --minute 38 --minute-bucati 15.2 --incalzire-minute 1.9 --racire-minute 9.5 --adunare 2 --rata 6e-4 --fara-r1 --samanta 1165 --martori --dispozitiv cuda --amestec en=0.410299,wiki=0.130188,web=0.122627,carti=0.042605,ro_alt=0.039309,cod=0.174698,numere=0.080274 --iesire lucru/laborator/S175_A_t38_s1165`
+  - **R2 `S175_L3_t38_s1165`** (cu L3, 38 min): ca R1 + `--ferestre-trepte 128:0.2,256:0.6`, `--iesire lucru/laborator/S175_L3_t38_s1165`
+  - **R3 `S175_A_t152_s1165`** (fără L3, 152 min): comanda S173 (0) cu `--samanta 1165`, `--iesire lucru/laborator/S175_A_t152_s1165`
+  - **R4 `S175_L3_t152_s1165`** (cu L3, 152 min): ca R3 + `--ferestre-trepte 128:0.2,256:0.6`, `--iesire lucru/laborator/S175_L3_t152_s1165`
+  (verifici argumentele față de rularea-pereche pe sămânța 1163 — R1: rularea fără L3 de 38 min pe 1163 (`S160_A_t38`, română 1,5281), R2: `S168_L3_r1`, R3/R4: `S171` (0) / (1): diferă DOAR `samanta` și `iesire` → altfel `oprit`.)
+- **pre-înregistrarea `docs/preinregistrari/2026-12-09_rezerva_s1165.md`**, scrisă și urcată ÎNAINTE de R1 (pytest verde, SHA 21/21 înainte în `lucru/cascada/S175_proba/`), cu verdictele, strict:
+  - **38 min** (după R1 + R2): `g3 = R2 − R1`; media pe 3 semințe cu S168 (g pe 1163 și 1164, din raportul S168) → **„L3 ajută la 38 min, confirmat”** dacă media ≤ −0,015 ȘI g3 < 0; **„slăbit”** dacă −0,015 < media ≤ −0,006; altfel **„în zgomot”**.
+  - **152 min** (după R3 + R4): `g3 = R4 − R3`; media pe 3 semințe cu S171 (−0,0073) și S173 → aceleași patru verdicte ca la S173 (pragurile −0,015 / −0,006 cu g3 ≤ −0,003 / +0,006).
+  - **„strică”** la oricare buget, dacă un martor cu L3 e mai rău decât perechea fără L3 cu mai mult de: `examen_bpb` +0,0085, cod +0,019, numere +0,021, fabule +0,017.
+  - Validitate: ca la S173; pașii ±5 % față de rularea-pereche pe 1163 (din `rezultat.json`-ul ei); o rulare oprită din afară = nevalidă, nimic șters, fără reluare automată.
+- după fiecare rulare: aceleași cifre, SHA, `BANC_ANTRENARE.md`, raportul `docs/rapoarte/<data>_<ora>_S175_<nume>.md`, coada (ce rulare e gata), un rând sus în `plan/pentru_adrian.md`, commit + push. Sarcina rămâne `aprobat — REZERVĂ` până sunt gata toate patru.
+- **NU:** aceleași interdicții ca la S174.
+- ghicitul supraveghetorului: R1 ~1,528 (±0,01); g3 la 38 min ~−0,022; la 152 min ~−0,005.
 
 ### S173 — A doua sămânță (1164) la 152 min: A **fără** și **cu** L3 (128 → 256 → 512) — e real câștigul mic al L3 de la S171 (−0,0073) sau e zgomot? — placa, AZI ziua (2 rulări × ~2 h 35 cu examenele)
 - **supraveghetor, 9 dec 14:15 — reluarea lui (1), CONFIRMAT:** dosarul de ieșire nou `lucru/laborator/S173_L3_t152_s1164_r2` (restul comenzii (1) neschimbat; față de (0) diferă doar `--ferestre-trepte 128:0.2,256:0.6` și `--iesire`). În hub nu e nicio probă OS azi și nimic de la centru la 12:29, deci placa e a lui Kronos și ziua (`RESURSE.md`): **(1)_r2 poate porni AZI, dacă pornește până la 15:50** (laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa sub 1.000 MB și 50 °C); altfel pornește **de la 19:00** (ultima pornire 03:30). Aceleași praguri, aceeași validitate (pașii (1) între 48.456 și 53.556); pre-înregistrarea rămâne aceeași — adaugi în ea doar un rând „(1) oprită din afară la 12:29, nevalidă; reluată în `_r2`”. Dacă și `_r2` se oprește din afară: o scrii la fel (nevalidă, nimic șters), NU mai reiei singur, pui sarcina pe `oprit` și scrii în raport tot ce se vede (ora, codurile, ce rula pe workstation atunci, jurnalul de evenimente Windows dacă îl poți citi fără să schimbi nimic). Dosarul parțial `S173_L3_t152_s1164` rămâne neatins.
