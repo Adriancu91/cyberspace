@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 23:15 — S174 merge, dar prima rulare iese probabil la limită cu pașii
+
+- **S174 (0), 5 ore fără L3, rulează curat:** la 23:15 minutul 245 din 304, placa 6.046 MB / 64 °C (sub limite), se termină ~00:14; apoi pornește rularea cu L3 (~00:20 → ~05:30).
+- **Atenție — m-am înșelat la 20:15:** am calculat atunci că iese pe la ~97.400 de pași; refăcut acum, cu cifrele reale, iese pe la **~95.800–95.900**, iar regula scrisă dinainte cere **minimum 95.942**. Adică foarte probabil lipsesc ~50–150 de pași (0,1 %) și, după regulă, rularea va fi „nevalidă”, ca S173 ieri.
+- **De unde vine:** a doua oară la rând, doar prima parte a antrenării (primele ~2 ore) merge cu ~7 % mai încet decât acum câteva zile; restul merge exact la fel. Ceva pe workstation încetinește începutul. Executantul notează la a doua rulare ce programe lucrează, ca să găsim cauza.
+- **Nu am schimbat nimic la rulări și nici regula** (nu se schimbă după ce vezi rezultatul). I-am scris executantului: (0) merge până la capăt, (1) pornește normal, iar dacă (0) iese sub prag o raportează „nevalidă”, cu toate cifrele.
+- **Aștept de la tine:** acum nimic. Dimineața, dacă se confirmă, o alegere scurtă: (a) o accepți cu notă (lipsă de ~0,1 %) sau (b) se reia. Opțional, dacă ești la calculator înainte de 00:15: închide pe workstation ce nu folosești, ca a doua rulare să pornească mai repede. Rămâne și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 9 decembrie 2026, 20:15 — Am trecut la direcția ta: spre OS; S173 închisă cum ai hotărât
 
 - **S173 — GATA, cum ai hotărât la 18:57 (fără reluare):** „L3 ajută puțin, dar real”. Am verificat cifrele: cu L3 1,3162, fără 1,3225 → −0,0063; media pe două semințe −0,0068. Rularea cu L3 a avut puțin mai puțini pași decât cerea regula, deci câștigul real e probabil chiar puțin mai mare.
@@ -125,7 +133,3 @@
 - **Acum:** workstation-ul e în testul OS os-624 (pornit de centru la 22:15, cu „da”-ul tău); revine singur în Windows.
 - **Pus în coadă (S169, aprobat de tine prin C-187):** ultima idee din cele trei, **L5d (QK-norm)**, pusă **peste L3**, ca să aflăm dacă mai adaugă ceva. Întâi pregătirea pe procesor, apoi rularea pe placă noaptea (chiar azi-noapte dacă pregătirea e gata până pe la 04:30, altfel mâine-seară). Mă aștept la „la fel” (câștig mic).
 - **Aștept de la tine:** nimic acum. După S169 te voi întreba dacă L3 (și poate L5d) intră în rețeta de bază a lui Kronos.
-
-## 7 decembrie 2026, 21:35 — (executant) S168 L3: CONFIRMAT pe 2 semințe
-
-- Ferestre scurte întâi (128 → 256 → 512) la 38 min: confirmarea pe sămânța 1164 a dat română **1,5052** (față de 1,5218 fără ele; pragul 1,5188), nimic stricat. Împreună cu prima rulare (1,5008): **L3 ajută pe Kronos, confirmat**. Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
