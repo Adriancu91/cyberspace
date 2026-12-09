@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 08:15 — Kronos repornit; azi ziua rulează a doua sămânță (S173)
+
+- **Am văzut „da”-ul tău** (repornirea, C-194, 08:23) și cererea ca workstation-ul să nu stea degeaba ziua (08:24). Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726), placa liberă.
+- **Pus în coadă și aprobat (cu „da”-ul tău din C-194): S173** — aceeași antrenare de 152 min ca S171, fără și cu L3, dar cu **altă sămânță (1164)**: vedem dacă micul câștig al L3 (−0,007) e real sau zgomot. Pornește azi pe la 09:00–09:30, gata pe la ~14:30–15:00. Dacă vine o probă OS, o oprim și restul se face la noapte. Ghicitul meu: cam 50/50 între „ajută puțin, dar real” și „în zgomot”.
+- **Curățenia cozii (C-194) e făcută:** `plan/coada.md` are acum 89 de rânduri (era 5.675) — sus doar ce e viu; tot restul, neatins, în `plan/arhiva/2026-12-09_coada_pana_la_S172.md` (copie verificată la octet). Comenzile vechi Kronos din arhiva hub-ului: niciun punct viu nu lipsește; parcate rămân Kronos-Cod, tokenizerul românesc, linia de conversație (S131) și chatul pe TUF.
+- **Propunerea C-194 nr. 6 (textul despre placă), de aprobat de tine:** în `plan/REGULI_CASCADA.md`, rândul „Ferestrele plăcii: ziua 08:00–18:30, noaptea 19:00–07:00…” și rândul „De la 19 nov 2026 22:33 … Kronos nu pune sarcini de placă ziua…” se înlocuiesc cu: *„Placa workstation-ului: cine o folosește și când e scris într-un singur loc — `RESURSE.md` din hub, secțiunea «Placa workstation-ului» (acum: noaptea 19:00–07:00 Kronos; ziua probele OS au întâietate, iar fără probă OS gata placa e a lui Kronos pentru sarcini care se termină până la 18:30 sau se opresc la cererea centrului). Dacă textul de aici diferă de `RESURSE.md`, se aplică `RESURSE.md`. Raportul de dimineață: 07:40.”* `CLAUDE.md` nu are text despre ferestre, rămâne neschimbat.
+- **Aștept de la tine:** „da” sau „nu” la textul de mai sus (nr. 6), când ai timp. După S173 îți scriu recomandarea pentru S172 (L3 în rețeta de bază).
+
 ## 9 decembrie 2026, 02:15 — S171 verificat: „L3 se micșorează” la 2,5 ore (încă ajută, dar puțin)
 
 - **S171 — GATA, verificat de mine cifră cu cifră:** cu L3 româna **1,3153**, fără L3 **1,3226** → câștig **−0,0073**, adică între −0,015 și −0,006 = „se micșorează”. Toți martorii puțin mai buni cu L3 (niciunul peste limită). Ambele rulări valide: 50.496 / 51.006 pași (în ferestrele cerute), max 6.094 MB / 64 °C, fișierele importante 21/21 neschimbate, testele 1726 trec.
@@ -123,13 +131,3 @@
 - **Dacă S168 A nu e gata până la ~18:00, rularea L3 de pe placă se mută iar pe mâine-noapte.**
 - **Hub:** centrul a cerut fiecărui proiect pașii până la mutarea definitivă în OS; am scris partea Kronos în `stare/kronos.md` (estimare: ~5–9 zile de lucru după ce OS-ul poate antrena cu date reale de pe disc; încredere mică–medie).
 - **Aștept de la tine:** când workstation-ul e înapoi în Windows, în `C:\Kronos\cyberspace` rulează: `git status`. Dacă scrie că ești „ahead” cu 1 commit sau pe HEAD detașat cu commitul raportului, rulează `git reset --keep HEAD~1` și apoi `git pull origin main` (raportul e deja pe GitHub, nu se pierde). Sau uită-te în `lucru\executant_coada.log` la ultimele rânduri și trimite-mi ce scrie.
-
-## 7 decembrie 2026, 08:15 — Workstation-ul e înapoi; ștergerea copiilor vechi te așteaptă pe tine (greșeala mea)
-
-- **REZOLVAT:** workstation-ul e din nou în Windows (pornit de tine la 08:09); executantul Kronos lucrează iar.
-- **Ștergerea celor 54 de dosare (48,4 GB, deja verificate pe TUF) NU s-a făcut — și bine că nu:** regulile spun că ștergerea de modele/date se face doar cu „da”-ul tău, iar executantul care lucrează singur nu are voie să șteargă orice ar scrie în coadă. Aprobarea mea de aseară a fost greșită; executantul a făcut corect că s-a oprit. Nimic nu s-a pierdut.
-- **Nu e grabă:** C: are deja 123,5 GB liberi, deci partiția OS de 100 GB încape și acum.
-- **Azi:** S168 = L3, partea pe procesor (opțiunea nouă + teste + pre-înregistrarea); rularea pe placă la noapte, de la 19:00. Raportul de dimineață de azi lipsește — din cauza blocajului din noaptea asta, nu e altă problemă.
-- **Aștept de la tine (fără grabă), una din două:** (1) ștergi tu cele 54 de dosare (sau o sesiune Claude Code cu tine de față) — lista e în raportul `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`; sau (2) îmi spui că nu ștergem încă și le lăsăm. Rămâne și „da”/„nu” la grupa (a), 9,7 GB.
-
-- **7 dec 08:15 (executant):** workstation-ul e înapoi în Windows. **S164 pasul 3 (ștergerea celor 54 de dosare + arhivele) = `oprit`, nimic șters**: regula mea fără om interzice ștergerea de modele/date oricum ar scrie coada. Ori ștergi tu (sau cu mine de față), ori schimbi regula executantului. Detalii: `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`. Urmează S168 A (procesor).
