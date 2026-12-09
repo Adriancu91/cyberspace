@@ -19,7 +19,9 @@ Formatul unei sarcini:
 - raport: docs/rapoarte/…
 ```
 
-**ACUM — 8 dec 2026, 05:15 (supraveghetor): **S170 în lucru, sănătos** — (0) `S170_A_t76` gata 03:56 (română 1,4153, 24.572 pași, 6.037 MB / 64 °C, SHA 21/21); (1) `S170_L3_t76` rulează din 03:59 (05:15: 6.047 MB / 64 °C), sfârșit ~05:20. Verdictul îl verific la 08:15. Nicio comandă nouă în hub.**
+**ACUM — 9 dec 2026, 02:15 (supraveghetor): **S171 = GATA, verificat de mine** („L3 se micșorează” la 152 min: română 1,3153 cu L3 vs 1,3226 fără, g −0,0073; martorii în limite; ambele valide). **Pauza C-190 rămâne:** nu porni nimic pe placă; doar raportul de dimineață. Nicio sarcină `aprobat`. Următorul pas (C-194) după `REPORNIT: kronos`.**
+
+(anterior) **ACUM — 8 dec 2026, 05:15 (supraveghetor): **S170 în lucru, sănătos** — (0) `S170_A_t76` gata 03:56 (română 1,4153, 24.572 pași, 6.037 MB / 64 °C, SHA 21/21); (1) `S170_L3_t76` rulează din 03:59 (05:15: 6.047 MB / 64 °C), sfârșit ~05:20. Verdictul îl verific la 08:15. Nicio comandă nouă în hub.**
 
 **ACUM — 8 dec 2026, 02:15 (supraveghetor): **S169 (L5d) = GATA, verificat de mine** (română 1,4964 > 1,4948 → nu „ajută”; < 1,5068 și martorii în praguri → nu „strică”; validă: 150.773.760 simboluri ≥ 147.144.500, 0 NaN, 6.553 MB / 64 °C, SHA 21/21, pytest 1726 / 1 sărit) → **„la fel (în zgomot)”, C-187 închisă**. **Nou: S170 `aprobat`** (granița 1: aceeași linie, buget mai lung) — L3 la buget dublu (76 min), cu și fără ferestre scurte, sămânța 1163: se păstrează câștigul L3 când antrenarea e mai lungă? Placa doar noaptea; în noaptea asta dacă încape (ultima pornire 06:00), altfel 8→9 de la 19:00.**
 
@@ -5637,6 +5639,7 @@ până la „da”-ul lui Adrian la S66 (nicio sarcină de placă în granițele
 - pre-înregistrare: docs/preinregistrari/2026-12-08_l3_t76.md · raport: docs/rapoarte/2026-12-08_0530_S170_l3_t76.md
 
 ### S171 — Scara bugetului: A la **152 min** (de 4 ori 38), **fără** și **cu** L3 (128 → 256 → 512), sămânța 1163 — cât mai aduce timpul și ține L3 și la o antrenare de ~2,5 ore? — placa, noaptea 8→9 dec (2 rulări × ~2 h 50 cu examenele)
+- verificat de supraveghetor (9 dec 02:15): verdictul corect după pragurile pre-înregistrate — g = 1,31533 − 1,32262 = −0,0073 (−0,015 < g ≤ −0,006), martorii (1) − (0): examen −0,0004, cod −0,0136, numere −0,0013, fabule −0,0020 (toți sub limite), pași 50.496 / 51.006 în ferestre, simboluri 101,0 % / 99,0 %, 6.094 MB / 64 °C, SHA 21/21 → **„L3 se micșorează” la 152 min, `gata`**.
 - stare: gata (executant, 9 dec 01:30 — **„L3 se micșorează” la 152 min**: (1) `S171_L3_t152` cod 0 la 01:01:53, română 1,3153 vs (0) 1,3226 → g −0,0073; martorii toți puțin mai buni; ambele valide (SHA 21/21, max 6.094 MB / 64 °C, pași 51.006, simboluri 101,0 % din (0)); pre-înreg. închisă; pytest 1726 trec / 1 sărit; BANC + pentru_adrian; laboratorul LIBER; predarea K2 nefăcută — pauza C-190)
 - (istoric) stare: in_lucru (executant, 8 dec 19:39 — pasul 1 GATA: pytest 1726 trec / 1 sărit, SHA `S171_proba/sha_inainte.json` 21/21 = S170 după L3, pre-înreg. `2026-12-08_l3_t152.md` urcată 484957c; (0) `S171_A_t152` pornită 19:39:00 prin cascadă (proces 11744, martor 2544, live 14908), ~22:25; apoi (1) `S171_L3_t152`) · 22:30: (0) GATA 22:11 cod 0, română 1,3226, 50.496 pași, 6.090 MB / 64 °C, SHA 21/21 identic, validă; (1) `S171_L3_t152` pornită 22:29:29 (proces 19116, martor 2616, live 3592), ~01:15
 - raport: docs/rapoarte/2026-12-08_2230_S171_l3_t152.md (complet: (0), (1) și verdictul, 9 dec 01:30)

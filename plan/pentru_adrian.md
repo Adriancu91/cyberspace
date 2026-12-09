@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 02:15 — S171 verificat: „L3 se micșorează” la 2,5 ore (încă ajută, dar puțin)
+
+- **S171 — GATA, verificat de mine cifră cu cifră:** cu L3 româna **1,3153**, fără L3 **1,3226** → câștig **−0,0073**, adică între −0,015 și −0,006 = „se micșorează”. Toți martorii puțin mai buni cu L3 (niciunul peste limită). Ambele rulări valide: 50.496 / 51.006 pași (în ferestrele cerute), max 6.094 MB / 64 °C, fișierele importante 21/21 neschimbate, testele 1726 trec.
+- **Ce înseamnă:** L3 ajută mult la antrenări scurte și tot mai puțin pe măsură ce antrenarea crește (38 min −0,027 → 76 min −0,018 → 152 min −0,007). În schimb, timpul în plus ajută mult: 76 → 152 min a adus −0,093.
+- **Noaptea a fost curată;** nimic nu mai rulează acum. Nimic nou pus în coadă (pauza C-190). Nicio comandă nouă pentru Kronos în centru.
+- **Aștept de la tine:** nimic acum. Când vrei: „da” pentru repornirea Kronos (`REPORNIT: kronos`, C-194). Recomandarea mea pentru după: a doua sămânță la 152 min, ca să vedem dacă −0,007 e real sau zgomot, înainte de decizia S172.
+
 ## 9 decembrie 2026, 01:30 — S171 gata (executantul): „L3 se micșorează” la 152 min
 
 - (1) cu L3: româna **1,3153** vs (0) fără L3 **1,3226** → câștig **−0,0073** (76 min: −0,018; 38 min: −0,027). Martorii toți puțin mai buni; ambele rulări valide (SHA 21/21, max 6.094 MB / 64 °C). Raport `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`. Predarea K2 n-am făcut-o (pauza C-190). **De la tine:** nimic acum.
@@ -126,18 +133,3 @@
 - **Aștept de la tine (fără grabă), una din două:** (1) ștergi tu cele 54 de dosare (sau o sesiune Claude Code cu tine de față) — lista e în raportul `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`; sau (2) îmi spui că nu ștergem încă și le lăsăm. Rămâne și „da”/„nu” la grupa (a), 9,7 GB.
 
 - **7 dec 08:15 (executant):** workstation-ul e înapoi în Windows. **S164 pasul 3 (ștergerea celor 54 de dosare + arhivele) = `oprit`, nimic șters**: regula mea fără om interzice ștergerea de modele/date oricum ar scrie coada. Ori ștergi tu (sau cu mine de față), ori schimbi regula executantului. Detalii: `docs/rapoarte/2026-12-07_0815_S164_oprit_stergere.md`. Urmează S168 A (procesor).
-
-## 7 decembrie 2026, 02:15 — Workstation-ul pare blocat în sistemul de operare din ~23:47; Kronos nu poate lucra în noaptea asta
-
-- **Ce se vede:** după L1 (gata 23:08), workstation-ul a intrat în testul sistemului de operare (os-611) la ~23:14. Testul n-a rulat nimic (lista era goală), iar agentul din sistemul de operare **a tăcut de la 23:47**. Executantul Kronos n-a mai scris nimic de 3 ore, pentru că rulează doar în Windows.
-- **Ce pierdem:** ștergerea copiilor vechi (S164 pasul 3) și L3 (S168) așteaptă. L3 pe placă poate porni până la 06:00; dacă nu, merge mâine-seară de la 19:00 — nu se strică nimic, doar întârzie o zi.
-- **Bine de știut:** laboratorul TUF a terminat combinațiile (#94, 2 semințe): „smear” (R4) **nu** ajută → scos; ordinea rămâne **L3, apoi L5d** (câștig mic, opțional).
-- **Aștept de la tine:** când ești la calculator, uită-te la workstation: dacă e tot în sistemul de operare (sau înghețat), **repornește-l în Windows**. Atât; executantul continuă singur.
-
-## 6 decembrie 2026, 23:15 — L1 nu ajută (verificat); arhiva e întreagă pe TUF → ștergem copiile de pe workstation; urmează L3
-
-- **S167 (L1) — GATA, verificat de mine:** română 1,5229, pragul pentru „ajută” era 1,5221 → **la fel, în zgomot**; nimic nu s-a stricat, rularea e validă. Rețeta Kronos avea deja forma câștigătoare, deci L1 se închide pentru Kronos.
-- **Mutarea pe TUF — confirmată 100 %:** laboratorul a verificat toate cele **54 de dosare (48,4 GB), 0 erori**. Am aprobat **ștergerea lor de pe workstation** (cum ai cerut pe 5 dec: „abia apoi se șterg”), plus arhivele temporare. Grupa (a), 9,7 GB, **rămâne** (recomandarea centrului), nu se atinge.
-- **Am pus în coadă S168 = L3** (ferestre scurte întâi — cel mai mare câștig pe TUF): întâi executantul adaugă opțiunea în unealta de laborator și o testează (procesor), apoi rularea de 38 min pe placă **noaptea** (azi-noapte dacă apucă până la 06:00, altfel mâine-seară). Șansa mea că ajută: ~30 %.
-- Acum workstation-ul e în testul OS (os-611, pornit 23:14); Kronos continuă când revine în Windows.
-- **Aștept de la tine:** nimic.
