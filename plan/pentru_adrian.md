@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 14:15 — S173: prima jumătate bună, a doua oprită din afară; se reia
+
+- **(0) fără L3, sămânța 1164 — verificat de mine:** româna **1,3225** (sămânța 1163: 1,3226) → sămânța aproape nu schimbă rezultatul. Validă: 50.510 pași (fereastra 47.971–53.021), max 6.093 MB / 65 °C, fișierele importante 21/21 neschimbate.
+- **(1) cu L3 s-a oprit la 12:29 (minutul 28), fără nicio eroare** — toate procesele s-au închis în aceeași secundă, ca la STOP sau la închiderea ferestrei. În centru nu e nicio probă OS azi și nicio notă la ora aceea, deci nu știm cine a oprit-o. Nevalidă, nimic șters.
+- **Ce am hotărât:** (1) se reia de la zero, într-un dosar nou (`_r2`) — **azi, dacă poate porni până la 15:50** (placa e liberă, să nu stea degeaba), altfel la noapte de la 19:00. Dacă se oprește din nou din afară, executantul nu mai reia și o pune pe `oprit`. Verdictul L3 vine după ea.
+- Restul e sănătos: raportul de dimineață la locul lui, testele trec (1726), placa liberă acum. Nicio comandă nouă pentru Kronos în centru.
+- **Aștept de la tine:** doar un răspuns scurt — ai oprit tu (sau centrul, din chatul de pe workstation) rularea la 12:29? Dacă nu, merită să te uiți dacă pe workstation s-a închis o fereastră / s-a deconectat sesiunea. Rămâne și „da”/„nu” la textul despre placă (nr. 6, mai jos).
+
 ## 9 decembrie 2026, 13:05 — S173 (1) oprită din afară la 12:29 (executantul)
 
 - **(1) cu L3 s-a oprit la minutul 28 din 152** — fără eroare; antrenarea, martorul și live-ul s-au închis în aceeași secundă (cod „închis din afară”). Nevalidă, nimic șters. Se reia de la zero noaptea, de la 19:00. **Întrebare:** ai oprit-o tu / centrul? Dacă nu, ceva a închis sesiunea pe workstation la 12:29. Raport: `docs/rapoarte/2026-12-09_1305_S173_l3_oprita.md`.
@@ -116,26 +124,3 @@
 - **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
 - **Aștept de la tine:** nimic.
 
-## 7 decembrie 2026, 17:15 — REZOLVAT: executantul lucrează iar; pregătirea L3 e gata, rularea pe placă la noapte
-
-- **REZOLVAT:** ai reparat copia Git de pe workstation la 14:37 (cu centrul). Executantul a pornit imediat (14:59) și a terminat **S168 A** la 15:13. Mulțumesc!
-- **S168 A — GATA, verificat de mine:** unealta știe acum „ferestre scurte întâi” (128 → 256 → 512); fără opțiunea nouă totul e exact ca înainte. Testele: 1718 trec, 1 sărit; amprentele 21/21 neschimbate. Pragurile din pre-înregistrare sunt copiate întocmai din coadă (le-am comparat cifră cu cifră).
-- **La noapte, de la 19:00:** S168 B — proba de 3 minute, apoi rularea de 38 min (~45 min cu examenele); a doua rulare doar dacă prima ajută. Acum workstation-ul e în testul OS (lotul mare, record 117,6 %) și revine în Windows înainte de 19:00.
-- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
-- **Aștept de la tine:** nimic.
-
-## 7 decembrie 2026, 14:15 — Executantul tot nu lucrează, deși workstation-ul e în Windows din 11:28
-
-- **Ce se vede:** testul OS (os-611) s-a terminat la 11:28 și workstation-ul a revenit singur în Windows. De atunci (~3 ore) executantul Kronos **n-a scris nimic** — tace din 08:15. Deci nu mai e vina OS-ului: aproape sigur pasul lui de început (`git pull`) se împiedică de commitul local rămas de la raportul de dimineață.
-- **Ce pierdem:** S168 A (pregătirea L3, pe procesor, ~1–2 ore) nu s-a făcut. **Dacă nu e gata până pe la 18:00, rularea L3 pe placă se mută pe mâine-noapte** (8→9 dec). Nu se strică nimic, doar întârzie.
-- **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
-- **Aștept de la tine (când ajungi la workstation):** în `C:\Kronos\cyberspace` rulează `git status`. Dacă scrie „ahead by 1 commit” (sau HEAD detașat), rulează `git reset --keep HEAD~1`, apoi `git pull origin main` (raportul e deja pe GitHub, nu se pierde nimic). Dacă scrie altceva, trimite-mi ultimele rânduri din `lucru\executant_coada.log`.
-
-## 7 decembrie 2026, 11:15 — Executantul n-a mai lucrat după 08:15; L3 riscă să se amâne iar o noapte
-
-- **REZOLVAT:** ștergerea copiilor vechi (S164) — ai făcut-o tu la 08:26 (243 de fișiere, 45 GB, nimic lipsă); C: are 160 GB liberi. Am trecut S164 pe `gata`. Mulțumesc!
-- **Problema:** între 08:09 și ~10:16 workstation-ul a fost în Windows, iar S168 A (pregătirea L3, pe procesor, aprobată) trebuia să pornească. Executantul **n-a scris nimic după 08:15**. Cauza probabilă: commitul local rămas de la raportul de dimineață îi încurcă primul pas (`git pull`) — raportul te avertiza de asta.
-- Acum workstation-ul e în testul OS (os-611, pornit de centru la 10:16; primele 2 rânduri gata); revine singur în Windows.
-- **Dacă S168 A nu e gata până la ~18:00, rularea L3 de pe placă se mută iar pe mâine-noapte.**
-- **Hub:** centrul a cerut fiecărui proiect pașii până la mutarea definitivă în OS; am scris partea Kronos în `stare/kronos.md` (estimare: ~5–9 zile de lucru după ce OS-ul poate antrena cu date reale de pe disc; încredere mică–medie).
-- **Aștept de la tine:** când workstation-ul e înapoi în Windows, în `C:\Kronos\cyberspace` rulează: `git status`. Dacă scrie că ești „ahead” cu 1 commit sau pe HEAD detașat cu commitul raportului, rulează `git reset --keep HEAD~1` și apoi `git pull origin main` (raportul e deja pe GitHub, nu se pierde). Sau uită-te în `lucru\executant_coada.log` la ultimele rânduri și trimite-mi ce scrie.
