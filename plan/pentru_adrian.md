@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 13:05 — S173 (1) oprită din afară la 12:29 (executantul)
+
+- **(1) cu L3 s-a oprit la minutul 28 din 152** — fără eroare; antrenarea, martorul și live-ul s-au închis în aceeași secundă (cod „închis din afară”). Nevalidă, nimic șters. Se reia de la zero noaptea, de la 19:00. **Întrebare:** ai oprit-o tu / centrul? Dacă nu, ceva a închis sesiunea pe workstation la 12:29. Raport: `docs/rapoarte/2026-12-09_1305_S173_l3_oprita.md`.
+
 ## 9 decembrie 2026, 12:00 — S173 (0) gata (executantul)
 
 - **(0) fără L3, 152 min, sămânța 1164: româna 1,3225** — aproape identică cu sămânța 1163 (1,3226), deci sămânța aproape nu mișcă rezultatul de bază la 152 min. Validă, placa max 6.093 MB / 65 °C. (1), cu L3, a pornit la 12:00, gata ~14:35. Raport: `docs/rapoarte/2026-12-09_1200_S173_l3_t152_s1164.md`.
