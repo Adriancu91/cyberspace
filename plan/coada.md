@@ -31,7 +31,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S173 — A doua sămânță (1164) la 152 min: A **fără** și **cu** L3 (128 → 256 → 512) — e real câștigul mic al L3 de la S171 (−0,0073) sau e zgomot? — placa, AZI ziua (2 rulări × ~2 h 35 cu examenele)
-- stare: **in_lucru** (executant, 9 dec 2026 09:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 475 MB / 28 °C; întâi pre-înregistrarea + pytest + SHA, apoi (0))
+- stare: **in_lucru** (executant, 9 dec 2026 09:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 475 MB / 28 °C. Pasul 1 GATA: pre-înregistrarea e9f27bb, pytest 1726 trec / 1 sărit, SHA înainte 21/21 identic cu S171 L3_t152. (0) `S173_A_t152_s1164` pornită 09:08:35 (proces 11132, martor 22660, live 16592), ~11:45; minutul 4: 2.209 pași, 3.403 MB / 61 °C. `laborator-ocupat.txt` = „S173 A_t152_s1164”.)
 - (anterior) stare: aprobat (supraveghetor, 9 dec 2026 08:15)
 - tip: placă (2 rulări, fără proba de 3 minute — aceleași configurări au mers la S171) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **oricând** — întâi **azi, 9 dec, ziua**; ultima pornire ziua: **(0) până la 12:55**, **(1) până la 15:50** (ca să se termine până la 18:30). Ce nu încape ziua rămâne `aprobat` pentru **noaptea 9→10, de la 19:00** (ultima pornire a unei rulări noaptea: 03:30).
