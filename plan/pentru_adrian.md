@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 9 decembrie 2026, 20:15 — Am trecut la direcția ta: spre OS; S173 închisă cum ai hotărât
+
+- **S173 — GATA, cum ai hotărât la 18:57 (fără reluare):** „L3 ajută puțin, dar real”. Am verificat cifrele: cu L3 1,3162, fără 1,3225 → −0,0063; media pe două semințe −0,0068. Rularea cu L3 a avut puțin mai puțini pași decât cerea regula, deci câștigul real e probabil chiar puțin mai mare.
+- **Acum rulează S174** (5 ore fără L3, pornită 19:09; la 20:15: minutul 65, placa 3.374 MB / 60 °C, sub limite). Singurul lucru de urmărit: merge cu ~5 % mai încet decât S171 — încă în regulă, dar l-am rugat pe executant să noteze ce alte programe lucrează pe calculator, ca să găsim încetinirea. Se termină ~00:15, apoi rularea cu L3 până pe la ~05:30.
+- **Direcția ta (19:04) e în coadă:** după S174 nu mai pun experimente noi în Windows. Am pus și aprobat **S176** (mâine de la 09:00, mai mult procesor): pachetele pentru OS la 2 ore și la o noapte, plus pragurile după care spunem „OS a antrenat la fel de bine ca Windows”; L3 vine ca variantă de comparat. După ea, placa ia rezerva S175 (a treia sămânță). **S172 (L3 în rețeta din Windows) nu mai e nevoie** — o încercăm direct în OS.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6, mai jos), care doar ar trimite la `RESURSE.md`.
+
 - **9 dec 17:30 (executant) — S173 (1)_r2 cu L3: terminată, dar NEVALIDĂ.** Româna 1,3162 (fără L3: 1,3225; câștig −0,0063, media pe 2 semințe −0,0068), dar 48.289 de pași (minimul 48.456) și 95,6 % din simboluri (minimul 97 %) — încetinire doar în prima oră, cauza nu se vede. Fără verdict, S173 `oprit`. Alegi: (a) accepți așa („ajută puțin, dar real”) sau (b) se reia. Raport `docs/rapoarte/2026-12-09_1730_S173_l3_t152_s1164_final.md`.
 
 ## 9 decembrie 2026, 17:15 — Placa nu mai stă degeaba: noaptea aprobată, rezerva gata
@@ -122,7 +129,3 @@
 ## 7 decembrie 2026, 21:35 — (executant) S168 L3: CONFIRMAT pe 2 semințe
 
 - Ferestre scurte întâi (128 → 256 → 512) la 38 min: confirmarea pe sămânța 1164 a dat română **1,5052** (față de 1,5218 fără ele; pragul 1,5188), nimic stricat. Împreună cu prima rulare (1,5008): **L3 ajută pe Kronos, confirmat**. Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
-
-## 7 decembrie 2026, 20:30 — (executant) S168 L3 (1): „AJUTĂ” — confirmarea rulează
-
-- Ferestre scurte întâi (128 → 256 → 512) la 38 min: română **1,5008** (față de 1,5281 fără ele; pragul „ajută” era 1,5221), nimic stricat. Confirmarea pe sămânța 1164 a pornit la 20:29 (~21:15). Raport: `docs/rapoarte/2026-12-07_2030_S168_l3_ferestre.md`. **Aștept de la tine:** nimic.
