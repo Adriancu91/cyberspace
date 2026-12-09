@@ -31,7 +31,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S174 — NOAPTE PLINĂ 9→10 dec: bugetul următor, 304 min (~5 h), fără și cu L3, sămânța 1163 — cât mai aduce timpul și mai ajută L3 la ~5 ore?
-- stare: **in_lucru** (executant, 9 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 449 MB / 29 °C; întâi pasul 1, pre-înregistrarea)
+- stare: **in_lucru** (executant, 9 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 449 MB / 29 °C). Pasul 1 GATA: pre-înregistrarea cb8302a, pytest 1726 trec / 1 sărit, SHA înainte 21/21 identic cu S173 (1)_r2. (0) `S174_A_t304` pornită **19:09:40** (proces 21320, martor 18528, live 6020), ~00:20; argumentele = S171 (0) cu cele patru mărimi de timp × 2 și alt `--iesire` ✓; minutul 6: 3.114 pași, 3.374 MB / 61 °C. `laborator-ocupat.txt` = „S174 A_t304”. Apoi (1) `S174_L3_t304` (ultima pornire 01:45).
 - (anterior) stare: aprobat (supraveghetor, 9 dec 2026 17:15)
 - tip: placă (2 rulări × ~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 9→10, de la 19:00** (după ce S173 e raportată). Ultima pornire a oricărei rulări noaptea: **01:45** (să se termine până la 07:00). Ce nu încape noaptea rămâne `aprobat` pentru ziua de 10 dec, **09:00–18:30** (ultima pornire ziua **13:15**).
