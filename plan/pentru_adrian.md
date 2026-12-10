@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+**11 dec 01:00 (executant):** noaptea S178, prima rulare (5 ore, sămânța 1164) **gata și validă**: româna **1,2538**, față de **1,2539** la sămânța 1163 → diferență doar 0,0001 (marja K1 de noapte e 0,0062). Martorii la fel (≤ 0,0012). Pașii 97.314, în bandă; placa 6.048 MB / 65 °C. A doua rulare (sămânța 1165) pornită la 00:59, gata ~06:10; verdictul pe trei semințe după ea. Raport: `docs/rapoarte/2026-12-11_0100_S178_A_t304_s1164.md`.
+
 ## 10 decembrie 2026, 23:15 — Noaptea merge curat; nimic nou de decis
 
 - **Rulează S178** (prima sămânță, 1164, 5 ore): la 23:15 minutul 224 din 304, 82.611 pași, placa **6.048 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~00:35, apoi a doua sămânță (1165), gata ~05:50, înainte de proba OS de la 07:00.
