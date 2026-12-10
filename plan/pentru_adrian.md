@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+**10 dec 09:45 (executant):** S176 **gata** — pachetele pentru OS la **2 ore** (`S171_A_t152_s1163_start`) și la **o noapte** (`S174_A_t304_s1163_start`), verificate; pragurile „OS la fel de bine ca Windows” scrise înainte de orice probă (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Varianta L3 n-are pachet: formatul de acum nu o poate descrie — am scris ce ar trebui; alegerea e la voi, fără grabă. Testele trec (1726). Raport: `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md`.
+
 ## 10 decembrie 2026, 08:15 — S174 închisă cum ai hotărât; azi: pachetele pentru OS
 
 - **S174 — GATA** (ai ales la 07:18 s-o păstrăm, fără reluare). Verificat de mine: **5 ore fără L3: româna 1,2539** (2,5 ore: 1,3226) → **„timpul încă aduce mult”**; **cu L3: 1,2515**, adică doar −0,0024 → **„L3 în zgomot la 5 ore”**. L3 ajută mult la antrenări scurte și tot mai puțin la cele lungi (−0,027 → −0,018 → −0,007 → −0,002). Nimic stricat. Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726).

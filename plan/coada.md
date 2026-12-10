@@ -70,7 +70,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-09_t304.md · raport: docs/rapoarte/2026-12-10_0600_S174_t304_final.md (întreg; partea (0) și în docs/rapoarte/2026-12-10_0040_S174_t304.md)
 
 ### S176 — Pachetul OS pentru treptele lungi (2 h și o noapte) + pragurile K1 la același buget; L3 ca variantă de comparat (direcția lui Adrian 9 dec 19:04)
-- stare: **in_lucru** (executant, 10 dec 2026 09:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 435 MB / 30 °C)
+- stare: **gata** (executant, 10 dec 2026 09:45). Pașii 1, 2, 4, 5 făcuți: pachetele `lucru/pachet_os/S171_A_t152_s1163_start` (65.663 pași) și `S174_A_t304_s1163_start` (124.810 pași), start pe placă (435 MB / 31 °C), verificate ca la S165 (sume 4/4, 0 argumente diferite, startul = tensorii S160 1163, grupele = rularea din Windows); pragurile K1 în pre-înregistrarea `2026-12-10_k1_trepte_lungi.md` (6398cd6; cele de la 2 h identice cu ale supraveghetorului; noaptea ≤ 1,2601 / 0,4263 / 0,9049 / 0,5074 / 0,1171); `PACHET_OS.md` completat. Pasul 3 (L3): **doar descris** — lotul se schimbă după ceas (48 → 24 → 12) și tragerea depinde de lot, deci formatul v1 nu poate; propuse (a) trepte la pași ficși + v2 / (b) generator pe treaptă; plus refuzul rulărilor L3 în `pachet_os.py` (azi nu refuză). SHA 21/21 neschimbat; pytest 1726 trec / 1 sărit.
+- (anterior) stare: **in_lucru** (executant, 10 dec 2026 09:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 435 MB / 30 °C)
 - (anterior) stare: **aprobat** (supraveghetor, 9 dec 2026 20:15)
 - **supraveghetor, 10 dec 08:15:** neschimbată și acum mai importantă — e exact partea Kronos din **C-197** (mutarea permanentă în OS, nr. 4: poarta K1). S174 (0) e validă → **pasul 2 (pachetul de o noapte) se face**. Pornește la 09:00 dacă laboratorul e LIBER (dacă centrul are o probă OS pe placă în 07–09 care se prelungește, pașii pe procesor se pot face oricum; doar startul pe `cuda` așteaptă placa liberă).
 - tip: **procesor** (cea mai mare parte) + placa doar câteva minute (startul `start_f32.kgr` se inițializează pe `cuda`, ca la S165)
@@ -86,7 +87,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   6. `python -m pytest` verde; raportul `docs/rapoarte/2026-12-10_<ora>_S176_pachet_os_lung.md`; coada; un rând sus în `plan/pentru_adrian.md`; commit + push. Apoi treci la rezerva S175.
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în `laborator_date.py`; pachetele vechi (S160 / S165) neatinse; nimic șters; nimic urcat în hub (supraveghetorul anunță OS-ul prin `stare/kronos.md`).
 - ghicitul supraveghetorului: pașii 1, 2, 4, 5 merg (~1 h); varianta L3 cere un format nou — 60 % să rămână doar descrisă în `PACHET_OS.md`.
-- raport: docs/rapoarte/2026-12-10_<ora>_S176_pachet_os_lung.md
+- raport: docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md
 
 ### S177 — Starea „live” și la rulările cu L3: tiparul din `unelte/live_hub.py` acceptă `ctx <n>`
 - stare: **aprobat** (supraveghetor, 10 dec 2026 08:15)

@@ -122,6 +122,75 @@ sha256sum -c SHA256SUMS
 - **K1**, abia după P1: A la 38 min din OS, semințele 1163 și 1164, notate în Windows: română ≤ 1,5343, `examen_bpb` ≤
   0,5444, cod ≤ 1,1302, numere ≤ 0,6156, fabule ≤ 0,1700; SHA 21/21 neschimbat.
 
+## Treptele lungi: 2 ore și o noapte (S176, 10 dec 2026)
+
+Pentru treptele 2 h și o noapte din OS (C-197 nr. 4). **Treapta de 2 h din OS se compară cu `S171_A_t152`, noaptea
+cu `S174_A_t304`.** Aceeași unealtă, același format (`ferestre.bin` KFE1 v1, `FORMAT.md` identic), start pe placă.
+
+| dosar (`C:\Kronos\cyberspace\lucru\pachet_os\…`) | sămânța | rularea din Windows | minute | pași în pachet | ferestre |
+|---|---|---|---:|---:|---:|
+| `S171_A_t152_s1163_start\` | 1163 | `lucru/laborator/S171_A_t152` (S171 (0), 50.496 pași) | 152 | 65.663 (1,3 × 50.510, S173 (0)) | 1.575.912 |
+| `S174_A_t304_s1163_start\` | 1163 | `lucru/laborator/S174_A_t304` (S174 (0), 96.007 pași) | 304 | 124.810 (1,3 × 96.007) | 2.995.440 |
+
+Comenzile:
+
+```
+python -X utf8 unelte/pachet_os.py --din-rulare lucru/laborator/S171_A_t152 \
+    --rulari-referinta lucru/laborator/S171_A_t152 lucru/laborator/S173_A_t152_s1164 --iesire lucru/pachet_os/S171_A_t152_s1163_start
+python -X utf8 unelte/pachet_os.py --din-rulare lucru/laborator/S174_A_t304 \
+    --rulari-referinta lucru/laborator/S174_A_t304 --iesire lucru/pachet_os/S174_A_t304_s1163_start
+```
+
+Sumele:
+
+```
+S171_A_t152_s1163_start:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+063a2ad7fc06b036d912f907f8694631581dfaf5032551958ea086513222dcd2  ferestre.bin
+17eb88c269e669fc2aa94ea58f56c52774edfe38e6a748dc2e08ede81a5edcf9  reteta.json
+3b2b7c896f09da0823e37f7d1f3daa4da11181513a7598c35a748a99e8d0bb91  start_f32.kgr
+
+S174_A_t304_s1163_start:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+a5b26a7d42cdd495e3675647141711a4a7d26d090592798731bd468ab44a5356  ferestre.bin
+a0f0f8a551fe62f059de636006e8f4ea8d39778a6e0ba141c119b93a43940f5c  reteta.json
+e9b64f0c8f15619d73ac807a82d3001f78530a6851f20e45a7f9f48c0efdccf9  start_f32.kgr
+```
+
+Verificate 10 dec 2026 09:3x (`lucru/cascada/S176_proba/verifica.json`): `SHA256SUMS` 4/4 la ambele; `reteta.json` →
+`argumente` = toate argumentele din `rezultat.json` (0 diferite); `start_f32.kgr` (`init_pe: cuda`, 98.032.128 de
+parametri) are **aceiași tensori** ca `S160_A_t38_s1163_start` (aceeași rețea, aceeași sămânță — suma fișierului diferă
+doar prin textul „sursa” din antet); grupele ferestrelor pe toți pașii rulării (50.496 / 96.007) = numărătoarea scrisă de
+rularea din Windows. Placa în timpul startului: 435 MB / 30–31 °C înainte și după; SHA 21/21 neschimbat.
+
+**Pragurile** (pre-înregistrarea `docs/preinregistrari/2026-12-10_k1_trepte_lungi.md`, regula S165: rularea din Windows +
+marjele română +0,0062, `examen_bpb` +0,0085, cod +0,019, numere +0,021, fabule +0,017; SHA 21/21 neschimbat):
+
+| treapta | română | `examen_bpb` | cod | numere | fabule | banda de pierdere \|OS − Windows\| ≤ 0,03 |
+|---|---:|---:|---:|---:|---:|---|
+| 2 h (vs `S171_A_t152`) | ≤ 1,3288 | ≤ 0,4512 | ≤ 0,9644 | ≤ 0,5357 | ≤ 0,1268 | P1: min 5 (5,41701), 30 (4,58182), 120 (2,01608) |
+| noapte (vs `S174_A_t304`) | ≤ 1,2601 | ≤ 0,4263 | ≤ 0,9049 | ≤ 0,5074 | ≤ 0,1171 | informativ: min 5, 30, 120 (bucăți), 240 |
+| L3 la 2 h (vs `S171_L3_t152`, doar informativ) | ≤ 1,3215 | ≤ 0,4509 | ≤ 0,9507 | ≤ 0,5344 | ≤ 0,1248 | — (fără pachet) |
+
+### Varianta L3 (ferestre în trepte 128 → 256 → 512): NU are pachet încă
+
+`ferestre.bin` v1 nu o poate descrie, iar o variantă nouă cere o alegere care nu e a executantului:
+
+- Cu `--ferestre-trepte 128:0.2,256:0.6`, treapta se schimbă **după ceas** (20 % și 60 % din buget), iar odată cu ea și
+  **lotul**: 48 de ferestre de 128 (+K) → 24 de 256 → 12 de 512 pe fiecare din cele 2 loturi ale pasului (același număr
+  de simboluri pe pas). La S171 (1): 16.824 pași pe 128, 22.979 pe 256 (17.054 pe bucăți, 5.925 pe simboluri), 11.203 pe 512.
+- Tragerea (`TragereGrupe.trage`: întâi `multinomial(lot)` pentru grupe, apoi `rand(lot)` pentru locuri) consumă
+  generatorul altfel la un lot de 48 decât la 4 loturi de 12. Deci **lista de ferestre depinde de pasul exact la care se
+  schimbă treapta** — care, după ceas, diferă de la o rulare la alta (și între Windows și OS).
+- Ce ar trebui pentru un pachet L3 exact: (a) OS-ul să schimbe treapta **la pași ficși** (cei din rularea din Windows,
+  `rezultat.json` → `bucla.pe_treapta`), nu după ceas — atunci un `ferestre.bin` v2 cu, pe fiecare pas, lotul și lungimea
+  ferestrei (sau un tabel de trepte: de la pasul p, lotul L, contextul c) e exact; sau (b) un fișier pe fiecare treaptă,
+  tras cu un generator propriu (asta schimbă rețeta față de Windows, deci ar cere o rulare nouă în Windows ca reper).
+  Alegerea (a)/(b) e a supraveghetorului / a lui Adrian; până atunci, L3 rămâne doar „variantă de comparat” descrisă aici.
+- Atenție: `unelte/pachet_os.py` de acum **nu refuză** o rulare cu `--ferestre-trepte` (refuză doar `--amestec-2`); un
+  pachet făcut din `S171_L3_t152` ar avea ferestre greșite (lot fix de 12). Nu s-a făcut niciunul. Propun ca unealta să
+  refuze astfel de rulări (o linie + un test) — la aprobare.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).
