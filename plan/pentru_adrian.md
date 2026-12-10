@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 17:15 — A treia rulare de azi e bună; ultima rulează curat; am pus rezerva pentru mâine
+
+- **S175, a treia rulare (2,5 ore, fără L3) — GATA, verificată de mine:** româna **1,3238**, aproape la fel ca celelalte două semințe (1,3226 și 1,3225). Deci la 2,5 ore „norocul” mișcă nota doar cu 0,0013. Pașii sunt în regulă (48.352).
+- **Rulează a patra și ultima** (aceeași, cu L3): la 17:15 e la minutul 96 din 152, placa 6.067 MB / 63 °C, sub limite. Se termină ~18:15, înainte de proba OS de la 18:30. Abia după ea aflăm verdictul „L3 la 2,5 ore” pe trei semințe.
+- **De la 19:00:** noaptea aprobată S178 (două semințe la 5 ore), cum era stabilit.
+- **Am pus și aprobat S180 = rezerva nouă** (cum ai cerut în C-196: mereu o rezervă în coadă): de mâine, doar ziua și doar dacă OS-ul nu are probă, încă o sămânță (a patra) la 2,5 ore, fără nimic nou. Verifică dacă „nota de trecere” a OS-ului la 2 ore e corectă și pentru o sămânță mai ghinionistă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 10 decembrie 2026, 14:15 — L3 confirmat la antrenările scurte, pe trei semințe; totul merge curat
 
 - **S175, a doua rulare — GATA, verificată de mine:** la 38 de minute, cu L3 româna iese **1,5009**, fără L3 **1,5289** → câștig **−0,028**. Pe trei semințe media e **−0,024** → **„L3 ajută la 38 min, confirmat”**. Toți martorii sunt mai buni cu L3, nimic stricat.
