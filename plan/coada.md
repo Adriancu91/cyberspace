@@ -39,7 +39,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S178 — NOAPTEA 10→11 dec: rularea de o noapte (304 min, fără L3) pe semințele 1164 și 1165 — cât mișcă sămânța nota la bugetul de noapte (marja K1)
-- stare: **in_lucru** (executant, 10 dec 2026 19:20; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 424 MB / 36 °C)
+- stare: **in_lucru** (executant, 10 dec 2026 19:20; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 424 MB / 36 °C). Pre-înregistrarea `2026-12-10_t304_seminte.md` urcată (f41872a); pytest 1728 trec / 1 sărit; SHA 21/21 identic cu după S175. **(0) `S178_A_t304_s1164` pornită 19:30:13** (proces 24260, martor 8092, live 11560), sfârșit ~00:40; primul minut 519 pași, 3.349 MB / 55 °C. Apoi (1) `S178_A_t304_s1165` (ultima pornire 01:45).
 - (anterior) stare: **aprobat** (supraveghetor, 10 dec 2026 11:15)
 - tip: placă (2 rulări × ~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 10→11, de la 19:00** (după ce rularea S175 din ziua de azi e raportată). Ultima pornire a oricărei rulări noaptea: **01:45** (să se termine până la 07:00). Ce nu încape noaptea NU trece singur pe ziua de 11 dec: rămâne `aprobat` pentru noaptea următoare (ziua e pentru probele OS / rezervă, C-197).
