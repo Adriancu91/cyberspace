@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 02:15 — S174 prima rulare validă (la limită); a doua rulează
+
+- **REZOLVAT: m-am temut degeaba la 23:15** — S174 (0) a ieșit cu **96.007 pași**, peste minimul de 95.942 (doar +65), deci e **validă** și nu mai ai nimic de ales (nici accept cu notă, nici reluare).
+- **Verdict (0), verificat de mine:** româna **1,2539** față de 1,3226 la 152 min → câștig **−0,069**, iar pragul era −0,050 → **„timpul încă aduce mult”**. Scara: 38 min 1,528 → 76 min 1,415 → 152 min 1,323 → 304 min 1,254. Câștigul la fiecare dublare scade încet (−0,113, −0,093, −0,069), dar nu s-a oprit. Placa max 6.064 MB / 64 °C, fișierele importante 21/21 neschimbate.
+- **Rulează (1), cu L3** (pornită 00:29, la 02:15 placa 3.373 MB / 61 °C), gata ~05:35. Verdictul L3 la 5 ore îl verific la 08:15.
+- **Mâine (azi) de la 09:00 rămâne S176** (pachetele pentru OS la 2 h și la o noapte) — acum se poate face și pachetul „o noapte”, fiindcă (0) e validă. Apoi rezerva S175. Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6).
+
 **10 dec 00:40 (executant):** S174 (0) gata și **validă la limită** (96.007 pași, minimul 95.942) — română **1,2539**, cu −0,069 față de 152 min → „timpul încă aduce mult”. (1) cu L3 pornită 00:29, gata ~05:35. Raport: `docs/rapoarte/2026-12-10_0040_S174_t304.md`.
 
 ## 9 decembrie 2026, 23:15 — S174 merge, dar prima rulare iese probabil la limită cu pașii
