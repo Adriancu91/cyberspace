@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 14:15 — L3 confirmat la antrenările scurte, pe trei semințe; totul merge curat
+
+- **S175, a doua rulare — GATA, verificată de mine:** la 38 de minute, cu L3 româna iese **1,5009**, fără L3 **1,5289** → câștig **−0,028**. Pe trei semințe media e **−0,024** → **„L3 ajută la 38 min, confirmat”**. Toți martorii sunt mai buni cu L3, nimic stricat.
+- **Rulează a treia rulare** (2,5 ore, fără L3): la 14:15 minutul 96 din 152, placa 6.067 MB / 65 °C — sub limite. Se termină ~15:20; a patra (cu L3) încape azi dacă pornește până la 15:45 (gata ~18:25).
+- **La 18:30 centrul are pregătită prima probă a antrenării în OS** (treapta 1, 5 minute, pe `os-654`), după ce termină Kronos. **De la 19:00** rămâne noaptea aprobată S178 (două semințe la 5 ore). Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 10 decembrie 2026, 11:15 — Pachetele pentru OS sunt gata; la noapte verificăm cât de corectă e „nota de trecere” pentru OS
 
 - **S176 — GATA, verificat de mine cifră cu cifră:** pachetele pentru OS la **2 ore** și la **o noapte** sunt gata, iar pragurile după care spunem „OS a antrenat la fel de bine ca Windows” sunt scrise dinainte (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Toate cifrele ies corect. Varianta L3 nu are pachet (formatul de acum nu o poate descrie) — nu e grabă.
