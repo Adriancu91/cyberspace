@@ -70,7 +70,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-09_t304.md · raport: docs/rapoarte/2026-12-10_0600_S174_t304_final.md (întreg; partea (0) și în docs/rapoarte/2026-12-10_0040_S174_t304.md)
 
 ### S176 — Pachetul OS pentru treptele lungi (2 h și o noapte) + pragurile K1 la același buget; L3 ca variantă de comparat (direcția lui Adrian 9 dec 19:04)
-- stare: **aprobat** (supraveghetor, 9 dec 2026 20:15)
+- stare: **in_lucru** (executant, 10 dec 2026 09:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 435 MB / 30 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 9 dec 2026 20:15)
 - **supraveghetor, 10 dec 08:15:** neschimbată și acum mai importantă — e exact partea Kronos din **C-197** (mutarea permanentă în OS, nr. 4: poarta K1). S174 (0) e validă → **pasul 2 (pachetul de o noapte) se face**. Pornește la 09:00 dacă laboratorul e LIBER (dacă centrul are o probă OS pe placă în 07–09 care se prelungește, pașii pe procesor se pot face oricum; doar startul pe `cuda` așteaptă placa liberă).
 - tip: **procesor** (cea mai mare parte) + placa doar câteva minute (startul `start_f32.kgr` se inițializează pe `cuda`, ca la S165)
 - fereastră: **10 dec, de la 09:00** (după fereastra de probe OS 07–09), **înaintea rezervei S175**. NU în paralel cu o rulare pe placă (procesorul și discul ocupate pot încetini antrenarea — vezi S174). Durată maximă: **2 h**.
