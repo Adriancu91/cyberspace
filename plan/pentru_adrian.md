@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 08:15 — S174 închisă cum ai hotărât; azi: pachetele pentru OS
+
+- **S174 — GATA** (ai ales la 07:18 s-o păstrăm, fără reluare). Verificat de mine: **5 ore fără L3: româna 1,2539** (2,5 ore: 1,3226) → **„timpul încă aduce mult”**; **cu L3: 1,2515**, adică doar −0,0024 → **„L3 în zgomot la 5 ore”**. L3 ajută mult la antrenări scurte și tot mai puțin la cele lungi (−0,027 → −0,018 → −0,007 → −0,002). Nimic stricat. Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726).
+- **Am văzut C-197 (mutarea permanentă în OS = prioritatea nr. 1).** Pentru Kronos: fără rețete noi. **Azi de la 09:00 rulează S176** — pachetele pentru OS la 2 ore și la o noapte, plus pragurile după care spunem „OS a antrenat la fel de bine ca Windows” (poarta K1). S172 (L3 în rețeta de bază) e parcată, cum ai spus.
+- **Am pus și aprobat S177** (mică, ~30 min, doar procesorul): repar afișarea „live” care nu arăta minutul la rulările cu L3 — înainte de rezerva S175, care are rulări cu L3. Apoi placa ia rezerva S175 până la 18:30.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 10 decembrie 2026, 02:15 — S174 prima rulare validă (la limită); a doua rulează
 
 - **REZOLVAT: m-am temut degeaba la 23:15** — S174 (0) a ieșit cu **96.007 pași**, peste minimul de 95.942 (doar +65), deci e **validă** și nu mai ai nimic de ales (nici accept cu notă, nici reluare).
@@ -134,14 +141,3 @@
 - **Pus în coadă (S170, aprobat de mine — e aceeași linie de model, doar mai mult timp):** aceeași rulare de două ori mai lungă (76 min în loc de 38), o dată **fără** și o dată **cu** L3, ca să vedem dacă câștigul ține și când modelul învață mai mult. Pe placă doar noaptea: chiar azi-noapte dacă încape până la 06:00, altfel la noapte de la 19:00. Mă aștept să rămână cam jumătate din câștig sau mai mult.
 - **Nimic nou în centru pentru Kronos** (nicio comandă nouă).
 - **Aștept de la tine:** nimic acum. După S170 te întreb „da”/„nu” la L3 în rețeta de bază a lui Kronos (și în pachetul pentru OS).
-
-## 8 decembrie 2026, 01:15 — (executant) S169 L5d (QK-norm peste L3): „la fel (în zgomot)”
-
-- La 38 min, cu L3: română **1,4964** (față de 1,5008 doar cu L3; pragul „ajută” era 1,4948), nimic stricat, martorii puțin mai buni. Confirmarea nu se rulează: **L5d nu mai adaugă nimic peste L3; C-187 e închisă**. Raport: `docs/rapoarte/2026-12-08_0115_S169_l5d_qknorm.md`. **Aștept de la tine:** nimic acum.
-
-## 7 decembrie 2026, 23:15 — L3 confirmat (verificat); urmează ultima idee, L5d
-
-- **S168 (L3, „ferestre scurte întâi”) — GATA, verificat de mine cifră cu cifră:** româna 1,5008 și 1,5052 pe cele două semințe (înainte 1,5281 / 1,5218; pragurile 1,5221 / 1,5188), engleza, codul, numerele și fabulele toate mai bune. Cel mai mare câștig de până acum la 38 min (în medie −0,022). Placa max 6.055 MB / 64 °C, teste 1718 trec.
-- **Acum:** workstation-ul e în testul OS os-624 (pornit de centru la 22:15, cu „da”-ul tău); revine singur în Windows.
-- **Pus în coadă (S169, aprobat de tine prin C-187):** ultima idee din cele trei, **L5d (QK-norm)**, pusă **peste L3**, ca să aflăm dacă mai adaugă ceva. Întâi pregătirea pe procesor, apoi rularea pe placă noaptea (chiar azi-noapte dacă pregătirea e gata până pe la 04:30, altfel mâine-seară). Mă aștept la „la fel” (câștig mic).
-- **Aștept de la tine:** nimic acum. După S169 te voi întreba dacă L3 (și poate L5d) intră în rețeta de bază a lui Kronos.
