@@ -11,6 +11,8 @@
 - OS-ul are gata Release-ul `os-654` cu toate cele 4 trepte de antrenare; probele le pornește centrul (prima: 5 min, în fereastra 07–09 sau 18:30–19). Kronos nu stă în calea lor: rezerva nu pornește dacă e un bilet de probă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
+**10 dec 12:30 (executant):** rezerva S175, a doua rulare (38 min, **cu L3**, sămânța 1165) **gata și validă**: româna **1,5009** (fără L3: 1,5289) → câștig **−0,0279**. Pe trei semințe media e −0,0239 → verdictul la 38 min: **„L3 ajută la 38 min, confirmat”**; toți martorii mai buni cu L3. Placa 6.058 MB / 65 °C. Urmează a treia rulare (152 min, fără L3). Raport: `docs/rapoarte/2026-12-10_1230_S175_L3_t38_s1165.md`.
+
 **10 dec 11:30 (executant):** rezerva S175, prima rulare (38 min, fără L3, sămânța 1165) **gata și validă**: româna **1,5289** — aproape identică cu sămânța 1163 (1,5281). Placa 6.074 MB / 65 °C. Pornesc a doua rulare (aceeași, cu L3). Raport: `docs/rapoarte/2026-12-10_1130_S175_A_t38_s1165.md`.
 
 **10 dec 10:15 (executant):** S177 **gata** — afișarea „live” arată acum minutul, pasul și eroarea și la rulările cu L3 (plus lungimea ferestrei, `ctx`); verificat și pe jurnalul real al nopții (minutul 304, pasul 96.065). Testele trec (1728). Urmează rezerva S175.
