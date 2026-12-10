@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 20:15 — Verdictul L3 la 2,5 ore e confirmat; prima probă în OS a mers; noaptea rulează curat
+
+- **S175 — GATA, verificată de mine:** cu L3 româna **1,3165**, fără L3 **1,3238** → câștig −0,0073. Pe trei semințe media e **−0,0070** → **„L3 ajută puțin, dar real”** la 2,5 ore (la 38 min ajută mult, −0,024). Nimic stricat.
+- **Prima probă de antrenare în OS (treapta 1, 5 min) a mers până la capăt:** 4.000 de pași, fără erori, fără supraîncălzire, înapoi în Windows singură. Dar a folosit rețeta OS-ului, nu pachetul Kronos, și nu dă încă o notă medie — deci încă nu o putem compara cu Kronos (poarta K1). Centrul i-a cerut OS-ului exact asta.
+- **Rulează noaptea S178** (5 ore, sămânța 1164, pornită 19:30 după probă): la 20:16 minutul 45, 23.565 pași, placa 3.349 MB / 61 °C — sub limite. Apoi a doua sămânță (1165), gata ~05:50.
+- **Mâine ziua:** rezerva S180 (încă o sămânță la 2,5 ore) și mica S179, după probele OS de dimineață. Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 10 decembrie 2026, 17:15 — A treia rulare de azi e bună; ultima rulează curat; am pus rezerva pentru mâine
 
 - **S175, a treia rulare (2,5 ore, fără L3) — GATA, verificată de mine:** româna **1,3238**, aproape la fel ca celelalte două semințe (1,3226 și 1,3225). Deci la 2,5 ore „norocul” mișcă nota doar cu 0,0013. Pașii sunt în regulă (48.352).
@@ -149,11 +157,3 @@
 - **Nimic nou la Kronos de la 08:15:** placa e liberă ziua, nimic nu rulează, totul în regulă.
 - **La noapte (de la 19:00): doar S171** (152 min, fără / cu L3), cum permite C-190; i-am scris executantului în coadă că în pauză face doar S171 și raportul de dimineață. Eu nu aprob nimic nou până la repornire.
 - **Aștept de la tine:** nimic acum. La ședință: „da”/„nu” la S172 (L3 în rețeta de bază) și la memoria plăcii (SG-6).
-
-## 8 decembrie 2026, 08:15 — L3 ține și la antrenare dublă (verificat); la noapte încercăm de 4 ori mai mult timp
-
-- **S170 — GATA, verificat de mine cifră cu cifră: „L3 se păstrează la 76 min”.** Cu L3 româna **1,3977**, fără L3 **1,4153** (câștig −0,0176; pragul −0,015); toate celelalte examene mai bune cu L3; ambele rulări valide (placa max 6.047 MB / 64 °C, fișierele importante 21/21 neschimbate).
-- **Surpriza:** doar dublarea timpului a coborât româna de la 1,5281 la 1,4153 — de 4–5 ori mai mult decât orice truc. Ghicitul meu (~1,505) a fost mult prea prudent.
-- **Raportul de dimineață e la locul lui**; noaptea a fost curată. Un test a picat în rularea completă (`test_clientul_din_afara_primeste_403`, eroare de conexiune) dar trece singur — e cel instabil cunoscut, nu e o problemă nouă.
-- **Pus în coadă (S171, aprobat de mine — aceeași linie de model, doar mai mult timp):** la noapte de la 19:00, două rulări de **152 min** (de 4 ori 38), fără și cu L3: cât mai aduce timpul și dacă L3 mai ajută la ~2,5 ore. Gata pe la ~01:00.
-- **Aștept de la tine:** „da” sau „nu” la **L3 în rețeta de bază a lui Kronos și în pachetul pentru antrenările din OS** (S172 în coadă). Rezultatele de până acum spun „da”; poți și să aștepți S171 (mâine dimineață) și decizi atunci.
