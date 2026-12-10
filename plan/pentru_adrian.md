@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 11:15 — Pachetele pentru OS sunt gata; la noapte verificăm cât de corectă e „nota de trecere” pentru OS
+
+- **S176 — GATA, verificat de mine cifră cu cifră:** pachetele pentru OS la **2 ore** și la **o noapte** sunt gata, iar pragurile după care spunem „OS a antrenat la fel de bine ca Windows” sunt scrise dinainte (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Toate cifrele ies corect. Varianta L3 nu are pachet (formatul de acum nu o poate descrie) — nu e grabă.
+- **S177 — GATA:** afișarea „live” arată acum progresul și la rulările cu L3. Testele trec (1728).
+- **Rulează rezerva S175** (sămânța 1165, prima rulare de 38 min, la 11:16: placa 6.074 MB / 64 °C, sub limite). Restul rulărilor până la 18:30.
+- **Am pus și aprobat pentru noaptea asta S178:** aceeași antrenare de o noapte ca S174, pe încă două semințe. Aflăm cât mișcă „norocul” nota la 5 ore — dacă mișcă mai mult decât marja din pragul pentru OS, OS-ul ar putea pica pe nedrept. Nu e o rețetă nouă (C-197). Plus **S179** (mic, 20 min): unealta de pachete refuză din start rulările cu L3, ca să nu iasă un pachet greșit fără eroare.
+- OS-ul are gata Release-ul `os-654` cu toate cele 4 trepte de antrenare; probele le pornește centrul (prima: 5 min, în fereastra 07–09 sau 18:30–19). Kronos nu stă în calea lor: rezerva nu pornește dacă e un bilet de probă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 **10 dec 10:15 (executant):** S177 **gata** — afișarea „live” arată acum minutul, pasul și eroarea și la rulările cu L3 (plus lungimea ferestrei, `ctx`); verificat și pe jurnalul real al nopții (minutul 304, pasul 96.065). Testele trec (1728). Urmează rezerva S175.
 
 **10 dec 09:45 (executant):** S176 **gata** — pachetele pentru OS la **2 ore** (`S171_A_t152_s1163_start`) și la **o noapte** (`S174_A_t304_s1163_start`), verificate; pragurile „OS la fel de bine ca Windows” scrise înainte de orice probă (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Varianta L3 n-are pachet: formatul de acum nu o poate descrie — am scris ce ar trebui; alegerea e la voi, fără grabă. Testele trec (1726). Raport: `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md`.
