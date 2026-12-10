@@ -33,7 +33,7 @@ RAMURA_IMPLICITA = "kronos/live"
 CALE_IN_HUB = "live/kronos.json"
 
 _RAND = re.compile(
-    r"\[\s*(?P<minut>[\d.]+)\s*min\]\s*(?P<faza>\S+)\s+pa[șs]i\s+(?P<pas>\d+)\s+eroare\s+(?P<pierdere>[\d.]+)"
+    r"\[\s*(?P<minut>[\d.]+)\s*min\]\s*(?P<faza>\S+)(?:\s+ctx\s+(?P<ctx>\d+))?\s+pa[șs]i\s+(?P<pas>\d+)\s+eroare\s+(?P<pierdere>[\d.]+)"
     r"(?:\s+(?P<mb>[\d.]+)\s*MB)?(?:\s+(?P<grade>[\d.]+)\s*°C)?"
 )
 
@@ -57,6 +57,8 @@ def citeste_progres(cale: Path | str) -> dict | None:
         "pas": int(ultim["pas"]),
         "pierdere": float(ultim["pierdere"]),
     }
+    if ultim["ctx"]:  # S177: doar rândurile rulărilor cu L3 au `ctx <n>`
+        d["ctx"] = int(ultim["ctx"])
     if ultim["mb"]:
         d["memorie_mb"] = round(float(ultim["mb"]))
     if ultim["grade"]:
@@ -88,6 +90,7 @@ def construieste(sarcina: str, rulare: str, minute_total: float | None, progres:
         d["minute_total"] = minute_total
         d["pas"] = progres.get("pas")
         d["pierdere"] = progres.get("pierdere")
+        d["ctx"] = progres.get("ctx")
         d["memorie_mb"] = progres.get("memorie_mb")
         d["temperatura_c"] = progres.get("temperatura_c")
         for k, v in (placa_acum or {}).items():

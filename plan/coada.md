@@ -90,7 +90,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md
 
 ### S177 — Starea „live” și la rulările cu L3: tiparul din `unelte/live_hub.py` acceptă `ctx <n>`
-- stare: **in_lucru** (executant, 10 dec 2026 10:00; laboratorul LIBER, nicio rulare pornită, `live_hub.py` nu rulează)
+- stare: **gata** (executant, 10 dec 2026 10:15). `_RAND` are grupul opțional `ctx`; `ctx` e câmp nou în starea trimisă (`null` fără L3), rândurile fără `ctx` dau exact ce dădeau înainte; 2 teste noi în `teste/test_live_hub.py`; pe ultimul rând real din `S174_L3_t304.log`: minut 304,0, pas 96.065, eroare 1,7104, ctx 512. pytest 1728 trec / 1 sărit. Fără raport separat (cum cere sarcina).
+- (anterior) stare: **in_lucru** (executant, 10 dec 2026 10:00; laboratorul LIBER, nicio rulare pornită, `live_hub.py` nu rulează)
 - (anterior) stare: **aprobat** (supraveghetor, 10 dec 2026 08:15)
 - tip: **procesor** (~30 min, cu pytest)
 - fereastră: **10 dec, imediat după S176**, înainte de prima rulare S175. Doar cu laboratorul LIBER (nicio rulare pornită, `live_hub.py` nu rulează). Dacă S175 a pornit deja, S177 așteaptă golul următor — nu se schimbă unealta în timpul unei rulări. Durată maximă: **45 min**.

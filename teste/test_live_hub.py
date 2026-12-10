@@ -24,6 +24,26 @@ def test_citeste_ultimul_rand(tmp_path):
                  "memorie_mb": 3330, "temperatura_c": 61}
 
 
+def test_rand_l3_cu_ctx(tmp_path):
+    """S177: rândurile rulărilor cu L3 au `ctx <n>` între fază și „pași”."""
+    f = tmp_path / "r.log"
+    f.write_text("[  1.00 min] bucati    ctx  128 pași    496  eroare 7.3637\n", encoding="utf-8")
+    d = live_hub.citeste_progres(f)
+    assert d == {"minut": 1.0, "faza": "bucati", "pas": 496, "pierdere": 7.3637, "ctx": 128}
+    s = live_hub.construieste("S175", "S175_L3_t38_s1165", 38, d, acum=dt.datetime(2026, 12, 10, 10, 0))
+    assert s["minut"] == 1.0 and s["pas"] == 496 and s["ctx"] == 128 and s["sfarsit_estimat"] == "10:37"
+
+
+def test_rand_fara_ctx_neschimbat(tmp_path):
+    """S177: rândul fără `ctx` dă exact ce dădea înainte; în starea trimisă ctx e null."""
+    f = tmp_path / "r.log"
+    f.write_text("[  1.00 min] bucati    pași    516  eroare 7.4031\n", encoding="utf-8")
+    d = live_hub.citeste_progres(f)
+    assert d == {"minut": 1.0, "faza": "bucati", "pas": 516, "pierdere": 7.4031}
+    s = live_hub.construieste("S175", "S175_A_t38_s1165", 38, d, acum=dt.datetime(2026, 12, 10, 10, 0))
+    assert s["pas"] == 516 and s["ctx"] is None
+
+
 def test_fara_rand_sau_fara_fisier(tmp_path):
     f = tmp_path / "r.log"
     f.write_text("Pornesc...\n", encoding="utf-8")
