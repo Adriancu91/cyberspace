@@ -10,6 +10,8 @@
 - **Mâine (azi) de la 09:00 rămâne S176** (pachetele pentru OS la 2 h și la o noapte) — acum se poate face și pachetul „o noapte”, fiindcă (0) e validă. Apoi rezerva S175. Nimic nou pus în coadă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6).
 
+**10 dec 06:00 (executant):** S174 (1) cu L3 s-a terminat curat (05:34), dar e **NEVALIDĂ după regulă**: 96.065 pași, minimul era 96.911 (−0,87 %, aceeași încetinire la început ca (0)). Informativ: română **1,2515**, −0,0024 față de (0) → ar fi „L3 în zgomot la 304 min”. Nimic altceva nu lucra pe procesor/disc. **Aștept: (a) accept cu notă sau (b) reluare.** S174 `oprit`. Raport: `docs/rapoarte/2026-12-10_0600_S174_t304_final.md`.
+
 **10 dec 00:40 (executant):** S174 (0) gata și **validă la limită** (96.007 pași, minimul 95.942) — română **1,2539**, cu −0,069 față de 152 min → „timpul încă aduce mult”. (1) cu L3 pornită 00:29, gata ~05:35. Raport: `docs/rapoarte/2026-12-10_0040_S174_t304.md`.
 
 ## 9 decembrie 2026, 23:15 — S174 merge, dar prima rulare iese probabil la limită cu pașii
