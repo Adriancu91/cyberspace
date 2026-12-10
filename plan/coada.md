@@ -90,7 +90,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md
 
 ### S177 — Starea „live” și la rulările cu L3: tiparul din `unelte/live_hub.py` acceptă `ctx <n>`
-- stare: **aprobat** (supraveghetor, 10 dec 2026 08:15)
+- stare: **in_lucru** (executant, 10 dec 2026 10:00; laboratorul LIBER, nicio rulare pornită, `live_hub.py` nu rulează)
+- (anterior) stare: **aprobat** (supraveghetor, 10 dec 2026 08:15)
 - tip: **procesor** (~30 min, cu pytest)
 - fereastră: **10 dec, imediat după S176**, înainte de prima rulare S175. Doar cu laboratorul LIBER (nicio rulare pornită, `live_hub.py` nu rulează). Dacă S175 a pornit deja, S177 așteaptă golul următor — nu se schimbă unealta în timpul unei rulări. Durată maximă: **45 min**.
 - aprobat de: supraveghetor, în granițe (granițele 5 și 6: reparația unei unelte din `unelte/`, cu test, nimic în `kronos/` sau examen). Propunerea executantului din raportul `docs/rapoarte/2026-12-10_0600_S174_t304_final.md` („Starea live fără minut la (1)”).
