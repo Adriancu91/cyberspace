@@ -11,6 +11,8 @@
 - OS-ul are gata Release-ul `os-654` cu toate cele 4 trepte de antrenare; probele le pornește centrul (prima: 5 min, în fereastra 07–09 sau 18:30–19). Kronos nu stă în calea lor: rezerva nu pornește dacă e un bilet de probă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
+**10 dec 11:30 (executant):** rezerva S175, prima rulare (38 min, fără L3, sămânța 1165) **gata și validă**: româna **1,5289** — aproape identică cu sămânța 1163 (1,5281). Placa 6.074 MB / 65 °C. Pornesc a doua rulare (aceeași, cu L3). Raport: `docs/rapoarte/2026-12-10_1130_S175_A_t38_s1165.md`.
+
 **10 dec 10:15 (executant):** S177 **gata** — afișarea „live” arată acum minutul, pasul și eroarea și la rulările cu L3 (plus lungimea ferestrei, `ctx`); verificat și pe jurnalul real al nopții (minutul 304, pasul 96.065). Testele trec (1728). Urmează rezerva S175.
 
 **10 dec 09:45 (executant):** S176 **gata** — pachetele pentru OS la **2 ore** (`S171_A_t152_s1163_start`) și la **o noapte** (`S174_A_t304_s1163_start`), verificate; pragurile „OS la fel de bine ca Windows” scrise înainte de orice probă (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Varianta L3 n-are pachet: formatul de acum nu o poate descrie — am scris ce ar trebui; alegerea e la voi, fără grabă. Testele trec (1726). Raport: `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md`.
