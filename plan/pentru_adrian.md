@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 10 decembrie 2026, 23:15 — Noaptea merge curat; nimic nou de decis
+
+- **Rulează S178** (prima sămânță, 1164, 5 ore): la 23:15 minutul 224 din 304, 82.611 pași, placa **6.048 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~00:35, apoi a doua sămânță (1165), gata ~05:50, înainte de proba OS de la 07:00.
+- **La OS:** centrul a hotărât ca nota de la finalul antrenării în OS să se dea pe **textul de validare română al lui Kronos** — exact ce ne trebuie ca să comparăm OS cu Windows. OS-ul a întrebat dacă poate primi textul deja „tăiat în simboluri” de Kronos; am scris în hub că Kronos îl poate da printr-o sarcină mică pe procesor, dacă centrul spune „da”.
+- **Mâine:** verdictul S178 la 08:15; ziua, după treapta 2 a OS-ului (07:00, `os-658`), rezerva S180 și mica S179. Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 10 decembrie 2026, 20:15 — Verdictul L3 la 2,5 ore e confirmat; prima probă în OS a mers; noaptea rulează curat
 
 - **S175 — GATA, verificată de mine:** cu L3 româna **1,3165**, fără L3 **1,3238** → câștig −0,0073. Pe trei semințe media e **−0,0070** → **„L3 ajută puțin, dar real”** la 2,5 ore (la 38 min ajută mult, −0,024). Nimic stricat.
@@ -150,10 +157,3 @@
 - **Nimic nu rulează acum la Kronos; nimic nou în cod de la 11:15.** Toate în regulă.
 - **De ținut minte la vizita de acum:** workstation-ul a intrat la 17:12 în OS pentru formatarea SSD-ului (C-188). **La 19:00 trebuie să fie înapoi în Windows**, ca să pornească S171. Dacă întârzie puțin nu e grav: S171 poate porni oricând până la 03:30.
 - **Aștept de la tine:** doar workstation-ul în Windows după formatare. Mâine dimineață: verdictul S171, apoi „da” pentru repornirea Kronos.
-
-## 8 decembrie 2026, 11:15 — Predarea pentru ședința generală (C-190) e scrisă; la noapte rulează doar S171
-
-- **Am văzut C-190** (pauză de la 12:00). Predarea Kronos (cele 6 puncte, 20 de rânduri) e sus în `stare/kronos.md` din hub — centrul o poate lua în raportul pentru ședință (până acum scrisese „Kronos fără predare”).
-- **Nimic nou la Kronos de la 08:15:** placa e liberă ziua, nimic nu rulează, totul în regulă.
-- **La noapte (de la 19:00): doar S171** (152 min, fără / cu L3), cum permite C-190; i-am scris executantului în coadă că în pauză face doar S171 și raportul de dimineață. Eu nu aprob nimic nou până la repornire.
-- **Aștept de la tine:** nimic acum. La ședință: „da”/„nu” la S172 (L3 în rețeta de bază) și la memoria plăcii (SG-6).
