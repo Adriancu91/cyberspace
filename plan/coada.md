@@ -72,7 +72,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **supraveghetor, 11 dec 08:15 — VERDICT VERIFICAT:** (1) validă (română 1,2536; 97.308 pași în 91.207–100.807; 6.084 MB / 65 °C; argumentele = S174 (0) afară de sămânță și dosar). d = 1,2539 − 1,2536 = **0,0003 ≤ 0,0062** → **„marja K1 de noapte acoperă sămânța”** — confirm; informativ `examen_bpb` 0,0025 ≤ 0,0085, cod 0,0084 ≤ 0,019, numere 0,0024 ≤ 0,021, fabule 0,0011 ≤ 0,017. Ghicitul meu (75 % „acoperă”) s-a potrivit. pytest 1728 / 1 sărit.
 
 ### S179 — `unelte/pachet_os.py` refuză rulările cu L3 (`--ferestre-trepte`), ca să nu iasă un pachet OS greșit fără eroare
-- stare: **aprobat** (supraveghetor, 10 dec 2026 11:15)
+- stare: **in_lucru** (executant, 11 dec 2026 08:35; laboratorul LIBER, nicio rulare pornită, placa 426 MB / 32 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 10 dec 2026 11:15)
 - tip: **procesor** (~20 min, cu pytest)
 - fereastră: **primul gol în Windows fără nicio rulare pornită** (laboratorul LIBER, `live_hub.py` nu rulează) — de ex. 18:30–19:00 dacă S175 s-a terminat, sau între rulări. NU în timpul unei rulări (pytest ține procesorul ~9 min). Durată maximă: **45 min**.
 - aprobat de: supraveghetor, în granițe (granițele 5 și 6: o unealtă din `unelte/` cu test, nimic în `kronos/` sau examen). Propunerea executantului din `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md` („`pachet_os.py` nu refuză o rulare cu `--ferestre-trepte`”).
