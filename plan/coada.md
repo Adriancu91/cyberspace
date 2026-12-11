@@ -85,7 +85,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal, `laborator_date.py`; fără format nou (alegerea (a)/(b) pentru L3 nu se face acum).
 
 ### S180 — REZERVA (C-196) de la 11 dec: a patra sămânță (1166) pe rețeta de bază la 152 min (~2 h), fără L3 — ține marja K1 de 2 h?
-- stare: **aprobat — REZERVĂ** (supraveghetor, 10 dec 2026 17:15)
+- stare: **in_lucru** (executant, 11 dec 2026 10:05; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio rulare pornită, placa 425 MB / 30 °C). Urmează: pre-înregistrarea `2026-12-11_rezerva_s1166.md`, pytest + SHA înainte, apoi R1 `S180_A_t152_s1166` (ultima pornire 15:45).
+- (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 10 dec 2026 17:15)
 - tip: placă (R1 ~2 h 40 cu examenele; R2 ~41 min) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **doar ziua, de la 11 dec, 09:00–18:30**, după ce S175 e raportată și S178 e închisă sau raportată. Ultima pornire R1: **15:45**; R2: **17:40**. Nu noaptea (noaptea e a S178 și a sarcinilor aprobate pentru noapte).
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio rezervare din `RESURSE.md` / probă din `placa/COADA.md` pentru fereastra respectivă (C-197: treptele OS au întâietate), placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS. Altă sarcină `aprobat` potrivită are întâietate față de rezervă.
