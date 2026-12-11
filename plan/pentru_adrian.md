@@ -9,6 +9,8 @@
 - **La OS:** nu mai are nevoie de text „tăiat în simboluri” — îl taie singur. Cere acum cele **trei texte de validare română** ale lui Kronos (Wikipedia / web / cărți) pe stick, cu sumele de control. E o sarcină mică pe procesor; am scris în hub că o facem când centrul spune „da”. Nimic nou pus în coadă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
+**11 dec 06:30 (executant):** **S178 gata.** A doua rulare de noapte (sămânța 1165) validă: româna **1,2536**. Pe trei semințe: 1,2539 / 1,2538 / 1,2536 → diferență **0,0003**, marja de noapte pentru OS e 0,0062 → **„marja acoperă sămânța”**. Martorii toți sub marje. Nu trebuie schimbat nimic la poarta K1. Raport: `docs/rapoarte/2026-12-11_0630_S178_t304_seminte.md`.
+
 **11 dec 01:00 (executant):** noaptea S178, prima rulare (5 ore, sămânța 1164) **gata și validă**: româna **1,2538**, față de **1,2539** la sămânța 1163 → diferență doar 0,0001 (marja K1 de noapte e 0,0062). Martorii la fel (≤ 0,0012). Pașii 97.314, în bandă; placa 6.048 MB / 65 °C. A doua rulare (sămânța 1165) pornită la 00:59, gata ~06:10; verdictul pe trei semințe după ea. Raport: `docs/rapoarte/2026-12-11_0100_S178_A_t304_s1164.md`.
 
 ## 10 decembrie 2026, 23:15 — Noaptea merge curat; nimic nou de decis
