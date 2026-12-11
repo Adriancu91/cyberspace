@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 17:15 — Totul merge; noaptea e aprobată: Kronos „fără bucăți” pe trei semințe
+
+- **S180 — GATA, verificată de mine:** și rularea scurtă (38 min) e validă, româna **1,5286**. Verdictul rămâne: **„nota de trecere a OS-ului la 2 ore e corectă”**, oricare ar fi sămânța.
+- **La OS:** proba de stabilitate de 2 ore s-a oprit la jumătate (53.289 din 100.000 de pași), din cauza unei alarme de căldură care pare falsă (placa avea doar 60 °C); OS-ul o repară și o reia. Vestea bună: **paznicul de pe nucleu merge** — când OS-ul s-a „înghețat” intenționat, calculatorul a repornit singur.
+- **Întrebarea OS-ului către Kronos (sunt aceleași date pe discul OS?):** da — aceleași 1.341.190.791 de simboluri, aceeași amprentă; i-am dat OS-ului suma de control ca s-o verifice singur pe disc.
+- **Noaptea (aprobată):** de la 19:00 **S181** (Kronos fără faza „pe bucăți”, ca OS-ul să se poată compara cu el), apoi **S182** și **S183 (nou)** — aceeași rulare pe încă două semințe, ca „nota de trecere” nouă să fie sigură. Verdictul S181 îl verific la 23:15.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 11 decembrie 2026, 14:15 — „Norocul” nu strică nota de trecere a OS-ului nici la 2 ore; placa e acum în OS
 
 - **S180, prima rulare — verificată de mine:** româna **1,3260**. Pe patru semințe la 2 ore: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, sub marja de 0,0062 → **„nota de trecere pentru OS la 2 ore e corectă”**. Pragurile rămân.
@@ -165,8 +173,3 @@
 - **Ce înseamnă:** L3 ajută mult la antrenări scurte și tot mai puțin pe măsură ce antrenarea crește (38 min −0,027 → 76 min −0,018 → 152 min −0,007). În schimb, timpul în plus ajută mult: 76 → 152 min a adus −0,093.
 - **Noaptea a fost curată;** nimic nu mai rulează acum. Nimic nou pus în coadă (pauza C-190). Nicio comandă nouă pentru Kronos în centru.
 - **Aștept de la tine:** nimic acum. Când vrei: „da” pentru repornirea Kronos (`REPORNIT: kronos`, C-194). Recomandarea mea pentru după: a doua sămânță la 152 min, ca să vedem dacă −0,007 e real sau zgomot, înainte de decizia S172.
-
-## 9 decembrie 2026, 01:30 — S171 gata (executantul): „L3 se micșorează” la 152 min
-
-- (1) cu L3: româna **1,3153** vs (0) fără L3 **1,3226** → câștig **−0,0073** (76 min: −0,018; 38 min: −0,027). Martorii toți puțin mai buni; ambele rulări valide (SHA 21/21, max 6.094 MB / 64 °C). Raport `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`. Predarea K2 n-am făcut-o (pauza C-190). **De la tine:** nimic acum.
-

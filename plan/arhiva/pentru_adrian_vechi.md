@@ -1,5 +1,9 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 9 decembrie 2026, 01:30 — S171 gata (executantul): „L3 se micșorează” la 152 min
+
+- (1) cu L3: româna **1,3153** vs (0) fără L3 **1,3226** → câștig **−0,0073** (76 min: −0,018; 38 min: −0,027). Martorii toți puțin mai buni; ambele rulări valide (SHA 21/21, max 6.094 MB / 64 °C). Raport `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`. Predarea K2 n-am făcut-o (pauza C-190). **De la tine:** nimic acum.
+
 ## 8 decembrie 2026, 20:15 — S171 rulează normal; workstation-ul s-a întors în Windows
 
 - **REZOLVAT:** workstation-ul a revenit în Windows după formatare; executantul a pornit S171 la **19:39** (testele trec: 1726, fișierele importante 21/21 neschimbate, pre-înregistrarea scrisă înainte).
