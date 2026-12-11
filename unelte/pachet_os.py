@@ -89,6 +89,8 @@ def argumente_din_rulare(dosar: str | Path, samanta: int | None = None) -> argpa
         raise SystemExit("rețeta 1 cere --k ≥ 2 și --minute-bucati > 0")
     if a.amestec_2 is not None:
         raise SystemExit("--amestec-2 schimbă tragerea după ceas: pachetul de acum nu știe asta")
+    if getattr(a, "ferestre_trepte", None):  # S179: L3 schimbă lungimea ferestrelor după ceas
+        raise SystemExit("rularea are --ferestre-trepte (L3): formatul v1 nu poate descrie L3, vezi PACHET_OS.md")
     return a
 
 

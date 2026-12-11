@@ -182,6 +182,21 @@ def test_rulare_cu_amestec_2_refuzata(tmp_path):
         po.argumente_din_rulare(d)
 
 
+def test_rulare_cu_l3_refuzata(tmp_path):
+    """S179: o rulare cu `--ferestre-trepte` (L3) nu poate fi descrisă de formatul v1 → refuz clar, nu pachet greșit."""
+    d = _rulare_falsa(tmp_path, ferestre_trepte="128:0.2,256:0.6")
+    with pytest.raises(SystemExit, match="L3"):
+        po.argumente_din_rulare(d)
+
+
+def test_rulare_fara_l3_merge_ca_inainte(tmp_path):
+    """S179: fără L3 (`ferestre_trepte` = None), argumentele trec exact ca înainte."""
+    d = _rulare_falsa(tmp_path)
+    a = po.argumente_din_rulare(d)
+    assert a.ferestre_trepte is None
+    assert vars(ld.argumente(po._argv_din(a))) == vars(a)
+
+
 def test_fara_placa_startul_cere_alegere(tmp_path, monkeypatch):
     d = _rulare_falsa(tmp_path)
     monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
