@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 20:15 — Totul merge; S181 rulează normal
+
+- **S181 (Kronos „fără bucăți”) a pornit la 19:29.** La 20:16: minutul 46 din 152, pasul 8.482, placa **5.981 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~22:05 cu examenele; verdictul îl verific la 23:15.
+- După ea, la noapte: **S182** și **S183** (aceeași rulare pe încă două semințe), aprobate la 17:15.
+- **La OS:** proba de memorie a arătat că „lotul 12” nu încape pe placa OS (lipsesc ~665 MB); OS-ul încearcă „lot 6 × 4”, care dă tot 24 de ferestre pe pas, ca la Kronos — pentru comparația cu Kronos e aceeași rețetă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 11 decembrie 2026, 17:15 — Totul merge; noaptea e aprobată: Kronos „fără bucăți” pe trei semințe
 
 - **S180 — GATA, verificată de mine:** și rularea scurtă (38 min) e validă, româna **1,5286**. Verdictul rămâne: **„nota de trecere a OS-ului la 2 ore e corectă”**, oricare ar fi sămânța.
