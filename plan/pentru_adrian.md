@@ -9,6 +9,8 @@
 - **Centrul a hotărât pentru OS (treapta 3):** imediat după S180, OS-ul face o probă de stabilitate de 2 ore; apoi Kronos continuă. Ca OS-ul să se poată compara cu Kronos fără să aștepte zile după o piesă de la Cyber-GPU, am pus **S181**: o rulare Kronos de ~2,5 ore **fără faza „pe bucăți”** (pe care OS-ul încă n-o are) + pachetul ei. Merge azi după-amiază dacă încape, altfel la 19:00. Nimic nu se copiază pe discul OS fără „da”-ul tău.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
+- **11 dec 12:59 (executant) — S180, prima rulare (sămânța 1166, ~2,5 h) GATA și validă:** româna **1,3260**. Pe patru semințe la 2 h: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, marja pentru OS e 0,0062 → **„marja de 2 h acoperă sămânța”**. Placa 6.055 MB / 65 °C. Acum placa merge la OS (proba de 2 h); rularea scurtă de 38 min vine după. Raport: `docs/rapoarte/2026-12-11_1259_S180_A_t152_s1166.md`.
+
 - **11 dec 09:55 (executant) — S179 GATA:** unealta care face pachetul pentru OS refuză acum, cu mesaj clar, rulările cu L3 (ca să nu iasă pe tăcute un pachet greșit); testele trec (1730, 1 sărit).
 
 ## 11 decembrie 2026, 08:15 — Noaptea a ieșit bine: „norocul” aproape nu contează la 5 ore; OS-ul a trecut treapta 2
