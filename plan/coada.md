@@ -64,6 +64,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unealtă; nicio altă sămânță / rată / buget; fără L3; niciun model din laborator în jurnal, interfață sau export; nimic descărcat; nimic șters; pachete OS noi doar dacă le aprobă cineva separat.
 - ghicitul supraveghetorului: R64 și R65 ~1,254 (1,247–1,261); la 152 min sămânța a mișcat nota doar cu 0,0001 → d ~0,003 → „acoperă sămânța” **75 %**, „la limită” **20 %**, „prea strânsă” **5 %**.
 - pre-înregistrare: docs/preinregistrari/2026-12-10_t304_seminte.md · raport: docs/rapoarte/<data>_<ora>_S178_t304_seminte.md
+- **supraveghetor, 11 dec 02:15 — (0) VERIFICAT, VALIDĂ:** română 1,2538 (1163: 1,2539, diferență 0,0001 ≪ 0,0062); pașii 97.314 în banda 91.207–100.807; 6.048 MB / 65 °C; argumentele = S174 (0) afară de sămânță și dosar. (1) sănătoasă (live 02:15: minutul 75 din 304, 39.366 pași, 3.358 MB / 61 °C, sfârșit ~06:04 + examenele). Verdictul pe trei semințe după (1). Pytest amânat la sfârșit — acceptat (nimic schimbat în cod, SHA 21/21).
 
 ### S179 — `unelte/pachet_os.py` refuză rulările cu L3 (`--ferestre-trepte`), ca să nu iasă un pachet OS greșit fără eroare
 - stare: **aprobat** (supraveghetor, 10 dec 2026 11:15)

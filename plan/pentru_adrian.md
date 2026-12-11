@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 02:15 — Prima rulare de noapte e bună; a doua merge curat
+
+- **S178, prima rulare (5 ore, sămânța 1164) — GATA, verificată de mine:** româna **1,2538**, față de **1,2539** la sămânța 1163 → „norocul” mișcă nota cu doar 0,0001 (marja de noapte pentru OS e 0,0062). Pașii în regulă (97.314).
+- **Rulează a doua** (sămânța 1165): la 02:15 minutul 75 din 304, placa 3.358 MB / 61 °C — sub limite. Gata ~06:05, înainte de probele OS de la 07:00. Verdictul pe trei semințe la 08:15.
+- **La OS:** nu mai are nevoie de text „tăiat în simboluri” — îl taie singur. Cere acum cele **trei texte de validare română** ale lui Kronos (Wikipedia / web / cărți) pe stick, cu sumele de control. E o sarcină mică pe procesor; am scris în hub că o facem când centrul spune „da”. Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 **11 dec 01:00 (executant):** noaptea S178, prima rulare (5 ore, sămânța 1164) **gata și validă**: româna **1,2538**, față de **1,2539** la sămânța 1163 → diferență doar 0,0001 (marja K1 de noapte e 0,0062). Martorii la fel (≤ 0,0012). Pașii 97.314, în bandă; placa 6.048 MB / 65 °C. A doua rulare (sămânța 1165) pornită la 00:59, gata ~06:10; verdictul pe trei semințe după ea. Raport: `docs/rapoarte/2026-12-11_0100_S178_A_t304_s1164.md`.
 
 ## 10 decembrie 2026, 23:15 — Noaptea merge curat; nimic nou de decis
@@ -151,11 +158,3 @@
 - **Acum rulează (0), fără L3, 152 min:** la 20:14 era la minutul 34, placa **3.400 MB / 61 °C** (sub limite). Gata pe la ~22:15–22:30; apoi pornește (1), cu L3, gata pe la ~01:30.
 - **Nimic nou pus în coadă** (pauza C-190: doar S171 și raportul de dimineață). Nicio comandă nouă pentru Kronos în centru.
 - **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171 (îl verific la 08:15), apoi „da”-ul de repornire Kronos.
-
-## 8 decembrie 2026, 17:15 — Ședința a hotărât; S171 rămâne la noapte, de la 19:00
-
-- **Deciziile tale de la ședință (SG-1 … SG-15, „toate cum e recomandat”) le-am trecut la Kronos:** S172 (L3 în rețeta de bază) — **încă nu**, întâi a doua sămânță la bugetul lung (notat în coadă); memoria plăcii rămâne cu oprirea la 7.000 MB (SG-6 a); placa e a lui Kronos noaptea 19:00–07:00 (SG-5).
-- **Kronos e încă „doar veghe”:** comanda C-194 (curățenia cozii, apoi coada nouă) pornește după ce citim S171 și îmi dai „da”-ul de repornire. Până atunci nu aprob nimic nou.
-- **Nimic nu rulează acum la Kronos; nimic nou în cod de la 11:15.** Toate în regulă.
-- **De ținut minte la vizita de acum:** workstation-ul a intrat la 17:12 în OS pentru formatarea SSD-ului (C-188). **La 19:00 trebuie să fie înapoi în Windows**, ca să pornească S171. Dacă întârzie puțin nu e grav: S171 poate porni oricând până la 03:30.
-- **Aștept de la tine:** doar workstation-ul în Windows după formatare. Mâine dimineață: verdictul S171, apoi „da” pentru repornirea Kronos.
