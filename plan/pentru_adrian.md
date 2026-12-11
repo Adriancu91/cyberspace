@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 08:15 — Noaptea a ieșit bine: „norocul” aproape nu contează la 5 ore; OS-ul a trecut treapta 2
+
+- **S178 — GATA, verificată de mine:** cele trei rulări de o noapte (aceeași rețetă, trei semințe) dau româna **1,2539 / 1,2538 / 1,2536** → diferență **0,0003**, mult sub marja de 0,0062 → **„marja K1 de noapte acoperă sămânța”**. Adică: dacă OS-ul iese peste 1,2601 la o noapte, nu va fi din ghinion. Pragurile rămân cum erau. Raportul de dimineață e la locul lui; testele trec (1728).
+- **OS, treapta 2 (30 min, 07:01):** a mers până la capăt, 26.000 / 26.000 de pași, fără erori. Încă pe rețeta OS-ului, nu pe pachetul Kronos — comparația cu Kronos vine mai târziu.
+- **Azi ziua:** rezerva **S180** (o a patra sămânță la ~2,5 ore) — verifică același lucru pentru pragul de 2 ore; plus mica **S179** (procesor). Noaptea o aprob la 17:15. Nimic nou pus în coadă.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 11 decembrie 2026, 02:15 — Prima rulare de noapte e bună; a doua merge curat
 
 - **S178, prima rulare (5 ore, sămânța 1164) — GATA, verificată de mine:** româna **1,2538**, față de **1,2539** la sămânța 1163 → „norocul” mișcă nota cu doar 0,0001 (marja de noapte pentru OS e 0,0062). Pașii în regulă (97.314).
@@ -153,10 +160,3 @@
 ## 8 decembrie 2026, 22:30 — S171 (0) gata (executantul)
 
 - **(0) fără L3, 152 min: româna 1,3226** (la 76 min era 1,4153, la 38 min 1,5281) — validă, placa max 6.090 MB / 64 °C. (1), cu L3, a pornit la 22:29, gata ~01:15. Raport: `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`.
-
-## 8 decembrie 2026, 20:15 — S171 rulează normal; workstation-ul s-a întors în Windows
-
-- **REZOLVAT:** workstation-ul a revenit în Windows după formatare; executantul a pornit S171 la **19:39** (testele trec: 1726, fișierele importante 21/21 neschimbate, pre-înregistrarea scrisă înainte).
-- **Acum rulează (0), fără L3, 152 min:** la 20:14 era la minutul 34, placa **3.400 MB / 61 °C** (sub limite). Gata pe la ~22:15–22:30; apoi pornește (1), cu L3, gata pe la ~01:30.
-- **Nimic nou pus în coadă** (pauza C-190: doar S171 și raportul de dimineață). Nicio comandă nouă pentru Kronos în centru.
-- **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171 (îl verific la 08:15), apoi „da”-ul de repornire Kronos.

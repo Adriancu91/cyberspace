@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 8 decembrie 2026, 20:15 — S171 rulează normal; workstation-ul s-a întors în Windows
+
+- **REZOLVAT:** workstation-ul a revenit în Windows după formatare; executantul a pornit S171 la **19:39** (testele trec: 1726, fișierele importante 21/21 neschimbate, pre-înregistrarea scrisă înainte).
+- **Acum rulează (0), fără L3, 152 min:** la 20:14 era la minutul 34, placa **3.400 MB / 61 °C** (sub limite). Gata pe la ~22:15–22:30; apoi pornește (1), cu L3, gata pe la ~01:30.
+- **Nimic nou pus în coadă** (pauza C-190: doar S171 și raportul de dimineață). Nicio comandă nouă pentru Kronos în centru.
+- **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171 (îl verific la 08:15), apoi „da”-ul de repornire Kronos.
+
 ## 7 decembrie 2026, 08:15 — Workstation-ul e înapoi; ștergerea copiilor vechi te așteaptă pe tine (greșeala mea)
 
 - **REZOLVAT:** workstation-ul e din nou în Windows (pornit de tine la 08:09); executantul Kronos lucrează iar.
