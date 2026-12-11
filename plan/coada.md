@@ -295,7 +295,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ### S182 — REZERVA (C-196): a doua sămânță (1164) a referinței FĂRĂ bucăți la 152 min — cât mișcă sămânța nota fără faza pe bucăți (marja pragurilor K1 noi)
-- stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 14:15)
+- stare: **in_lucru** (executant, 12 dec 2026 00:25; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 424 MB / 37 °C; testul OS 3A bis de la 22:56 încheiat, Windows înapoi): pre-înregistrarea + SHA înainte + pytest, apoi rularea `S182_R0_t152_s1164` (ultima pornire 03:45).
+- (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 14:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **oricând (zi sau noapte)**, DOAR după ce **S181 e gata, validă și raportată** (pachetul S181 poate veni și după). Ziua: ultima pornire **15:45**; noaptea: ultima pornire **03:45** (gata înainte de 07:00 = probele OS). Nu înaintea lui S180 R2 / S181.
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio probă OS în `placa/COADA.md` / rezervare în `RESURSE.md` pentru acel moment, placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS. Altă sarcină `aprobat` potrivită are întâietate față de rezervă.
