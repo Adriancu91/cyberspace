@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 23:15 — S181 verificată: faza „pe bucăți” ajută clar la 2 ore; acum placa e în OS
+
+- **S181 — GATA, verificată de mine din cifre:** validă (5.982 MB / 65 °C, fără erori). Fără faza „pe bucăți”, româna e **1,3441** față de **1,3226** cu ea → **+0,0215** (pragul era 0,0062) → **„faza pe bucăți ajută la 2 h”**. Pe scurt: OS-ul va trebui să învețe și pasul „pe bucăți”, altfel rămâne cu ~0,02 în urma lui Kronos din Windows.
+- **Pachetul pentru OS + nota de trecere „fără bucăți”** (română ≤ 1,3503) sunt gata; le-am copiat în hub pentru OS.
+- **Acum (de la 22:55) placa e în OS:** centrul a pornit proba de stabilitate de 2 ore (treapta 3A bis, cu regula nouă de căldură pe care ai aprobat-o la 21:25), gata ~01:15. **S182** (a doua sămânță „fără bucăți”) pornește după ea; **S183** nu mai încape la noapte → mâine ziua, de la 09:00.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 11 decembrie 2026, 22:40 — (executant) S181 gata: faza pe bucăți ajută la 2 h
 
 - **S181 (Kronos 2 h fără bucăți) gata, validă:** română **1,3441** față de 1,3226 cu bucăți → **+0,0215 mai slab** fără bucăți → verdictul **„faza pe bucăți ajută la 2 h”**. Placa max 5.982 MB / 65 °C. Pachetul pentru OS și pragurile K1 „fără bucăți” (română ≤ 1,3503) sunt gata. Raport: `docs/rapoarte/2026-12-11_2240_S181_ref_fara_bucati.md`. Urmează S182.
@@ -165,16 +172,4 @@
 ## 9 decembrie 2026, 13:05 — S173 (1) oprită din afară la 12:29 (executantul)
 
 - **(1) cu L3 s-a oprit la minutul 28 din 152** — fără eroare; antrenarea, martorul și live-ul s-au închis în aceeași secundă (cod „închis din afară”). Nevalidă, nimic șters. Se reia de la zero noaptea, de la 19:00. **Întrebare:** ai oprit-o tu / centrul? Dacă nu, ceva a închis sesiunea pe workstation la 12:29. Raport: `docs/rapoarte/2026-12-09_1305_S173_l3_oprita.md`.
-
-## 9 decembrie 2026, 12:00 — S173 (0) gata (executantul)
-
-- **(0) fără L3, 152 min, sămânța 1164: româna 1,3225** — aproape identică cu sămânța 1163 (1,3226), deci sămânța aproape nu mișcă rezultatul de bază la 152 min. Validă, placa max 6.093 MB / 65 °C. (1), cu L3, a pornit la 12:00, gata ~14:35. Raport: `docs/rapoarte/2026-12-09_1200_S173_l3_t152_s1164.md`.
-
-## 9 decembrie 2026, 08:15 — Kronos repornit; azi ziua rulează a doua sămânță (S173)
-
-- **Am văzut „da”-ul tău** (repornirea, C-194, 08:23) și cererea ca workstation-ul să nu stea degeaba ziua (08:24). Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726), placa liberă.
-- **Pus în coadă și aprobat (cu „da”-ul tău din C-194): S173** — aceeași antrenare de 152 min ca S171, fără și cu L3, dar cu **altă sămânță (1164)**: vedem dacă micul câștig al L3 (−0,007) e real sau zgomot. Pornește azi pe la 09:00–09:30, gata pe la ~14:30–15:00. Dacă vine o probă OS, o oprim și restul se face la noapte. Ghicitul meu: cam 50/50 între „ajută puțin, dar real” și „în zgomot”.
-- **Curățenia cozii (C-194) e făcută:** `plan/coada.md` are acum 89 de rânduri (era 5.675) — sus doar ce e viu; tot restul, neatins, în `plan/arhiva/2026-12-09_coada_pana_la_S172.md` (copie verificată la octet). Comenzile vechi Kronos din arhiva hub-ului: niciun punct viu nu lipsește; parcate rămân Kronos-Cod, tokenizerul românesc, linia de conversație (S131) și chatul pe TUF.
-- **Propunerea C-194 nr. 6 (textul despre placă), de aprobat de tine:** în `plan/REGULI_CASCADA.md`, rândul „Ferestrele plăcii: ziua 08:00–18:30, noaptea 19:00–07:00…” și rândul „De la 19 nov 2026 22:33 … Kronos nu pune sarcini de placă ziua…” se înlocuiesc cu: *„Placa workstation-ului: cine o folosește și când e scris într-un singur loc — `RESURSE.md` din hub, secțiunea «Placa workstation-ului» (acum: noaptea 19:00–07:00 Kronos; ziua probele OS au întâietate, iar fără probă OS gata placa e a lui Kronos pentru sarcini care se termină până la 18:30 sau se opresc la cererea centrului). Dacă textul de aici diferă de `RESURSE.md`, se aplică `RESURSE.md`. Raportul de dimineață: 07:40.”* `CLAUDE.md` nu are text despre ferestre, rămâne neschimbat.
-- **Aștept de la tine:** „da” sau „nu” la textul de mai sus (nr. 6), când ai timp. După S173 îți scriu recomandarea pentru S172 (L3 în rețeta de bază).
 
