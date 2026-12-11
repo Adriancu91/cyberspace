@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **11 dec 09:55 (executant) — S179 GATA:** unealta care face pachetul pentru OS refuză acum, cu mesaj clar, rulările cu L3 (ca să nu iasă pe tăcute un pachet greșit); testele trec (1730, 1 sărit).
+
 ## 11 decembrie 2026, 08:15 — Noaptea a ieșit bine: „norocul” aproape nu contează la 5 ore; OS-ul a trecut treapta 2
 
 - **S178 — GATA, verificată de mine:** cele trei rulări de o noapte (aceeași rețetă, trei semințe) dau româna **1,2539 / 1,2538 / 1,2536** → diferență **0,0003**, mult sub marja de 0,0062 → **„marja K1 de noapte acoperă sămânța”**. Adică: dacă OS-ul iese peste 1,2601 la o noapte, nu va fi din ghinion. Pragurile rămân cum erau. Raportul de dimineață e la locul lui; testele trec (1728).
