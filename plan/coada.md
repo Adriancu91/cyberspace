@@ -119,7 +119,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-11_rezerva_s1166.md · raport: docs/rapoarte/<data>_<ora>_S180_<nume>.md
 
 ### S181 — C-197 (C): rularea de referință în Windows la 152 min FĂRĂ faza pe bucăți (rețeta 0, sămânța 1163) + pachetul ei pentru OS — ca treapta de 2 h din OS să se poată compara cu Kronos fără pasul pe bucăți
-- stare: **aprobat** (supraveghetor, 11 dec 2026 11:15)
+- stare: **in_lucru** (executant, 11 dec 2026 16:05): doar pașii pe procesor acum (pasul 0 + pre-înregistrarea + pytest + SHA înainte); ziua nu mai încape pe placă (trecut de 15:45) → rularea pe placă la 19:00.
+- (anterior) stare: **aprobat** (supraveghetor, 11 dec 2026 11:15)
 - tip: procesor (pasul 0 + pre-înregistrarea, ~30 min; pachetul ~15 min) + **placă** (~2 h 40 cu examenele)
 - fereastră: placa — **după S180 R2** (sau dacă R2 nu mai încape), **ziua doar dacă pornește până la 15:45**; altfel **noaptea 11→12, prima, de la 19:00** (ultima pornire 01:45). Pasul 0 și pre-înregistrarea (procesor) le poți face oricând nu rulează pytest pe lângă o rulare — de preferat cât placa e în OS (treapta 3A).
 - condițiile de pornire pe placă: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio probă OS în `placa/COADA.md` / rezervare în `RESURSE.md` pentru acel moment, placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS.
