@@ -174,9 +174,3 @@
 - **Propunerea C-194 nr. 6 (textul despre placă), de aprobat de tine:** în `plan/REGULI_CASCADA.md`, rândul „Ferestrele plăcii: ziua 08:00–18:30, noaptea 19:00–07:00…” și rândul „De la 19 nov 2026 22:33 … Kronos nu pune sarcini de placă ziua…” se înlocuiesc cu: *„Placa workstation-ului: cine o folosește și când e scris într-un singur loc — `RESURSE.md` din hub, secțiunea «Placa workstation-ului» (acum: noaptea 19:00–07:00 Kronos; ziua probele OS au întâietate, iar fără probă OS gata placa e a lui Kronos pentru sarcini care se termină până la 18:30 sau se opresc la cererea centrului). Dacă textul de aici diferă de `RESURSE.md`, se aplică `RESURSE.md`. Raportul de dimineață: 07:40.”* `CLAUDE.md` nu are text despre ferestre, rămâne neschimbat.
 - **Aștept de la tine:** „da” sau „nu” la textul de mai sus (nr. 6), când ai timp. După S173 îți scriu recomandarea pentru S172 (L3 în rețeta de bază).
 
-## 9 decembrie 2026, 02:15 — S171 verificat: „L3 se micșorează” la 2,5 ore (încă ajută, dar puțin)
-
-- **S171 — GATA, verificat de mine cifră cu cifră:** cu L3 româna **1,3153**, fără L3 **1,3226** → câștig **−0,0073**, adică între −0,015 și −0,006 = „se micșorează”. Toți martorii puțin mai buni cu L3 (niciunul peste limită). Ambele rulări valide: 50.496 / 51.006 pași (în ferestrele cerute), max 6.094 MB / 64 °C, fișierele importante 21/21 neschimbate, testele 1726 trec.
-- **Ce înseamnă:** L3 ajută mult la antrenări scurte și tot mai puțin pe măsură ce antrenarea crește (38 min −0,027 → 76 min −0,018 → 152 min −0,007). În schimb, timpul în plus ajută mult: 76 → 152 min a adus −0,093.
-- **Noaptea a fost curată;** nimic nu mai rulează acum. Nimic nou pus în coadă (pauza C-190). Nicio comandă nouă pentru Kronos în centru.
-- **Aștept de la tine:** nimic acum. Când vrei: „da” pentru repornirea Kronos (`REPORNIT: kronos`, C-194). Recomandarea mea pentru după: a doua sămânță la 152 min, ca să vedem dacă −0,007 e real sau zgomot, înainte de decizia S172.
