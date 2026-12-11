@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S182**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S183**.
 
-**ACUM — 11 dec 2026, 11:15 (supraveghetor):** **S179 gata** (verificat: refuzul L3 + 2 teste, pytest 1730 / 1 sărit). **Rulează S180 R1** (live 11:15: minutul 65 din 152, 32.637 pași, 6.039 MB / 64 °C; sfârșit ~12:41 + examenele). **Centrul (C-197, nota 10:55) a ales A + B + C:** (A) imediat după S180 R1, **treapta 3 OS = proba de stabilitate de 2 h** pe os-658 → **S180 R2 NU pornește înainte de treapta 3A** (vezi nota de la S180); (C) Kronos face rularea de referință **fără faza pe bucăți** + pachetul ei → **S181 (nou, aprobat)**. Ordinea plăcii azi: S180 R1 → treapta 3A (OS) → S180 R2 → S181 dacă pornește până la 15:45, altfel S181 la 19:00 (prima din noaptea 11→12; restul nopții îl aprob la 17:15).
+**ACUM — 11 dec 2026, 14:15 (supraveghetor):** **S180 R1 verificată de mine:** română 1,3260, pe patru semințe la 152 min 1,3226 / 1,3225 / 1,3238 / 1,3260 → d = **0,0035 ≤ 0,0062** și 1,3260 ≤ 1,3288 → **„marja K1 de 2 h acoperă sămânța”** (corect față de pre-înregistrare); pașii 48.627 în bandă (47.971–53.021); 6.055 MB / 65 °C. Pragurile K1 rămân. **Placa e în OS: treapta 3A** (os-658, stabilitate 2 h, pornită 13:02, citirea ~15:25). Ordinea rămâne: treapta 3A → S180 R2 (ultima pornire 17:40) → **S181** (ziua doar dacă pornește până la 15:45, altfel prima la 19:00). **Cât placa e în OS, fă acum pașii pe procesor ai S181: pasul 0 (W2 = `CYBERDATE`?, OS-ul așteaptă răspunsul pentru P6-435 c) și pre-înregistrarea.** **S182 (nou, aprobat, REZERVĂ conform C-196):** a doua sămânță (1164) a referinței fără bucăți, doar după ce S181 e validă și raportată — măsoară zgomotul fără bucăți, pe care se sprijină pragurile K1 noi. Noaptea 11→12 (S181 → S182 dacă încape) o confirm la 17:15.
+
+(anterior) **ACUM — 11 dec 2026, 11:15 (supraveghetor):** **S179 gata** (verificat: refuzul L3 + 2 teste, pytest 1730 / 1 sărit). **Rulează S180 R1** (live 11:15: minutul 65 din 152, 32.637 pași, 6.039 MB / 64 °C; sfârșit ~12:41 + examenele). **Centrul (C-197, nota 10:55) a ales A + B + C:** (A) imediat după S180 R1, **treapta 3 OS = proba de stabilitate de 2 h** pe os-658 → **S180 R2 NU pornește înainte de treapta 3A** (vezi nota de la S180); (C) Kronos face rularea de referință **fără faza pe bucăți** + pachetul ei → **S181 (nou, aprobat)**. Ordinea plăcii azi: S180 R1 → treapta 3A (OS) → S180 R2 → S181 dacă pornește până la 15:45, altfel S181 la 19:00 (prima din noaptea 11→12; restul nopții îl aprob la 17:15).
 
 (anterior) **ACUM — 11 dec 2026, 08:15 (supraveghetor):** **S178 gata, verificată de mine:** română pe trei semințe la 304 min 1,2539 / 1,2538 / 1,2536 → d = **0,0003 ≤ 0,0062** → **„marja K1 de noapte acoperă sămânța”**; pragurile K1 neschimbate. **Treapta 2 OS** (os-658, 07:01) a rulat 26.000 / 26.000 de pași, curat (rețeta OS, nu încă pachetul Kronos). **Azi ziua (09:00–18:30): rezerva S180** (sămânța 1166, 152 min fără L3, apoi 38 min dacă încape); **S179** (procesor, ~20 min) în primul gol fără rulare pornită. Noaptea 11→12 se aprobă la 17:15.
 
@@ -281,6 +283,28 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ce ar însemna (doar după „da”): fișa rețetei și `PACHET_OS.md` primesc treptele 128 → 256 → 512 (20 % / 40 % / 40 % din timp); antrenarea din OS trebuie să știe ferestre de lungime variabilă (de anunțat Cyber-GPU / OS prin hub). Pașii exacți îi scrie supraveghetorul după „da”. Textul întreg vechi: arhiva, „S172”.
 
 ---
+
+### S182 — REZERVA (C-196): a doua sămânță (1164) a referinței FĂRĂ bucăți la 152 min — cât mișcă sămânța nota fără faza pe bucăți (marja pragurilor K1 noi)
+- stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 14:15)
+- tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min)
+- fereastră: **oricând (zi sau noapte)**, DOAR după ce **S181 e gata, validă și raportată** (pachetul S181 poate veni și după). Ziua: ultima pornire **15:45**; noaptea: ultima pornire **03:45** (gata înainte de 07:00 = probele OS). Nu înaintea lui S180 R2 / S181.
+- condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio probă OS în `placa/COADA.md` / rezervare în `RESURSE.md` pentru acel moment, placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS. Altă sarcină `aprobat` potrivită are întâietate față de rezervă.
+- durată maximă: placa **3 h**
+- aprobat de: supraveghetor, în granițe (granița 1: aceeași linie de model, aceeași rețetă 0 ca S181, doar alt număr de sămânță; nimic nou în cod). Rezerva cerută de Adrian în hub `COMENZI.md` C-196 nr. 1 („când o rezervă pornește, supraveghetorul pune alta”; S180 a pornit). Nu e o rețetă nouă (C-197): e perechea lui S181, care e cerută de centru (C-197 nota 10:55, C).
+- de ce: pragurile K1 fără bucăți (S181) folosesc marjele măsurate pe semințele CU bucăți. Fără faza pe bucăți zgomotul sămânței poate fi altul; o a doua sămânță spune dacă marja română +0,0062 e potrivită și pentru treapta de 2 h din OS (care va rula fără bucăți).
+- ce faci, în ordine:
+  1. **Pre-înregistrarea `docs/preinregistrari/<data>_ref_fara_bucati_s1164.md`**, scrisă și urcată ÎNAINTE de rulare (întrebarea, comanda, pragurile de mai jos copiate întocmai, ghicitul meu și al tău, cifra S181). `python -m pytest` verde și SHA 21/21 înainte (`lucru/cascada/S182_proba/sha_inainte.json`, comparat cu SHA de după S181).
+  2. **Rularea `S182_R0_t152_s1164`** — comanda EXACTĂ a S181 (cum a rulat-o executantul, din `lucru/laborator/S181_R0_t152_s1163/rezultat.json`) cu `--samanta 1164` și `--iesire lucru/laborator/S182_R0_t152_s1164`. Față de rezultatul S181 au voie să difere DOAR `samanta` și `iesire` → altfel `oprit`. Fără L3. `live_hub.py` în fundal.
+  3. **Validitate:** cod 0; fără NaN; sub 83 °C și sub 7.000 MB; SHA înainte = după; pașii ±5 % față de S181. Altfel „nevalidă” (scrisă, fără reluare automată). Oprită din afară: nevalidă, nimic șters, `oprit`.
+  4. **Verdictul, strict** — `d = |română(S182) − română(S181)|`:
+     - **„marja K1 fără bucăți acoperă sămânța”** dacă d ≤ **0,0062**;
+     - **„marja K1 fără bucăți e la limită”** dacă 0,0062 < d ≤ **0,0124**;
+     - **„marja K1 fără bucăți e prea strânsă”** dacă d > 0,0124.
+     Informativ: `examen_bpb` (marja 0,0085) și martorii (cod 0,019, numere 0,021, fabule 0,017), la fel. Pragurile K1 din S181 **NU se schimbă din S182**; la „la limită” / „prea strânsă” scrii o propunere în raport — o decide Adrian.
+  5. Rândul în `docs/integrare_kronos/BANC_ANTRENARE.md`; raportul `docs/rapoarte/<data>_<ora>_S182_ref_fara_bucati_s1164.md`; pre-înregistrarea închisă; coada `gata`; un rând sus în `plan/pentru_adrian.md`; commit + push.
+- **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; fără L3; nicio altă rată / buget / amestec; niciun pachet OS nou din S182; niciun model din laborator în jurnal, interfață sau export; nimic descărcat; nimic șters; nimic pe `CYBERDATE` sau pe stick.
+- ghicitul supraveghetorului: d **~0,002** (0–0,006) → „acoperă” **85 %**, „la limită” **12 %**, „prea strânsă” **3 %**.
+- pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_s1164.md · raport: docs/rapoarte/<data>_<ora>_S182_ref_fara_bucati_s1164.md
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 

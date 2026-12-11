@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 14:15 — „Norocul” nu strică nota de trecere a OS-ului nici la 2 ore; placa e acum în OS
+
+- **S180, prima rulare — verificată de mine:** româna **1,3260**. Pe patru semințe la 2 ore: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, sub marja de 0,0062 → **„nota de trecere pentru OS la 2 ore e corectă”**. Pragurile rămân.
+- **Acum placa e în OS:** proba de stabilitate de 2 ore (treapta 3) a pornit la 13:02, gata ~15:15. După ea, rularea scurtă S180 (38 min), apoi S181 (Kronos „fără bucăți”) — azi dacă încape, altfel la 19:00.
+- **Am pus rezerva nouă S182** (cum ai cerut în C-196): aceeași rulare „fără bucăți” pe încă o sămânță, doar după S181 — ca nota de trecere a OS-ului fără bucăți să fie și ea sigură. Noaptea o confirm la 17:15.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 11 decembrie 2026, 11:15 — Totul merge; am pus rularea „fără bucăți” cerută de centru pentru OS
 
 - **S179 — GATA, verificată:** unealta de pachete pentru OS refuză acum clar rulările cu L3; testele trec (1730).
@@ -160,11 +167,4 @@
 ## 9 decembrie 2026, 01:30 — S171 gata (executantul): „L3 se micșorează” la 152 min
 
 - (1) cu L3: româna **1,3153** vs (0) fără L3 **1,3226** → câștig **−0,0073** (76 min: −0,018; 38 min: −0,027). Martorii toți puțin mai buni; ambele rulări valide (SHA 21/21, max 6.094 MB / 64 °C). Raport `docs/rapoarte/2026-12-08_2230_S171_l3_t152.md`. Predarea K2 n-am făcut-o (pauza C-190). **De la tine:** nimic acum.
-
-## 8 decembrie 2026, 23:15 — S171 (0) verificat: 152 min aduc româna la 1,3226; (1) cu L3 rulează
-
-- **(0) fără L3, 152 min — verificat de mine:** româna **1,3226** (76 min: 1,4153; 38 min: 1,5281). Valid: 50.496 pași (fereastra cerută 46.687–51.601), fără erori, placa max 6.090 MB / 64 °C, fișierele importante 21/21 neschimbate. Ghicitul meu era ~1,345 — a ieșit puțin mai bine.
-- **Acum rulează (1), cu L3** (pornit 22:29; la 23:15 placa 3.400 MB / 61 °C), gata ~01:15. Verdictul („ține L3 și la ~2,5 ore?”) îl verific la 08:15.
-- **Nimic nou pus în coadă** (pauza C-190). Nicio comandă nouă pentru Kronos în centru.
-- **Aștept de la tine:** nimic acum. Mâine dimineață: verdictul S171, apoi „da”-ul de repornire Kronos.
 
