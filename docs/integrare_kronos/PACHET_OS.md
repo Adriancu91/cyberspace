@@ -191,6 +191,51 @@ marjele română +0,0062, `examen_bpb` +0,0085, cod +0,019, numere +0,021, fabul
   pachet făcut din `S171_L3_t152` ar avea ferestre greșite (lot fix de 12). Nu s-a făcut niciunul. Propun ca unealta să
   refuze astfel de rulări (o linie + un test) — la aprobare.
 
+## Treapta de 2 h FĂRĂ faza pe bucăți (S181, 11 dec 2026)
+
+Perechea din Windows pentru ce poate rula OS-ul acum (fără pasul pe bucăți, K = 1 tot timpul; C-197 varianta C).
+**Treapta de 2 h din OS fără bucăți se compară cu `S181_R0_t152_s1163`** (rețeta 0, sămânța 1163, 152 min, 28.035 pași,
+română 1,3441). Aceeași unealtă, același format (`ferestre.bin` KFE1 v1, `FORMAT.md` identic), start pe placă.
+
+| dosar (`C:\Kronos\cyberspace\lucru\pachet_os\…`) | sămânța | rularea din Windows | minute | pași în pachet | ferestre |
+|---|---|---|---:|---:|---:|
+| `S181_R0_t152_s1163_start\` | 1163 | `lucru/laborator/S181_R0_t152_s1163` (S181, 28.035 pași, toți pe „simboluri”) | 152 | 36.446 (1,3 × 28.035) | 874.704 |
+
+Comanda (11 dec 22:29, neschimbată — unealta a scris corect rețeta 0, n-a fost nevoie de reparații):
+
+```
+python -X utf8 unelte/pachet_os.py --din-rulare lucru/laborator/S181_R0_t152_s1163 \
+    --rulari-referinta lucru/laborator/S181_R0_t152_s1163 --iesire lucru/pachet_os/S181_R0_t152_s1163_start
+```
+
+Sumele:
+
+```
+S181_R0_t152_s1163_start:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+8a8c493defed0c8b5990b005d8ef07ccdbfe14ea3aed016b4d834babc2ae7929  ferestre.bin
+33930701b53d3723d2d0420f5dd582e9f08f6c3347bd8693f63e7e59f5acb8c1  reteta.json
+e1207b7e65a5ee8e9b37c1ea0b2c61245bee51bde473323c000dff73f9e292bf  start_f32.kgr
+```
+
+`reteta.json` spune clar că **nu există faza pe bucăți**: `faze.bucati_secunde` = 0,0, `faze.k_bucata` = 1,
+`setari_model.k_bucata` = 1, `setari_model.minute_bucati` = 0,0; ferestrele au 513 simboluri (context 512 + K 1) în
+ambele faze. `argumente` păstrează `k` 4 / `minute_bucati` 60,8 (rețeta 0 le ignoră; contează `setari_model`).
+`start_f32.kgr`: `init_pe: cuda`, 98.032.128 de parametri, „egal cu startul din Windows”. Pachetele vechi neatinse.
+
+Pierderile de referință (coloana `eroare` din `progres.csv`, banda P1 |OS − Windows| ≤ 0,03): **min 5: 4,38648 ·
+min 30: 2,48023 · min 120: 2,06257**.
+
+**Pragurile K1 fără bucăți** (regula S165: valorile S181 + aceleași marje — română +0,0062, `examen_bpb` +0,0085,
+cod +0,019, numere +0,021, fabule +0,017; SHA 21/21 neschimbat):
+
+| treapta | română | `examen_bpb` | cod | numere | fabule | banda de pierdere \|OS − Windows\| ≤ 0,03 |
+|---|---:|---:|---:|---:|---:|---|
+| 2 h fără bucăți (vs `S181_R0_t152_s1163`) | ≤ 1,3503 | ≤ 0,4693 | ≤ 0,9666 | ≤ 0,5525 | ≤ 0,1324 | P1: min 5 (4,38648), 30 (2,48023), 120 (2,06257) |
+
+**Atenție:** marjele vin din semințele **cu** bucăți (zgomotul de sămânță fără bucăți nu e încă măsurat — S182 / S183 îl
+măsoară pe semințele 1164 și 1165). Pragurile de mai sus pot fi revăzute după ele.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).

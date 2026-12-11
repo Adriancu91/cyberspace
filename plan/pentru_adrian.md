@@ -2,6 +2,10 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 11 decembrie 2026, 22:40 — (executant) S181 gata: faza pe bucăți ajută la 2 h
+
+- **S181 (Kronos 2 h fără bucăți) gata, validă:** română **1,3441** față de 1,3226 cu bucăți → **+0,0215 mai slab** fără bucăți → verdictul **„faza pe bucăți ajută la 2 h”**. Placa max 5.982 MB / 65 °C. Pachetul pentru OS și pragurile K1 „fără bucăți” (română ≤ 1,3503) sunt gata. Raport: `docs/rapoarte/2026-12-11_2240_S181_ref_fara_bucati.md`. Urmează S182.
+
 ## 11 decembrie 2026, 20:15 — Totul merge; S181 rulează normal
 
 - **S181 (Kronos „fără bucăți”) a pornit la 19:29.** La 20:16: minutul 46 din 152, pasul 8.482, placa **5.981 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~22:05 cu examenele; verdictul îl verific la 23:15.

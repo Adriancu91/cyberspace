@@ -130,3 +130,34 @@ scrie altceva sau refuză, o repar în `unelte/pachet_os.py` cu un test nou (pac
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio altă sămânță / rată / buget / amestec; fără L3;
   nimic descărcat, nimic șters; **nimic copiat pe `CYBERDATE` sau pe stick**.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-11 22:30, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Rularea e în laborator, nu în jurnalul Kronos — de aceea „niciun experiment”. Cifrele din
+`lucru/laborator/S181_R0_t152_s1163/rezultat.json`.)
+
+## Verdictul
+
+*Scris 11 dec 2026, ~22:40, de executant, strict după pragurile de mai sus.*
+
+- **Validitate: VALIDĂ.** Cod 0 (22:01:52); 0 NaN în `progres.csv`; maxim 5.982 MB / 65 °C (sub 7.000 MB / 83 °C); SHA
+  21/21 identic înainte și după (`lucru/cascada/S181_proba/sha_dupa_R0_t152_s1163.json`, „diferite: []”); față de
+  `S171_A_t152` diferă doar `argumente.reteta` (1 → 0), `argumente.iesire`, `setari_model.k_bucata` (4 → 1) și
+  `setari_model.minute_bucati` (60,8 → 0). Pași: 28.035, toți pe „simboluri” (fără bandă); ~1.844 pe 10 minute tot timpul,
+  la fel ca faza „simboluri” din S171 (0) (~1.840–1.843).
+- **Română 1,3441** (wikipedia 1,1609 · web 1,4464 · cărți 1,4548). **b = 1,3441 − 1,3226 = +0,0215 > +0,0062 →
+  „faza pe bucăți ajută la 2 h”.**
+- Martorii față de S171 (0), informativ: `examen_bpb` 0,4608 (+0,0180), cod 0,9476 (+0,0023), numere 0,5315 (+0,0168),
+  fabule 0,1154 (+0,0055), europarl 0,9216 (+0,0299) — toți mai slabi fără bucăți.
+- Față de ghiciri: supraveghetorul ~1,330 (1,315–1,350), eu ~1,334 (1,322–1,350) → 1,3441 e în ambele intervale, dar mai
+  sus decât ambele ghiciri centrale (bucățile ajută mai mult decât credeam: +0,0215 față de +0,011 ghicit). Pașii 28.035 ≈
+  ghicitul ~28.000; memoria 5.982 MB (ghicit ~6.050); °C 65 (ghicit 63–66).
+- Pragurile K1 fără bucăți (în `docs/integrare_kronos/PACHET_OS.md`): română ≤ 1,3503, `examen_bpb` ≤ 0,4693, cod ≤
+  0,9666, numere ≤ 0,5525, fabule ≤ 0,1324; P1 la min 5 / 30 / 120: 4,38648 / 2,48023 / 2,06257. Marjele vin din semințele
+  cu bucăți (zgomotul fără bucăți se măsoară în S182 / S183).
