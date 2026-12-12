@@ -8,6 +8,7 @@
 - **S184** (aceeași rulare, 5 ore) rulează curat: la 14:15 minutul 104 din 304, placa **6.033 MB / 64 °C**; gata ~17:35. Diseară placa e a OS-ului (noaptea întreagă aprobată de tine).
 - **Rezerva nouă, S185:** a patra sămânță „fără bucăți”, **mâine de la 09:00** (~2 h 40) — ca să știm sigur cât e zgomotul înainte să alegi pragul.
 - **Aștept de la tine:** când vrei, alegerea pentru pragul OS „fără bucăți” la 2 h (propunerea din raportul S183: (1) prag 1,3523 — recomandat, (2) 1,3529, (3) rămâne 1,3503); poți aștepta și S185 (mâine). Rămâne și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+- **12 dec 17:59 (executant): S184 GATA, validă** — fără bucăți, 5 ore: română **1,2756** → pragul de noapte pentru OS-ul fără bucăți: română **≤ 1,2818** (`examen_bpb` ≤ 0,4409). Pasul „pe bucăți” ajută și noaptea (+0,0217), iar timpul dublu aduce mult (−0,0685). Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-12_1759_S184_ref_fara_bucati_t304.md`.
 
 ## 12 decembrie 2026, 11:15 — S183 aproape gata; am pus rezerva pentru după-amiază
 

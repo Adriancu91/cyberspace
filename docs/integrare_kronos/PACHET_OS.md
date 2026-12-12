@@ -236,6 +236,24 @@ cod +0,019, numere +0,021, fabule +0,017; SHA 21/21 neschimbat):
 **Atenție:** marjele vin din semințele **cu** bucăți (zgomotul de sămânță fără bucăți nu e încă măsurat — S182 / S183 îl
 măsoară pe semințele 1164 și 1165). Pragurile de mai sus pot fi revăzute după ele.
 
+## Noapte fără bucăți, S184 (12 dec 2026)
+
+**Noaptea din OS fără bucăți se compară cu `S184_R0_t304_s1163`** (rețeta 0, K = 1, sămânța 1163, 304 min, 55.876 pași,
+toți pe „simboluri”; comanda S181 cu bugetul S174 (0); pre-înregistrarea `docs/preinregistrari/2026-12-12_ref_fara_bucati_t304.md`).
+**Niciun pachet nou din S184** (sarcina o interzice; doar dacă îl cere centrul, separat).
+
+**Pragurile K1 de noapte fără bucăți** (rezultatul S184 + marjele de noapte, ca la S176 — română +0,0062, `examen_bpb`
++0,0085, cod +0,019, numere +0,021, fabule +0,017; SHA 21/21 neschimbat). Pragurile cu bucăți (S176) rămân neschimbate:
+
+| treapta | română | `examen_bpb` | cod | numere | fabule | pierderea Windows (informativ) |
+|---|---:|---:|---:|---:|---:|---|
+| noapte fără bucăți (vs `S184_R0_t304_s1163`) | ≤ 1,2818 | ≤ 0,4409 | ≤ 0,9177 | ≤ 0,5259 | ≤ 0,1201 | min 5 (4,66334), 30 (2,53505), 120 (2,08317), 240 (1,96560), 304 (1,76201) |
+
+Valorile S184: română 1,2756, `examen_bpb` 0,4324, cod 0,8987, numere 0,5049, fabule 0,1031. Față de noaptea cu bucăți
+(S174 (0), 1,2539) e cu **+0,0217** mai slabă („faza pe bucăți ajută la noapte”). Marja română (0,0062) e cea de noapte
+de la S176; la 2 h fără bucăți zgomotul de sămânță a ieșit 0,0082 (S183) — dacă Adrian schimbă marja la 2 h, aceeași
+întrebare se pune și aici.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).

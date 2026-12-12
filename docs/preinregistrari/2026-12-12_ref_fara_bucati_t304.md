@@ -109,3 +109,31 @@ noapte” **85 %**, „în zgomot” **13 %**, „fără bucăți mai bun” **2
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / amestec /
   sămânță; fără L3; niciun pachet OS nou din S184; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-12 17:59, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Rularea e în laborator, nu în jurnal — cifrele din `lucru/laborator/S184_R0_t304_s1163/rezultat.json`.)
+
+`S184_R0_t304_s1163` a mers 12:30:18 → 17:34:44, **cod 0**. Română **1,2756** (wikipedia 1,0871, web 1,3750, cărți
+1,3968), `examen_bpb` **0,4324**, cod 0,8987, numere 0,5049, fabule 0,1031, europarl 0,8436. Pași **55.876** (toți pe
+„simboluri”), 686.604.288 simboluri văzute; placa max **6.033 MB / 65 °C**; fără NaN; SHA 21/21 înainte = după
+(`lucru/cascada/S184_proba/sha_dupa_R0_t304_s1163.json`, „diferite: []”). Față de S181 diferă doar `minute`,
+`minute_bucati`, `incalzire_minute`, `racire_minute` (= cele ale S174 (0)) și `iesire` (plus `setari_model.incalzire_secunde`
+/ `racire_secunde`, care decurg din ele) → **VALIDĂ**.
+
+## Verdictul
+
+- **Validitate:** cod 0 ✓, fără NaN ✓, 65 °C < 83 ✓, 6.033 MB < 7.000 ✓, SHA ✓, pași 55.876 în 53.266–58.874 ✓ → validă.
+- **Pragurile K1 de noapte FĂRĂ bucăți** (vs `S184_R0_t304_s1163`): română **≤ 1,2818**, `examen_bpb` **≤ 0,4409**, cod
+  **≤ 0,9177**, numere **≤ 0,5259**, fabule **≤ 0,1201**. Pragurile cu bucăți (S176) rămân neschimbate.
+- **Bucățile la noapte:** b = 1,2756 − 1,2539 = **+0,0217** > +0,0062 → **„faza pe bucăți ajută la noapte”**.
+- **Timpul fără bucăți:** t = 1,2756 − 1,3441 = **−0,0685** ≤ −0,050 → **„timpul aduce mult”**.
+- Ghicitul supraveghetorului (română ~1,280, b ~+0,026, t ~−0,064) și al meu (~1,278, b ~+0,024, t ~−0,066): ambele
+  verdicte potrivite; româna a ieșit cu ~0,003–0,004 mai bună decât am ghicit. `examen_bpb` 0,4324 (ghicit ~0,436), cod
+  0,8987 (ghicit ~0,86 — mai slab decât ghicitul meu), pași 55.876 (ghicit ~56.000).
