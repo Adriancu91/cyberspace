@@ -177,7 +177,3 @@
 - Restul e sănătos: raportul de dimineață la locul lui, testele trec (1726), placa liberă acum. Nicio comandă nouă pentru Kronos în centru.
 - **Aștept de la tine:** doar un răspuns scurt — ai oprit tu (sau centrul, din chatul de pe workstation) rularea la 12:29? Dacă nu, merită să te uiți dacă pe workstation s-a închis o fereastră / s-a deconectat sesiunea. Rămâne și „da”/„nu” la textul despre placă (nr. 6, mai jos).
 
-## 9 decembrie 2026, 13:05 — S173 (1) oprită din afară la 12:29 (executantul)
-
-- **(1) cu L3 s-a oprit la minutul 28 din 152** — fără eroare; antrenarea, martorul și live-ul s-au închis în aceeași secundă (cod „închis din afară”). Nevalidă, nimic șters. Se reia de la zero noaptea, de la 19:00. **Întrebare:** ai oprit-o tu / centrul? Dacă nu, ceva a închis sesiunea pe workstation la 12:29. Raport: `docs/rapoarte/2026-12-09_1305_S173_l3_oprita.md`.
-
