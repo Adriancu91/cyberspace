@@ -326,7 +326,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-12_ref_fara_bucati_s1164.md · raport: docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md
 
 ### S183 — REZERVA (C-196): a treia sămânță (1165) a referinței FĂRĂ bucăți la 152 min — zgomotul fără bucăți pe trei semințe, ca la pragurile K1 cu bucăți
-- stare: **in_lucru** (executant, 12 dec 2026 09:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 467 MB / 31 °C; ultimul test OS de la 07:11:52 încheiat). Urmează pre-înregistrarea, SHA înainte, apoi rularea `S183_R0_t152_s1165`.
+- stare: **in_lucru** (executant, 12 dec 2026 09:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 467 MB / 31 °C; ultimul test OS de la 07:11:52 încheiat). Pre-înregistrarea `docs/preinregistrari/2026-12-12_ref_fara_bucati_s1165.md` urcată înainte (ac371cb); SHA înainte 21/21 = după S182 (`lucru/cascada/S183_proba/sha_inainte.json`, „diferite: []”); pytest: cel verde de la sfârșitul S182 (1730 / 1 sărit), codul neschimbat de atunci. Rularea `S183_R0_t152_s1165` **pornită 09:00:25** (proces 23120, martor 9592, live 16948), ~11:35 cu examenele. În jurnal: „rețeta (0), 152.0 min, K = 1”; minutul 1 „simboluri” 182 pași, 6.016 MB / 59 °C. `laborator-ocupat.txt` = „S183 R0_t152_s1165”.
 - (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 17:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **DOAR ziua**: 12 dec 09:00–18:30, ultima pornire **15:45**; dacă nu încape → 13 dec, de la 09:00. **NU în noaptea 12→13** (placa e a OS-ului, treapta 4, „da”-ul lui Adrian 12 dec 07:13). (Înainte: oricând, după S182 — S182 e gata.)
