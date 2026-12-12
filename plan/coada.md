@@ -326,7 +326,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-12_ref_fara_bucati_s1164.md · raport: docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md
 
 ### S183 — REZERVA (C-196): a treia sămânță (1165) a referinței FĂRĂ bucăți la 152 min — zgomotul fără bucăți pe trei semințe, ca la pragurile K1 cu bucăți
-- stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 17:15)
+- stare: **in_lucru** (executant, 12 dec 2026 09:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 467 MB / 31 °C; ultimul test OS de la 07:11:52 încheiat). Urmează pre-înregistrarea, SHA înainte, apoi rularea `S183_R0_t152_s1165`.
+- (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 17:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **DOAR ziua**: 12 dec 09:00–18:30, ultima pornire **15:45**; dacă nu încape → 13 dec, de la 09:00. **NU în noaptea 12→13** (placa e a OS-ului, treapta 4, „da”-ul lui Adrian 12 dec 07:13). (Înainte: oricând, după S182 — S182 e gata.)
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio probă OS în `placa/COADA.md` / rezervare în `RESURSE.md` pentru acel moment, placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS. Altă sarcină `aprobat` potrivită are întâietate față de rezervă.
