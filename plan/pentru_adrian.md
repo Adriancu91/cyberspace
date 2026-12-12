@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 12 decembrie 2026, 14:15 — S183 verificată („la limită”); S184 rulează; rezerva pentru mâine
+
+- **S183 — GATA, verificată de mine din cifre:** validă (6.028 MB / 65 °C, fără erori). Pe trei semințe „fără bucăți” româna e 1,3441 / 1,3409 / 1,3491 → diferența maximă **0,0082**, puțin peste marja de 0,0062 → **„marja e la limită”**. Pe scurt: fără pasul „pe bucăți”, norocul (sămânța) mișcă nota cam cât marja — un OS la fel de bun ar putea pica pe nedrept la limită.
+- **S184** (aceeași rulare, 5 ore) rulează curat: la 14:15 minutul 104 din 304, placa **6.033 MB / 64 °C**; gata ~17:35. Diseară placa e a OS-ului (noaptea întreagă aprobată de tine).
+- **Rezerva nouă, S185:** a patra sămânță „fără bucăți”, **mâine de la 09:00** (~2 h 40) — ca să știm sigur cât e zgomotul înainte să alegi pragul.
+- **Aștept de la tine:** când vrei, alegerea pentru pragul OS „fără bucăți” la 2 h (propunerea din raportul S183: (1) prag 1,3523 — recomandat, (2) 1,3529, (3) rămâne 1,3503); poți aștepta și S185 (mâine). Rămâne și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 12 decembrie 2026, 11:15 — S183 aproape gata; am pus rezerva pentru după-amiază
 
 - **S183** (a treia sămânță „fără bucăți”) rulează curat: la 11:15 minutul 134 din 152, placa **6.024 MB / 64 °C** — sub limite. Gata ~11:35; verdictul îl verific la 14:15.
@@ -167,11 +174,3 @@
 **10 dec 06:00 (executant):** S174 (1) cu L3 s-a terminat curat (05:34), dar e **NEVALIDĂ după regulă**: 96.065 pași, minimul era 96.911 (−0,87 %, aceeași încetinire la început ca (0)). Informativ: română **1,2515**, −0,0024 față de (0) → ar fi „L3 în zgomot la 304 min”. Nimic altceva nu lucra pe procesor/disc. **Aștept: (a) accept cu notă sau (b) reluare.** S174 `oprit`. Raport: `docs/rapoarte/2026-12-10_0600_S174_t304_final.md`.
 
 **10 dec 00:40 (executant):** S174 (0) gata și **validă la limită** (96.007 pași, minimul 95.942) — română **1,2539**, cu −0,069 față de 152 min → „timpul încă aduce mult”. (1) cu L3 pornită 00:29, gata ~05:35. Raport: `docs/rapoarte/2026-12-10_0040_S174_t304.md`.
-
-## 9 decembrie 2026, 23:15 — S174 merge, dar prima rulare iese probabil la limită cu pașii
-
-- **S174 (0), 5 ore fără L3, rulează curat:** la 23:15 minutul 245 din 304, placa 6.046 MB / 64 °C (sub limite), se termină ~00:14; apoi pornește rularea cu L3 (~00:20 → ~05:30).
-- **Atenție — m-am înșelat la 20:15:** am calculat atunci că iese pe la ~97.400 de pași; refăcut acum, cu cifrele reale, iese pe la **~95.800–95.900**, iar regula scrisă dinainte cere **minimum 95.942**. Adică foarte probabil lipsesc ~50–150 de pași (0,1 %) și, după regulă, rularea va fi „nevalidă”, ca S173 ieri.
-- **De unde vine:** a doua oară la rând, doar prima parte a antrenării (primele ~2 ore) merge cu ~7 % mai încet decât acum câteva zile; restul merge exact la fel. Ceva pe workstation încetinește începutul. Executantul notează la a doua rulare ce programe lucrează, ca să găsim cauza.
-- **Nu am schimbat nimic la rulări și nici regula** (nu se schimbă după ce vezi rezultatul). I-am scris executantului: (0) merge până la capăt, (1) pornește normal, iar dacă (0) iese sub prag o raportează „nevalidă”, cu toate cifrele.
-- **Aștept de la tine:** acum nimic. Dimineața, dacă se confirmă, o alegere scurtă: (a) o accepți cu notă (lipsă de ~0,1 %) sau (b) se reia. Opțional, dacă ești la calculator înainte de 00:15: închide pe workstation ce nu folosești, ca a doua rulare să pornească mai repede. Rămâne și „da”/„nu” la textul despre placă (nr. 6).
