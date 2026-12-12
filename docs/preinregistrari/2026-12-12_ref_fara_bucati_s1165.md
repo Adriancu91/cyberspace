@@ -94,3 +94,30 @@ Acum (două semințe) max − min = 0,0032. Ca d3 să treacă de 0,0062, S183 tr
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / buget /
   amestec; fără L3; niciun pachet OS nou din S183; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-12 11:59, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Rularea e din laborator, deci nu intră în jurnalul Kronos — de aceea „niciun experiment”.) Cifrele, din
+`lucru/laborator/S183_R0_t152_s1165/rezultat.json`: rularea 09:00:25 → 11:32:54, **cod 0**; română **1,3491**
+(1,34906; wikipedia 1,1705, web 1,4502, cărți 1,4554); `examen_bpb` 0,4638; cod 0,9531, numere 0,5298, fabule 0,1158,
+europarl 0,9236; pași **27.949** (în 26.634–29.436), ~1.839 / 10 min; placa max 6.028 MB / 65 °C; fără NaN; SHA 21/21
+înainte = după (`lucru/cascada/S183_proba/sha_dupa_R0_t152_s1165.json`, „diferite: []”); argumentele = S181 afară de
+`samanta` și `iesire` → **VALIDĂ**.
+
+## Verdictul
+
+Româna pe trei semințe fără bucăți: 1,3441 (S181) / 1,3409 (S182) / **1,3491** (S183) → **d3 = 1,3491 − 1,3409 = 0,0082**
+(exact 0,00819). 0,0062 < 0,0082 ≤ 0,0124 → **„marja K1 fără bucăți e la limită”**. Media pe trei semințe 1,3447.
+
+Informativ (toate sub marjele lor): `examen_bpb` d3 0,0045 (≤ 0,0085), cod 0,0054 (≤ 0,019), numere 0,0026 (≤ 0,021),
+fabule 0,0015 (≤ 0,017).
+
+Așteptările mele (d3 ~0,004, „acoperă” 78 %) și ale supraveghetorului (d3 ~0,003, „acoperă” 80 %) **NU s-au potrivit**:
+sămânța 1165 a ieșit mai slabă decât am ghicit (1,3491 față de ~1,343), mai ales pe wikipedia (+0,010 față de S181).
+Pragurile K1 din S181 **nu se schimbă din S183**; propunerea pentru Adrian e în raport.

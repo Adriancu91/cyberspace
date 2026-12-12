@@ -8,6 +8,7 @@
 - **Rezerva nouă, S184** (cum ai cerut în C-196: când pornește o rezervă, pun alta): aceeași rulare „fără bucăți”, dar **5 ore** (bugetul de noapte). Azi după-amiază, dacă poate porni până la **13:10** (gata înainte de 18:30); altfel mâine ziua. De ce: la noapte OS-ul rulează fără faza „pe bucăți”, iar pragul de noapte pe care îl avem e făcut cu ea — S184 ne dă pragul corect pentru a judeca noaptea OS-ului.
 - **Noaptea 12→13 rămâne a OS-ului** (aprobarea ta de la 07:13): Kronos nu rulează nimic la noapte.
 - **Aștept de la tine:** nimic urgent. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+- **12 dec 11:59 (executant): S183 GATA, validă** — fără bucăți, sămânța 1165: română **1,3491**; pe trei semințe 1,3441 / 1,3409 / 1,3491 → d3 = **0,0082** (peste 0,0062, sub 0,0124) → **„marja K1 fără bucăți e la limită”**. Pragurile nu se schimbă singure; o propunere (marja 0,0082 pentru OS fără bucăți) te așteaptă în raport: `docs/rapoarte/2026-12-12_1159_S183_ref_fara_bucati_s1165.md`.
 
 ## 12 decembrie 2026, 08:15 — Ai dat „da” pentru noaptea OS-ului; S183 azi de la 09:00
 
