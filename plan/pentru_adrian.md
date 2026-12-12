@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 12 decembrie 2026, 20:15 — S184 verificată: pragul de noapte pentru OS e gata; acum placa e în OS
+
+- **S184 — GATA, verificată de mine din cifre:** validă (6.033 MB / 65 °C, fără erori). Fără pasul „pe bucăți”, 5 ore: româna **1,2756** → pragul de noapte pentru OS-ul fără bucăți: **≤ 1,2818**. Pasul „pe bucăți” ajută și noaptea (+0,0217, cam cât la 2 ore), iar dublarea timpului aduce mult (−0,0685).
+- **Acum placa e a OS-ului:** centrul a pornit la 18:31 prima noapte întreagă în OS (treapta 4), gata ~02:50; la 20:11 placa avea 66 °C, fără nicio abatere. Kronos nu rulează nimic la noapte.
+- **Mâine, 13 dec, de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40) — ca să știm sigur cât e zgomotul înainte să alegi pragul de 2 ore.
+- **Aștept de la tine:** nimic urgent. Când vrei: alegerea pragului OS „fără bucăți” la 2 h (1 / 2 / 3 din raportul S183; poți aștepta S185) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 12 decembrie 2026, 14:15 — S183 verificată („la limită”); S184 rulează; rezerva pentru mâine
 
 - **S183 — GATA, verificată de mine din cifre:** validă (6.028 MB / 65 °C, fără erori). Pe trei semințe „fără bucăți” româna e 1,3441 / 1,3409 / 1,3491 → diferența maximă **0,0082**, puțin peste marja de 0,0062 → **„marja e la limită”**. Pe scurt: fără pasul „pe bucăți”, norocul (sămânța) mișcă nota cam cât marja — un OS la fel de bun ar putea pica pe nedrept la limită.
@@ -163,15 +170,3 @@
 - **Am văzut C-197 (mutarea permanentă în OS = prioritatea nr. 1).** Pentru Kronos: fără rețete noi. **Azi de la 09:00 rulează S176** — pachetele pentru OS la 2 ore și la o noapte, plus pragurile după care spunem „OS a antrenat la fel de bine ca Windows” (poarta K1). S172 (L3 în rețeta de bază) e parcată, cum ai spus.
 - **Am pus și aprobat S177** (mică, ~30 min, doar procesorul): repar afișarea „live” care nu arăta minutul la rulările cu L3 — înainte de rezerva S175, care are rulări cu L3. Apoi placa ia rezerva S175 până la 18:30.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 10 decembrie 2026, 02:15 — S174 prima rulare validă (la limită); a doua rulează
-
-- **REZOLVAT: m-am temut degeaba la 23:15** — S174 (0) a ieșit cu **96.007 pași**, peste minimul de 95.942 (doar +65), deci e **validă** și nu mai ai nimic de ales (nici accept cu notă, nici reluare).
-- **Verdict (0), verificat de mine:** româna **1,2539** față de 1,3226 la 152 min → câștig **−0,069**, iar pragul era −0,050 → **„timpul încă aduce mult”**. Scara: 38 min 1,528 → 76 min 1,415 → 152 min 1,323 → 304 min 1,254. Câștigul la fiecare dublare scade încet (−0,113, −0,093, −0,069), dar nu s-a oprit. Placa max 6.064 MB / 64 °C, fișierele importante 21/21 neschimbate.
-- **Rulează (1), cu L3** (pornită 00:29, la 02:15 placa 3.373 MB / 61 °C), gata ~05:35. Verdictul L3 la 5 ore îl verific la 08:15.
-- **Mâine (azi) de la 09:00 rămâne S176** (pachetele pentru OS la 2 h și la o noapte) — acum se poate face și pachetul „o noapte”, fiindcă (0) e validă. Apoi rezerva S175. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6).
-
-**10 dec 06:00 (executant):** S174 (1) cu L3 s-a terminat curat (05:34), dar e **NEVALIDĂ după regulă**: 96.065 pași, minimul era 96.911 (−0,87 %, aceeași încetinire la început ca (0)). Informativ: română **1,2515**, −0,0024 față de (0) → ar fi „L3 în zgomot la 304 min”. Nimic altceva nu lucra pe procesor/disc. **Aștept: (a) accept cu notă sau (b) reluare.** S174 `oprit`. Raport: `docs/rapoarte/2026-12-10_0600_S174_t304_final.md`.
-
-**10 dec 00:40 (executant):** S174 (0) gata și **validă la limită** (96.007 pași, minimul 95.942) — română **1,2539**, cu −0,069 față de 152 min → „timpul încă aduce mult”. (1) cu L3 pornită 00:29, gata ~05:35. Raport: `docs/rapoarte/2026-12-10_0040_S174_t304.md`.
