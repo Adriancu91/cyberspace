@@ -297,7 +297,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ### S182 — REZERVA (C-196): a doua sămânță (1164) a referinței FĂRĂ bucăți la 152 min — cât mișcă sămânța nota fără faza pe bucăți (marja pragurilor K1 noi)
-- stare: **in_lucru** (executant, 12 dec 2026 00:35; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 426 MB / 37 °C; testul OS 3A bis de la 22:56 încheiat, Windows înapoi): rularea `S182_R0_t152_s1164` **pornită 00:33:08** (proces 8380, martor 22508, live 9548), ~03:10 cu examenele. Pre-înregistrarea `docs/preinregistrari/2026-12-12_ref_fara_bucati_s1164.md` urcată înainte (195a825); SHA înainte 21/21 = după S181 (`lucru/cascada/S182_proba/sha_inainte.json`); pytest **1730 trec / 1 sărit** (592 s). În jurnal: „rețeta (0), 152.0 min, K = 1”; minutul 1 „simboluri” 183 pași, 5.974 MB / 61 °C. `laborator-ocupat.txt` = „S182 R0_t152_s1164”. După: SHA după, pașii 26.634–29.436, d = |română − 1,3441|, BANC, raport.
+- stare: **gata** (executant, 12 dec 2026 03:39): **GATA 03:05:36 cod 0, VALIDĂ** — română **1,3409** (S181: 1,3441 → d = **0,0032 ≤ 0,0062**) → **„marja K1 fără bucăți acoperă sămânța”**; `examen_bpb` 0,4593, 28.020 pași (în 26.634–29.436), 5.981 MB / 65 °C, 0 NaN, SHA 21/21 identic, argumentele = S181 afară de sămânță și dosar; martorii toți sub marje. Rând în BANC, pre-înregistrarea închisă, pytest **1730 trec / 1 sărit** (566 s), `laborator-ocupat.txt` = LIBER.
+- raport: docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md
+- (anterior) stare: **in_lucru** (executant, 12 dec 2026 00:35; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 426 MB / 37 °C; testul OS 3A bis de la 22:56 încheiat, Windows înapoi): rularea `S182_R0_t152_s1164` **pornită 00:33:08** (proces 8380, martor 22508, live 9548), ~03:10 cu examenele. Pre-înregistrarea `docs/preinregistrari/2026-12-12_ref_fara_bucati_s1164.md` urcată înainte (195a825); SHA înainte 21/21 = după S181 (`lucru/cascada/S182_proba/sha_inainte.json`); pytest **1730 trec / 1 sărit** (592 s). În jurnal: „rețeta (0), 152.0 min, K = 1”; minutul 1 „simboluri” 183 pași, 5.974 MB / 61 °C. `laborator-ocupat.txt` = „S182 R0_t152_s1164”. După: SHA după, pașii 26.634–29.436, d = |română − 1,3441|, BANC, raport.
 - (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 14:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **oricând (zi sau noapte)**, DOAR după ce **S181 e gata, validă și raportată** (pachetul S181 poate veni și după). Ziua: ultima pornire **15:45**; noaptea: ultima pornire **03:45** (gata înainte de 07:00 = probele OS). Nu înaintea lui S180 R2 / S181.
@@ -317,7 +319,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   5. Rândul în `docs/integrare_kronos/BANC_ANTRENARE.md`; raportul `docs/rapoarte/<data>_<ora>_S182_ref_fara_bucati_s1164.md`; pre-înregistrarea închisă; coada `gata`; un rând sus în `plan/pentru_adrian.md`; commit + push.
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; fără L3; nicio altă rată / buget / amestec; niciun pachet OS nou din S182; niciun model din laborator în jurnal, interfață sau export; nimic descărcat; nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - ghicitul supraveghetorului: d **~0,002** (0–0,006) → „acoperă” **85 %**, „la limită” **12 %**, „prea strânsă” **3 %**.
-- pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_s1164.md · raport: docs/rapoarte/<data>_<ora>_S182_ref_fara_bucati_s1164.md
+- pre-înregistrare: docs/preinregistrari/2026-12-12_ref_fara_bucati_s1164.md · raport: docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md
 
 ### S183 — REZERVA (C-196): a treia sămânță (1165) a referinței FĂRĂ bucăți la 152 min — zgomotul fără bucăți pe trei semințe, ca la pragurile K1 cu bucăți
 - stare: **aprobat — REZERVĂ** (supraveghetor, 11 dec 2026 17:15)

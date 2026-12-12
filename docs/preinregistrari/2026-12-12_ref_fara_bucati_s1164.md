@@ -86,3 +86,28 @@ Cifrele S181 (sămânța 1163, fără bucăți), de comparat: română 1,3441 (w
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / buget /
   amestec; fără L3; niciun pachet OS nou din S182; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-12 03:29, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+Rularea de laborator (în afara jurnalului Kronos, `lucru/laborator/S182_R0_t152_s1164/rezultat.json`): pornită 00:33:08,
+încheiată 03:05:36, cod 0. Română **1,3409** (wikipedia 1,1573 · web 1,4406 · cărți 1,4554), `examen_bpb` **0,4593**,
+cod 0,9514, numere 0,5289, fabule 0,1143, europarl 0,9276; 28.020 pași; 5.981 MB / 65 °C; fără NaN; SHA 21/21 identic
+(`lucru/cascada/S182_proba/sha_dupa_R0_t152_s1164.json`, „diferite: []”); argumentele = S181 afară de `samanta`, `iesire`.
+
+## Verdictul
+
+*Scris la 2026-12-12 03:40, strict după pragurile de mai sus.*
+
+- **Validitate:** cod 0 ✓; fără NaN ✓; 65 °C < 83 ✓; 5.981 MB < 7.000 ✓; SHA înainte = după ✓; pași 28.020 în
+  26.634–29.436 ✓ → **VALIDĂ**.
+- d = |1,3409 − 1,3441| = **0,0032 ≤ 0,0062** → **„marja K1 fără bucăți acoperă sămânța”**.
+- Informativ: `examen_bpb` −0,0015 (marja 0,0085), cod +0,0038 (0,019), numere −0,0026 (0,021), fabule −0,0011 (0,017) —
+  toți sub marje. Pragurile K1 din S181 rămân cum sunt; nicio propunere de schimbare.
+- Față de ghicituri: supraveghetorul d ~0,002 (0–0,006), eu ~0,003 (română ~1,345 în 1,338–1,352) — amândouă în bandă;
+  română a ieșit puțin mai bună decât S181, nu mai slabă cum ghiceam.

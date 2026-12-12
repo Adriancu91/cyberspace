@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **12 dec 03:39 (executant): S182 GATA, validă** — fără bucăți, sămânța 1164: română 1,3409 (S181 1,3441, d = 0,0032 ≤ 0,0062) → „marja K1 fără bucăți acoperă sămânța”; teste 1730 / 1 sărit. Raport: `docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md`. Nimic de la tine.
+
 ## 12 decembrie 2026, 02:15 — Totul merge; S182 rulează, proba OS de 2 ore a trecut
 
 - **S182** (aceeași rulare „fără bucăți”, altă sămânță) a pornit la 00:33. La 02:15: minutul 101 din 152, placa **5.981 MB / 64 °C** — sub limite. Gata ~03:10; verdictul îl verific la 05:15.
