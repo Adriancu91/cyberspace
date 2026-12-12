@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 12 decembrie 2026, 02:15 — Totul merge; S182 rulează, proba OS de 2 ore a trecut
+
+- **S182** (aceeași rulare „fără bucăți”, altă sămânță) a pornit la 00:33. La 02:15: minutul 101 din 152, placa **5.981 MB / 64 °C** — sub limite. Gata ~03:10; verdictul îl verific la 05:15.
+- **OS-ul a trecut proba de stabilitate de 2 ore** (100.000 de pași din 100.000, fără nicio oprire, 67 °C maxim) — un pas mare spre mutarea antrenărilor în OS.
+- **S183** (a treia sămânță) i-am dat voie executantului s-o pornească încă la noapte dacă prinde ora 03:45; altfel azi de la 09:00.
+- **Urmează la centru:** „prima noapte în OS” (~8 ore), după S182 / S183 — centrul o pune doar cu acordul tău pentru noaptea întreagă.
+- **Aștept de la tine:** nimic acum. Când vrei: „da”/„nu” pentru o noapte întreagă a plăcii la OS (prin centru) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 11 decembrie 2026, 23:15 — S181 verificată: faza „pe bucăți” ajută clar la 2 ore; acum placa e în OS
 
 - **S181 — GATA, verificată de mine din cifre:** validă (5.982 MB / 65 °C, fără erori). Fără faza „pe bucăți”, româna e **1,3441** față de **1,3226** cu ea → **+0,0215** (pragul era 0,0062) → **„faza pe bucăți ajută la 2 h”**. Pe scurt: OS-ul va trebui să învețe și pasul „pe bucăți”, altfel rămâne cu ~0,02 în urma lui Kronos din Windows.
