@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 12 decembrie 2026, 05:15 — Totul merge; S182 verificată, S183 azi de la 09:00
+
+- **S182 — GATA, verificată de mine din cifre:** validă (5.981 MB / 65 °C, fără erori, pașii în bandă). Fără faza „pe bucăți”, altă sămânță: româna **1,3409** față de 1,3441 → diferență **0,0032**, sub marja de 0,0062 → **„nota de trecere fără bucăți pentru OS e corectă”**. Concluzia de aseară („faza pe bucăți ajută”, ~0,02) e mult peste acest zgomot.
+- **S183** (a treia sămânță) n-a mai prins ora 03:45 → pornește azi de la **09:00** (după probele OS de dimineață), gata ~11:45.
+- **OS-ul cere o noapte întreagă (treapta 4, ~8 ore)** după S183. Kronos e de acord; trebuie doar „da”-ul tău, prin centru. Fără el, nopțile rămân ale lui Kronos.
+- **Aștept de la tine:** nimic urgent. Când vrei: „da”/„nu” pentru noaptea OS-ului (treapta 4) și „da”/„nu” la textul despre placă (nr. 6).
+
 - **12 dec 03:39 (executant): S182 GATA, validă** — fără bucăți, sămânța 1164: română 1,3409 (S181 1,3441, d = 0,0032 ≤ 0,0062) → „marja K1 fără bucăți acoperă sămânța”; teste 1730 / 1 sărit. Raport: `docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md`. Nimic de la tine.
 
 ## 12 decembrie 2026, 02:15 — Totul merge; S182 rulează, proba OS de 2 ore a trecut
@@ -170,12 +177,3 @@
 - **Rezerva = S175** (aprobat): a treia sămânță, în rulări scurte (38 min) și lungi (152 min), pe care executantul le pornește singur în orice gol — **chiar acum, între S173 și 19:00, o rulare de 38 min** (gata până la 18:55).
 - Sănătate: raportul de dimineață la locul lui, testele trec (1726). Placa a lucrat **~11 ore din ultimele 24** (de acum încolo cifra vine în raportul de dimineață).
 - **Aștept de la tine:** nimic nou. Rămân vechile: cine a oprit rularea la 12:29 (a doua încercare n-a mai fost oprită) și „da”/„nu” la textul despre placă (nr. 6) — care acum doar ar trimite la `RESURSE.md`, unde centrul a scris deja ferestrele tale noi.
-
-## 9 decembrie 2026, 14:15 — S173: prima jumătate bună, a doua oprită din afară; se reia
-
-- **(0) fără L3, sămânța 1164 — verificat de mine:** româna **1,3225** (sămânța 1163: 1,3226) → sămânța aproape nu schimbă rezultatul. Validă: 50.510 pași (fereastra 47.971–53.021), max 6.093 MB / 65 °C, fișierele importante 21/21 neschimbate.
-- **(1) cu L3 s-a oprit la 12:29 (minutul 28), fără nicio eroare** — toate procesele s-au închis în aceeași secundă, ca la STOP sau la închiderea ferestrei. În centru nu e nicio probă OS azi și nicio notă la ora aceea, deci nu știm cine a oprit-o. Nevalidă, nimic șters.
-- **Ce am hotărât:** (1) se reia de la zero, într-un dosar nou (`_r2`) — **azi, dacă poate porni până la 15:50** (placa e liberă, să nu stea degeaba), altfel la noapte de la 19:00. Dacă se oprește din nou din afară, executantul nu mai reia și o pune pe `oprit`. Verdictul L3 vine după ea.
-- Restul e sănătos: raportul de dimineață la locul lui, testele trec (1726), placa liberă acum. Nicio comandă nouă pentru Kronos în centru.
-- **Aștept de la tine:** doar un răspuns scurt — ai oprit tu (sau centrul, din chatul de pe workstation) rularea la 12:29? Dacă nu, merită să te uiți dacă pe workstation s-a închis o fereastră / s-a deconectat sesiunea. Rămâne și „da”/„nu” la textul despre placă (nr. 6, mai jos).
-
