@@ -424,7 +424,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: documentul `docs/integrare_kronos/LISTA_CYBERDATE_S181.md`
 
 ### S187 — C-198, pasul 1.9 din `PLAN-OS.md` (partea Kronos): faza „pe bucăți” descrisă pentru OS + pragurile ei
-- stare: **aprobat** (supraveghetor, 13 dec 2026 08:15) — **după S186**
+- stare: **in_lucru** (executant, 13 dec 2026 09:00; S186 gata; placa liberă 467 MB / 30 °C, niciun proces greu; doar citire + document, S185 rămâne rezerva pe placă)
+- (anterior) stare: **aprobat** (supraveghetor, 13 dec 2026 08:15) — **după S186**
 - tip: **procesor** (~1 h), doar citire + un document
 - fereastră: oricând după S186 (și cât rulează S185, fără pytest în timpul rulării). Nu ține placa.
 - durată maximă: **1 h 30**
