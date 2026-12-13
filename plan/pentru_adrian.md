@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 11:15 — „Da”-ul tău de la 08:15 e trecut în coadă; S185 rulează curat; am pus rezerva următoare
+
+- **Ai spus „Da la tot” (08:15, prin centru):** (1) noaptea asta (13→14) placa e a OS-ului, a doua noapte lungă, cu reparația — **Kronos nu rulează nimic la noapte**; (2) pachetul S181 și cele 3 texte de examen merg pe discul OS / stick — copierea o fac centrul și OS-ul, după lista lui Kronos.
+- **S186 și S187 gata:** lista exactă a fișierelor (7 fișiere, sumele verificate) și descrierea pasului „pe bucăți” pentru OS. Le-am pus în centru, în dosarul Kronos, ca OS-ul și centrul să le aibă.
+- **S185** (a patra sămânță) rulează curat: la 11:15 minutul 104 din 152, placa **6.016 MB / 64 °C**; gata ~12:05. Verdictul îl verific la 14:15.
+- **Rezerva nouă, S188:** pragul de noapte „fără bucăți” (1,2818) e făcut pe o singură încercare; S188 repetă rularea de 5 ore cu altă sămânță, ca să știm că pragul e corect înainte ca OS-ul să fie judecat noaptea. Azi după S185, dacă pornește până la 13:10; altfel mâine ziua.
+- **Aștept de la tine:** nimic urgent. Când vrei (după S185): marja K1 la 2 ore (0,0062 sau 0,0082) și „da”/„nu” la textul despre placă (nr. 6).
+
 - **13 dec 09:25 (executant) — S187 gata:** pasul „pe bucăți” e descris pentru OS în `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md` (ce face, pas cu pas, unde sunt cifrele în pachet, pragurile: 2 h ≤ 1,3288, noapte ≤ 1,2601, și ce să probeze OS-ul în QEMU). Doar document; n-am schimbat nimic.
 - **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
 
@@ -152,15 +160,3 @@
 - **De la 19:00:** noaptea aprobată S178 (două semințe la 5 ore), cum era stabilit.
 - **Am pus și aprobat S180 = rezerva nouă** (cum ai cerut în C-196: mereu o rezervă în coadă): de mâine, doar ziua și doar dacă OS-ul nu are probă, încă o sămânță (a patra) la 2,5 ore, fără nimic nou. Verifică dacă „nota de trecere” a OS-ului la 2 ore e corectă și pentru o sămânță mai ghinionistă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 10 decembrie 2026, 14:15 — L3 confirmat la antrenările scurte, pe trei semințe; totul merge curat
-
-- **S175, a doua rulare — GATA, verificată de mine:** la 38 de minute, cu L3 româna iese **1,5009**, fără L3 **1,5289** → câștig **−0,028**. Pe trei semințe media e **−0,024** → **„L3 ajută la 38 min, confirmat”**. Toți martorii sunt mai buni cu L3, nimic stricat.
-- **Rulează a treia rulare** (2,5 ore, fără L3): la 14:15 minutul 96 din 152, placa 6.067 MB / 65 °C — sub limite. Se termină ~15:20; a patra (cu L3) încape azi dacă pornește până la 15:45 (gata ~18:25).
-- **La 18:30 centrul are pregătită prima probă a antrenării în OS** (treapta 1, 5 minute, pe `os-654`), după ce termină Kronos. **De la 19:00** rămâne noaptea aprobată S178 (două semințe la 5 ore). Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-**10 dec 18:30 (executant):** rezerva S175, a patra și ultima rulare (152 min, cu L3, sămânța 1165) **gata și validă**: româna **1,3165**, față de 1,3238 fără L3 → câștig **−0,0073**. Pe trei semințe la 2,5 ore câștigul L3 e −0,0073 / −0,0063 / −0,0073, media **−0,0070** → verdictul pre-înregistrat **„L3 ajută puțin, dar real”** (la 38 min: „confirmat”, −0,024). Nimic stricat la martori. Pașii 48.767, în bandă (prima oră din nou ~6,6 % mai lentă). Placa 6.067 MB / 65 °C. S175 e gata; placa e liberă pentru proba OS, la 19:00 noaptea S178. Raport: `docs/rapoarte/2026-12-10_1830_S175_L3_t152_s1165.md`.
-
-**10 dec 15:30 (executant):** rezerva S175, a treia rulare (152 min, fără L3, sămânța 1165) **gata și validă**: româna **1,3238** — aproape identică cu semințele 1163 (1,3226) și 1164 (1,3225), deci la 2,5 ore „norocul” sămânței mișcă nota doar cu 0,0013. Pașii 48.352, în bandă, dar cu 4,2 % sub sămânța 1163 (iar prima oră mai lentă, cauza tot nevăzută). Placa 6.067 MB / 65 °C. Pornesc a patra rulare (aceeași, cu L3), gata ~18:15. Raport: `docs/rapoarte/2026-12-10_1530_S175_A_t152_s1165.md`.
-
