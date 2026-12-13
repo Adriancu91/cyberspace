@@ -406,7 +406,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_s1166.md · raport: docs/rapoarte/<data>_<ora>_S185_ref_fara_bucati_s1166.md
 
 ### S186 — C-198, pasul 1.3 din `PLAN-OS.md`: lista exactă pentru centru — pachetul S181 și cele 3 texte de validare (fișiere, mărimi, SHA-256, unde merg)
-- stare: **in_lucru** (executant, 13 dec 2026 08:30; placa liberă 467 MB / 30 °C, niciun proces greu; S185 așteaptă 09:00)
+- stare: **gata** (executant, 13 dec 2026 08:50): pachetul S181 verificat 4/4 = sumele din `PACHET_OS.md`; cele 3 texte = amprentele din `module/examen_romana.py`; tăierea și notele pe text (grupul recalculat 1,3440727 = `romana_bpb` S181) scrise în `LISTA_CYBERDATE_S181.md` + `SHA256SUMS_S181_validare` (7 sume); țintele: „locul îl spun OS-ul / centrul” (hub-ul nu e clonat aici). Nimic copiat, cod neschimbat (fără pytest, cum cere sarcina).
+- (anterior) stare: **in_lucru** (executant, 13 dec 2026 08:30; placa liberă 467 MB / 30 °C, niciun proces greu; S185 așteaptă 09:00)
 - (anterior) stare: **aprobat** (supraveghetor, 13 dec 2026 08:15)
 - tip: **procesor** (~30–45 min), doar citire + un document
 - fereastră: **oricând**, inclusiv cât rulează S185 (doar citire și sume; **fără pytest în timpul unei rulări** — nu schimbi cod, deci ajunge pytest-ul de la sfârșitul S185). Nu ține placa.

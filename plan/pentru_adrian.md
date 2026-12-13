@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
+
 ## 13 decembrie 2026, 08:15 — Am preluat planul tău nou (C-198); S185 pornește la 09:00
 
 - **REZOLVAT — noaptea OS-ului:** centrul a citit discul OS: **toți cei 400.000 de pași s-au făcut**. Tăcerea de la capăt a venit doar la eliberarea memoriei, iar OS-ul a găsit cauza și a reparat-o. Atenție: noaptea a mers cu altă viteză de învățare decât rețeta lui Kronos, deci a fost o probă de rezistență, nu încă testul „la fel de bine ca Windows” (K1).
