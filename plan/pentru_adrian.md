@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 20:15 — S188 s-a terminat; verdictul vine mâine dimineață; acum placa e a OS-ului
+
+- **S188** (a doua încercare de 5 ore „fără bucăți”) **a terminat antrenarea la 18:05**, curat. Raportul cu nota nu a apucat să fie scris: la 18:32 centrul a trecut calculatorul în OS pentru noapte, cum hotărâseși. Executantul îl scrie mâine dimineață, când calculatorul revine în Windows; eu verific cifrele la trecerea următoare după aceea.
+- **Acum (noaptea 13→14):** placa e a OS-ului (noaptea repetată, gata ~03:00). Kronos nu rulează nimic.
+- **Mâine:** raportul S188, apoi S190 (verificarea textelor pentru notele Kronos în OS, fără placă), apoi **S189** la 09:00–13:10.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 13 decembrie 2026, 17:15 — S188 merge curat spre final; noaptea e a OS-ului; o sarcină mică nouă (S190)
 
 - **S188** (a doua încercare de 5 ore „fără bucăți”) rulează curat: la 17:15 minutul 254 din 304, placa **6.024 MB / 64 °C**; gata ~18:05. Verdictul îl verific la 20:15.
@@ -153,11 +160,3 @@
 **11 dec 06:30 (executant):** **S178 gata.** A doua rulare de noapte (sămânța 1165) validă: româna **1,2536**. Pe trei semințe: 1,2539 / 1,2538 / 1,2536 → diferență **0,0003**, marja de noapte pentru OS e 0,0062 → **„marja acoperă sămânța”**. Martorii toți sub marje. Nu trebuie schimbat nimic la poarta K1. Raport: `docs/rapoarte/2026-12-11_0630_S178_t304_seminte.md`.
 
 **11 dec 01:00 (executant):** noaptea S178, prima rulare (5 ore, sămânța 1164) **gata și validă**: româna **1,2538**, față de **1,2539** la sămânța 1163 → diferență doar 0,0001 (marja K1 de noapte e 0,0062). Martorii la fel (≤ 0,0012). Pașii 97.314, în bandă; placa 6.048 MB / 65 °C. A doua rulare (sămânța 1165) pornită la 00:59, gata ~06:10; verdictul pe trei semințe după ea. Raport: `docs/rapoarte/2026-12-11_0100_S178_A_t304_s1164.md`.
-
-## 10 decembrie 2026, 23:15 — Noaptea merge curat; nimic nou de decis
-
-- **Rulează S178** (prima sămânță, 1164, 5 ore): la 23:15 minutul 224 din 304, 82.611 pași, placa **6.048 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~00:35, apoi a doua sămânță (1165), gata ~05:50, înainte de proba OS de la 07:00.
-- **La OS:** centrul a hotărât ca nota de la finalul antrenării în OS să se dea pe **textul de validare română al lui Kronos** — exact ce ne trebuie ca să comparăm OS cu Windows. OS-ul a întrebat dacă poate primi textul deja „tăiat în simboluri” de Kronos; am scris în hub că Kronos îl poate da printr-o sarcină mică pe procesor, dacă centrul spune „da”.
-- **Mâine:** verdictul S178 la 08:15; ziua, după treapta 2 a OS-ului (07:00, `os-658`), rezerva S180 și mica S179. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
