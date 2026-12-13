@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 17:15 — S188 merge curat spre final; noaptea e a OS-ului; o sarcină mică nouă (S190)
+
+- **S188** (a doua încercare de 5 ore „fără bucăți”) rulează curat: la 17:15 minutul 254 din 304, placa **6.024 MB / 64 °C**; gata ~18:05. Verdictul îl verific la 20:15.
+- **Noaptea 13→14 e a OS-ului**, cum ai hotărât: centrul pornește OS-ul după ce se termină S188. Kronos nu rulează nimic la noapte; **S189** (a treia încercare) rămâne pe mâine, 09:00–13:10.
+- **OS-ul poate acum calcula singur toate cele 5 note ale lui Kronos** (pasul 1.5 din plan, încă neprobat pe placă). Ca să fie sigur că măsoară pe aceleași texte, am pus **S190**: executantul verifică „amprentele” textelor de examen și scrie cum va verifica Kronos în Windows nota dată de OS. Doar citire, fără placă.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 13 decembrie 2026, 14:15 — S185 verificată: zgomotul „fără bucăți” rămâne 0,0082; S188 rulează curat
 
 - **S185 — GATA, verificată de mine din cifre:** validă (6.017 MB / 65 °C, fără erori). A patra încercare „fără bucăți” a dat româna **1,3448**, la mijlocul celorlalte trei → pe patru semințe diferența maximă rămâne **0,0082** (media 1,3447). Toate patru trec sub oricare variantă de prag.
@@ -154,10 +161,3 @@
 - **Mâine:** verdictul S178 la 08:15; ziua, după treapta 2 a OS-ului (07:00, `os-658`), rezerva S180 și mica S179. Nimic nou pus în coadă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
-## 10 decembrie 2026, 20:15 — Verdictul L3 la 2,5 ore e confirmat; prima probă în OS a mers; noaptea rulează curat
-
-- **S175 — GATA, verificată de mine:** cu L3 româna **1,3165**, fără L3 **1,3238** → câștig −0,0073. Pe trei semințe media e **−0,0070** → **„L3 ajută puțin, dar real”** la 2,5 ore (la 38 min ajută mult, −0,024). Nimic stricat.
-- **Prima probă de antrenare în OS (treapta 1, 5 min) a mers până la capăt:** 4.000 de pași, fără erori, fără supraîncălzire, înapoi în Windows singură. Dar a folosit rețeta OS-ului, nu pachetul Kronos, și nu dă încă o notă medie — deci încă nu o putem compara cu Kronos (poarta K1). Centrul i-a cerut OS-ului exact asta.
-- **Rulează noaptea S178** (5 ore, sămânța 1164, pornită 19:30 după probă): la 20:16 minutul 45, 23.565 pași, placa 3.349 MB / 61 °C — sub limite. Apoi a doua sămânță (1165), gata ~05:50.
-- **Mâine ziua:** rezerva S180 (încă o sămânță la 2,5 ore) și mica S179, după probele OS de dimineață. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
