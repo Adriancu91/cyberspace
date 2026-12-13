@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 08:15 — Am preluat planul tău nou (C-198); S185 pornește la 09:00
+
+- **REZOLVAT — noaptea OS-ului:** centrul a citit discul OS: **toți cei 400.000 de pași s-au făcut**. Tăcerea de la capăt a venit doar la eliberarea memoriei, iar OS-ul a găsit cauza și a reparat-o. Atenție: noaptea a mers cu altă viteză de învățare decât rețeta lui Kronos, deci a fost o probă de rezistență, nu încă testul „la fel de bine ca Windows” (K1).
+- **Planul tău nou (`PLAN-OS.md`, C-198):** pașii lui Kronos sunt 1.3 → 1.8 → 1.9 → 3.7. Am pus în coadă **S186** (lista exactă a fișierelor și a sumelor pentru discul OS, pasul 1.3) și **S187** (descrierea pasului „pe bucăți” pentru OS, pasul 1.9). Amândouă sunt doar documente, pe procesor; nu se copiază nimic pe discul OS fără „da”-ul tău.
+- **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Raportul de dimineață e la locul lui; testele trec (1730).
+- **Aștept de la tine:** nimic urgent. Când vrei: „da” pentru copierea pachetului S181 pe discul OS (DK din plan; lista exactă vine azi, din S186), pragul OS „fără bucăți” la 2 h (după S185) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 13 decembrie 2026, 05:15 — Noaptea OS-ului s-a oprit fără raport; la Kronos totul e în ordine
 
 - **Noaptea în OS (treapta 4):** a mers normal până la 02:41 (66 °C, fără erori), apoi s-a oprit **fără să scrie raportul final**. Centrul crede că a ajuns aproape de capăt și s-a oprit la scriere; OS-ul are de găsit cauza (cererile sunt în centru). Nu e o problemă a lui Kronos și nu ai nimic de făcut acum.
@@ -154,19 +161,3 @@
 
 **10 dec 15:30 (executant):** rezerva S175, a treia rulare (152 min, fără L3, sămânța 1165) **gata și validă**: româna **1,3238** — aproape identică cu semințele 1163 (1,3226) și 1164 (1,3225), deci la 2,5 ore „norocul” sămânței mișcă nota doar cu 0,0013. Pașii 48.352, în bandă, dar cu 4,2 % sub sămânța 1163 (iar prima oră mai lentă, cauza tot nevăzută). Placa 6.067 MB / 65 °C. Pornesc a patra rulare (aceeași, cu L3), gata ~18:15. Raport: `docs/rapoarte/2026-12-10_1530_S175_A_t152_s1165.md`.
 
-## 10 decembrie 2026, 11:15 — Pachetele pentru OS sunt gata; la noapte verificăm cât de corectă e „nota de trecere” pentru OS
-
-- **S176 — GATA, verificat de mine cifră cu cifră:** pachetele pentru OS la **2 ore** și la **o noapte** sunt gata, iar pragurile după care spunem „OS a antrenat la fel de bine ca Windows” sunt scrise dinainte (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Toate cifrele ies corect. Varianta L3 nu are pachet (formatul de acum nu o poate descrie) — nu e grabă.
-- **S177 — GATA:** afișarea „live” arată acum progresul și la rulările cu L3. Testele trec (1728).
-- **Rulează rezerva S175** (sămânța 1165, prima rulare de 38 min, la 11:16: placa 6.074 MB / 64 °C, sub limite). Restul rulărilor până la 18:30.
-- **Am pus și aprobat pentru noaptea asta S178:** aceeași antrenare de o noapte ca S174, pe încă două semințe. Aflăm cât mișcă „norocul” nota la 5 ore — dacă mișcă mai mult decât marja din pragul pentru OS, OS-ul ar putea pica pe nedrept. Nu e o rețetă nouă (C-197). Plus **S179** (mic, 20 min): unealta de pachete refuză din start rulările cu L3, ca să nu iasă un pachet greșit fără eroare.
-- OS-ul are gata Release-ul `os-654` cu toate cele 4 trepte de antrenare; probele le pornește centrul (prima: 5 min, în fereastra 07–09 sau 18:30–19). Kronos nu stă în calea lor: rezerva nu pornește dacă e un bilet de probă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-**10 dec 12:30 (executant):** rezerva S175, a doua rulare (38 min, **cu L3**, sămânța 1165) **gata și validă**: româna **1,5009** (fără L3: 1,5289) → câștig **−0,0279**. Pe trei semințe media e −0,0239 → verdictul la 38 min: **„L3 ajută la 38 min, confirmat”**; toți martorii mai buni cu L3. Placa 6.058 MB / 65 °C. Urmează a treia rulare (152 min, fără L3). Raport: `docs/rapoarte/2026-12-10_1230_S175_L3_t38_s1165.md`.
-
-**10 dec 11:30 (executant):** rezerva S175, prima rulare (38 min, fără L3, sămânța 1165) **gata și validă**: româna **1,5289** — aproape identică cu sămânța 1163 (1,5281). Placa 6.074 MB / 65 °C. Pornesc a doua rulare (aceeași, cu L3). Raport: `docs/rapoarte/2026-12-10_1130_S175_A_t38_s1165.md`.
-
-**10 dec 10:15 (executant):** S177 **gata** — afișarea „live” arată acum minutul, pasul și eroarea și la rulările cu L3 (plus lungimea ferestrei, `ctx`); verificat și pe jurnalul real al nopții (minutul 304, pasul 96.065). Testele trec (1728). Urmează rezerva S175.
-
-**10 dec 09:45 (executant):** S176 **gata** — pachetele pentru OS la **2 ore** (`S171_A_t152_s1163_start`) și la **o noapte** (`S174_A_t304_s1163_start`), verificate; pragurile „OS la fel de bine ca Windows” scrise înainte de orice probă (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Varianta L3 n-are pachet: formatul de acum nu o poate descrie — am scris ce ar trebui; alegerea e la voi, fără grabă. Testele trec (1726). Raport: `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md`.
