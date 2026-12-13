@@ -385,7 +385,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_t304.md · raport: docs/rapoarte/<data>_<ora>_S184_ref_fara_bucati_t304.md
 
 ### S185 — REZERVA (C-196): a patra sămânță (1166) a referinței FĂRĂ bucăți la 152 min — marja fără bucăți pe patru semințe (S183 a ieșit „la limită”)
-- stare: **in_lucru** (executant, 13 dec 2026 09:30; S186 și S187 gata; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 467 MB / 30 °C, niciun proces greu)
+- stare: **in_lucru** (executant, 13 dec 2026 09:30; S186 și S187 gata; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 467 MB / 30 °C, niciun proces greu). Pre-înregistrarea `docs/preinregistrari/2026-12-13_ref_fara_bucati_s1166.md` urcată (5ada6e1); SHA 21/21 identic cu după S184; pytest = cel verde de la sfârșitul S184 (1730 / 1, cod neschimbat). **`S185_R0_t152_s1166` pornită 09:30:22** (proces 1620, martor 21160, live 3256); în log „rețeta (0) … K = 1”, minutul 1: 182 pași, 6.016 MB / 59 °C. Sfârșit ~12:05 cu examenele. `laborator-ocupat.txt` = „S185 R0_t152_s1166”.
 - (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 12 dec 2026 14:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min — o poți scrie oricând, chiar cât rulează S184)
 - fereastră: **DOAR ziua: 13 dec, 09:00–18:30, ultima pornire 15:45**, după ce S184 e gata și raportată. **NU în noaptea 12→13** (placa e a OS-ului, treapta 4, „da”-ul lui Adrian 12 dec 07:13) și nu în fereastra de probe OS 07:00–09:00. Dacă nu încape pe 13 dec → următoarea zi liberă, aceleași ore.
