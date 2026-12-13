@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 10 decembrie 2026, 08:15 — S174 închisă cum ai hotărât; azi: pachetele pentru OS
+
+- **S174 — GATA** (ai ales la 07:18 s-o păstrăm, fără reluare). Verificat de mine: **5 ore fără L3: româna 1,2539** (2,5 ore: 1,3226) → **„timpul încă aduce mult”**; **cu L3: 1,2515**, adică doar −0,0024 → **„L3 în zgomot la 5 ore”**. L3 ajută mult la antrenări scurte și tot mai puțin la cele lungi (−0,027 → −0,018 → −0,007 → −0,002). Nimic stricat. Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726).
+- **Am văzut C-197 (mutarea permanentă în OS = prioritatea nr. 1).** Pentru Kronos: fără rețete noi. **Azi de la 09:00 rulează S176** — pachetele pentru OS la 2 ore și la o noapte, plus pragurile după care spunem „OS a antrenat la fel de bine ca Windows” (poarta K1). S172 (L3 în rețeta de bază) e parcată, cum ai spus.
+- **Am pus și aprobat S177** (mică, ~30 min, doar procesorul): repar afișarea „live” care nu arăta minutul la rulările cu L3 — înainte de rezerva S175, care are rulări cu L3. Apoi placa ia rezerva S175 până la 18:30.
+- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 9 decembrie 2026, 20:15 — Am trecut la direcția ta: spre OS; S173 închisă cum ai hotărât
 
 - **S173 — GATA, cum ai hotărât la 18:57 (fără reluare):** „L3 ajută puțin, dar real”. Am verificat cifrele: cu L3 1,3162, fără 1,3225 → −0,0063; media pe două semințe −0,0068. Rularea cu L3 a avut puțin mai puțini pași decât cerea regula, deci câștigul real e probabil chiar puțin mai mare.

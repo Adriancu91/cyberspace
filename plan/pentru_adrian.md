@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 05:15 — Noaptea OS-ului s-a oprit fără raport; la Kronos totul e în ordine
+
+- **Noaptea în OS (treapta 4):** a mers normal până la 02:41 (66 °C, fără erori), apoi s-a oprit **fără să scrie raportul final**. Centrul crede că a ajuns aproape de capăt și s-a oprit la scriere; OS-ul are de găsit cauza (cererile sunt în centru). Nu e o problemă a lui Kronos și nu ai nimic de făcut acum.
+- **Pentru Kronos:** fără raportul nopții nu putem încă compara OS-ul cu pragul de noapte (română ≤ 1,2818). Așteptăm.
+- **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Placa e liberă de la ~04:15.
+- **Aștept de la tine:** nimic urgent. Când vrei: pragul OS „fără bucăți” la 2 h (poți aștepta S185) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 12 decembrie 2026, 20:15 — S184 verificată: pragul de noapte pentru OS e gata; acum placa e în OS
 
 - **S184 — GATA, verificată de mine din cifre:** validă (6.033 MB / 65 °C, fără erori). Fără pasul „pe bucăți”, 5 ore: româna **1,2756** → pragul de noapte pentru OS-ul fără bucăți: **≤ 1,2818**. Pasul „pe bucăți” ajută și noaptea (+0,0217, cam cât la 2 ore), iar dublarea timpului aduce mult (−0,0685).
@@ -163,10 +170,3 @@
 **10 dec 10:15 (executant):** S177 **gata** — afișarea „live” arată acum minutul, pasul și eroarea și la rulările cu L3 (plus lungimea ferestrei, `ctx`); verificat și pe jurnalul real al nopții (minutul 304, pasul 96.065). Testele trec (1728). Urmează rezerva S175.
 
 **10 dec 09:45 (executant):** S176 **gata** — pachetele pentru OS la **2 ore** (`S171_A_t152_s1163_start`) și la **o noapte** (`S174_A_t304_s1163_start`), verificate; pragurile „OS la fel de bine ca Windows” scrise înainte de orice probă (2 h: română ≤ 1,3288; noapte: ≤ 1,2601). Varianta L3 n-are pachet: formatul de acum nu o poate descrie — am scris ce ar trebui; alegerea e la voi, fără grabă. Testele trec (1726). Raport: `docs/rapoarte/2026-12-10_0933_S176_pachet_os_lung.md`.
-
-## 10 decembrie 2026, 08:15 — S174 închisă cum ai hotărât; azi: pachetele pentru OS
-
-- **S174 — GATA** (ai ales la 07:18 s-o păstrăm, fără reluare). Verificat de mine: **5 ore fără L3: româna 1,2539** (2,5 ore: 1,3226) → **„timpul încă aduce mult”**; **cu L3: 1,2515**, adică doar −0,0024 → **„L3 în zgomot la 5 ore”**. L3 ajută mult la antrenări scurte și tot mai puțin la cele lungi (−0,027 → −0,018 → −0,007 → −0,002). Nimic stricat. Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726).
-- **Am văzut C-197 (mutarea permanentă în OS = prioritatea nr. 1).** Pentru Kronos: fără rețete noi. **Azi de la 09:00 rulează S176** — pachetele pentru OS la 2 ore și la o noapte, plus pragurile după care spunem „OS a antrenat la fel de bine ca Windows” (poarta K1). S172 (L3 în rețeta de bază) e parcată, cum ai spus.
-- **Am pus și aprobat S177** (mică, ~30 min, doar procesorul): repar afișarea „live” care nu arăta minutul la rulările cu L3 — înainte de rezerva S175, care are rulări cu L3. Apoi placa ia rezerva S175 până la 18:30.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
