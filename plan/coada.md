@@ -446,7 +446,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: documentul `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md`
 
 ### S188 — REZERVA (C-196): a doua sămânță (1164) a referinței FĂRĂ bucăți la bugetul de noapte (304 min) — marja K1 de noapte fără bucăți (pragul 1,2818 e pe o singură sămânță)
-- stare: **aprobat — REZERVĂ** (supraveghetor, 13 dec 2026 11:15)
+- stare: **in_lucru** (executant, 13 dec 2026 13:00; S185 gata și raportată 12:29; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 477 MB / 30 °C, niciun proces greu)
+- (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 13 dec 2026 11:15)
 - tip: placă (~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min — o poți scrie chiar acum, cât rulează S185, fără pytest în timpul rulării)
 - fereastră: **ziua.** Azi, 13 dec: după ce S185 e gata și raportată, **ultima pornire 13:10** (gata cu examenele înainte de 18:30). Dacă nu prinde 13:10 → **14 dec, 09:00–13:10** (sau următoarea zi liberă, aceleași ore). **Noaptea 13→14 e a OS-ului** (DECIZII hub 13 dec 08:15, noaptea repetată, pasul 1.2) — S188 rulează la noapte DOAR dacă centrul anunță în hub (`RESURSE.md` / nota la C-198) că noaptea trece la Kronos; atunci de la 19:00, ultima pornire 01:45. Nu în fereastra de probe OS 07:00–09:00.
 - condițiile de pornire: S185 raportată (validă sau nu); laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio probă OS în `placa/COADA.md` / rezervare în `RESURSE.md` pentru acel interval, placa sub 1.000 MB și 50 °C. O singură sarcină de placă. O rulare pornită nu se oprește pentru o probă OS. Altă sarcină `aprobat` potrivită are întâietate față de rezervă.
