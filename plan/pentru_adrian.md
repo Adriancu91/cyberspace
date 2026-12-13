@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 13 decembrie 2026, 14:15 — S185 verificată: zgomotul „fără bucăți” rămâne 0,0082; S188 rulează curat
+
+- **S185 — GATA, verificată de mine din cifre:** validă (6.017 MB / 65 °C, fără erori). A patra încercare „fără bucăți” a dat româna **1,3448**, la mijlocul celorlalte trei → pe patru semințe diferența maximă rămâne **0,0082** (media 1,3447). Toate patru trec sub oricare variantă de prag.
+- **S188** (a doua sămânță fără bucăți, 5 ore) a pornit la 13:00 și rulează curat: la 14:16 minutul 76 din 304, placa **6.025 MB / 64 °C**; gata ~18:05. Verdictul îl verific la 20:15.
+- **Rezerva nouă, S189:** a treia sămânță pentru pragul de noapte fără bucăți (ca să fie pe trei semințe, ca celelalte praguri). La noapte doar dacă centrul dă noaptea lui Kronos; altfel mâine ziua, 09:00–13:10, după proba scurtă a OS-ului.
+- **Noaptea 13→14 rămâne a OS-ului** (noaptea repetată): Kronos nu rulează nimic.
+- **Aștept de la tine:** când vrei, marja K1 la 2 ore „fără bucăți”: (1) prag **1,3523** (marja 0,0082 — recomandat, acum pe patru semințe), (2) 1,3529 sau (3) rămâne 1,3503. Și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
+
 ## 13 decembrie 2026, 11:15 — „Da”-ul tău de la 08:15 e trecut în coadă; S185 rulează curat; am pus rezerva următoare
 
 - **Ai spus „Da la tot” (08:15, prin centru):** (1) noaptea asta (13→14) placa e a OS-ului, a doua noapte lungă, cu reparația — **Kronos nu rulează nimic la noapte**; (2) pachetul S181 și cele 3 texte de examen merg pe discul OS / stick — copierea o fac centrul și OS-ul, după lista lui Kronos.
@@ -152,12 +160,4 @@
 - **Prima probă de antrenare în OS (treapta 1, 5 min) a mers până la capăt:** 4.000 de pași, fără erori, fără supraîncălzire, înapoi în Windows singură. Dar a folosit rețeta OS-ului, nu pachetul Kronos, și nu dă încă o notă medie — deci încă nu o putem compara cu Kronos (poarta K1). Centrul i-a cerut OS-ului exact asta.
 - **Rulează noaptea S178** (5 ore, sămânța 1164, pornită 19:30 după probă): la 20:16 minutul 45, 23.565 pași, placa 3.349 MB / 61 °C — sub limite. Apoi a doua sămânță (1165), gata ~05:50.
 - **Mâine ziua:** rezerva S180 (încă o sămânță la 2,5 ore) și mica S179, după probele OS de dimineață. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 10 decembrie 2026, 17:15 — A treia rulare de azi e bună; ultima rulează curat; am pus rezerva pentru mâine
-
-- **S175, a treia rulare (2,5 ore, fără L3) — GATA, verificată de mine:** româna **1,3238**, aproape la fel ca celelalte două semințe (1,3226 și 1,3225). Deci la 2,5 ore „norocul” mișcă nota doar cu 0,0013. Pașii sunt în regulă (48.352).
-- **Rulează a patra și ultima** (aceeași, cu L3): la 17:15 e la minutul 96 din 152, placa 6.067 MB / 63 °C, sub limite. Se termină ~18:15, înainte de proba OS de la 18:30. Abia după ea aflăm verdictul „L3 la 2,5 ore” pe trei semințe.
-- **De la 19:00:** noaptea aprobată S178 (două semințe la 5 ore), cum era stabilit.
-- **Am pus și aprobat S180 = rezerva nouă** (cum ai cerut în C-196: mereu o rezervă în coadă): de mâine, doar ziua și doar dacă OS-ul nu are probă, încă o sămânță (a patra) la 2,5 ore, fără nimic nou. Verifică dacă „nota de trecere” a OS-ului la 2 ore e corectă și pentru o sămânță mai ghinionistă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
