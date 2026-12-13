@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **13 dec 09:25 (executant) — S187 gata:** pasul „pe bucăți” e descris pentru OS în `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md` (ce face, pas cu pas, unde sunt cifrele în pachet, pragurile: 2 h ≤ 1,3288, noapte ≤ 1,2601, și ce să probeze OS-ul în QEMU). Doar document; n-am schimbat nimic.
 - **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
 
 ## 13 decembrie 2026, 08:15 — Am preluat planul tău nou (C-198); S185 pornește la 09:00
