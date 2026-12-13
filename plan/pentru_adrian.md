@@ -10,6 +10,7 @@
 - **Rezerva nouă, S188:** pragul de noapte „fără bucăți” (1,2818) e făcut pe o singură încercare; S188 repetă rularea de 5 ore cu altă sămânță, ca să știm că pragul e corect înainte ca OS-ul să fie judecat noaptea. Azi după S185, dacă pornește până la 13:10; altfel mâine ziua.
 - **Aștept de la tine:** nimic urgent. Când vrei (după S185): marja K1 la 2 ore (0,0062 sau 0,0082) și „da”/„nu” la textul despre placă (nr. 6).
 
+- **13 dec 12:29 (executant) — S185 gata, validă:** a patra încercare „fără bucăți” a dat română **1,3448**, chiar la mijloc → întinderea rămâne **0,0082** (media 1,3447). Toate 4 încercările trec sub oricare variantă de prag (1,3523 / 1,3529 / 1,3503); recomand (1). Raport `docs/rapoarte/2026-12-13_1229_S185_ref_fara_bucati_s1166.md`. Urmează S188 (dacă pornește până la 13:10).
 - **13 dec 09:25 (executant) — S187 gata:** pasul „pe bucăți” e descris pentru OS în `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md` (ce face, pas cu pas, unde sunt cifrele în pachet, pragurile: 2 h ≤ 1,3288, noapte ≤ 1,2601, și ce să probeze OS-ul în QEMU). Doar document; n-am schimbat nimic.
 - **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
 

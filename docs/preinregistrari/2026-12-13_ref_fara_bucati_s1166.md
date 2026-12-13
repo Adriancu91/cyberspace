@@ -102,3 +102,35 @@ rămâne 1,3503. Cu a patra sămânță voi scrie: media pe patru, d4, câte sem
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / buget /
   amestec; fără L3; niciun pachet OS nou din S185; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-13 12:29, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Corect: rularea e în laborator, nu în jurnalul Kronos.) Cifrele din `lucru/laborator/S185_R0_t152_s1166/rezultat.json`
+(comparate cu `lucru/cascada/S185_proba/dupa.py`):
+
+| | S181 (1163) | S182 (1164) | S183 (1165) | **S185 (1166)** | d4 | media | ab. std. |
+|---|---|---|---|---|---|---|---|
+| **română** | 1,3441 | 1,3409 | 1,3491 | **1,3448** | **0,0082** | 1,3447 | 0,0034 |
+| `examen_bpb` | 0,4608 | 0,4593 | 0,4638 | 0,4627 | 0,0045 | 0,4616 | 0,0020 |
+| cod | 0,9476 | 0,9514 | 0,9531 | 0,9423 | 0,0107 | 0,9486 | 0,0048 |
+| numere | 0,5315 | 0,5289 | 0,5298 | 0,5293 | 0,0026 | 0,5299 | 0,0011 |
+| fabule | 0,1154 | 0,1143 | 0,1158 | 0,1155 | 0,0015 | 0,1152 | 0,0007 |
+| pași | 28.035 | 28.020 | 27.949 | 27.940 | | | |
+
+Rulare 09:30:22 → 12:02:51, cod 0; fără NaN; 6.017 MB / 65 °C; SHA 21/21 înainte = după; pași 27.940 în
+26.634–29.436; argumentele = S181 afară de `samanta` și `iesire`; în log „rețeta (0) … K = 1” → **VALIDĂ**.
+
+## Verdictul
+
+Româna S185 = **1,3448** (exact 1,34482), în intervalul 1,3409–1,3491; d4 = 1,3491 − 1,3409 = **0,0082** →
+**„zgomotul fără bucăți rămâne 0,0082”**. Informativ: media pe patru 1,3447, abaterea standard 0,0034; `examen_bpb`
+d4 0,0045 (< 0,0085) și martorii (cod 0,0107 < 0,019, numere 0,0026 < 0,021, fabule 0,0015 < 0,017) sub marje; media
+cu bucăți (1,3237) − media fără bucăți (1,3447) = **−0,0210**. Pragurile K1 din S181 NU se schimbă din S185.
+Ghicitul s-a potrivit: supraveghetorul ~1,345 („rămâne” 65 %), eu ~1,345 („rămâne” 70 %). Raportul:
+`docs/rapoarte/2026-12-13_1229_S185_ref_fara_bucati_s1166.md`.
