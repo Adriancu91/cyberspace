@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 14 decembrie 2026, 08:20 — S188 verificată (marja de noapte acoperă sămânța); S189 a pornit la 08:00
+
+- **S188 — GATA, verificată de mine din cifre:** validă (6.025 MB / 65 °C, pașii în bandă, fără erori). Româna **1,2749** față de 1,2756 la prima încercare → diferența **0,0007**, mult sub marja de 0,0062 → **„marja K1 de noapte fără bucăți acoperă sămânța”**. Pragul de noapte pentru OS (≤ 1,2818) rămâne.
+- **REZOLVAT:** raportul de dimineață lipsea la trecerea mea de mai devreme (calculatorul era în OS); acum e la locul lui (`docs/rapoarte/2026-12-14_0755_raport_dimineata.md`). Testele: 1730 trec, 0 picate.
+- **Acum rulează S189** (a treia încercare, pornită 08:00:18, placa 6.003 MB / 59 °C la primul minut), gata ~13:10. În paralel, pe procesor: S190 (sumele textelor pentru OS) și S191 (oprirea ta de urgență din centru).
+- **Rezerva nouă, S192 — doar dacă e nevoie:** a patra încercare de noapte, pornită DOAR dacă S189 iese „la limită” (cum a fost la 2 ore). Dacă S189 iese bine, S192 nu pornește. Ar rula la noapte (dacă centrul nu dă noaptea OS-ului) sau mâine ziua.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 - **14 dec 07:42 (executant): S188 GATA, validă** — română 1,2749 (S184 1,2756), diferența 0,0007 → „marja K1 de noapte fără bucăți acoperă sămânța”; pragul 1,2818 rămâne. Raport `docs/rapoarte/2026-12-14_0742_S188_ref_fara_bucati_t304_s1164.md`. Nimic de hotărât din S188.
 
 ## 14 decembrie 2026, 08:15 — Noaptea OS oprită de mână la jumătate; placa e a lui Kronos; oprirea de urgență (C-200) e în coadă
