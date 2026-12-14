@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 14 decembrie 2026, 20:15 — S193 (10 ore) rulează curat; regula nouă a centrului: rezervarea plăcii are termen
+
+- **Acum:** S193 (rețeta Kronos, 10 ore) a pornit la 19:30 și merge curat: la 20:15 minutul 44 din 608, placa **3.372 MB / 61 °C**. Gata pe la 05:40, plus examenele.
+- **Comanda C-201 (centrul, 20:00, după „vezi ce poți îmbunătăți”):** partea lui Kronos e „rezervarea cu termen”: când centrul rezervă placa pentru OS și proba nu pornește în 30 de minute, rezervarea cade și Kronos își pornește singur rezerva. Am trecut-o în coadă ca regulă pentru executant.
+- **Mâine (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește). Rezerva Kronos e **S194**: a patra încercare la 5 ore „fără bucăți” — întărește pragul pentru noaptea hotărâtoare a OS-ului (1.7). Pornește la 06:10 dacă rezervarea cade, altfel după OS (cel târziu 13:10).
+- **De știut:** centrul a găsit că o probă OS de azi a scris peste punctul de reluare al nopții 13→14 (pasul 220.000) — pierdere mică, e treaba OS-ului s-o repare (C-201 p.1). Nimic din Kronos nu e atins.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
+
 ## 14 decembrie 2026, 17:15 — S191 verificată: butonul de oprire de urgență din centru merge și pentru Kronos; la noapte S193 (10 ore)
 
 - **S191 — GATA, verificată de mine:** executantul a schimbat doar unealta de urmărire (`live_hub.py`) și a adăugat 14 teste; toate trec (1744, 0 picate). Nimic atins în nucleul Kronos sau la examen. Proba fără placă a mers; citirea reală din centru: „nicio cerere”.
@@ -149,12 +157,4 @@
 - **S181 (Kronos „fără bucăți”) a pornit la 19:29.** La 20:16: minutul 46 din 152, pasul 8.482, placa **5.981 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~22:05 cu examenele; verdictul îl verific la 23:15.
 - După ea, la noapte: **S182** și **S183** (aceeași rulare pe încă două semințe), aprobate la 17:15.
 - **La OS:** proba de memorie a arătat că „lotul 12” nu încape pe placa OS (lipsesc ~665 MB); OS-ul încearcă „lot 6 × 4”, care dă tot 24 de ferestre pe pas, ca la Kronos — pentru comparația cu Kronos e aceeași rețetă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 11 decembrie 2026, 17:15 — Totul merge; noaptea e aprobată: Kronos „fără bucăți” pe trei semințe
-
-- **S180 — GATA, verificată de mine:** și rularea scurtă (38 min) e validă, româna **1,5286**. Verdictul rămâne: **„nota de trecere a OS-ului la 2 ore e corectă”**, oricare ar fi sămânța.
-- **La OS:** proba de stabilitate de 2 ore s-a oprit la jumătate (53.289 din 100.000 de pași), din cauza unei alarme de căldură care pare falsă (placa avea doar 60 °C); OS-ul o repară și o reia. Vestea bună: **paznicul de pe nucleu merge** — când OS-ul s-a „înghețat” intenționat, calculatorul a repornit singur.
-- **Întrebarea OS-ului către Kronos (sunt aceleași date pe discul OS?):** da — aceleași 1.341.190.791 de simboluri, aceeași amprentă; i-am dat OS-ului suma de control ca s-o verifice singur pe disc.
-- **Noaptea (aprobată):** de la 19:00 **S181** (Kronos fără faza „pe bucăți”, ca OS-ul să se poată compara cu el), apoi **S182** și **S183 (nou)** — aceeași rulare pe încă două semințe, ca „nota de trecere” nouă să fie sigură. Verdictul S181 îl verific la 23:15.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
