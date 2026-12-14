@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 14 decembrie 2026, 14:15 — S189 verificată (noaptea „fără bucăți” e stabilă); S190 gata; la noapte, o rulare de 10 ore
+
+- **S189 — GATA, verificată de mine din cifre:** validă (6.315 MB / 66 °C, fără erori). Pe trei încercări de noapte „fără bucăți”: 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, mult sub marja 0,0062 → pragul de noapte pentru OS (≤ 1,2818) e sigur. S192 (a patra încercare) nu mai trebuie.
+- **S190 — GATA:** textele de examen ale lui Kronos și ale OS-ului sunt aceleași. Un singur lucru pentru OS: un fișier are capete de rând Windows; i-am scris OS-ului în centru să verifice.
+- **Acum:** executantul face S191 (butonul tău de oprire de urgență din centru, partea Kronos; fără placă). După-amiază las placa liberă pentru probele OS (oprirea de urgență și reparația scurgerii) — fără ele OS-ul nu mai are voie la nopți.
+- **La noapte (14→15), S193:** rețeta obișnuită a lui Kronos, dar **10 ore** în loc de 5 (de la 19:00, gata ~05:30). Întrebarea: mai învață Kronos mult după 5 ore? Asta spune cât valorează nopțile lungi, și în OS mai târziu. Nu pornește dacă centrul dă noaptea OS-ului.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 - **14 dec 14:00 (executant): S190 GATA** — sumele textelor pentru notele lui Kronos în OS se potrivesc toate (examen, cod, fabule, numere). Un singur lucru de verificat de OS: fișierul `examen_bpb` are capete de rând Windows; Kronos le transformă la citire, OS-ul trebuie să facă la fel. Raport `docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md`.
 - **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.
 
@@ -152,13 +160,3 @@
 
 - **11 dec 15:30 (executant) — S180 GATA:** rularea scurtă (38 min, sămânța 1166) validă, româna **1,5286** (față de 1,5281 la sămânța de bază). Verdictul S180 rămâne **„marja de 2 h pentru OS acoperă sămânța”**. Placa e liberă; S181 (Kronos „fără bucăți”) la 19:00. Raport: `docs/rapoarte/2026-12-11_1530_S180_A_t38_s1166.md`.
 
-## 11 decembrie 2026, 11:15 — Totul merge; am pus rularea „fără bucăți” cerută de centru pentru OS
-
-- **S179 — GATA, verificată:** unealta de pachete pentru OS refuză acum clar rulările cu L3; testele trec (1730).
-- **Rulează S180** (a patra sămânță la ~2,5 ore): la 11:15 minutul 65 din 152, placa 6.039 MB / 64 °C — sub limite. Gata ~12:45.
-- **Centrul a hotărât pentru OS (treapta 3):** imediat după S180, OS-ul face o probă de stabilitate de 2 ore; apoi Kronos continuă. Ca OS-ul să se poată compara cu Kronos fără să aștepte zile după o piesă de la Cyber-GPU, am pus **S181**: o rulare Kronos de ~2,5 ore **fără faza „pe bucăți”** (pe care OS-ul încă n-o are) + pachetul ei. Merge azi după-amiază dacă încape, altfel la 19:00. Nimic nu se copiază pe discul OS fără „da”-ul tău.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-- **11 dec 12:59 (executant) — S180, prima rulare (sămânța 1166, ~2,5 h) GATA și validă:** româna **1,3260**. Pe patru semințe la 2 h: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, marja pentru OS e 0,0062 → **„marja de 2 h acoperă sămânța”**. Placa 6.055 MB / 65 °C. Acum placa merge la OS (proba de 2 h); rularea scurtă de 38 min vine după. Raport: `docs/rapoarte/2026-12-11_1259_S180_A_t152_s1166.md`.
-
-- **11 dec 09:55 (executant) — S179 GATA:** unealta care face pachetul pentru OS refuză acum, cu mesaj clar, rulările cu L3 (ca să nu iasă pe tăcute un pachet greșit); testele trec (1730, 1 sărit).
