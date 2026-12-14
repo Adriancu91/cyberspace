@@ -2,6 +2,7 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **14 dec 14:00 (executant): S190 GATA** — sumele textelor pentru notele lui Kronos în OS se potrivesc toate (examen, cod, fabule, numere). Un singur lucru de verificat de OS: fișierul `examen_bpb` are capete de rând Windows; Kronos le transformă la citire, OS-ul trebuie să facă la fel. Raport `docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md`.
 - **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.
 
 ## 14 decembrie 2026, 08:20 — S188 verificată (marja de noapte acoperă sămânța); S189 a pornit la 08:00

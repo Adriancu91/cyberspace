@@ -502,7 +502,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_t304_s1165.md · raport: docs/rapoarte/<data>_<ora>_S189_ref_fara_bucati_t304_s1165.md
 
 ### S190 — C-198 pasul 1.5 (partea Kronos): sumele textelor pentru `run kronos --note-kronos` din OS + cum se face dovada 1.5 în Windows
-- stare: **in_lucru** (executant, 14 dec 2026 14:00; S188 și S189 gata și raportate; placa liberă 610 MB / 31 °C, niciun proces greu; doar citire + document)
+- stare: **gata** (executant, 14 dec 2026 14:00): toate sumele = OS / S155 (`examen_bpb` fișier `fb1af2a2…`, cod `69131593…`, fabule `3411f898…`, numere: fișierul din hub = bucata Kronos `b9c6fb6d…`); sumele întregi noi: `cod_stack` 6.867.734 o `760fa5c2…`, `fabule_ro` 35.902.424 o `83368816…`. **⚠ `tinystories_r2/validare.txt` are „\r\n”**: bucata `examen_bpb` a lui Kronos (read_text, „\r\n” → „\n”) = `1f794ede…95deb`; din octeții bruți ar fi `242b8424…119d` → OS-ul trebuie să verifice. Document `docs/integrare_kronos/NOTE_KRONOS_OS_1_5.md`; cod neschimbat (pytest = cel de la S189, 1730 / 1).
+- raport: docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md
+- (anterior) stare: **in_lucru** (executant, 14 dec 2026 14:00; S188 și S189 gata și raportate; placa liberă 610 MB / 31 °C, niciun proces greu; doar citire + document)
 - (anterior) stare: **aprobat** (supraveghetor, 13 dec 2026 17:15)
 - tip: procesor (doar citire + un document, ~20 min). Nu ține placa.
 - fereastră: **oricând în Windows, după ce S188 e gata și raportată** (nu cât rulează S188). Dacă centrul repornește workstation-ul în OS pentru noapte înainte să apuci → **14 dec dimineața, înainte de S189** (S190 nu întârzie S189: dacă S189 trebuie pornită, o pornești și faci S190 în timpul ei, fără pytest).
