@@ -567,7 +567,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_t304_s1166.md · raport: docs/rapoarte/<data>_<ora>_S192_ref_fara_bucati_t304_s1166.md
 
 ### S193 — REZERVA DE NOAPTE (C-196 nr. 2): rețeta curentă la bugetul următor, **608 min**, sămânța 1163 — „mai aduce timpul ceva după 304 min?”
-- stare: **aprobat** (supraveghetor, 14 dec 2026 14:15)
+- stare: **in_lucru** (executant, 14 dec 2026 19:31; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, nicio rezervare OS pentru noapte în nota de la 17:15, placa liberă, C: 149 GB liberi)
+- (anterior) stare: **aprobat** (supraveghetor, 14 dec 2026 14:15)
 - tip: placă (~10 h 25 cu examenele) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 14→15, de la 19:00, ultima pornire 20:30** (ca să fie gata cu examenele înainte de 07:00, fereastra de probe OS). Doar dacă centrul NU scrie până la 18:30 o rezervare de noapte pentru OS (`RESURSE.md` / `placa/COADA.md` din hub); dacă o scrie, nu pornești nimic și S193 trece pe următoarea noapte liberă (aceleași ore). **Nu ziua** (nu încape între 09:00 și 18:30). O probă OS scurtă în 18:30–19:00 are întâietate: pornești după ea, tot până la 20:30.
 - condițiile de pornire: S191 gata sau neînceput (nu în timp ce scrii codul S191 — termini întâi pytest + commit); laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi. O singură sarcină de placă. Dacă S191 e gata, `live_hub.py` pornește cu citirea urgenței.
