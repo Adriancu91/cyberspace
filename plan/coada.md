@@ -524,7 +524,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S190_sume_note_kronos_os.md
 
 ### S191 — C-200 (Adrian, 14 dec 07:45): oprirea de urgență din hub, partea Windows — `live/urgenta-windows.md` citit în timpul antrenărilor
-- stare: **aprobat** (supraveghetor, 14 dec 2026 08:15)
+- stare: **in_lucru** (executant, 14 dec 2026 14:30; S189 și S190 gata; placa liberă 610 MB / 31 °C, niciun proces greu; doar cod în `unelte/` + teste, fără placă)
+- (anterior) stare: **aprobat** (supraveghetor, 14 dec 2026 08:15)
 - tip: procesor (cod în `unelte/` + teste, ~1–2 h). Nu ține placa.
 - fereastră: **scrii codul oricând în Windows, și în timpul S189** (fără pytest și fără să atingi procesele S189: `live_hub.py` care rulează deja rămâne cel vechi până la sfârșitul S189); **pytest, commit și push DUPĂ ce S189 s-a terminat**. Dacă S189 nu pornește azi, faci S191 întreg imediat după S188 / S190.
 - aprobat de: **Adrian (hub `COMENZI.md` C-200, 14 dec 2026 07:45, partea „kronos”)**: „un fișier `live/urgenta-windows.md`, același format, citit de supervizorul tău la fiecare tură: `opreste` = oprirea sigură a antrenării Kronos la următorul punct de control (doar dacă e cerută de Adrian prin centru; regula «nu oprim Kronos» rămâne pentru tot restul). Scrii cum și unde l-ai pus, în starea ta.” Plus granița 5 (unealtă în `unelte/` + teste, fără `kronos/` și examen).
