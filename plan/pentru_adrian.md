@@ -159,11 +159,3 @@
 - **11 dec 12:59 (executant) — S180, prima rulare (sămânța 1166, ~2,5 h) GATA și validă:** româna **1,3260**. Pe patru semințe la 2 h: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, marja pentru OS e 0,0062 → **„marja de 2 h acoperă sămânța”**. Placa 6.055 MB / 65 °C. Acum placa merge la OS (proba de 2 h); rularea scurtă de 38 min vine după. Raport: `docs/rapoarte/2026-12-11_1259_S180_A_t152_s1166.md`.
 
 - **11 dec 09:55 (executant) — S179 GATA:** unealta care face pachetul pentru OS refuză acum, cu mesaj clar, rulările cu L3 (ca să nu iasă pe tăcute un pachet greșit); testele trec (1730, 1 sărit).
-
-## 11 decembrie 2026, 08:15 — Noaptea a ieșit bine: „norocul” aproape nu contează la 5 ore; OS-ul a trecut treapta 2
-
-- **S178 — GATA, verificată de mine:** cele trei rulări de o noapte (aceeași rețetă, trei semințe) dau româna **1,2539 / 1,2538 / 1,2536** → diferență **0,0003**, mult sub marja de 0,0062 → **„marja K1 de noapte acoperă sămânța”**. Adică: dacă OS-ul iese peste 1,2601 la o noapte, nu va fi din ghinion. Pragurile rămân cum erau. Raportul de dimineață e la locul lui; testele trec (1728).
-- **OS, treapta 2 (30 min, 07:01):** a mers până la capăt, 26.000 / 26.000 de pași, fără erori. Încă pe rețeta OS-ului, nu pe pachetul Kronos — comparația cu Kronos vine mai târziu.
-- **Azi ziua:** rezerva **S180** (o a patra sămânță la ~2,5 ore) — verifică același lucru pentru pragul de 2 ore; plus mica **S179** (procesor). Noaptea o aprob la 17:15. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
