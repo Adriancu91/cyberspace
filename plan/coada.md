@@ -524,7 +524,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S190_sume_note_kronos_os.md
 
 ### S191 — C-200 (Adrian, 14 dec 07:45): oprirea de urgență din hub, partea Windows — `live/urgenta-windows.md` citit în timpul antrenărilor
-- stare: **in_lucru** (executant, 14 dec 2026 14:30; S189 și S190 gata; placa liberă 610 MB / 31 °C, niciun proces greu; doar cod în `unelte/` + teste, fără placă)
+- stare: **gata** (executant, 14 dec 2026 14:58): `live_hub.py` citește `live/urgenta-windows.md` (main, doar GET) la fiecare a doua tură, cu `--pid` implicit; rânduri exacte `- <nr> · nou · opreste · <motiv>`, o singură dată (`lucru/urgenta/luate.json`, instalat gol la 14:39 — hub-ul: „nicio cerere”); (a) antrenare_lunga/recalcul `--config` → `python -m kronos opreste`, (b) restul (laboratorul, lanțuri) → taskkill /T, după 2 min /F → nevalidă; răspunsul în `live/kronos.json` → `"urgenta"`. Proba: 2 procese oprite, rândul repetat ignorat; **durata ~4 min** (/T fără /F nu oprește procese fără fereastră) — propunere în raport. pytest 1744 trec / 1 sărit.
+- raport: docs/rapoarte/2026-12-14_1446_S191_urgenta_hub_windows.md
+- (anterior) stare: **in_lucru** (executant, 14 dec 2026 14:30; S189 și S190 gata; placa liberă 610 MB / 31 °C, niciun proces greu; doar cod în `unelte/` + teste, fără placă)
 - (anterior) stare: **aprobat** (supraveghetor, 14 dec 2026 08:15)
 - tip: procesor (cod în `unelte/` + teste, ~1–2 h). Nu ține placa.
 - fereastră: **scrii codul oricând în Windows, și în timpul S189** (fără pytest și fără să atingi procesele S189: `live_hub.py` care rulează deja rămâne cel vechi până la sfârșitul S189); **pytest, commit și push DUPĂ ce S189 s-a terminat**. Dacă S189 nu pornește azi, faci S191 întreg imediat după S188 / S190.
