@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 14 decembrie 2026, 17:15 — S191 verificată: butonul de oprire de urgență din centru merge și pentru Kronos; la noapte S193 (10 ore)
+
+- **S191 — GATA, verificată de mine:** executantul a schimbat doar unealta de urmărire (`live_hub.py`) și a adăugat 14 teste; toate trec (1744, 0 picate). Nimic atins în nucleul Kronos sau la examen. Proba fără placă a mers; citirea reală din centru: „nicio cerere”.
+- **Cum se folosește:** centrul scrie în `live/urgenta-windows.md` un rând `- 1 · nou · opreste · <motiv>` → în ~2–4 minute antrenarea Kronos se oprește; răspunsul apare în `live/kronos.json`. Rularea de la noapte (S193) ar deveni nevalidă dacă e oprită așa — normal, nu se pierde nimic altceva.
+- **La noapte (14→15): S193** — rețeta Kronos, 10 ore (19:00 → ~05:30). Centrul nu a rezervat noaptea pentru OS (OS-ul nu mai are voie la nopți până nu-i probată oprirea de urgență pe placă). Mâine ziua las placa liberă pentru probele OS.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6) și, doar dacă vrei, „da” la oprirea mai rapidă (15 s în loc de 2 min la rulările de laborator).
+
 ## 14 decembrie 2026, 14:15 — S189 verificată (noaptea „fără bucăți” e stabilă); S190 gata; la noapte, o rulare de 10 ore
 
 - **S189 — GATA, verificată de mine din cifre:** validă (6.315 MB / 66 °C, fără erori). Pe trei încercări de noapte „fără bucăți”: 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, mult sub marja 0,0062 → pragul de noapte pentru OS (≤ 1,2818) e sigur. S192 (a patra încercare) nu mai trebuie.
@@ -151,13 +158,3 @@
 - **Întrebarea OS-ului către Kronos (sunt aceleași date pe discul OS?):** da — aceleași 1.341.190.791 de simboluri, aceeași amprentă; i-am dat OS-ului suma de control ca s-o verifice singur pe disc.
 - **Noaptea (aprobată):** de la 19:00 **S181** (Kronos fără faza „pe bucăți”, ca OS-ul să se poată compara cu el), apoi **S182** și **S183 (nou)** — aceeași rulare pe încă două semințe, ca „nota de trecere” nouă să fie sigură. Verdictul S181 îl verific la 23:15.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 11 decembrie 2026, 14:15 — „Norocul” nu strică nota de trecere a OS-ului nici la 2 ore; placa e acum în OS
-
-- **S180, prima rulare — verificată de mine:** româna **1,3260**. Pe patru semințe la 2 ore: 1,3226 / 1,3225 / 1,3238 / 1,3260 → diferență **0,0035**, sub marja de 0,0062 → **„nota de trecere pentru OS la 2 ore e corectă”**. Pragurile rămân.
-- **Acum placa e în OS:** proba de stabilitate de 2 ore (treapta 3) a pornit la 13:02, gata ~15:15. După ea, rularea scurtă S180 (38 min), apoi S181 (Kronos „fără bucăți”) — azi dacă încape, altfel la 19:00.
-- **Am pus rezerva nouă S182** (cum ai cerut în C-196): aceeași rulare „fără bucăți” pe încă o sămânță, doar după S181 — ca nota de trecere a OS-ului fără bucăți să fie și ea sigură. Noaptea o confirm la 17:15.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-- **11 dec 15:30 (executant) — S180 GATA:** rularea scurtă (38 min, sămânța 1166) validă, româna **1,5286** (față de 1,5281 la sămânța de bază). Verdictul S180 rămâne **„marja de 2 h pentru OS acoperă sămânța”**. Placa e liberă; S181 (Kronos „fără bucăți”) la 19:00. Raport: `docs/rapoarte/2026-12-11_1530_S180_A_t38_s1166.md`.
-
