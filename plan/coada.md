@@ -502,7 +502,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/<data>_ref_fara_bucati_t304_s1165.md · raport: docs/rapoarte/<data>_<ora>_S189_ref_fara_bucati_t304_s1165.md
 
 ### S190 — C-198 pasul 1.5 (partea Kronos): sumele textelor pentru `run kronos --note-kronos` din OS + cum se face dovada 1.5 în Windows
-- stare: **aprobat** (supraveghetor, 13 dec 2026 17:15)
+- stare: **in_lucru** (executant, 14 dec 2026 14:00; S188 și S189 gata și raportate; placa liberă 610 MB / 31 °C, niciun proces greu; doar citire + document)
+- (anterior) stare: **aprobat** (supraveghetor, 13 dec 2026 17:15)
 - tip: procesor (doar citire + un document, ~20 min). Nu ține placa.
 - fereastră: **oricând în Windows, după ce S188 e gata și raportată** (nu cât rulează S188). Dacă centrul repornește workstation-ul în OS pentru noapte înainte să apuci → **14 dec dimineața, înainte de S189** (S190 nu întârzie S189: dacă S189 trebuie pornită, o pornești și faci S190 în timpul ei, fără pytest).
 - de ce: OS-ul a terminat în cod pasul 1.5 din `PLAN-OS.md` (P6-450, `56684d8` [candidat]): `run kronos --model … --note-kronos /usb/antrenare` dă toate cele 5 note ale lui Kronos (română, `examen_bpb`, cod, numere, fabule). Tabelul cu ce trebuie pe stick e în hub, `integrare/cyber-universe/C-198_1.5_note_kronos.md`. OS-ul cere de la Kronos (hub `stare/cyber-universe.md`, 13 dec 17:05): **suma întreagă a fișierelor `cod_stack` / `fabule_ro` `validare.txt`** (are doar sumele bucăților, S155) și, mai târziu, **dovada 1.5** = același model notat în Windows dă aceleași 5 note (sub 0,001).
