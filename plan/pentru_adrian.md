@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 14 decembrie 2026, 08:15 — Noaptea OS oprită de mână la jumătate; placa e a lui Kronos; oprirea de urgență (C-200) e în coadă
+
+- **Noaptea în OS (13→14):** a ajuns la pasul **220.000 din 400.000**, apoi a fost oprită de mână la 07:30. OS-ul încetinea tot mai mult (de la 71 la 379 ms pe pas) din cauza unei „scurgeri” de memorie în OS — e treaba OS-ului, nu a lui Kronos. Deci nici azi nu putem judeca OS-ul față de pragul de noapte.
+- **Kronos azi:** calculatorul a revenit în Windows la 07:30. Executantul termină raportul S188 (antrenarea s-a făcut aseară), apoi pornește **S189** imediat (centrul a eliberat placa mai devreme; gata pe la ~13:00), cu S190 în paralel, pe procesor. Raportul de dimineață lipsește azi, normal: la 07:40 calculatorul era în OS.
+- **Comanda ta C-200 (oprirea de urgență):** am preluat-o ca **S191**. Partea lui Kronos: în timpul fiecărei antrenări, Kronos citește la ~2 min fișierul de urgență din centru și, dacă centrul scrie „opreste”, oprește antrenarea curat. Fără placă; se termină azi, după S189.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 13 decembrie 2026, 20:15 — S188 s-a terminat; verdictul vine mâine dimineață; acum placa e a OS-ului
 
 - **S188** (a doua încercare de 5 ore „fără bucăți”) **a terminat antrenarea la 18:05**, curat. Raportul cu nota nu a apucat să fie scris: la 18:32 centrul a trecut calculatorul în OS pentru noapte, cum hotărâseși. Executantul îl scrie mâine dimineață, când calculatorul revine în Windows; eu verific cifrele la trecerea următoare după aceea.
@@ -150,13 +157,3 @@
 - **Azi ziua:** rezerva **S180** (o a patra sămânță la ~2,5 ore) — verifică același lucru pentru pragul de 2 ore; plus mica **S179** (procesor). Noaptea o aprob la 17:15. Nimic nou pus în coadă.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 
-## 11 decembrie 2026, 02:15 — Prima rulare de noapte e bună; a doua merge curat
-
-- **S178, prima rulare (5 ore, sămânța 1164) — GATA, verificată de mine:** româna **1,2538**, față de **1,2539** la sămânța 1163 → „norocul” mișcă nota cu doar 0,0001 (marja de noapte pentru OS e 0,0062). Pașii în regulă (97.314).
-- **Rulează a doua** (sămânța 1165): la 02:15 minutul 75 din 304, placa 3.358 MB / 61 °C — sub limite. Gata ~06:05, înainte de probele OS de la 07:00. Verdictul pe trei semințe la 08:15.
-- **La OS:** nu mai are nevoie de text „tăiat în simboluri” — îl taie singur. Cere acum cele **trei texte de validare română** ale lui Kronos (Wikipedia / web / cărți) pe stick, cu sumele de control. E o sarcină mică pe procesor; am scris în hub că o facem când centrul spune „da”. Nimic nou pus în coadă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-**11 dec 06:30 (executant):** **S178 gata.** A doua rulare de noapte (sămânța 1165) validă: româna **1,2536**. Pe trei semințe: 1,2539 / 1,2538 / 1,2536 → diferență **0,0003**, marja de noapte pentru OS e 0,0062 → **„marja acoperă sămânța”**. Martorii toți sub marje. Nu trebuie schimbat nimic la poarta K1. Raport: `docs/rapoarte/2026-12-11_0630_S178_t304_seminte.md`.
-
-**11 dec 01:00 (executant):** noaptea S178, prima rulare (5 ore, sămânța 1164) **gata și validă**: româna **1,2538**, față de **1,2539** la sămânța 1163 → diferență doar 0,0001 (marja K1 de noapte e 0,0062). Martorii la fel (≤ 0,0012). Pașii 97.314, în bandă; placa 6.048 MB / 65 °C. A doua rulare (sămânța 1165) pornită la 00:59, gata ~06:10; verdictul pe trei semințe după ea. Raport: `docs/rapoarte/2026-12-11_0100_S178_A_t304_s1164.md`.
