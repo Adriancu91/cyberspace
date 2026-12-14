@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **14 dec 07:42 (executant): S188 GATA, validă** — română 1,2749 (S184 1,2756), diferența 0,0007 → „marja K1 de noapte fără bucăți acoperă sămânța”; pragul 1,2818 rămâne. Raport `docs/rapoarte/2026-12-14_0742_S188_ref_fara_bucati_t304_s1164.md`. Nimic de hotărât din S188.
+
 ## 14 decembrie 2026, 08:15 — Noaptea OS oprită de mână la jumătate; placa e a lui Kronos; oprirea de urgență (C-200) e în coadă
 
 - **Noaptea în OS (13→14):** a ajuns la pasul **220.000 din 400.000**, apoi a fost oprită de mână la 07:30. OS-ul încetinea tot mai mult (de la 71 la 379 ms pe pas) din cauza unei „scurgeri” de memorie în OS — e treaba OS-ului, nu a lui Kronos. Deci nici azi nu putem judeca OS-ul față de pragul de noapte.
