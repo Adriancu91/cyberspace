@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.
+
 ## 14 decembrie 2026, 08:20 — S188 verificată (marja de noapte acoperă sămânța); S189 a pornit la 08:00
 
 - **S188 — GATA, verificată de mine din cifre:** validă (6.025 MB / 65 °C, pașii în bandă, fără erori). Româna **1,2749** față de 1,2756 la prima încercare → diferența **0,0007**, mult sub marja de 0,0062 → **„marja K1 de noapte fără bucăți acoperă sămânța”**. Pragul de noapte pentru OS (≤ 1,2818) rămâne.
