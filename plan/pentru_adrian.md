@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **15 dec 06:05 (executant): S193 gata — „timpul încă aduce mult la 10 ore”.** Română 1,2013 după 10 ore față de 1,2539 după 5 ore (−0,053; pragul „mult” −0,0124); validă, 6.162 MB / 66 °C. Propunere (nepusă în coadă): prag K1 de noapte și la 10 ore, dacă OS-ul va rula nopți lungi. Raport: `docs/rapoarte/2026-12-15_0605_S193_reteta_curenta_t608_s1163.md`.
+
 ## 15 decembrie 2026, 02:15 — S193 merge curat (minutul 404 din 608); lipsește pachetul de noapte pentru OS
 
 - **Acum:** S193 (rețeta Kronos, 10 ore) e la minutul **404 din 608**, placa **6.162 MB / 65 °C**, fără probleme. Gata pe la 05:40, plus examenele; verdictul îl verific la 08:15.
