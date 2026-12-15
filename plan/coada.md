@@ -618,7 +618,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-15_ref_fara_bucati_t304_s1166.md · raport: docs/rapoarte/2026-12-15_1400_S194_ref_fara_bucati_t304_s1166.md
 
 ### S195 — PACHETUL OS DE NOAPTE fără bucăți (din `S184_R0_t304_s1163`), pentru 1.7
-- stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
+- stare: **in_lucru** (executant, 15 dec 2026 17:30; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
 - (anterior) stare: propus — necesită centrul / Adrian (supraveghetor, 15 dec 2026 02:15)
 - aprobat de: centrul de comandă (hub `COMENZI.md` C-201, nota din 15 dec „17:10 — DA pentru S195”: „doar procesor, ~1 h … fără să ia placa”), în granițe (granița 3 / 5: unealtă și date existente).
 - tip: **doar procesor** (~1 h), placa neatinsă · fereastră: acum, înainte de S196
