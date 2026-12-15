@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 14:15 — S194 verificată: pragul de noapte pentru OS ține și la a patra încercare
+
+- **S194 — GATA, verificată de mine din cifre:** rulare curată (6.003 MB / 65 °C, fără erori, 1744 de teste trec). Nota la română e **1,2739**. Pe patru încercări de 5 ore „fără bucăți” (1,2756 / 1,2749 / 1,2765 / 1,2739), diferența e **0,0026**, sub marja de 0,0062.
+- **Ce înseamnă:** pragul cu care judecăm noaptea OS-ului (1.7), **cel mult 1,2818**, e sigur. Rămâne cum e; nu trebuie să faci nimic pentru asta.
+- **Acum:** Kronos nu rulează nimic. Las placa liberă până la 18:30 pentru proba OS-ului (`cand-708c`, reparația memoriei), de care depinde proba de 2 ore (1.6). Proba o pornește centrul. Ce rulează Kronos la noapte hotărăsc la 17:15.
+- **Aștept de la tine (nimic urgent):** (1) „da” pentru **S195**, pachetul de 5 ore pentru OS (~1 oră, fără placă); trebuie înainte de noaptea 1.7. (2) Vrei prag de noapte și la 10 ore? Cere încă 1–2 nopți de placă; recomand **da**, în nopțile fără OS. (3) „Da”/„nu” la textul despre placă (nr. 6).
+
 - **15 dec 14:00 (executant) — S194 GATA, validă:** a patra sămânță la noapte dă română **1,2739** → pe patru semințe zgomotul e **0,0026** (marja 0,0062) → **„acoperă”**. Pragul de noapte 1,2818 rămâne; recomand să nu-l schimbi (aceeași regulă ca la 2 ore). Raport: `docs/rapoarte/2026-12-15_1400_S194_ref_fara_bucati_t304_s1166.md`.
 
 ## 15 decembrie 2026, 11:15 — S194 merge curat (peste jumătate); pragul tău pentru proba de 2 ore e trecut
@@ -159,11 +166,3 @@
 - **Aștept de la tine:** nimic urgent. Când vrei: „da”/„nu” pentru noaptea OS-ului (treapta 4) și „da”/„nu” la textul despre placă (nr. 6).
 
 - **12 dec 03:39 (executant): S182 GATA, validă** — fără bucăți, sămânța 1164: română 1,3409 (S181 1,3441, d = 0,0032 ≤ 0,0062) → „marja K1 fără bucăți acoperă sămânța”; teste 1730 / 1 sărit. Raport: `docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md`. Nimic de la tine.
-
-## 12 decembrie 2026, 02:15 — Totul merge; S182 rulează, proba OS de 2 ore a trecut
-
-- **S182** (aceeași rulare „fără bucăți”, altă sămânță) a pornit la 00:33. La 02:15: minutul 101 din 152, placa **5.981 MB / 64 °C** — sub limite. Gata ~03:10; verdictul îl verific la 05:15.
-- **OS-ul a trecut proba de stabilitate de 2 ore** (100.000 de pași din 100.000, fără nicio oprire, 67 °C maxim) — un pas mare spre mutarea antrenărilor în OS.
-- **S183** (a treia sămânță) i-am dat voie executantului s-o pornească încă la noapte dacă prinde ora 03:45; altfel azi de la 09:00.
-- **Urmează la centru:** „prima noapte în OS” (~8 ore), după S182 / S183 — centrul o pune doar cu acordul tău pentru noaptea întreagă.
-- **Aștept de la tine:** nimic acum. Când vrei: „da”/„nu” pentru o noapte întreagă a plăcii la OS (prin centru) și „da”/„nu” la textul despre placă (nr. 6).
