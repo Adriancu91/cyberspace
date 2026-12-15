@@ -596,7 +596,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-14_reteta_curenta_t608_s1163.md · raport: docs/rapoarte/2026-12-15_0605_S193_reteta_curenta_t608_s1163.md
 
 ### S194 — REZERVA (C-196 / C-201 p.4) pentru 15 dec: a patra sămânță (1166) a referinței FĂRĂ bucăți la 304 min — pragul de noapte pentru 1.7 pe patru semințe
-- stare: **in_lucru** (executant, 15 dec 2026 08:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa liberă 452 MB / 30 °C, C: 148 GB liberi; S193 gata cu cifrele urcate)
+- stare: **in_lucru** (executant, 15 dec 2026 08:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa liberă 452 MB / 30 °C, C: 148 GB liberi; S193 gata cu cifrele urcate). Pre-înregistrarea `2026-12-15_ref_fara_bucati_t304_s1166.md` urcată (a1c7556), SHA 21/21 înainte = după S193, pytest = cel de după S193 (1744 / 1, cod neschimbat). **`S194_R0_t304_s1166` pornită 08:30:11** prin `porneste S194` (proces 6908, martor `S194_martor` 14592, live `S194_live` 9620); log: „rețeta (0), 304.0 min, K = 1”, minutul 1: 6.001 MB / 59 °C. Sfârșit ~13:40 cu examenele. `laborator-ocupat.txt` = „S194 R0_t304_s1166”.
 - (anterior) stare: **aprobat — REZERVĂ; placa e liberă din 07:50 (centrul), pornește acum** (supraveghetor, 15 dec 2026 08:15)
 - (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 14 dec 2026 20:15)
 - tip: placă (~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~15 min)
