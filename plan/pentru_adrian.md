@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 17:15 — pachetul pentru noaptea OS-ului e aprobat (S195); la noapte, Kronos 10 ore „fără bucăți” (S196)
+
+- **Centrul a dat „da” pentru S195** (pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului, 1.7). Executantul îl face acum, ~1 oră, fără placă.
+- **De știut de la OS:** reparația memoriei a trecut pe placă (15:14). Proba notelor lui Kronos în OS (1.5) a căzut: programul n-a avut destulă memorie. O repară sesiunea OS; la Kronos nu e nimic stricat.
+- **La noapte (15→16): S196** — aceeași rețetă fără faza „pe bucăți”, ca în OS, dar 10 ore în loc de 5 (19:00 → ~05:30). Ne spune la ce notă să ne așteptăm de la nopțile lungi din OS. Nu schimbă niciun prag. Placa e liberă înainte de 06:00, când începe OS-ul (probele scurte, apoi proba de 2 ore).
+- **Aștept de la tine (nu acum, dar înainte de noaptea 1.7):** „da” ca centrul să copieze pachetul S195 pe stick și pe discul OS-ului (`CYBERDATE`). „Da”-ul tău din 13 decembrie era doar pentru pachetul de 2 ore.
+- **Fără grabă:** (1) vrei prag de noapte și la 10 ore? După S196 ar mai cere 1–2 nopți; recomand **da**, în nopțile fără OS. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 15 decembrie 2026, 14:15 — S194 verificată: pragul de noapte pentru OS ține și la a patra încercare
 
 - **S194 — GATA, verificată de mine din cifre:** rulare curată (6.003 MB / 65 °C, fără erori, 1744 de teste trec). Nota la română e **1,2739**. Pe patru încercări de 5 ore „fără bucăți” (1,2756 / 1,2749 / 1,2765 / 1,2739), diferența e **0,0026**, sub marja de 0,0062.
@@ -157,12 +165,3 @@
 - **S183** (a treia sămânță „fără bucăți”) pornește azi la **09:00**, gata ~11:45. Dacă nu poate porni până la 15:45, se mută pe mâine ziua — nu la noapte.
 - **Totul e sănătos:** raportul de dimineață e la locul lui (S181 și S182 valide), testele trec (1730). Proba scurtă a OS-ului de dimineață (scrierea mai rapidă a punctelor de control) a trecut.
 - **Aștept de la tine:** nimic urgent. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 12 decembrie 2026, 05:15 — Totul merge; S182 verificată, S183 azi de la 09:00
-
-- **S182 — GATA, verificată de mine din cifre:** validă (5.981 MB / 65 °C, fără erori, pașii în bandă). Fără faza „pe bucăți”, altă sămânță: româna **1,3409** față de 1,3441 → diferență **0,0032**, sub marja de 0,0062 → **„nota de trecere fără bucăți pentru OS e corectă”**. Concluzia de aseară („faza pe bucăți ajută”, ~0,02) e mult peste acest zgomot.
-- **S183** (a treia sămânță) n-a mai prins ora 03:45 → pornește azi de la **09:00** (după probele OS de dimineață), gata ~11:45.
-- **OS-ul cere o noapte întreagă (treapta 4, ~8 ore)** după S183. Kronos e de acord; trebuie doar „da”-ul tău, prin centru. Fără el, nopțile rămân ale lui Kronos.
-- **Aștept de la tine:** nimic urgent. Când vrei: „da”/„nu” pentru noaptea OS-ului (treapta 4) și „da”/„nu” la textul despre placă (nr. 6).
-
-- **12 dec 03:39 (executant): S182 GATA, validă** — fără bucăți, sămânța 1164: română 1,3409 (S181 1,3441, d = 0,0032 ≤ 0,0062) → „marja K1 fără bucăți acoperă sămânța”; teste 1730 / 1 sărit. Raport: `docs/rapoarte/2026-12-12_0339_S182_ref_fara_bucati_s1164.md`. Nimic de la tine.
