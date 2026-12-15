@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **15 dec 14:00 (executant) — S194 GATA, validă:** a patra sămânță la noapte dă română **1,2739** → pe patru semințe zgomotul e **0,0026** (marja 0,0062) → **„acoperă”**. Pragul de noapte 1,2818 rămâne; recomand să nu-l schimbi (aceeași regulă ca la 2 ore). Raport: `docs/rapoarte/2026-12-15_1400_S194_ref_fara_bucati_t304_s1166.md`.
+
 ## 15 decembrie 2026, 11:15 — S194 merge curat (peste jumătate); pragul tău pentru proba de 2 ore e trecut
 
 - **REZOLVAT:** la 08:15 S194 încă nu apărea pornită; a pornit la 08:30. La 11:15 e la minutul **165 din 304**, placa **5.995 MB / 64 °C**, fără probleme. Gata pe la 13:40 cu examenele; verdictul îl verific la 14:15.
