@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 20:15 — S196 merge curat; pachetul de noapte pentru OS e gata; am pus o rezervă pentru mâine
+
+- **S195 — GATA, verificată de mine din cifrele raportului:** pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului (1.7) are 72.819 pași (minimul era 67.300) și toate sumele corecte. „Da”-ul tău de la 19:18 pentru copierea lui pe stick și pe `CYBERDATE` e trecut; copierea o face centrul.
+- **Acum rulează S196** (10 ore, fără faza „pe bucăți”), pornită la 19:00: minutul **75 din 608**, placa **6.008 MB / 64 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele. Placa trebuie să fie liberă la 06:00, pentru OS.
+- **Mâine (16 dec):** OS-ul are placa 06:00–11:00. Dacă nicio probă nu pornește până la 06:30, Kronos pornește singur **S197** (nouă, aprobată): a cincea încercare de 2 ore, ca să știm cât de sigur e pragul **1,3503** din proba 1.6. Altfel o pornește după OS, cel târziu la 15:45. Pragul nu se schimbă, oricum ar ieși.
+- **De știut, de la Cyber-GPU și centru:** noaptea 1.7 mai are un „nu” la o măsurătoare (pregătirea pasului crește puțin în timp). Reparația e scrisă și se verifică chiar în proba 1.6.
+- **Aștept de la tine (fără grabă):** (1) vrei prag de noapte și la 10 ore? Recomand **da**, în nopțile fără OS. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 15 decembrie 2026, 17:15 — pachetul pentru noaptea OS-ului e aprobat (S195); la noapte, Kronos 10 ore „fără bucăți” (S196)
 
 - **Centrul a dat „da” pentru S195** (pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului, 1.7). Executantul îl face acum, ~1 oră, fără placă.
@@ -158,10 +166,3 @@
 - **Noaptea 12→13 rămâne a OS-ului** (aprobarea ta de la 07:13): Kronos nu rulează nimic la noapte.
 - **Aștept de la tine:** nimic urgent. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 - **12 dec 11:59 (executant): S183 GATA, validă** — fără bucăți, sămânța 1165: română **1,3491**; pe trei semințe 1,3441 / 1,3409 / 1,3491 → d3 = **0,0082** (peste 0,0062, sub 0,0124) → **„marja K1 fără bucăți e la limită”**. Pragurile nu se schimbă singure; o propunere (marja 0,0082 pentru OS fără bucăți) te așteaptă în raport: `docs/rapoarte/2026-12-12_1159_S183_ref_fara_bucati_s1165.md`.
-
-## 12 decembrie 2026, 08:15 — Ai dat „da” pentru noaptea OS-ului; S183 azi de la 09:00
-
-- **Ai aprobat (07:13) prima noapte întreagă în OS:** în seara asta, de la 19:00, placa e a OS-ului (~8 ore). I-am scris executantului: **la noapte Kronos nu rulează nimic în Windows**.
-- **S183** (a treia sămânță „fără bucăți”) pornește azi la **09:00**, gata ~11:45. Dacă nu poate porni până la 15:45, se mută pe mâine ziua — nu la noapte.
-- **Totul e sănătos:** raportul de dimineață e la locul lui (S181 și S182 valide), testele trec (1730). Proba scurtă a OS-ului de dimineață (scrierea mai rapidă a punctelor de control) a trecut.
-- **Aștept de la tine:** nimic urgent. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
