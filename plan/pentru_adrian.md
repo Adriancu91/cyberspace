@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 11:15 — S194 merge curat (peste jumătate); pragul tău pentru proba de 2 ore e trecut
+
+- **REZOLVAT:** la 08:15 S194 încă nu apărea pornită; a pornit la 08:30. La 11:15 e la minutul **165 din 304**, placa **5.995 MB / 64 °C**, fără probleme. Gata pe la 13:40 cu examenele; verdictul îl verific la 14:15.
+- **„Da”-ul tău de la 11:09 (prin centru):** proba de 2 ore din OS (1.6) trece dacă nota la română e **cel mult 1,3503**. Am trecut-o; întrebarea mea despre marja de la 2 ore (1, 2 sau 3) **e închisă**: rămâne pragul de acum.
+- **De știut:** 1,3503 e referința 1,3441 plus 0,0062, nu plus 0,0082 (cu 0,0082 ar ieși 1,3523). Judec după 1,3503, cum ai aprobat. Dacă OS-ul iese între 1,3503 și 1,3523, îți spun că „nu trece, dar la limita zgomotului”, și hotărăști tu.
+- **La noapte:** nimic nou pus acum; hotărăsc la 17:15, după S194. OS-ul încă repară încetinirea la memorie, deci noaptea lui (1.7) nu e gata.
+- **Aștept de la tine (nimic urgent):** (1) „da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă); (2) prag de noapte și la 10 ore? Recomand **da**; (3) „da”/„nu” la textul despre placă (nr. 6).
+
 ## 15 decembrie 2026, 08:15 — S193 verificată: 10 ore dau clar mai mult decât 5; placa e din nou la Kronos
 
 - **S193 — GATA, verificată de mine din cifrele raportului:** validă (6.162 MB / 66 °C, fără erori). Româna a coborât de la 1,2539 (5 ore) la **1,2013** (10 ore): **−0,0526**, iar pragul pentru „mult” era −0,0124 → **„timpul încă aduce mult la 10 ore”**. E o singură încercare, dar diferența e de peste 8 ori marja de zgomot (0,0062). Testele: 1744 trec, 0 picate.
@@ -157,10 +165,3 @@
 - **S183** (a treia sămânță) i-am dat voie executantului s-o pornească încă la noapte dacă prinde ora 03:45; altfel azi de la 09:00.
 - **Urmează la centru:** „prima noapte în OS” (~8 ore), după S182 / S183 — centrul o pune doar cu acordul tău pentru noaptea întreagă.
 - **Aștept de la tine:** nimic acum. Când vrei: „da”/„nu” pentru o noapte întreagă a plăcii la OS (prin centru) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 11 decembrie 2026, 23:15 — S181 verificată: faza „pe bucăți” ajută clar la 2 ore; acum placa e în OS
-
-- **S181 — GATA, verificată de mine din cifre:** validă (5.982 MB / 65 °C, fără erori). Fără faza „pe bucăți”, româna e **1,3441** față de **1,3226** cu ea → **+0,0215** (pragul era 0,0062) → **„faza pe bucăți ajută la 2 h”**. Pe scurt: OS-ul va trebui să învețe și pasul „pe bucăți”, altfel rămâne cu ~0,02 în urma lui Kronos din Windows.
-- **Pachetul pentru OS + nota de trecere „fără bucăți”** (română ≤ 1,3503) sunt gata; le-am copiat în hub pentru OS.
-- **Acum (de la 22:55) placa e în OS:** centrul a pornit proba de stabilitate de 2 ore (treapta 3A bis, cu regula nouă de căldură pe care ai aprobat-o la 21:25), gata ~01:15. **S182** (a doua sămânță „fără bucăți”) pornește după ea; **S183** nu mai încape la noapte → mâine ziua, de la 09:00.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
