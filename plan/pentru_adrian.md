@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 02:15 — S193 merge curat (minutul 404 din 608); lipsește pachetul de noapte pentru OS
+
+- **Acum:** S193 (rețeta Kronos, 10 ore) e la minutul **404 din 608**, placa **6.162 MB / 65 °C**, fără probleme. Gata pe la 05:40, plus examenele; verdictul îl verific la 08:15.
+- **Găsit de Cyber-GPU (noaptea asta):** pe stick e doar pachetul Kronos de **2 ore** (S181). Pentru noaptea hotărâtoare a OS-ului (1.7) trebuie pachetul de **5 ore** (din S184), altfel „noaptea” s-ar opri după 2 ore și 32 de minute. Kronos îl poate face în ~1 oră, doar pe procesor, fără placă. L-am pregătit în coadă ca **S195**, dar **nepornit**: Kronos face pachete noi doar la cererea centrului.
+- **Dimineață (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește); rezerva Kronos e S194, ca până acum.
+- **Aștept de la tine:** dacă vrei noaptea 1.7 cât mai curând, un „da” pentru S195 (pachetul de noapte), direct sau prin centru. Restul, fără grabă: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
+
 ## 14 decembrie 2026, 20:15 — S193 (10 ore) rulează curat; regula nouă a centrului: rezervarea plăcii are termen
 
 - **Acum:** S193 (rețeta Kronos, 10 ore) a pornit la 19:30 și merge curat: la 20:15 minutul 44 din 608, placa **3.372 MB / 61 °C**. Gata pe la 05:40, plus examenele.
@@ -152,9 +159,3 @@
 
 - **S181 (Kronos 2 h fără bucăți) gata, validă:** română **1,3441** față de 1,3226 cu bucăți → **+0,0215 mai slab** fără bucăți → verdictul **„faza pe bucăți ajută la 2 h”**. Placa max 5.982 MB / 65 °C. Pachetul pentru OS și pragurile K1 „fără bucăți” (română ≤ 1,3503) sunt gata. Raport: `docs/rapoarte/2026-12-11_2240_S181_ref_fara_bucati.md`. Urmează S182.
 
-## 11 decembrie 2026, 20:15 — Totul merge; S181 rulează normal
-
-- **S181 (Kronos „fără bucăți”) a pornit la 19:29.** La 20:16: minutul 46 din 152, pasul 8.482, placa **5.981 MB / 64 °C** — sub limite (7.000 MB / 83 °C). Gata ~22:05 cu examenele; verdictul îl verific la 23:15.
-- După ea, la noapte: **S182** și **S183** (aceeași rulare pe încă două semințe), aprobate la 17:15.
-- **La OS:** proba de memorie a arătat că „lotul 12” nu încape pe placa OS (lipsesc ~665 MB); OS-ul încearcă „lot 6 × 4”, care dă tot 24 de ferestre pe pas, ca la Kronos — pentru comparația cu Kronos e aceeași rețetă.
-- **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.

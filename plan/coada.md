@@ -603,6 +603,13 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ghicitul supraveghetorului: română **~1,276** (1,270–1,282); „zgomotul rămâne d3” sau „acoperă” ~85 %.
 - pre-înregistrare: docs/preinregistrari/2026-12-15_ref_fara_bucati_t304_s1166.md · raport: docs/rapoarte/<data>_<ora>_S194_ref_fara_bucati_t304_s1166.md
 
+### S195 — PACHETUL OS DE NOAPTE fără bucăți (din `S184_R0_t304_s1163`), pentru 1.7 — doar la cererea centrului
+- stare: **propus — necesită centrul / Adrian** (supraveghetor, 15 dec 2026 02:15). NU o începe până nu scrie aici `aprobat` (după o comandă în `COMENZI.md` sau răspunsul centrului la întrebarea Cyber-GPU din `integrare/cyber-gpu/C-201/C-201_P3_K1_regula.md` §6.1).
+- tip: doar procesor (~30–60 min), fără placă
+- de ce: Cyber-GPU a găsit (C-201 p.3, 15 dec 00:30) că pe stick / `CYBERDATE` e doar pachetul de 2 h `S181_R0_t152_s1163_start` (buget 152 min, ferestre pentru 36.446 de pași). Cu el, „1.7” s-ar opri la 152 min — ar fi încă o 1.6, nu noaptea. Pentru 1.7 trebuie pachetul cu rețeta de 304 min, comparat cu `S184_R0_t304_s1163` (prag ≤ 1,2818). În `PACHET_OS.md` scrie „niciun pachet nou din S184 … doar dacă îl cere centrul, separat” — de aceea aștept cererea.
+- ce faci (când devine `aprobat`): `python -X utf8 unelte/pachet_os.py --din-rulare lucru/laborator/S184_R0_t304_s1163 --rulari-referinta lucru/laborator/S184_R0_t304_s1163 lucru/laborator/S188_R0_t304_s1164 lucru/laborator/S189_R0_t304_s1165 --iesire lucru/pachet_os/S184_R0_t304_s1163_start` (ca la S181; ferestrele pentru toți pașii rețetei de 304 min — cel puțin ~67.300 de pași OS, calculul Cyber-GPU; dacă unealta dă mai puține, scrie cifra și de ce). Startul: `start_f32.kgr` din S181 DOAR dacă e aceeași sămânță, același model și aceeași inițializare (verifici în `rezultat.json` și scrii sumele); altfel te oprești și scrii — startul pe placă cere aprobare separată. Teste: `python -m pytest` (toate trec). Fișa: secțiune nouă „Noapte fără bucăți, pachetul S195” în `docs/integrare_kronos/PACHET_OS.md` (dosar, pași, ferestre, octeți, SHA-256). Raport `docs/rapoarte/<data>_<ora>_S195_pachet_noapte_fara_bucati.md`.
+- NU: nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio copiere pe `CYBERDATE` / stick (o fac centrul și Adrian, după lista ta); fără placă.
+
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 
 - **(4) Nopți pline:** o singură sarcină pe noapte, cu toate rulările necondiționate care încap în 19:00–07:00, aprobată dinainte. Prima noapte plină o pune supraveghetorul după S173 (cel târziu la trecerea de 17:15, pentru noaptea în care placa e liberă).
