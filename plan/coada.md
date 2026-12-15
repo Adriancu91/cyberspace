@@ -637,7 +637,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-15_1731_S195_pachet_noapte_fara_bucati.md
 
 ### S196 — NOAPTEA 15→16 dec (rezerva C-196): referința FĂRĂ bucăți la **608 min**, sămânța 1163 — perechea din Windows pentru nopțile lungi din OS
-- stare: **in_lucru** (executant, 15 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 459 MB / 30 °C, C: 150 GB liberi; pre-înregistrarea urmează, apoi pornirea până la 19:40)
+- stare: **in_lucru** (executant, 15 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 459 MB / 30 °C, C: 150 GB liberi). Pre-înregistrarea `2026-12-15_ref_fara_bucati_t608_s1163.md` urcată (4505664), SHA 21/21 înainte = după S195/S194, pytest = cel de la S194 (1744 / 1, cod neschimbat). **`S196_R0_t608_s1163` pornită 19:00:16** prin `porneste S196` (proces 17292, martor `S196_martor` 18060, live `S196_live` 3116); log: „rețeta (0), 608.0 min, K = 1”, minutul 1: 183 pași, 6.008 MB / 59 °C. Sfârșit ~05:20 cu examenele (oprire la 06:15 dacă nu e gata). `laborator-ocupat.txt` = „S196 R0_t608_s1163”.
 - (anterior) stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
 - tip: placă (~10 h 10 cu examenele, ca S193) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 15→16, de la 19:00, ultima pornire 19:40** (S193: 19:30:31 → 05:39:02). OS-ul are placa pe 16 dec de la **06:00** (`PLAN-15DEC.md` A4). Dacă nu poți porni până la 19:40 → nu pornești, scrii de ce; S196 rămâne pentru o noapte viitoare pe care o scriu eu.
