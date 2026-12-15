@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 23:15 — S196 merge curat; rezerva de mâine pornește la 07:15, nu la 06:30
+
+- **Acum rulează S196** (10 ore, fără faza „pe bucăți”): minutul **254 din 608**, placa **5.986 MB / 65 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele; verdictul îl verific mâine dimineață.
+- **Mâine (16 dec):** centrul a mutat ora. Dacă nicio probă OS nu pornește până la **07:15**, Kronos pornește singur **S197** (a cincea încercare de 2 ore). Dacă centrul anunță mai devreme că OS-ul nu are nevoie de placă, S197 pornește imediat după S196. Am corectat sarcina din coadă; nimic altceva nou.
+- **De știut, de la centru (22:55):** probele OS de mâine nu pot porni încă. Centrul nu are acces la calculatorul workstation și nici la versiunile gata de probă din `cyber-universe`. Dacă rămâne așa, placa nu stă degeaba: o ia Kronos, cu S197.
+- **Aștept de la tine:** (1) pentru probele OS, nu pentru Kronos: **„Allow”** pe ecranul workstation-ului (cererea centrului, deschisă la 22:53 pentru ~2 ore) și `cyber-universe` atașat la sarcina programată a centrului. (2) Fără grabă: prag de noapte și la 10 ore (recomand **da**) și „da”/„nu” la textul despre placă (nr. 6).
+
 ## 15 decembrie 2026, 20:15 — S196 merge curat; pachetul de noapte pentru OS e gata; am pus o rezervă pentru mâine
 
 - **S195 — GATA, verificată de mine din cifrele raportului:** pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului (1.7) are 72.819 pași (minimul era 67.300) și toate sumele corecte. „Da”-ul tău de la 19:18 pentru copierea lui pe stick și pe `CYBERDATE` e trecut; copierea o face centrul.
@@ -158,11 +165,3 @@
 - **Rezerva nouă, S185:** a patra sămânță „fără bucăți”, **mâine de la 09:00** (~2 h 40) — ca să știm sigur cât e zgomotul înainte să alegi pragul.
 - **Aștept de la tine:** când vrei, alegerea pentru pragul OS „fără bucăți” la 2 h (propunerea din raportul S183: (1) prag 1,3523 — recomandat, (2) 1,3529, (3) rămâne 1,3503); poți aștepta și S185 (mâine). Rămâne și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
 - **12 dec 17:59 (executant): S184 GATA, validă** — fără bucăți, 5 ore: română **1,2756** → pragul de noapte pentru OS-ul fără bucăți: română **≤ 1,2818** (`examen_bpb` ≤ 0,4409). Pasul „pe bucăți” ajută și noaptea (+0,0217), iar timpul dublu aduce mult (−0,0685). Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-12_1759_S184_ref_fara_bucati_t304.md`.
-
-## 12 decembrie 2026, 11:15 — S183 aproape gata; am pus rezerva pentru după-amiază
-
-- **S183** (a treia sămânță „fără bucăți”) rulează curat: la 11:15 minutul 134 din 152, placa **6.024 MB / 64 °C** — sub limite. Gata ~11:35; verdictul îl verific la 14:15.
-- **Rezerva nouă, S184** (cum ai cerut în C-196: când pornește o rezervă, pun alta): aceeași rulare „fără bucăți”, dar **5 ore** (bugetul de noapte). Azi după-amiază, dacă poate porni până la **13:10** (gata înainte de 18:30); altfel mâine ziua. De ce: la noapte OS-ul rulează fără faza „pe bucăți”, iar pragul de noapte pe care îl avem e făcut cu ea — S184 ne dă pragul corect pentru a judeca noaptea OS-ului.
-- **Noaptea 12→13 rămâne a OS-ului** (aprobarea ta de la 07:13): Kronos nu rulează nimic la noapte.
-- **Aștept de la tine:** nimic urgent. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-- **12 dec 11:59 (executant): S183 GATA, validă** — fără bucăți, sămânța 1165: română **1,3491**; pe trei semințe 1,3441 / 1,3409 / 1,3491 → d3 = **0,0082** (peste 0,0062, sub 0,0124) → **„marja K1 fără bucăți e la limită”**. Pragurile nu se schimbă singure; o propunere (marja 0,0082 pentru OS fără bucăți) te așteaptă în raport: `docs/rapoarte/2026-12-12_1159_S183_ref_fara_bucati_s1165.md`.
