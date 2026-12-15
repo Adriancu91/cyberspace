@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 15 decembrie 2026, 08:15 — S193 verificată: 10 ore dau clar mai mult decât 5; placa e din nou la Kronos
+
+- **S193 — GATA, verificată de mine din cifrele raportului:** validă (6.162 MB / 66 °C, fără erori). Româna a coborât de la 1,2539 (5 ore) la **1,2013** (10 ore): **−0,0526**, iar pragul pentru „mult” era −0,0124 → **„timpul încă aduce mult la 10 ore”**. E o singură încercare, dar diferența e de peste 8 ori marja de zgomot (0,0062). Testele: 1744 trec, 0 picate.
+- **Oprirea de urgență din OS:** toate cele trei trepte au mers pe placa reală (centrul, 07:50).
+- **Azi:** OS-ul a terminat mai devreme și a dat placa înapoi la 07:50. Kronos pornește **S194** (a patra încercare de 5 ore „fără bucăți”, pentru pragul de noapte al OS-ului). La 08:15 încă nu apărea pornită; verific la 11:15.
+- **La noapte:** noaptea hotărâtoare a OS-ului (1.7) nu poate fi încă: OS-ul mai are de reparat o încetinire la memorie înainte de proba de 2 ore (1.6). Ce rulează Kronos la noapte hotărăsc la 17:15.
+- **Aștept de la tine (nimic urgent):** (1) vrei prag de noapte și la 10 ore? Cere încă 1–2 nopți de placă; recomand **da**, în nopțile în care OS-ul nu are nevoie de ea. (2) „Da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă). (3) Marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
 - **15 dec 06:05 (executant): S193 gata — „timpul încă aduce mult la 10 ore”.** Română 1,2013 după 10 ore față de 1,2539 după 5 ore (−0,053; pragul „mult” −0,0124); validă, 6.162 MB / 66 °C. Propunere (nepusă în coadă): prag K1 de noapte și la 10 ore, dacă OS-ul va rula nopți lungi. Raport: `docs/rapoarte/2026-12-15_0605_S193_reteta_curenta_t608_s1163.md`.
 
 ## 15 decembrie 2026, 02:15 — S193 merge curat (minutul 404 din 608); lipsește pachetul de noapte pentru OS
@@ -156,8 +164,3 @@
 - **Pachetul pentru OS + nota de trecere „fără bucăți”** (română ≤ 1,3503) sunt gata; le-am copiat în hub pentru OS.
 - **Acum (de la 22:55) placa e în OS:** centrul a pornit proba de stabilitate de 2 ore (treapta 3A bis, cu regula nouă de căldură pe care ai aprobat-o la 21:25), gata ~01:15. **S182** (a doua sămânță „fără bucăți”) pornește după ea; **S183** nu mai încape la noapte → mâine ziua, de la 09:00.
 - **Aștept de la tine:** nimic nou. Rămâne doar „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 11 decembrie 2026, 22:40 — (executant) S181 gata: faza pe bucăți ajută la 2 h
-
-- **S181 (Kronos 2 h fără bucăți) gata, validă:** română **1,3441** față de 1,3226 cu bucăți → **+0,0215 mai slab** fără bucăți → verdictul **„faza pe bucăți ajută la 2 h”**. Placa max 5.982 MB / 65 °C. Pachetul pentru OS și pragurile K1 „fără bucăți” (română ≤ 1,3503) sunt gata. Raport: `docs/rapoarte/2026-12-11_2240_S181_ref_fara_bucati.md`. Urmează S182.
-
