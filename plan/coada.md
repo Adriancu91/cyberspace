@@ -637,7 +637,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-15_1731_S195_pachet_noapte_fara_bucati.md
 
 ### S196 — NOAPTEA 15→16 dec (rezerva C-196): referința FĂRĂ bucăți la **608 min**, sămânța 1163 — perechea din Windows pentru nopțile lungi din OS
-- stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
+- stare: **in_lucru** (executant, 15 dec 2026 19:00; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 459 MB / 30 °C, C: 150 GB liberi; pre-înregistrarea urmează, apoi pornirea până la 19:40)
+- (anterior) stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
 - tip: placă (~10 h 10 cu examenele, ca S193) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 15→16, de la 19:00, ultima pornire 19:40** (S193: 19:30:31 → 05:39:02). OS-ul are placa pe 16 dec de la **06:00** (`PLAN-15DEC.md` A4). Dacă nu poți porni până la 19:40 → nu pornești, scrii de ce; S196 rămâne pentru o noapte viitoare pe care o scriu eu.
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; nicio altă sarcină pe placă. `live_hub.py` cu citirea urgenței în fundal.
