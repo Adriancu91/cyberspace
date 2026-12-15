@@ -618,7 +618,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-15_ref_fara_bucati_t304_s1166.md · raport: docs/rapoarte/2026-12-15_1400_S194_ref_fara_bucati_t304_s1166.md
 
 ### S195 — PACHETUL OS DE NOAPTE fără bucăți (din `S184_R0_t304_s1163`), pentru 1.7
-- stare: **in_lucru** (executant, 15 dec 2026 17:30; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 15 dec 2026 17:31; doar procesor, placa neatinsă): `lucru/pachet_os/S184_R0_t304_s1163_start/` — **72.819 pași** (⌈1,3 × 56.014⌉, ≥ 67.300 ✓), `SHA256SUMS` 4/4; rețeta = argumentele S184 (nicio diferență), buget 18.240 s, bucăți 0, K 1; startul = `start_f32.kgr` S181 (`e1207b7e…f292bf`, `init_pe: cuda`; S181 ↔ S184 diferă doar timpii); primele 874.704 ferestre = S181, grupele la pasul 55.876 = S184; `ferestre.bin` `e32703d9…b5db`, `reteta.json` `86a81da3…d3d0` (`"start": null`, needitată). SHA 21/21 neschimbat; cod neschimbat → pytest S194 (1744 / 1). Nimic pe `CYBERDATE`. `PACHET_OS.md` + `LISTA_CYBERDATE_S195.md`.
+- (anterior) stare: **in_lucru** (executant, 15 dec 2026 17:30; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)
 - (anterior) stare: propus — necesită centrul / Adrian (supraveghetor, 15 dec 2026 02:15)
 - aprobat de: centrul de comandă (hub `COMENZI.md` C-201, nota din 15 dec „17:10 — DA pentru S195”: „doar procesor, ~1 h … fără să ia placa”), în granițe (granița 3 / 5: unealtă și date existente).
@@ -633,7 +634,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. **Verifici:** `sha256sum -c SHA256SUMS` 4/4; `argumente` = cele din `rezultat.json` S184; `faze.buget_secunde` = 18.240, `bucati_secunde` = 0, `k_bucata` = 1; primele 36.446 × 24 de ferestre identice cu cele din pachetul S181 (aceeași sămânță și tragere); numărătoarea pe grupe la pasul 55.876 = cea din rularea S184; SHA 21/21 neschimbat.
   5. **Scrii:** secțiunea „Noapte fără bucăți, pachetul S195” în `docs/integrare_kronos/PACHET_OS.md`; **`docs/integrare_kronos/LISTA_CYBERDATE_S195.md`** (ca `LISTA_CYBERDATE_S181.md` §1: fișiere, sursa în Windows, octeți, SHA-256); raportul `docs/rapoarte/<data>_<ora>_S195_pachet_noapte_fara_bucati.md`; coada `gata`; commit + push. Codul nu se schimbă, deci ajunge pytest-ul de la S194 (1744 / 1) dacă `git diff` pe cod e gol — scrii asta.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; pachetul S181 neatins; nimic șters; **nu copiezi nimic pe `CYBERDATE` sau pe stick** — ca la S181, copierea o face centrul, după „da”-ul lui Adrian (cel din 13 dec acoperă doar fișierele S181).
-- raport: docs/rapoarte/<data>_<ora>_S195_pachet_noapte_fara_bucati.md
+- raport: docs/rapoarte/2026-12-15_1731_S195_pachet_noapte_fara_bucati.md
 
 ### S196 — NOAPTEA 15→16 dec (rezerva C-196): referința FĂRĂ bucăți la **608 min**, sămânța 1163 — perechea din Windows pentru nopțile lungi din OS
 - stare: **aprobat** (supraveghetor, 15 dec 2026 17:15)

@@ -254,6 +254,48 @@ Valorile S184: română 1,2756, `examen_bpb` 0,4324, cod 0,8987, numere 0,5049, 
 de la S176; la 2 h fără bucăți zgomotul de sămânță a ieșit 0,0082 (S183) — dacă Adrian schimbă marja la 2 h, aceeași
 întrebare se pune și aici.
 
+## Noapte fără bucăți, pachetul S195 (15 dec 2026, pentru 1.7)
+
+Cerut de centru (hub `COMENZI.md` C-201, „17:10 — DA pentru S195”, doar procesor). **Noaptea 1.7 din OS pornește din
+acest pachet și se compară cu `S184_R0_t304_s1163`** (prag română ≤ 1,2818, tabelul de mai sus). Placa n-a fost atinsă:
+ferestrele și rețeta s-au făcut cu `--fara-start`, iar startul e **fișierul S181, copiat neschimbat** — S181 și S184 au
+aceeași sămânță (1163), aceeași rețetă 0 și același model (12 straturi, 12 capete, 768, context 512, `bpe_16384`); între
+`rezultat.json` S181 și S184 diferă doar cei 4 timpi + `iesire` (și urma lor în `setari_model`: `incalzire_secunde`,
+`racire_secunde`), deci greutățile de la pasul 0 sunt aceleași.
+
+| dosar (`C:\Kronos\cyberspace\lucru\pachet_os\…`) | sămânța | rularea din Windows | minute | pași în pachet | ferestre |
+|---|---|---|---:|---:|---:|
+| `S184_R0_t304_s1163_start\` | 1163 | `lucru/laborator/S184_R0_t304_s1163` (55.876 pași, toți pe „simboluri”) | 304 | 72.819 (1,3 × 56.014, cea mai lungă din S184 / S188 / S189 / S194) | 1.747.656 |
+
+Comanda (15 dec ~17:30, pe procesor):
+
+```
+python -X utf8 unelte/pachet_os.py --fara-start --din-rulare lucru/laborator/S184_R0_t304_s1163 \
+    --rulari-referinta lucru/laborator/S184_R0_t304_s1163 lucru/laborator/S188_R0_t304_s1164 \
+    lucru/laborator/S189_R0_t304_s1165 lucru/laborator/S194_R0_t304_s1166 \
+    --iesire lucru/pachet_os/S184_R0_t304_s1163_fara_start
+```
+
+apoi `FORMAT.md`, `ferestre.bin`, `reteta.json` copiate neschimbate în `S184_R0_t304_s1163_start\`, plus
+`start_f32.kgr` din `S181_R0_t152_s1163_start\` (scriptul `lucru/cascada/S195_proba/s195.py`). Sumele:
+
+```
+S184_R0_t304_s1163_start:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+e32703d920ac695b145ce7e331fa0735977288d4cd6f8caa79eb6c799922b5db  ferestre.bin
+86a81da372f8e8f959274b15b6a4fa412afe4176a7ce200998ca0b3ee142d3d0  reteta.json
+e1207b7e65a5ee8e9b37c1ea0b2c61245bee51bde473323c000dff73f9e292bf  start_f32.kgr
+```
+
+**De știut:** `reteta.json` are `"start": null` (făcută cu `--fara-start`) și n-a fost editată de mână. Startul e
+`start_f32.kgr` din S181: în el, „sursa” și setările spun 152 min (rularea S181), dar greutățile sunt cele de la pasul 0,
+aceleași pentru S184. Verificatorul OS-ului nu citește `"start"`. Rețeta: `faze.buget_secunde` 18.240,
+`faze.bucati_secunde` 0, `k_bucata` 1; `argumente` = cele din `rezultat.json` S184 (nicio diferență). Primele
+36.446 × 24 = 874.704 ferestre sunt identice cu cele din pachetul S181 (aceeași sămânță, aceeași tragere); numărătoarea
+pe grupe la pasul 55.876 = cea scrisă de rularea S184. Pachetele vechi (S181 etc.) neatinse; dosarul intermediar
+`S184_R0_t304_s1163_fara_start\` rămâne pe disc (nu se copiază). Lista pentru `CYBERDATE`:
+`docs/integrare_kronos/LISTA_CYBERDATE_S195.md`.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).
