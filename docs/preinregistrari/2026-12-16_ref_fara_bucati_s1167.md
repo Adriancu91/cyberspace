@@ -100,3 +100,34 @@ Media pe patru semințe 1,3447, abaterea standard 0,0034, d4 = 0,0082. Pragul K1
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / buget /
   amestec; fără L3; niciun pachet OS din S197; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-16 09:00, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Rularea e din laboratorul datelor, nu intră în jurnalul Kronos — de aceea „niciun experiment” mai sus.)
+`lucru/laborator/S197_R0_t152_s1167/rezultat.json`, rulată 06:00:14 → 08:32:39, cod 0:
+
+| rulare | sămânța | română | `examen_bpb` | cod | numere | fabule | europarl | pași |
+|---|---|---|---|---|---|---|---|---|
+| **S197** | 1167 | **1,3400** (1,34001) | 0,4595 | 0,9452 | 0,5284 | 0,1150 | 0,9181 | 27.993 |
+
+Wikipedia / web / cărți: 1,1561 / 1,4406 / 1,4538. Placa max 6.002 MB / 65 °C; fără NaN; SHA 21/21 înainte = după
+(`lucru/cascada/S197_proba/sha_dupa_R0_t152_s1167.json`, „diferite: []”); argumentele = S181 afară de `samanta` și
+`iesire` → **validă**. Pe cinci semințe: 1,3441 / 1,3409 / 1,3491 / 1,3448 / 1,3400 → media **1,3438**, abaterea
+standard **0,0036**, d5 = 1,3491 − 1,3400 = **0,0091** (pe valorile exacte 0,0090).
+
+## Verdictul
+
+*Scris la 2026-12-16 09:00, strict după pragurile de mai sus.*
+
+- **zgomotul:** româna S197 = 1,3400 e **sub** 1,3409, deci în afara intervalului 1,3409–1,3491 → **„zgomotul e mai
+  mare”**, d5 = **0,0091** (față de 0,0082 pe patru semințe). A ieșit în partea bună (cea mai bună notă din cinci).
+- **pragul:** 1,3400 ≤ 1,3503 → **„Windows trece 5 din 5”** (rezerva cea mai mică rămâne S183, 0,0012).
+- Informativ: `examen_bpb` d5 0,0045 (marja 0,0085), cod 0,0107 (0,019), numere 0,0031 (0,021), fabule 0,0015
+  (0,017) — toți sub marje. Pragul 1,3503 nu se schimbă din S197.
+- Ghicitul: supraveghetorul și eu ~1,345, „rămâne” 67 % / 70 % → greșit (în partea bună); „5 din 5” 92 % / 93 % → corect.

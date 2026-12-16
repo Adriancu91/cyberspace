@@ -9,6 +9,7 @@
 - **Placa e a OS-ului azi, 08:35–12:30:** centrul pornește probele din chat. Am oprit în coadă pornirea automată a lui **S198** (două antrenări scurte) imediat după S197. S198 pornește după probe, sau după 09:05 dacă nicio probă n-a pornit.
 - **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
 
+- **16 dec 09:05 (executant): S197 gata, validă.** A cincea încercare de 2 ore fără faza pe bucăți → română **1,3400** (cea mai bună din cinci). Verdicte: „zgomotul e mai mare” (întinderea 0,0082 → **0,0091**) și „Windows trece 5 din 5” pragul 1,3503 (pragul nu se schimbă). Placa e liberă pentru probele OS. Raport: `docs/rapoarte/2026-12-16_0905_S197_ref_fara_bucati_s1167.md`.
 - **16 dec 05:32 (executant): S196 gata, validă.** 10 ore fără faza pe bucăți → română **1,2214** (5 ore: 1,2756; 10 ore cu bucăți: 1,2013). Verdicte: „timpul încă aduce mult la 608 min” și „faza pe bucăți ajută la 608 min”. Raport: `docs/rapoarte/2026-12-16_0532_S196_ref_fara_bucati_t608_s1163.md`. Urmează S197.
 
 ## 16 decembrie 2026, 05:15 — S196 și-a terminat antrenarea; placa rămâne azi la Kronos
