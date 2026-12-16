@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 11:15 — OS-ul și-a calculat singur notele lui Kronos; acum rulează proba hotărâtoare de 2 ore
+
+- **S197 — GATA, verificată de mine din raport:** a cincea încercare de 2 ore a dat la română **1,3400** (mai mic = mai bine), cea mai bună dintre cele cinci. Windows trece pragul de **1,3503** de 5 ori din 5. Diferența dintre încercări a crescut puțin, de la 0,0082 la **0,0091**; pragul tău rămâne neschimbat. 1744 de teste trec.
+- **OS-ul:** cele trei probe de dimineață au trecut, spune centrul. Printre ele, OS-ul a calculat singur notele lui Kronos pe un model antrenat în el. **Acum rulează proba 1.6** (antrenarea de 2 ore în OS); placa e a OS-ului până pe la **14:15**.
+- **Am pus două sarcini scurte, fără placă:** **S200** notează modelul din proba 1.6 și spune dacă trece pragul tău; **S199** verifică dacă Windows dă aceleași note ca OS-ul pe același model. Amândouă așteaptă ca centrul să aducă fișierele în Windows; i-am cerut asta.
+- **După OS:** S198 (două antrenări scurte), cu ultima pornire la 15:45. Ce rulează la noapte hotărăsc la 17:15.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 08:15 — S196 verificată: 10 ore dau clar mai mult decât 5; placa trece acum la OS
 
 - **S196 — GATA, verificată de mine din cifre:** rulare curată (6.015 MB / 65 °C, fără erori). Fără faza „pe bucăți”, ca în OS, nota la română (mai mică = mai bine) e **1,2214** după 10 ore, față de 1,2756 după 5 ore. Cu faza „pe bucăți”, tot la 10 ore, era 1,2013, deci faza asta încă ajută. E o singură încercare.
@@ -160,10 +168,3 @@
 - **Planul tău nou (`PLAN-OS.md`, C-198):** pașii lui Kronos sunt 1.3 → 1.8 → 1.9 → 3.7. Am pus în coadă **S186** (lista exactă a fișierelor și a sumelor pentru discul OS, pasul 1.3) și **S187** (descrierea pasului „pe bucăți” pentru OS, pasul 1.9). Amândouă sunt doar documente, pe procesor; nu se copiază nimic pe discul OS fără „da”-ul tău.
 - **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Raportul de dimineață e la locul lui; testele trec (1730).
 - **Aștept de la tine:** nimic urgent. Când vrei: „da” pentru copierea pachetului S181 pe discul OS (DK din plan; lista exactă vine azi, din S186), pragul OS „fără bucăți” la 2 h (după S185) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 13 decembrie 2026, 05:15 — Noaptea OS-ului s-a oprit fără raport; la Kronos totul e în ordine
-
-- **Noaptea în OS (treapta 4):** a mers normal până la 02:41 (66 °C, fără erori), apoi s-a oprit **fără să scrie raportul final**. Centrul crede că a ajuns aproape de capăt și s-a oprit la scriere; OS-ul are de găsit cauza (cererile sunt în centru). Nu e o problemă a lui Kronos și nu ai nimic de făcut acum.
-- **Pentru Kronos:** fără raportul nopții nu putem încă compara OS-ul cu pragul de noapte (română ≤ 1,2818). Așteptăm.
-- **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Placa e liberă de la ~04:15.
-- **Aștept de la tine:** nimic urgent. Când vrei: pragul OS „fără bucăți” la 2 h (poți aștepta S185) și „da”/„nu” la textul despre placă (nr. 6).
