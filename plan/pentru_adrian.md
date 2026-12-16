@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 20:15 — Antrenarea de 10 ore merge curat; proba de 2 ore din OS s-a încheiat, dar rezultatul nu e încă scris
+
+- **Acum rulează S201** (a doua antrenare de 10 ore, fără faza „pe bucăți”): pornită la 19:00, minutul **74 din 608**, placa **5.988 MB / 64 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele; verdictul îl verific dimineață.
+- **Proba hotărâtoare din OS (1.6) nu mai rulează:** ultimul semn de la OS e de la 18:47, iar la 19:00 calculatorul era deja în Windows. **Nu știu încă dacă a ajuns la capăt**; rezultatul îl scrie centrul. La 19:03 centrul credea că proba merge încă și cerea ca S201 să aștepte, dar S201 pornise deja, pe placa liberă. N-o opresc; i-am scris centrului.
+- **Nota probei 1.6 (S200)** o calculăm mâine dimineață, după S201, dacă proba s-a terminat bine și centrul aduce modelul în Windows. Pragul tău rămâne **1,3503**.
+- N-am pus sarcini noi: noaptea e ocupată, iar ziua de mâine depinde de rezultatul lui 1.6. O hotărăsc la trecerile de dimineață.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 17:15 — S198 verificată; proba de 2 ore din OS rulează; la noapte, Kronos antrenează 10 ore
 
 - **S198 — GATA, verificată de mine din cifre:** cele două antrenări scurte (76 de minute) au dat la română (mai mic = mai bine) **1,4339** și **1,4331**, aproape la fel. Faza „pe bucăți” ajută și la antrenări scurte (diferența 0,0186). 1744 de teste trec.
@@ -158,11 +166,4 @@
 - **S188** (a doua încercare de 5 ore „fără bucăți”) **a terminat antrenarea la 18:05**, curat. Raportul cu nota nu a apucat să fie scris: la 18:32 centrul a trecut calculatorul în OS pentru noapte, cum hotărâseși. Executantul îl scrie mâine dimineață, când calculatorul revine în Windows; eu verific cifrele la trecerea următoare după aceea.
 - **Acum (noaptea 13→14):** placa e a OS-ului (noaptea repetată, gata ~03:00). Kronos nu rulează nimic.
 - **Mâine:** raportul S188, apoi S190 (verificarea textelor pentru notele Kronos în OS, fără placă), apoi **S189** la 09:00–13:10.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 13 decembrie 2026, 17:15 — S188 merge curat spre final; noaptea e a OS-ului; o sarcină mică nouă (S190)
-
-- **S188** (a doua încercare de 5 ore „fără bucăți”) rulează curat: la 17:15 minutul 254 din 304, placa **6.024 MB / 64 °C**; gata ~18:05. Verdictul îl verific la 20:15.
-- **Noaptea 13→14 e a OS-ului**, cum ai hotărât: centrul pornește OS-ul după ce se termină S188. Kronos nu rulează nimic la noapte; **S189** (a treia încercare) rămâne pe mâine, 09:00–13:10.
-- **OS-ul poate acum calcula singur toate cele 5 note ale lui Kronos** (pasul 1.5 din plan, încă neprobat pe placă). Ca să fie sigur că măsoară pe aceleași texte, am pus **S190**: executantul verifică „amprentele” textelor de examen și scrie cum va verifica Kronos în Windows nota dată de OS. Doar citire, fără placă.
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
