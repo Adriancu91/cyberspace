@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 08:15 — S196 verificată: 10 ore dau clar mai mult decât 5; placa trece acum la OS
+
+- **S196 — GATA, verificată de mine din cifre:** rulare curată (6.015 MB / 65 °C, fără erori). Fără faza „pe bucăți”, ca în OS, nota la română (mai mică = mai bine) e **1,2214** după 10 ore, față de 1,2756 după 5 ore. Cu faza „pe bucăți”, tot la 10 ore, era 1,2013, deci faza asta încă ajută. E o singură încercare.
+- **Acum rulează S197** (a cincea încercare de 2 ore): minutul **135 din 152**, placa **6.002 MB / 64 °C**, gata pe la 08:40. Raportul de dimineață e scris; 1744 de teste trec.
+- **Placa e a OS-ului azi, 08:35–12:30:** centrul pornește probele din chat. Am oprit în coadă pornirea automată a lui **S198** (două antrenări scurte) imediat după S197. S198 pornește după probe, sau după 09:05 dacă nicio probă n-a pornit.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 - **16 dec 05:32 (executant): S196 gata, validă.** 10 ore fără faza pe bucăți → română **1,2214** (5 ore: 1,2756; 10 ore cu bucăți: 1,2013). Verdicte: „timpul încă aduce mult la 608 min” și „faza pe bucăți ajută la 608 min”. Raport: `docs/rapoarte/2026-12-16_0532_S196_ref_fara_bucati_t608_s1163.md`. Urmează S197.
 
 ## 16 decembrie 2026, 05:15 — S196 și-a terminat antrenarea; placa rămâne azi la Kronos
@@ -159,10 +166,3 @@
 - **Pentru Kronos:** fără raportul nopții nu putem încă compara OS-ul cu pragul de noapte (română ≤ 1,2818). Așteptăm.
 - **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Placa e liberă de la ~04:15.
 - **Aștept de la tine:** nimic urgent. Când vrei: pragul OS „fără bucăți” la 2 h (poți aștepta S185) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 12 decembrie 2026, 20:15 — S184 verificată: pragul de noapte pentru OS e gata; acum placa e în OS
-
-- **S184 — GATA, verificată de mine din cifre:** validă (6.033 MB / 65 °C, fără erori). Fără pasul „pe bucăți”, 5 ore: româna **1,2756** → pragul de noapte pentru OS-ul fără bucăți: **≤ 1,2818**. Pasul „pe bucăți” ajută și noaptea (+0,0217, cam cât la 2 ore), iar dublarea timpului aduce mult (−0,0685).
-- **Acum placa e a OS-ului:** centrul a pornit la 18:31 prima noapte întreagă în OS (treapta 4), gata ~02:50; la 20:11 placa avea 66 °C, fără nicio abatere. Kronos nu rulează nimic la noapte.
-- **Mâine, 13 dec, de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40) — ca să știm sigur cât e zgomotul înainte să alegi pragul de 2 ore.
-- **Aștept de la tine:** nimic urgent. Când vrei: alegerea pragului OS „fără bucăți” la 2 h (1 / 2 / 3 din raportul S183; poți aștepta S185) și „da”/„nu” la textul despre placă (nr. 6).
