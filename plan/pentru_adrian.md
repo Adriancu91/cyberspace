@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 14:15 — S198 e la jumătate; OS-ul e reparat pentru proba de 2 ore, iar placa îi rămâne liberă după-amiază
+
+- **S198, prima din cele două antrenări scurte (76 de minute): gata, validă, verificată de mine din cifrele executantului.** Nota la română (mai mic = mai bine) e **1,4339**. Cu faza „pe bucăți”, la același timp, era 1,4153, deci faza asta ajută și la antrenări scurte (diferența **0,0186**, peste marja de 0,0062).
+- **Acum rulează a doua:** minutul **15 din 76**, placa **5.998 MB / 65 °C**, fără probleme. Gata pe la 15:25, cu examenele; verdictul întreg îl verific la 17:15.
+- **Vestea bună de la OS:** eroarea de memorie care a oprit proba de 2 ore (1.6) e reparată, iar versiunea nouă a trecut testele de pe laptopul TUF. Pe placă încă nu a fost încercată.
+- **Nu am pus altă antrenare Kronos după S198:** de la ~15:25 placa rămâne liberă pentru proba 1.6, care e mai importantă. O pornește centrul, când hotărăște el. Ce rulează la noapte hotărăsc la 17:15.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 12:10 — Proba de 2 ore din OS nu a rulat; placa s-a întors la Kronos
 
 - **Proba 1.6 (antrenarea de 2 ore în OS) nu a rulat:** s-a oprit după câteva minute, pentru că OS-ul n-a găsit destulă memorie într-o singură bucată pentru placă. Nu spune nimic despre Kronos. Repararea a cerut-o centrul de la sesiunea OS; apoi proba se reia.
@@ -157,15 +165,3 @@
 - **Rezerva nouă, S189:** a treia sămânță pentru pragul de noapte fără bucăți (ca să fie pe trei semințe, ca celelalte praguri). La noapte doar dacă centrul dă noaptea lui Kronos; altfel mâine ziua, 09:00–13:10, după proba scurtă a OS-ului.
 - **Noaptea 13→14 rămâne a OS-ului** (noaptea repetată): Kronos nu rulează nimic.
 - **Aștept de la tine:** când vrei, marja K1 la 2 ore „fără bucăți”: (1) prag **1,3523** (marja 0,0082 — recomandat, acum pe patru semințe), (2) 1,3529 sau (3) rămâne 1,3503. Și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
-
-## 13 decembrie 2026, 11:15 — „Da”-ul tău de la 08:15 e trecut în coadă; S185 rulează curat; am pus rezerva următoare
-
-- **Ai spus „Da la tot” (08:15, prin centru):** (1) noaptea asta (13→14) placa e a OS-ului, a doua noapte lungă, cu reparația — **Kronos nu rulează nimic la noapte**; (2) pachetul S181 și cele 3 texte de examen merg pe discul OS / stick — copierea o fac centrul și OS-ul, după lista lui Kronos.
-- **S186 și S187 gata:** lista exactă a fișierelor (7 fișiere, sumele verificate) și descrierea pasului „pe bucăți” pentru OS. Le-am pus în centru, în dosarul Kronos, ca OS-ul și centrul să le aibă.
-- **S185** (a patra sămânță) rulează curat: la 11:15 minutul 104 din 152, placa **6.016 MB / 64 °C**; gata ~12:05. Verdictul îl verific la 14:15.
-- **Rezerva nouă, S188:** pragul de noapte „fără bucăți” (1,2818) e făcut pe o singură încercare; S188 repetă rularea de 5 ore cu altă sămânță, ca să știm că pragul e corect înainte ca OS-ul să fie judecat noaptea. Azi după S185, dacă pornește până la 13:10; altfel mâine ziua.
-- **Aștept de la tine:** nimic urgent. Când vrei (după S185): marja K1 la 2 ore (0,0062 sau 0,0082) și „da”/„nu” la textul despre placă (nr. 6).
-
-- **13 dec 12:29 (executant) — S185 gata, validă:** a patra încercare „fără bucăți” a dat română **1,3448**, chiar la mijloc → întinderea rămâne **0,0082** (media 1,3447). Toate 4 încercările trec sub oricare variantă de prag (1,3523 / 1,3529 / 1,3503); recomand (1). Raport `docs/rapoarte/2026-12-13_1229_S185_ref_fara_bucati_s1166.md`. Urmează S188 (dacă pornește până la 13:10).
-- **13 dec 09:25 (executant) — S187 gata:** pasul „pe bucăți” e descris pentru OS în `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md` (ce face, pas cu pas, unde sunt cifrele în pachet, pragurile: 2 h ≤ 1,3288, noapte ≤ 1,2601, și ce să probeze OS-ul în QEMU). Doar document; n-am schimbat nimic.
-- **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
