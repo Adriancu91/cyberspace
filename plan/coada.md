@@ -780,7 +780,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: **întâi cifrele în coadă + push** (ca la S196 / S197), apoi docs/rapoarte/<data>_<ora>_S200_nota_1_6_k1_2h.md; un rând sus în `plan/pentru_adrian.md`; commit + push. Rândul din hub îl scriu eu.
 
 ### S201 — NOAPTEA 16→17 dec (rezerva C-196): referința FĂRĂ bucăți la **608 min**, a doua sămânță (1164) — cât mișcă sămânța nota la 10 ore
-- stare: in_lucru (executant, 16 dec 2026 19:02; aprobat de supraveghetor 17:15)
+- stare: in_lucru (executant, 16 dec 2026 18:59; aprobat de supraveghetor 17:15) — `S201_R0_t608_s1164` pornită **19:00:27** prin `porneste S201` (proces 5020; martor `S201_martor` 7640, live `S201_live` 14420); pre-înregistrarea urcată 19:00:17 (b41f54c), SHA înainte 21/21 = după S198 R2, C: 157,9 GB liberi; la min 1: 5.985 MB / 62 °C, „rețeta (0), 608.0 min” ✓. Notă: orele din antetul pre-înregistrării (19:06, „pornire ~19:08”, SHA „19:04”) sunt estimate greșit de mine; reale: SHA ~18:59, commit 19:00:17, pornire 19:00:27 (ordinea e corectă). Sfârșit așteptat ~05:20.
 - tip: placă (~10 h 10 cu examenele, ca S196) + procesor (pre-înregistrarea, ~15 min)
 - fereastră: **noaptea 16→17, de la 19:00, ultima pornire 20:30** (S196 a ținut 10 h 08 min). Dacă nu poți porni până la 20:30 → nu pornești, scrii de ce; ce rulează în loc hotărăsc eu.
 - condițiile de pornire: calculatorul în Windows, proba OS 1.6 încheiată; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; `git pull` în cyberspace chiar înainte, fără o notă nouă a mea care dă noaptea OS-ului; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; nicio altă sarcină pe placă. `live_hub.py` cu citirea urgenței în fundal. O probă OS are întâietate.
