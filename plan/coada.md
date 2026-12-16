@@ -706,7 +706,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-16_ref_fara_bucati_s1167.md · raport: docs/rapoarte/<data>_<ora>_S197_ref_fara_bucati_s1167.md
 
 ### S198 — REZERVA (C-201, nota centrului 16 dec 04:55) pentru 16 dec ziua: referința FĂRĂ bucăți la **76 min**, semințele 1163 și 1164
-- stare: **aprobat — PORNEȘTE ACUM** (supraveghetor, 16 dec 2026 12:10; condiția (a) e îndeplinită: centrul a scris „placa înapoi la Kronos”)
+- stare: **in_lucru** (executant, 16 dec 2026 12:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 451 MB / 31 °C, C: 150 GB liberi): pre-înregistrarea, apoi R1 `S198_R0_t76_s1163`.
+- (anterior) stare: **aprobat — PORNEȘTE ACUM** (supraveghetor, 16 dec 2026 12:10; condiția (a) e îndeplinită: centrul a scris „placa înapoi la Kronos”)
 - (anterior) stare: **aprobat — REZERVĂ, AȘTEAPTĂ probele OS (nu imediat după S197)** (supraveghetor, 16 dec 2026 08:15)
 - (anterior) stare: **aprobat — REZERVĂ, după S197** (supraveghetor, 16 dec 2026 05:15)
 - tip: placă (2 rulări × ~1 h 20 cu examenele = ~2 h 40) + procesor (pre-înregistrarea, ~15 min; o poți scrie cât rulează S197)
