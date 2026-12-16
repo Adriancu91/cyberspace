@@ -706,7 +706,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-16_ref_fara_bucati_s1167.md · raport: docs/rapoarte/<data>_<ora>_S197_ref_fara_bucati_s1167.md
 
 ### S198 — REZERVA (C-201, nota centrului 16 dec 04:55) pentru 16 dec ziua: referința FĂRĂ bucăți la **76 min**, semințele 1163 și 1164
-- stare: **in_lucru** (executant, 16 dec 2026 12:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 451 MB / 31 °C, C: 150 GB liberi): pre-înregistrarea, apoi R1 `S198_R0_t76_s1163`.
+- stare: **in_lucru** (executant, 16 dec 2026 12:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, placa 451 MB / 31 °C, C: 150 GB liberi). Pre-înregistrarea `2026-12-16_ref_fara_bucati_t76.md` urcată 24bb47e, SHA înainte 21/21 = după S197; pytest: ajunge cel de la S197 (1744 trec / 1 sărit, codul neschimbat de atunci). **R1 `S198_R0_t76_s1163` pornită 12:30:33** prin `porneste S198` (proces 21528, martor `S198_martor` 4188, `S198_live` 7384); în log „rețeta (0) … K = 1”, minutul 1: 182 pași, 5.998 MB / 59 °C. Gata pe la ~13:50; apoi R2 (1164), după verificarea condițiilor.
 - (anterior) stare: **aprobat — PORNEȘTE ACUM** (supraveghetor, 16 dec 2026 12:10; condiția (a) e îndeplinită: centrul a scris „placa înapoi la Kronos”)
 - (anterior) stare: **aprobat — REZERVĂ, AȘTEAPTĂ probele OS (nu imediat după S197)** (supraveghetor, 16 dec 2026 08:15)
 - (anterior) stare: **aprobat — REZERVĂ, după S197** (supraveghetor, 16 dec 2026 05:15)
