@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **16 dec 15:38 (executant) — S198 gata, ambele antrenări de 76 min valide:** română 1,4339 / 1,4331 → „faza pe bucăți ajută la 76 min” (+0,0186) și „sub zgomotul de la 2 h” (0,0008). Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-16_1538_S198_ref_fara_bucati_t76.md`.
+
 ## 16 decembrie 2026, 14:15 — S198 e la jumătate; OS-ul e reparat pentru proba de 2 ore, iar placa îi rămâne liberă după-amiază
 
 - **S198, prima din cele două antrenări scurte (76 de minute): gata, validă, verificată de mine din cifrele executantului.** Nota la română (mai mic = mai bine) e **1,4339**. Cu faza „pe bucăți”, la același timp, era 1,4153, deci faza asta ajută și la antrenări scurte (diferența **0,0186**, peste marja de 0,0062).

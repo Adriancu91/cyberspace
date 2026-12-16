@@ -111,3 +111,32 @@ Fără bucăți, câștigul la dublare: 152 → 304 −0,0685; 304 → 608 −0,
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio schimbare în unelte; nicio altă rată / amestec /
   sămânță; fără L3; niciun pachet OS din S198; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-16 15:29, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Rulările din laborator nu intră în jurnalul Kronos, de aceea „niciun experiment”; cifrele de mai jos sunt din
+`lucru/laborator/S198_R0_t76_s1163/rezultat.json` și `lucru/laborator/S198_R0_t76_s1164/rezultat.json`.)
+
+| rulare | sămânța | română | wiki / web / cărți | examen_bpb | cod | numere | fabule | europarl | pași | placa |
+|---|---|---|---|---|---|---|---|---|---|---|
+| R1 S198_R0_t76_s1163 | 1163 | 1,4339 | 1,2614 / 1,5375 / 1,5293 | 0,5068 | 1,0246 | 0,5669 | 0,1334 | 1,0348 | 13.958 | 5.998 MB / 65 °C |
+| R2 S198_R0_t76_s1164 | 1164 | 1,4331 | 1,2552 / 1,5358 / 1,5366 | 0,5036 | 1,0238 | 0,5652 | 0,1325 | 1,0401 | 13.970 | 5.998 MB / 65 °C |
+
+Ambele valide: cod 0, fără NaN, sub 83 °C și 7.000 MB, SHA 21/21 identic după fiecare, pașii în 13.317–14.718,
+argumentele = S181 afară de cei 4 timpi, sămânță și `iesire`. Rulate 12:30–13:47 și 14:00–15:16.
+
+## Verdictul
+
+- **bucățile la 76 min:** b = 1,4339 − 1,4153 = **+0,0186 > +0,0062** → **„faza pe bucăți ajută la 76 min”**
+  (așteptarea mea, 93 %, confirmată; b mai mic decât ghicisem, +0,020–0,030).
+- **zgomotul:** d2 = |1,43391 − 1,43306| = **0,0008 ≤ 0,0082** → **„sub zgomotul de la 2 h”** (așteptarea mea, 80 %,
+  confirmată).
+- Informativ: curba fără bucăți pe 1163: 1,4339 → 1,3441 → 1,2756 → 1,2214 (−0,0898 / −0,0685 / −0,0542 la fiecare
+  dublare; ghicisem −0,096 la prima). Media pe două semințe la 76 min: 1,4335. Ghicitul pentru română (~1,440) a fost
+  bun în bandă. Nu fixează niciun prag K1; 1,3503 și 1,2818 rămân neschimbate.
