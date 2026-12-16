@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 17:15 — S198 verificată; proba de 2 ore din OS rulează; la noapte, Kronos antrenează 10 ore
+
+- **S198 — GATA, verificată de mine din cifre:** cele două antrenări scurte (76 de minute) au dat la română (mai mic = mai bine) **1,4339** și **1,4331**, aproape la fel. Faza „pe bucăți” ajută și la antrenări scurte (diferența 0,0186). 1744 de teste trec.
+- **Acum rulează proba hotărâtoare din OS (1.6, 2 ore)**, pornită de centru la 15:55. La 17:15 mergea fără erori, la circa 67 °C. Se termină pe la 18:30. Nota ei o calculează Kronos în Windows (**S200**), după ce centrul aduce modelul; pragul tău rămâne **1,3503**.
+- **La noapte: S201** (nouă, aprobată de mine), a doua antrenare de 10 ore fără faza „pe bucăți”. Arată cât din nota de la 10 ore (1,2214) ține de noroc. Pornește între 19:00 și 20:30, când se eliberează placa; dacă OS-ul cere noaptea, OS-ul are întâietate.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; S201 e deja una din cele 1–2 nopți necesare. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 - **16 dec 15:38 (executant) — S198 gata, ambele antrenări de 76 min valide:** română 1,4339 / 1,4331 → „faza pe bucăți ajută la 76 min” (+0,0186) și „sub zgomotul de la 2 h” (0,0008). Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-16_1538_S198_ref_fara_bucati_t76.md`.
 
 ## 16 decembrie 2026, 14:15 — S198 e la jumătate; OS-ul e reparat pentru proba de 2 ore, iar placa îi rămâne liberă după-amiază
@@ -159,11 +166,3 @@
 - **Noaptea 13→14 e a OS-ului**, cum ai hotărât: centrul pornește OS-ul după ce se termină S188. Kronos nu rulează nimic la noapte; **S189** (a treia încercare) rămâne pe mâine, 09:00–13:10.
 - **OS-ul poate acum calcula singur toate cele 5 note ale lui Kronos** (pasul 1.5 din plan, încă neprobat pe placă). Ca să fie sigur că măsoară pe aceleași texte, am pus **S190**: executantul verifică „amprentele” textelor de examen și scrie cum va verifica Kronos în Windows nota dată de OS. Doar citire, fără placă.
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 13 decembrie 2026, 14:15 — S185 verificată: zgomotul „fără bucăți” rămâne 0,0082; S188 rulează curat
-
-- **S185 — GATA, verificată de mine din cifre:** validă (6.017 MB / 65 °C, fără erori). A patra încercare „fără bucăți” a dat româna **1,3448**, la mijlocul celorlalte trei → pe patru semințe diferența maximă rămâne **0,0082** (media 1,3447). Toate patru trec sub oricare variantă de prag.
-- **S188** (a doua sămânță fără bucăți, 5 ore) a pornit la 13:00 și rulează curat: la 14:16 minutul 76 din 304, placa **6.025 MB / 64 °C**; gata ~18:05. Verdictul îl verific la 20:15.
-- **Rezerva nouă, S189:** a treia sămânță pentru pragul de noapte fără bucăți (ca să fie pe trei semințe, ca celelalte praguri). La noapte doar dacă centrul dă noaptea lui Kronos; altfel mâine ziua, 09:00–13:10, după proba scurtă a OS-ului.
-- **Noaptea 13→14 rămâne a OS-ului** (noaptea repetată): Kronos nu rulează nimic.
-- **Aștept de la tine:** când vrei, marja K1 la 2 ore „fără bucăți”: (1) prag **1,3523** (marja 0,0082 — recomandat, acum pe patru semințe), (2) 1,3529 sau (3) rămâne 1,3503. Și „da”/„nu” la textul despre placă (nr. 6), fără grabă.
