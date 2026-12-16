@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **16 dec 05:32 (executant): S196 gata, validă.** 10 ore fără faza pe bucăți → română **1,2214** (5 ore: 1,2756; 10 ore cu bucăți: 1,2013). Verdicte: „timpul încă aduce mult la 608 min” și „faza pe bucăți ajută la 608 min”. Raport: `docs/rapoarte/2026-12-16_0532_S196_ref_fara_bucati_t608_s1163.md`. Urmează S197.
+
 ## 16 decembrie 2026, 05:15 — S196 și-a terminat antrenarea; placa rămâne azi la Kronos
 
 - **S196** (10 ore, fără faza „pe bucăți”) a terminat antrenarea la 05:08, în parametri: **112.193 de pași**, placa **5.985 MB / 65 °C**. Nota de la examen nu era încă urcată la 05:20; verdictul îl verific la 08:15.
