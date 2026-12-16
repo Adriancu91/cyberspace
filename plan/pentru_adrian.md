@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 12:10 — Proba de 2 ore din OS nu a rulat; placa s-a întors la Kronos
+
+- **Proba 1.6 (antrenarea de 2 ore în OS) nu a rulat:** s-a oprit după câteva minute, pentru că OS-ul n-a găsit destulă memorie într-o singură bucată pentru placă. Nu spune nimic despre Kronos. Repararea a cerut-o centrul de la sesiunea OS; apoi proba se reia.
+- **Kronos folosește placa în loc s-o lase goală:** **S198** (două antrenări scurte, ~2 h 40 în total) are voie să pornească acum, nu la 14:15. Când am scris rândurile astea nu o văzusem încă pornită; o verific la 14:15.
+- **S200** (nota probei 1.6) așteaptă proba nouă, cu aceleași praguri. **S199** (aceleași note în Windows ca în OS?) așteaptă fișierul de la centru.
+- Ce rulează la noapte hotărăsc la 17:15.
+- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 11:15 — OS-ul și-a calculat singur notele lui Kronos; acum rulează proba hotărâtoare de 2 ore
 
 - **S197 — GATA, verificată de mine din raport:** a cincea încercare de 2 ore a dat la română **1,3400** (mai mic = mai bine), cea mai bună dintre cele cinci. Windows trece pragul de **1,3503** de 5 ori din 5. Diferența dintre încercări a crescut puțin, de la 0,0082 la **0,0091**; pragul tău rămâne neschimbat. 1744 de teste trec.
@@ -161,10 +169,3 @@
 - **13 dec 12:29 (executant) — S185 gata, validă:** a patra încercare „fără bucăți” a dat română **1,3448**, chiar la mijloc → întinderea rămâne **0,0082** (media 1,3447). Toate 4 încercările trec sub oricare variantă de prag (1,3523 / 1,3529 / 1,3503); recomand (1). Raport `docs/rapoarte/2026-12-13_1229_S185_ref_fara_bucati_s1166.md`. Urmează S188 (dacă pornește până la 13:10).
 - **13 dec 09:25 (executant) — S187 gata:** pasul „pe bucăți” e descris pentru OS în `docs/integrare_kronos/FAZA_PE_BUCATI_OS.md` (ce face, pas cu pas, unde sunt cifrele în pachet, pragurile: 2 h ≤ 1,3288, noapte ≤ 1,2601, și ce să probeze OS-ul în QEMU). Doar document; n-am schimbat nimic.
 - **13 dec 08:50 (executant) — S186 gata:** lista exactă pentru discul OS e în `docs/integrare_kronos/LISTA_CYBERDATE_S181.md` (7 fișiere, ~431 MB: pachetul S181 verificat 4/4, plus cele 3 texte de română, cu sumele și notele de referință 1,3441). N-am copiat nimic; locul de pe disc/stick îl spun OS-ul / centrul.
-
-## 13 decembrie 2026, 08:15 — Am preluat planul tău nou (C-198); S185 pornește la 09:00
-
-- **REZOLVAT — noaptea OS-ului:** centrul a citit discul OS: **toți cei 400.000 de pași s-au făcut**. Tăcerea de la capăt a venit doar la eliberarea memoriei, iar OS-ul a găsit cauza și a reparat-o. Atenție: noaptea a mers cu altă viteză de învățare decât rețeta lui Kronos, deci a fost o probă de rezistență, nu încă testul „la fel de bine ca Windows” (K1).
-- **Planul tău nou (`PLAN-OS.md`, C-198):** pașii lui Kronos sunt 1.3 → 1.8 → 1.9 → 3.7. Am pus în coadă **S186** (lista exactă a fișierelor și a sumelor pentru discul OS, pasul 1.3) și **S187** (descrierea pasului „pe bucăți” pentru OS, pasul 1.9). Amândouă sunt doar documente, pe procesor; nu se copiază nimic pe discul OS fără „da”-ul tău.
-- **Azi de la 09:00:** S185 (a patra sămânță „fără bucăți”, ~2 h 40), cum era planificat. Raportul de dimineață e la locul lui; testele trec (1730).
-- **Aștept de la tine:** nimic urgent. Când vrei: „da” pentru copierea pachetului S181 pe discul OS (DK din plan; lista exactă vine azi, din S186), pragul OS „fără bucăți” la 2 h (după S185) și „da”/„nu” la textul despre placă (nr. 6).
