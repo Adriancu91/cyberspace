@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 16 decembrie 2026, 23:15 — Proba de 2 ore din OS a antrenat până la capăt, dar OS-ul s-a blocat înainte de raport; am o întrebare pentru tine
+
+- **Acum rulează S201** (antrenarea de 10 ore): minutul **255 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
+- **LĂMURIT, proba din OS (1.6):** antrenarea a mers fără erori până la sfârșitul timpului ei (**32.990 de pași**), iar modelul e salvat și verificat. Imediat după, OS-ul s-a blocat, așa că raportul final și nota la română lipsesc. OS-ul are deja o reparație, încă neprobată pe placă. Noaptea întreagă din OS (1.7) se amână; în noaptea asta placa e a lui Kronos.
+- **Nota o calculăm din modelul salvat (S200)**, după ce centrul îl aduce în Windows. Nu trebuie antrenat din nou.
+- **Am pus în coadă S202** pentru mâine, ca placa să nu stea: o antrenare scurtă (1 h 20) care verifică a doua oară că faza „pe bucăți” ajută. O probă OS are întâietate.
+- **Aștept de la tine:** (1) **Nou: nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut?** Regula scrisă dinainte spune că fără raport final rularea e „nevalidă”, și nu o schimb singur. Eu recomand **da**: antrenarea s-a terminat fără erori și modelul e întreg. E mai corect să răspunzi înainte să vedem nota; pragul rămâne **1,3503**. (2) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 20:15 — Antrenarea de 10 ore merge curat; proba de 2 ore din OS s-a încheiat, dar rezultatul nu e încă scris
 
 - **Acum rulează S201** (a doua antrenare de 10 ore, fără faza „pe bucăți”): pornită la 19:00, minutul **74 din 608**, placa **5.988 MB / 64 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele; verdictul îl verific dimineață.
@@ -159,11 +167,4 @@
 - **Noaptea în OS (13→14):** a ajuns la pasul **220.000 din 400.000**, apoi a fost oprită de mână la 07:30. OS-ul încetinea tot mai mult (de la 71 la 379 ms pe pas) din cauza unei „scurgeri” de memorie în OS — e treaba OS-ului, nu a lui Kronos. Deci nici azi nu putem judeca OS-ul față de pragul de noapte.
 - **Kronos azi:** calculatorul a revenit în Windows la 07:30. Executantul termină raportul S188 (antrenarea s-a făcut aseară), apoi pornește **S189** imediat (centrul a eliberat placa mai devreme; gata pe la ~13:00), cu S190 în paralel, pe procesor. Raportul de dimineață lipsește azi, normal: la 07:40 calculatorul era în OS.
 - **Comanda ta C-200 (oprirea de urgență):** am preluat-o ca **S191**. Partea lui Kronos: în timpul fiecărei antrenări, Kronos citește la ~2 min fișierul de urgență din centru și, dacă centrul scrie „opreste”, oprește antrenarea curat. Fără placă; se termină azi, după S189.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 13 decembrie 2026, 20:15 — S188 s-a terminat; verdictul vine mâine dimineață; acum placa e a OS-ului
-
-- **S188** (a doua încercare de 5 ore „fără bucăți”) **a terminat antrenarea la 18:05**, curat. Raportul cu nota nu a apucat să fie scris: la 18:32 centrul a trecut calculatorul în OS pentru noapte, cum hotărâseși. Executantul îl scrie mâine dimineață, când calculatorul revine în Windows; eu verific cifrele la trecerea următoare după aceea.
-- **Acum (noaptea 13→14):** placa e a OS-ului (noaptea repetată, gata ~03:00). Kronos nu rulează nimic.
-- **Mâine:** raportul S188, apoi S190 (verificarea textelor pentru notele Kronos în OS, fără placă), apoi **S189** la 09:00–13:10.
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
