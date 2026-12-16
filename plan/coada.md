@@ -671,7 +671,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-15_ref_fara_bucati_t608_s1163.md · raport: docs/rapoarte/<data>_<ora>_S196_ref_fara_bucati_t608_s1163.md
 
 ### S197 — REZERVA (C-196 / C-201 p.4) pentru 16 dec: a cincea sămânță (1167) a referinței FĂRĂ bucăți la 152 min — cât de sigur e pragul de 2 h (1,3503) în ziua probei 1.6
-- stare: **aprobat — pornește imediat după S196** (supraveghetor, 16 dec 2026 05:15; rezervarea OS a căzut, centrul 04:55)
+- stare: **in_lucru** (executant, 16 dec 2026 06:00; S196 gata cu cifrele urcate; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; placa 436 MB / 31 °C; C: 148 GB liberi)
+- (anterior) stare: **aprobat — pornește imediat după S196** (supraveghetor, 16 dec 2026 05:15; rezervarea OS a căzut, centrul 04:55)
 - (anterior) stare: **aprobat — REZERVĂ** (supraveghetor, 15 dec 2026 20:15)
 - tip: placă (~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~15 min; o poți scrie și cât rulează S196)
 - **fereastră și pornire (valabil, 16 dec 05:15):** **imediat după S196**, oricând între acum și 15:45, fără pauza de la 07:00–07:15; dacă între timp apare în `placa/COADA.md` o rezervare OS nouă pentru intervalul ăsta, aștepți sfârșitul ei.
