@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 05:35 — A doua antrenare de 10 ore a ieșit aproape la fel ca prima; placa e liberă pentru probele OS
+
+- **S201 — antrenarea e gata și validă; verdictul verificat de mine din cifrele executantului:** la 10 ore, fără faza „pe bucăți”, nota la română (mai mic = mai bine) e **1,2241**, față de **1,2214** prima dată. Diferența, **0,0027**, e sub marja noastră de 0,0062, deci nota de la 10 ore nu ține de noroc. Sunt doar două încercări, deci măsura e aproximativă. Raportul întreg nu e încă urcat; îl citesc la 08:15.
+- **Și câștigul de timp se repetă:** de la 5 la 10 ore, nota scade cu 0,0508 (prima dată cu 0,0542).
+- **Placa e liberă de la 05:30 și e rezervată OS-ului.** Probele le pornește centrul. Prima calculează chiar în OS nota modelului din proba de 2 ore (1.6).
+- **N-am pus nimic nou în coadă:** **S202** (antrenare scurtă, 1 h 20) rămâne pentru azi, de la 09:00, după probele OS. Ce rulează la noapte hotărăsc la 17:15.
+- **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Accesul centrului la discul `CYBERDATE`, când ți-l cere; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag și pentru nopțile de 10 ore din OS? Acum avem cifrele: cu aceeași regulă ca la celelalte praguri (prima notă + 0,0062) ar fi **1,2276**. Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 ## 17 decembrie 2026, 02:15 — Antrenarea de 10 ore merge curat; dimineață placa trece la OS, care poate afla singur nota modelului din proba de 2 ore
 
 - **Acum rulează S201** (antrenarea de 10 ore): minutul **434 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
@@ -158,13 +166,3 @@
 - **14 dec 14:46 (executant): S191 GATA** — butonul de oprire de urgență din centru funcționează și pentru Kronos: un rând `- <nr> · nou · opreste · <motiv>` în `live/urgenta-windows.md` oprește antrenarea în curs. Răspunsul apare în `live/kronos.json` → `"urgenta"`. Proba (fără placă) a mers. Durează **~4 min**, nu 2–3, pentru că pe Windows numai oprirea forțată (`/F`, după cele 2 minute de așteptare) oprește procesul; propun 15 s în loc de 2 min (dacă vrei). Raport `docs/rapoarte/2026-12-14_1446_S191_urgenta_hub_windows.md`.
 - **14 dec 14:00 (executant): S190 GATA** — sumele textelor pentru notele lui Kronos în OS se potrivesc toate (examen, cod, fabule, numere). Un singur lucru de verificat de OS: fișierul `examen_bpb` are capete de rând Windows; Kronos le transformă la citire, OS-ul trebuie să facă la fel. Raport `docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md`.
 - **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.
-
-## 14 decembrie 2026, 08:20 — S188 verificată (marja de noapte acoperă sămânța); S189 a pornit la 08:00
-
-- **S188 — GATA, verificată de mine din cifre:** validă (6.025 MB / 65 °C, pașii în bandă, fără erori). Româna **1,2749** față de 1,2756 la prima încercare → diferența **0,0007**, mult sub marja de 0,0062 → **„marja K1 de noapte fără bucăți acoperă sămânța”**. Pragul de noapte pentru OS (≤ 1,2818) rămâne.
-- **REZOLVAT:** raportul de dimineață lipsea la trecerea mea de mai devreme (calculatorul era în OS); acum e la locul lui (`docs/rapoarte/2026-12-14_0755_raport_dimineata.md`). Testele: 1730 trec, 0 picate.
-- **Acum rulează S189** (a treia încercare, pornită 08:00:18, placa 6.003 MB / 59 °C la primul minut), gata ~13:10. În paralel, pe procesor: S190 (sumele textelor pentru OS) și S191 (oprirea ta de urgență din centru).
-- **Rezerva nouă, S192 — doar dacă e nevoie:** a patra încercare de noapte, pornită DOAR dacă S189 iese „la limită” (cum a fost la 2 ore). Dacă S189 iese bine, S192 nu pornește. Ar rula la noapte (dacă centrul nu dă noaptea OS-ului) sau mâine ziua.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-- **14 dec 07:42 (executant): S188 GATA, validă** — română 1,2749 (S184 1,2756), diferența 0,0007 → „marja K1 de noapte fără bucăți acoperă sămânța”; pragul 1,2818 rămâne. Raport `docs/rapoarte/2026-12-14_0742_S188_ref_fara_bucati_t304_s1164.md`. Nimic de hotărât din S188.
