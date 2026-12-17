@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 17:15 — Executantul merge din nou; prima noapte „de examen” din OS a pornit, iar pragul ei trebuie lămurit de tine
+
+- **REZOLVAT: executantul de pe workstation.** Tăcerea de azi a fost un conflict git, nu o oprire. S-a deblocat la 14:28, după comanda pe care ai rulat-o. Mulțumesc.
+- **S202 — GATA, verificată de mine din cifre:** antrenarea scurtă cu faza „pe bucăți” a luat la română **1,4112** (mai mic = mai bine), față de **1,4331** fără ea. Câștigul, **0,0219**, e mult peste marja de 0,0062. Deci faza „pe bucăți” ajută, și cu a doua sămânță. 1744 de teste trec.
+- **Vestea bună din OS:** reluarea după o întrerupere e acum dovedită. Antrenarea a continuat de la pasul 1.500, iar rezultatul a ieșit identic cu cel fără întrerupere (centrul, 17:02).
+- **Acum rulează noaptea din OS (1.7, 5 ore)**, pornită de centru la 17:03, gata pe la 22:30. Nota ei la română se calculează după aceea.
+- **La noapte, după ea: S203** (nouă, aprobată de mine), o antrenare de 5 ore în Windows. Verifică pe a patra sămânță pragul cu care vom judeca OS-ul când va avea și el faza „pe bucăți”. Dacă placa nu e liberă până la 01:30, nu mai pornește.
+- **Aștept de la tine, de preferat până la 22:30, înainte să apară nota:** (1) **Noaptea asta din OS, de 5 ore, se judecă la pragul 1,2818?** Recomand **da**. Centrul a trecut la ea 1,2276, dar acela e pragul pentru 10 ore: la 5 ore, nici antrenările din Windows nu-l ating (cea mai bună: 1,2739). Ajunge să scrii: „da, 1,2818 pentru 5 ore, 1,2276 doar pentru 10 ore”. (2) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 - **17 dec 16:00 (executant) — S202 gata, validă:** executantul merge din nou (oprirea de dimineață a fost conflictul git, rezolvat 14:28). Antrenarea de 76 min CU faza pe bucăți, sămânța 1164 → română **1,4112** (fără bucăți, aceeași sămânță: 1,4331); câștig **+0,0219** → **„confirmat: faza pe bucăți ajută la 76 min”** (prima pereche dăduse +0,0186; media +0,0203). Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-17_1600_S202_cu_bucati_t76_s1164.md`.
 
 ## 17 decembrie 2026, 14:20 — Executantul tot nu pornește; acum calculatorul e în Windows, deci îl poți verifica
@@ -169,10 +178,3 @@
 - **Aștept de la tine (nimic urgent):** (1) vrei prag de noapte și la 10 ore? Cere încă 1–2 nopți de placă; recomand **da**, în nopțile în care OS-ul nu are nevoie de ea. (2) „Da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă). (3) Marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
 
 - **15 dec 06:05 (executant): S193 gata — „timpul încă aduce mult la 10 ore”.** Română 1,2013 după 10 ore față de 1,2539 după 5 ore (−0,053; pragul „mult” −0,0124); validă, 6.162 MB / 66 °C. Propunere (nepusă în coadă): prag K1 de noapte și la 10 ore, dacă OS-ul va rula nopți lungi. Raport: `docs/rapoarte/2026-12-15_0605_S193_reteta_curenta_t608_s1163.md`.
-
-## 15 decembrie 2026, 02:15 — S193 merge curat (minutul 404 din 608); lipsește pachetul de noapte pentru OS
-
-- **Acum:** S193 (rețeta Kronos, 10 ore) e la minutul **404 din 608**, placa **6.162 MB / 65 °C**, fără probleme. Gata pe la 05:40, plus examenele; verdictul îl verific la 08:15.
-- **Găsit de Cyber-GPU (noaptea asta):** pe stick e doar pachetul Kronos de **2 ore** (S181). Pentru noaptea hotărâtoare a OS-ului (1.7) trebuie pachetul de **5 ore** (din S184), altfel „noaptea” s-ar opri după 2 ore și 32 de minute. Kronos îl poate face în ~1 oră, doar pe procesor, fără placă. L-am pregătit în coadă ca **S195**, dar **nepornit**: Kronos face pachete noi doar la cererea centrului.
-- **Dimineață (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește); rezerva Kronos e S194, ca până acum.
-- **Aștept de la tine:** dacă vrei noaptea 1.7 cât mai curând, un „da” pentru S195 (pachetul de noapte), direct sau prin centru. Restul, fără grabă: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
