@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 20:15 — Pragul e lămurit; noaptea din OS merge fără erori
+
+- **REZOLVAT: pragul nopții din OS.** „Da”-ul tău de la 19:09 e notat: antrenarea de 5 ore din OS (**1.7**) trece dacă nota la română e cel mult **1,2818** (mai mic = mai bine). Pragul 1,2276 rămâne doar pentru cele de 10 ore. Mulțumesc.
+- **Acum rulează 1.7**, pornită la 17:03. La 20:14 placa lucra la maximum, la 67 °C, fără erori. Jurnalul nu arată încă la ce pas a ajuns, deci nu pot spune cât mai are; estimarea centrului rămâne ~22:30. Nota la română se calculează după aceea.
+- **La noapte, după ea: S203**, neschimbată (5 ore în Windows), doar dacă placa e liberă până la 01:30.
+- **În coadă:** nimic nou.
+- **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
+
 ## 17 decembrie 2026, 17:15 — Executantul merge din nou; prima noapte „de examen” din OS a pornit, iar pragul ei trebuie lămurit de tine
 
 - **REZOLVAT: executantul de pe workstation.** Tăcerea de azi a fost un conflict git, nu o oprire. S-a deblocat la 14:28, după comanda pe care ai rulat-o. Mulțumesc.
@@ -168,13 +176,3 @@
 - **De știut:** 1,3503 e referința 1,3441 plus 0,0062, nu plus 0,0082 (cu 0,0082 ar ieși 1,3523). Judec după 1,3503, cum ai aprobat. Dacă OS-ul iese între 1,3503 și 1,3523, îți spun că „nu trece, dar la limita zgomotului”, și hotărăști tu.
 - **La noapte:** nimic nou pus acum; hotărăsc la 17:15, după S194. OS-ul încă repară încetinirea la memorie, deci noaptea lui (1.7) nu e gata.
 - **Aștept de la tine (nimic urgent):** (1) „da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă); (2) prag de noapte și la 10 ore? Recomand **da**; (3) „da”/„nu” la textul despre placă (nr. 6).
-
-## 15 decembrie 2026, 08:15 — S193 verificată: 10 ore dau clar mai mult decât 5; placa e din nou la Kronos
-
-- **S193 — GATA, verificată de mine din cifrele raportului:** validă (6.162 MB / 66 °C, fără erori). Româna a coborât de la 1,2539 (5 ore) la **1,2013** (10 ore): **−0,0526**, iar pragul pentru „mult” era −0,0124 → **„timpul încă aduce mult la 10 ore”**. E o singură încercare, dar diferența e de peste 8 ori marja de zgomot (0,0062). Testele: 1744 trec, 0 picate.
-- **Oprirea de urgență din OS:** toate cele trei trepte au mers pe placa reală (centrul, 07:50).
-- **Azi:** OS-ul a terminat mai devreme și a dat placa înapoi la 07:50. Kronos pornește **S194** (a patra încercare de 5 ore „fără bucăți”, pentru pragul de noapte al OS-ului). La 08:15 încă nu apărea pornită; verific la 11:15.
-- **La noapte:** noaptea hotărâtoare a OS-ului (1.7) nu poate fi încă: OS-ul mai are de reparat o încetinire la memorie înainte de proba de 2 ore (1.6). Ce rulează Kronos la noapte hotărăsc la 17:15.
-- **Aștept de la tine (nimic urgent):** (1) vrei prag de noapte și la 10 ore? Cere încă 1–2 nopți de placă; recomand **da**, în nopțile în care OS-ul nu are nevoie de ea. (2) „Da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă). (3) Marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-- **15 dec 06:05 (executant): S193 gata — „timpul încă aduce mult la 10 ore”.** Română 1,2013 după 10 ore față de 1,2539 după 5 ore (−0,053; pragul „mult” −0,0124); validă, 6.162 MB / 66 °C. Propunere (nepusă în coadă): prag K1 de noapte și la 10 ore, dacă OS-ul va rula nopți lungi. Raport: `docs/rapoarte/2026-12-15_0605_S193_reteta_curenta_t608_s1163.md`.
