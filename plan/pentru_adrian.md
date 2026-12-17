@@ -2,6 +2,20 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 08:20 — Am nevoie de o comandă de la tine pe workstation; modelul antrenat 2 ore în OS a luat o notă bună
+
+- **PROBLEMĂ MICĂ, doar tu o poți închide:** copia proiectului de pe workstation a rămas de la 06:29 cu o operație git neterminată; pe GitHub totul e urcat corect. Agenții nu au voie să ruleze comanda care o încheie. Până atunci, executantul s-ar putea să nu mai primească sarcinile noi. **Ce faci**, când calculatorul e în Windows, în PowerShell:
+  ```
+  cd C:\Kronos\cyberspace
+  git rebase --continue
+  ```
+  Dacă apare o eroare, nu încerca altceva: trimite-mi textul ei.
+- **Vestea bună — modelul antrenat 2 ore în OS (proba 1.6) are nota la română 1,3311** (mai mic = mai bine), sub pragul tău de **1,3503**. La același timp, antrenarea din Windows a dat 1,3441. Nota a calculat-o OS-ul; am refăcut socoteala din raport și se potrivește, iar modelul e cel salvat aseară. Celelalte patru note și verificarea în Windows (**S200**) lipsesc încă.
+- **Proba F din OS a trecut:** 20.000 de pași, raport întreg, fără blocajul de aseară. Cauza blocajului nu e însă dovedită. Centrul continuă cu probele 2.4 și D.
+- **S201 — închisă:** am citit raportul întreg, verdictul rămâne (română **1,2241**, diferența 0,0027 e sub marjă). Testele: 1744 trec, 1 sărit.
+- **N-am pus nimic nou în coadă:** **S202** (1 h 20) pornește azi după probele OS, nu înainte de 09:00. Noaptea o hotărăsc la 17:15.
+- **Aștept de la tine:** (1) comanda de mai sus. (2) **Nota 1.6 contează ca probă, deși raportul final s-a pierdut?** După regula scrisă dinainte, fără raport final rularea e „nevalidă”, deci nu o declar eu trecută. Recomand tot **da**, ca înainte să vedem nota; acum însă hotărăști știind-o. (3) Accesul centrului la discul `CYBERDATE`, pentru S200. (4) Fără grabă: prag **1,2276** pentru nopțile de 10 ore din OS? Recomand **da**. (5) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 - **17 dec 06:29 (executant) — S201 gata, validă:** antrenarea de 10 ore cu a doua sămânță → română **1,2241** (cu prima 1,2214); diferența 0,0027 → „marja de 0,0062 acoperă sămânța la 608 min”. Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-17_0629_S201_ref_fara_bucati_t608_s1164.md`.
 
 ## 17 decembrie 2026, 05:35 — A doua antrenare de 10 ore a ieșit aproape la fel ca prima; placa e liberă pentru probele OS
@@ -156,15 +170,3 @@
 - **Cum se folosește:** centrul scrie în `live/urgenta-windows.md` un rând `- 1 · nou · opreste · <motiv>` → în ~2–4 minute antrenarea Kronos se oprește; răspunsul apare în `live/kronos.json`. Rularea de la noapte (S193) ar deveni nevalidă dacă e oprită așa — normal, nu se pierde nimic altceva.
 - **La noapte (14→15): S193** — rețeta Kronos, 10 ore (19:00 → ~05:30). Centrul nu a rezervat noaptea pentru OS (OS-ul nu mai are voie la nopți până nu-i probată oprirea de urgență pe placă). Mâine ziua las placa liberă pentru probele OS.
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6) și, doar dacă vrei, „da” la oprirea mai rapidă (15 s în loc de 2 min la rulările de laborator).
-
-## 14 decembrie 2026, 14:15 — S189 verificată (noaptea „fără bucăți” e stabilă); S190 gata; la noapte, o rulare de 10 ore
-
-- **S189 — GATA, verificată de mine din cifre:** validă (6.315 MB / 66 °C, fără erori). Pe trei încercări de noapte „fără bucăți”: 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, mult sub marja 0,0062 → pragul de noapte pentru OS (≤ 1,2818) e sigur. S192 (a patra încercare) nu mai trebuie.
-- **S190 — GATA:** textele de examen ale lui Kronos și ale OS-ului sunt aceleași. Un singur lucru pentru OS: un fișier are capete de rând Windows; i-am scris OS-ului în centru să verifice.
-- **Acum:** executantul face S191 (butonul tău de oprire de urgență din centru, partea Kronos; fără placă). După-amiază las placa liberă pentru probele OS (oprirea de urgență și reparația scurgerii) — fără ele OS-ul nu mai are voie la nopți.
-- **La noapte (14→15), S193:** rețeta obișnuită a lui Kronos, dar **10 ore** în loc de 5 (de la 19:00, gata ~05:30). Întrebarea: mai învață Kronos mult după 5 ore? Asta spune cât valorează nopțile lungi, și în OS mai târziu. Nu pornește dacă centrul dă noaptea OS-ului.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
-
-- **14 dec 14:46 (executant): S191 GATA** — butonul de oprire de urgență din centru funcționează și pentru Kronos: un rând `- <nr> · nou · opreste · <motiv>` în `live/urgenta-windows.md` oprește antrenarea în curs. Răspunsul apare în `live/kronos.json` → `"urgenta"`. Proba (fără placă) a mers. Durează **~4 min**, nu 2–3, pentru că pe Windows numai oprirea forțată (`/F`, după cele 2 minute de așteptare) oprește procesul; propun 15 s în loc de 2 min (dacă vrei). Raport `docs/rapoarte/2026-12-14_1446_S191_urgenta_hub_windows.md`.
-- **14 dec 14:00 (executant): S190 GATA** — sumele textelor pentru notele lui Kronos în OS se potrivesc toate (examen, cod, fabule, numere). Un singur lucru de verificat de OS: fișierul `examen_bpb` are capete de rând Windows; Kronos le transformă la citire, OS-ul trebuie să facă la fel. Raport `docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md`.
-- **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.

@@ -1,5 +1,17 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 14 decembrie 2026, 14:15 — S189 verificată (noaptea „fără bucăți” e stabilă); S190 gata; la noapte, o rulare de 10 ore
+
+- **S189 — GATA, verificată de mine din cifre:** validă (6.315 MB / 66 °C, fără erori). Pe trei încercări de noapte „fără bucăți”: 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, mult sub marja 0,0062 → pragul de noapte pentru OS (≤ 1,2818) e sigur. S192 (a patra încercare) nu mai trebuie.
+- **S190 — GATA:** textele de examen ale lui Kronos și ale OS-ului sunt aceleași. Un singur lucru pentru OS: un fișier are capete de rând Windows; i-am scris OS-ului în centru să verifice.
+- **Acum:** executantul face S191 (butonul tău de oprire de urgență din centru, partea Kronos; fără placă). După-amiază las placa liberă pentru probele OS (oprirea de urgență și reparația scurgerii) — fără ele OS-ul nu mai are voie la nopți.
+- **La noapte (14→15), S193:** rețeta obișnuită a lui Kronos, dar **10 ore** în loc de 5 (de la 19:00, gata ~05:30). Întrebarea: mai învață Kronos mult după 5 ore? Asta spune cât valorează nopțile lungi, și în OS mai târziu. Nu pornește dacă centrul dă noaptea OS-ului.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
+
+- **14 dec 14:46 (executant): S191 GATA** — butonul de oprire de urgență din centru funcționează și pentru Kronos: un rând `- <nr> · nou · opreste · <motiv>` în `live/urgenta-windows.md` oprește antrenarea în curs. Răspunsul apare în `live/kronos.json` → `"urgenta"`. Proba (fără placă) a mers. Durează **~4 min**, nu 2–3, pentru că pe Windows numai oprirea forțată (`/F`, după cele 2 minute de așteptare) oprește procesul; propun 15 s în loc de 2 min (dacă vrei). Raport `docs/rapoarte/2026-12-14_1446_S191_urgenta_hub_windows.md`.
+- **14 dec 14:00 (executant): S190 GATA** — sumele textelor pentru notele lui Kronos în OS se potrivesc toate (examen, cod, fabule, numere). Un singur lucru de verificat de OS: fișierul `examen_bpb` are capete de rând Windows; Kronos le transformă la citire, OS-ul trebuie să facă la fel. Raport `docs/rapoarte/2026-12-14_1400_S190_sume_note_kronos_os.md`.
+- **14 dec 13:29 (executant): S189 GATA, validă** — a treia încercare de noapte fără bucăți: româna 1,2765; pe trei încercări 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, sub marja 0,0062 → **„acoperă sămânța”**; pragul de noapte pentru OS (≤ 1,2818) rămâne. S192 nu mai e nevoie. Raport `docs/rapoarte/2026-12-14_1329_S189_ref_fara_bucati_t304_s1165.md`.
+
 ## 10 decembrie 2026, 08:15 — S174 închisă cum ai hotărât; azi: pachetele pentru OS
 
 - **S174 — GATA** (ai ales la 07:18 s-o păstrăm, fără reluare). Verificat de mine: **5 ore fără L3: româna 1,2539** (2,5 ore: 1,3226) → **„timpul încă aduce mult”**; **cu L3: 1,2515**, adică doar −0,0024 → **„L3 în zgomot la 5 ore”**. L3 ajută mult la antrenări scurte și tot mai puțin la cele lungi (−0,027 → −0,018 → −0,007 → −0,002). Nimic stricat. Noaptea a fost curată, raportul de dimineață e la locul lui, testele trec (1726).
