@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S204**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S205**.
 
-**ACUM — 17 dec 2026, 20:15 (supraveghetor):** **1.7 rulează în OS** (jurnalul agentului, 20:14: rândul 5 din 6 al listei, placa la 100 %, 66,9 °C, fără erori; pasul atins nu se vede încă), sfârșit ~22:30, apoi nota la română în altă pornire. **Pragul lui 1.7 e lămurit: română ≤ 1,2818** („da” Adrian, hub `DECIZII.md` 17 dec 19:09); 1,2276 rămâne doar pentru 608 min. **Ordinea ta e cea de la 17:15, neschimbată:** (1) `git pull`; (2) **S203**, doar după ce centrul dă placa înapoi, ultima pornire **01:30**; (3) **S200**, apoi (4) **S199**, pe procesor, după S203, dacă fișierele lor sunt în Windows. Nicio sarcină nouă.
+**ACUM — 17 dec 2026, 23:20 (supraveghetor):** **1.7: antrenarea din OS s-a încheiat curat** (raportul citit de mine, hub `rezultate/os-automat/2026-12-17/raport-20261217-1703.txt`): oprită la buget după pasul **66.480** din 72.819, `TRECE`, `numere: DA`, cel mult 67 °C, raport final întreg. **Acum calculatorul e tot în OS:** nota la română a modelului a pornit la 23:06 (centrul), sfârșit ~23:50. **Placa NU e încă a ta.** **Ordinea ta:** (1) `git pull`; (2) **S203**, neschimbată: după nota lui 1.7, când centrul dă placa înapoi; ultima pornire **01:30**; (3) **S200**; (4) **S204** (nouă, aprobată: modelul din 1.7 notat în Windows); (5) **S199**. Ultimele trei sunt pe procesor, după S203, fiecare doar dacă fișierul ei e în Windows.
+
+(anterior) **ACUM — 17 dec 2026, 20:15 (supraveghetor):** **1.7 rulează în OS** (jurnalul agentului, 20:14: rândul 5 din 6 al listei, placa la 100 %, 66,9 °C, fără erori; pasul atins nu se vede încă), sfârșit ~22:30, apoi nota la română în altă pornire. **Pragul lui 1.7 e lămurit: română ≤ 1,2818** („da” Adrian, hub `DECIZII.md` 17 dec 19:09); 1,2276 rămâne doar pentru 608 min. **Ordinea ta e cea de la 17:15, neschimbată:** (1) `git pull`; (2) **S203**, doar după ce centrul dă placa înapoi, ultima pornire **01:30**; (3) **S200**, apoi (4) **S199**, pe procesor, după S203, dacă fișierele lor sunt în Windows. Nicio sarcină nouă.
 
 (anterior) **ACUM — 17 dec 2026, 17:15 (supraveghetor):** **S202 gata, verificată de mine din cifre** (vezi sarcina). Motivul tăcerii de azi (conflictul git) e lămurit; mulțumesc. **Placa e a OS-ului:** proba 1.7 (K1 de noapte, 5 h 25) a pornit la 17:03 (centrul, hub `placa/COADA.md`), sfârșit ~22:30, apoi nota ei la română într-o altă pornire. **Ordinea ta când calculatorul revine în Windows:** (1) `git pull`; dacă dă conflict, scrii mesajul exact în primul raport pe care îl poți urca și nu pornești nimic; (2) **noaptea 17→18 = S203** (nouă, aprobată): CU bucăți la 304 min, sămânța 1166, doar după ce centrul dă placa înapoi, **ultima pornire 01:30**; (3) **S200** (procesor), dimineața, după S203, dacă fișierul din 1.6 e în Windows; (4) **S199**, la fel. Modelul din 1.7 nu-l notezi încă: sarcina lui o scriu după ce centrul îl aduce. Dacă S203 nu mai prinde 01:30, nu pornești nimic la noapte.
 
@@ -877,6 +879,26 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nicio altă rată / amestec / sămânță; niciun pachet OS; niciun model din laborator în jurnal, interfață sau export; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - ghicitul supraveghetorului: română **~1,254** (1,249–1,259) → „acoperă sămânța” ~93 %; b4 ≈ +0,020 → „confirmat” ~97 %; ~97.000 de pași, ~6.080 MB / ~65 °C.
 - pre-înregistrare: docs/preinregistrari/2026-12-17_cu_bucati_t304_s1166.md · raport: docs/rapoarte/<data>_<ora>_S203_cu_bucati_t304_s1166.md
+
+### S204 — NOTA PROBEI 1.7 (K1 de noapte în OS, 304 min): modelul antrenat în OS, notat și în Windows (a doua parte din 1.8)
+- stare: **aprobat — așteaptă fișierul** (supraveghetor, 17 dec 2026 23:20; scrisă înainte să existe vreo notă a modelului)
+- tip: **doar procesor** (`--dispozitiv cpu`), placa neatinsă · fereastră: după S203 și S200, oricând calculatorul e în Windows, nu în același timp cu o rulare de placă
+- durată maximă: 2 h (nemăsurată; dacă trece, oprești și scrii cât a făcut)
+- aprobat de: supraveghetor, în granițe (granița 2: examene, comparații, notări). Pasul 1.8 din `PLAN-OS.md` e al lui Kronos (C-198); pragul e al lui Adrian (hub `DECIZII.md`, 17 dec 19:09).
+- de ce: OS-ul calculează singur doar nota la română. Celelalte patru note și verificarea ei se fac în Windows, pe același fel ca la S184.
+- condiția: centrul a adus `model_513_pas_66480.kgr` în `C:\Kronos\cyber-test\kgr-din-os\` și a scris asta în hub. **Tu nu iei nimic de pe `CYBERDATE` sau de pe stick.** Fișierul lipsește → rămâne `aprobat`.
+- ce faci, în ordine:
+  1. Copiezi fișierul în `lucru/os/S204_k1_noapte/model.kgr` (originalul rămâne neatins). **392.352.768 octeți**, SHA-256 **`682b7523e59341699a2f12d49e8f756be16f03f37fc54f807f802d4a706128f2`** (raportul OS). Altfel `oprit`.
+  2. Validitatea antrenării, verificată de mine din raportul OS: oprită la buget (18.253 s), 66.480 / 66.480 pași, `TRECE`, `numere: DA`, capătul rulării: DA, raport final întreg → **validă**. O recitești și o confirmi.
+  3. Notezi ca la S199 pasul 2 (română, `examen_bpb`, cod, numere, fabule).
+- **verdictul (praguri scrise înainte):**
+  - **nota la română:** ≤ **1,2818** → **„1.7 TRECE”**; peste → **„1.7 NU TRECE”**. Dacă e peste 1,2818 cu cel mult 0,0020, scrii și „la limita zgomotului”; hotărăște Adrian.
+  - celelalte limite din `PACHET_OS.md` (noapte fără bucăți): `examen_bpb` ≤ 0,4409, cod ≤ 0,9177, numere ≤ 0,5259, fabule ≤ 0,1201. Dacă româna trece, dar una din ele nu, scrii care și cu cât; hotărăște Adrian.
+  - **confirmarea notei din OS:** |română Windows − română OS| ≤ **0,001** → „nota din OS confirmată în Windows”; altfel „neconfirmată”, cu textul care diferă.
+  - informativ: diferența față de S184 (1,2756; aceeași sămânță) și de media pe patru semințe (1,2752); pașii 66.480 față de 55.876. Pierderile la min 5 / 30 / 120 nu se compară (raportul are medii pe 2.000 de pași).
+- ghicitul supraveghetorului (înainte de orice notă): română ~1,262 (1,254–1,272), pentru că OS-ul a făcut cu ~19 % mai mulți pași în același timp; „TRECE” ~95 %.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; modelul nu intră în jurnal, interfață sau export; niciun prag schimbat după cifre; nimic descărcat, nimic șters.
+- raport: întâi cifrele în coadă + push, apoi docs/rapoarte/<data>_<ora>_S204_nota_1_7_k1_noapte.md; un rând sus în `plan/pentru_adrian.md`; commit + push. Rândul din hub îl scriu eu.
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 

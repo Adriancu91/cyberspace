@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 23:20 — Antrenarea de 5 ore din OS a mers până la capăt; nota ei vine pe la 23:50
+
+- **1.7, antrenarea din OS: încheiată curat** la 22:40. A făcut 66.480 de pași în 5 ore, cu cel mult 67 °C. Raportul e întreg și OS-ul nu s-a mai blocat, cum pățise la proba de 2 ore. În același timp, Windows face cam 56.000 de pași.
+- **Încă nu e probă trecută:** OS-ul calculează acum nota la română. Trece dacă e cel mult **1,2818** (mai mic = mai bine). O citesc la 02:15.
+- **La noapte, după notă: S203**, neschimbată (5 ore în Windows), doar dacă placa e liberă până la 01:30.
+- **Am pus în coadă S204:** modelul din 1.7, notat și în Windows, ca să verificăm nota din OS și să avem și celelalte patru note. Nu folosește placa. Așteaptă ca centrul să aducă fișierul; la fel și S200 (modelul de 2 ore).
+- **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
+
 ## 17 decembrie 2026, 20:15 — Pragul e lămurit; noaptea din OS merge fără erori
 
 - **REZOLVAT: pragul nopții din OS.** „Da”-ul tău de la 19:09 e notat: antrenarea de 5 ore din OS (**1.7**) trece dacă nota la română e cel mult **1,2818** (mai mic = mai bine). Pragul 1,2276 rămâne doar pentru cele de 10 ore. Mulțumesc.
@@ -168,11 +176,3 @@
 - **Aștept de la tine (nimic urgent):** (1) „da” pentru **S195**, pachetul de 5 ore pentru OS (~1 oră, fără placă); trebuie înainte de noaptea 1.7. (2) Vrei prag de noapte și la 10 ore? Cere încă 1–2 nopți de placă; recomand **da**, în nopțile fără OS. (3) „Da”/„nu” la textul despre placă (nr. 6).
 
 - **15 dec 14:00 (executant) — S194 GATA, validă:** a patra sămânță la noapte dă română **1,2739** → pe patru semințe zgomotul e **0,0026** (marja 0,0062) → **„acoperă”**. Pragul de noapte 1,2818 rămâne; recomand să nu-l schimbi (aceeași regulă ca la 2 ore). Raport: `docs/rapoarte/2026-12-15_1400_S194_ref_fara_bucati_t304_s1166.md`.
-
-## 15 decembrie 2026, 11:15 — S194 merge curat (peste jumătate); pragul tău pentru proba de 2 ore e trecut
-
-- **REZOLVAT:** la 08:15 S194 încă nu apărea pornită; a pornit la 08:30. La 11:15 e la minutul **165 din 304**, placa **5.995 MB / 64 °C**, fără probleme. Gata pe la 13:40 cu examenele; verdictul îl verific la 14:15.
-- **„Da”-ul tău de la 11:09 (prin centru):** proba de 2 ore din OS (1.6) trece dacă nota la română e **cel mult 1,3503**. Am trecut-o; întrebarea mea despre marja de la 2 ore (1, 2 sau 3) **e închisă**: rămâne pragul de acum.
-- **De știut:** 1,3503 e referința 1,3441 plus 0,0062, nu plus 0,0082 (cu 0,0082 ar ieși 1,3523). Judec după 1,3503, cum ai aprobat. Dacă OS-ul iese între 1,3503 și 1,3523, îți spun că „nu trece, dar la limita zgomotului”, și hotărăști tu.
-- **La noapte:** nimic nou pus acum; hotărăsc la 17:15, după S194. OS-ul încă repară încetinirea la memorie, deci noaptea lui (1.7) nu e gata.
-- **Aștept de la tine (nimic urgent):** (1) „da” pentru **S195** (pachetul de 5 ore pentru OS, ~1 oră, fără placă); (2) prag de noapte și la 10 ore? Recomand **da**; (3) „da”/„nu” la textul despre placă (nr. 6).
