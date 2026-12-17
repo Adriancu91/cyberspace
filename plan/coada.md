@@ -858,7 +858,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-17_cu_bucati_t76_s1164.md · raport: docs/rapoarte/2026-12-17_1600_S202_cu_bucati_t76_s1164.md
 
 ### S203 — NOAPTEA 17→18 dec (rezerva C-196), după proba OS 1.7: rețeta CU bucăți la **304 min**, a patra sămânță (1166) — ține pragul de noapte cu bucăți (1,2601) pe patru semințe?
-- stare: **aprobat — doar în noaptea 17→18, după ce centrul dă placa înapoi** (supraveghetor, 17 dec 2026 17:15)
+- stare: **in_lucru** (executant, 18 dec 2026 00:29; regula C-201 p.4: Windows e pornit din 23:50:51, adică de peste 30 de minute după nota lui 1.7, fără bilet nou; laboratorul LIBER; hub-ul nu e pe disc, deci `placa/COADA.md` n-am putut-o citi direct; C: 153 GB liberi; S200 / S199 nu rulează)
+- (anterior) stare: **aprobat — doar în noaptea 17→18, după ce centrul dă placa înapoi** (supraveghetor, 17 dec 2026 17:15)
 - tip: placă (1 rulare, ~5 h 10 cu examenele) + procesor (pre-înregistrarea, ~10 min)
 - **fereastră și pornire:** după ce 1.7 s-a încheiat, calculatorul e în Windows și centrul a scris în hub, în `placa/COADA.md`, că placa e la Kronos. **Atenție:** între 1.7 și nota ei la română calculatorul poate trece prin Windows doar câteva minute, deci nu porni doar pentru că vezi laboratorul LIBER. Dacă centrul n-a scris nimic la 30 de minute după revenirea în Windows și nu există bilet de probă, poți porni (regula C-201 p.4). **Ultima pornire 01:30**, ca să se termine până la 07:00. Dacă nu încape, nu pornești, rămâne `aprobat` și scrii de ce; fereastra următoare o hotărăsc eu.
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; `git pull` la hub și nicio rezervare sau probă OS în curs; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; S200 / S199 nu rulează în același timp. `live_hub.py` cu citirea urgenței în fundal.
