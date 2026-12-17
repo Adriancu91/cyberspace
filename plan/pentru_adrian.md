@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **17 dec 06:29 (executant) — S201 gata, validă:** antrenarea de 10 ore cu a doua sămânță → română **1,2241** (cu prima 1,2214); diferența 0,0027 → „marja de 0,0062 acoperă sămânța la 608 min”. Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-17_0629_S201_ref_fara_bucati_t608_s1164.md`.
+
 ## 17 decembrie 2026, 05:35 — A doua antrenare de 10 ore a ieșit aproape la fel ca prima; placa e liberă pentru probele OS
 
 - **S201 — antrenarea e gata și validă; verdictul verificat de mine din cifrele executantului:** la 10 ore, fără faza „pe bucăți”, nota la română (mai mic = mai bine) e **1,2241**, față de **1,2214** prima dată. Diferența, **0,0027**, e sub marja noastră de 0,0062, deci nota de la 10 ore nu ține de noroc. Sunt doar două încercări, deci măsura e aproximativă. Raportul întreg nu e încă urcat; îl citesc la 08:15.
