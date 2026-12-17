@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 14 decembrie 2026, 17:15 — S191 verificată: butonul de oprire de urgență din centru merge și pentru Kronos; la noapte S193 (10 ore)
+
+- **S191 — GATA, verificată de mine:** executantul a schimbat doar unealta de urmărire (`live_hub.py`) și a adăugat 14 teste; toate trec (1744, 0 picate). Nimic atins în nucleul Kronos sau la examen. Proba fără placă a mers; citirea reală din centru: „nicio cerere”.
+- **Cum se folosește:** centrul scrie în `live/urgenta-windows.md` un rând `- 1 · nou · opreste · <motiv>` → în ~2–4 minute antrenarea Kronos se oprește; răspunsul apare în `live/kronos.json`. Rularea de la noapte (S193) ar deveni nevalidă dacă e oprită așa — normal, nu se pierde nimic altceva.
+- **La noapte (14→15): S193** — rețeta Kronos, 10 ore (19:00 → ~05:30). Centrul nu a rezervat noaptea pentru OS (OS-ul nu mai are voie la nopți până nu-i probată oprirea de urgență pe placă). Mâine ziua las placa liberă pentru probele OS.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6) și, doar dacă vrei, „da” la oprirea mai rapidă (15 s în loc de 2 min la rulările de laborator).
+
 ## 14 decembrie 2026, 14:15 — S189 verificată (noaptea „fără bucăți” e stabilă); S190 gata; la noapte, o rulare de 10 ore
 
 - **S189 — GATA, verificată de mine din cifre:** validă (6.315 MB / 66 °C, fără erori). Pe trei încercări de noapte „fără bucăți”: 1,2756 / 1,2749 / 1,2765 → diferența **0,0016**, mult sub marja 0,0062 → pragul de noapte pentru OS (≤ 1,2818) e sigur. S192 (a patra încercare) nu mai trebuie.

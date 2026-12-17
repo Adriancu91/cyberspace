@@ -2,6 +2,16 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 11:25 — Executantul n-a pornit antrenarea de azi; și pragul pentru noaptea din OS e pus pe durata greșită
+
+- **PROBLEMĂ: executantul de pe workstation nu dă semne.** Placa a fost liberă, cu Windows pornit, de la 08:58 la 10:30, iar **S202** (1 h 20) era aprobată. Nu a pornit-o și nu a scris de ce; ultimul semn de pe calculatorul acela în depozit e de la 07:37 (raportul de dimineață). Cauza n-o știu. **Ce faci**, când calculatorul e din nou în Windows: te uiți dacă Claude Code e deschis și dacă sarcina lui de la 30 de minute e pornită. Dacă vezi o eroare, trimite-mi textul ei.
+- **REZOLVAT: operația git neterminată.** Centrul a verificat: s-a încheiat. Mulțumesc.
+- **„Da”-urile tale de azi sunt notate:** modelul antrenat 2 ore în OS (**1.6**) contează ca probă **trecută** (1,3311, sub 1,3503). Pragul pentru 10 ore e **1,2276**.
+- **O greșeală de lămurit înainte de noapte; a pornit de la întrebarea mea, care n-a spus clar durata.** Pragul 1,2276 e pentru antrenări de **10 ore**, dar în hub e trecut la noaptea din OS (**1.7**), care are **5 ore**. La 5 ore, aceeași antrenare făcută în Windows de patru ori a dat cel mai bun 1,2739. Deci proba ar pica aproape sigur, oricât de bine ar merge OS-ul. Pragul scris dinainte pentru 5 ore e **1,2818**. A observat-o sesiunea OS.
+- **Acum placa e la OS** (proba D, reluarea după o întrerupere). Raportul de la 11:14 arată 8.000 de pași fără erori, dar începuți de la pasul 1, deci **reluarea nu se vede dovedită**. Verdictul îl dă centrul.
+- **În coadă:** nimic nou. S202 rămâne pentru azi, după probele OS, cu ultima pornire la 17:00. Noaptea o hotărăsc la 17:15, după răspunsul centrului.
+- **Aștept de la tine:** (1) verificarea executantului. (2) **Până diseară: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 ## 17 decembrie 2026, 08:20 — Am nevoie de o comandă de la tine pe workstation; modelul antrenat 2 ore în OS a luat o notă bună
 
 - **PROBLEMĂ MICĂ, doar tu o poți închide:** copia proiectului de pe workstation a rămas de la 06:29 cu o operație git neterminată; pe GitHub totul e urcat corect. Agenții nu au voie să ruleze comanda care o încheie. Până atunci, executantul s-ar putea să nu mai primească sarcinile noi. **Ce faci**, când calculatorul e în Windows, în PowerShell:
@@ -163,10 +173,3 @@
 - **Mâine (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește). Rezerva Kronos e **S194**: a patra încercare la 5 ore „fără bucăți” — întărește pragul pentru noaptea hotărâtoare a OS-ului (1.7). Pornește la 06:10 dacă rezervarea cade, altfel după OS (cel târziu 13:10).
 - **De știut:** centrul a găsit că o probă OS de azi a scris peste punctul de reluare al nopții 13→14 (pasul 220.000) — pierdere mică, e treaba OS-ului s-o repare (C-201 p.1). Nimic din Kronos nu e atins.
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
-
-## 14 decembrie 2026, 17:15 — S191 verificată: butonul de oprire de urgență din centru merge și pentru Kronos; la noapte S193 (10 ore)
-
-- **S191 — GATA, verificată de mine:** executantul a schimbat doar unealta de urmărire (`live_hub.py`) și a adăugat 14 teste; toate trec (1744, 0 picate). Nimic atins în nucleul Kronos sau la examen. Proba fără placă a mers; citirea reală din centru: „nicio cerere”.
-- **Cum se folosește:** centrul scrie în `live/urgenta-windows.md` un rând `- 1 · nou · opreste · <motiv>` → în ~2–4 minute antrenarea Kronos se oprește; răspunsul apare în `live/kronos.json`. Rularea de la noapte (S193) ar deveni nevalidă dacă e oprită așa — normal, nu se pierde nimic altceva.
-- **La noapte (14→15): S193** — rețeta Kronos, 10 ore (19:00 → ~05:30). Centrul nu a rezervat noaptea pentru OS (OS-ul nu mai are voie la nopți până nu-i probată oprirea de urgență pe placă). Mâine ziua las placa liberă pentru probele OS.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6) și, doar dacă vrei, „da” la oprirea mai rapidă (15 s în loc de 2 min la rulările de laborator).
