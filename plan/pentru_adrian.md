@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **17 dec 16:00 (executant) — S202 gata, validă:** executantul merge din nou (oprirea de dimineață a fost conflictul git, rezolvat 14:28). Antrenarea de 76 min CU faza pe bucăți, sămânța 1164 → română **1,4112** (fără bucăți, aceeași sămânță: 1,4331); câștig **+0,0219** → **„confirmat: faza pe bucăți ajută la 76 min”** (prima pereche dăduse +0,0186; media +0,0203). Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-17_1600_S202_cu_bucati_t76_s1164.md`.
+
 ## 17 decembrie 2026, 14:20 — Executantul tot nu pornește; acum calculatorul e în Windows, deci îl poți verifica
 
 - **PROBLEMĂ (aceeași de la 11:25, dar acum o poți rezolva): executantul de pe workstation tace din 07:37.** Centrul a încheiat proba OS și a eliberat placa la **11:32**. De atunci placa stă degeaba, deși **S202** (1 h 20) e aprobată. Cauza n-o știu. Calculatorul a fost repornit de mai multe ori azi pentru probele OS, deci poate Claude Code n-a mai fost deschis după o repornire; e doar o bănuială.
