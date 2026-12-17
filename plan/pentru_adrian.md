@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 14:20 — Executantul tot nu pornește; acum calculatorul e în Windows, deci îl poți verifica
+
+- **PROBLEMĂ (aceeași de la 11:25, dar acum o poți rezolva): executantul de pe workstation tace din 07:37.** Centrul a încheiat proba OS și a eliberat placa la **11:32**. De atunci placa stă degeaba, deși **S202** (1 h 20) e aprobată. Cauza n-o știu. Calculatorul a fost repornit de mai multe ori azi pentru probele OS, deci poate Claude Code n-a mai fost deschis după o repornire; e doar o bănuială.
+- **Ce faci, cel mai bine până la 17:00:** pe workstation deschizi Claude Code și te uiți dacă sarcina lui de la 30 de minute e pornită. Dacă vezi o eroare, trimite-mi textul ei. După 17:00, S202 nu mai încape azi. **Și noaptea depinde de asta:** dacă placa rămâne la Kronos, antrenarea de la 19:00 tot executantul o pornește.
+- **LĂMURIT, proba D din OS:** cei 8.000 de pași au mers fără erori, iar jurnalul uriaș e reparat. **Reluarea după o întrerupere nu e însă dovedită:** antrenarea a luat-o de la capăt. A confirmat și sesiunea Cyber-GPU; sesiunea OS lucrează la asta (estimat gata 15:30).
+- **La noapte:** centrul hotărăște la 17:00. Regula lui de dimineață: noaptea din OS (**1.7**) doar dacă proba D a trecut; altfel noaptea e a lui Kronos. Eu scriu sarcina de noapte la 17:15.
+- **În coadă:** nimic nou. Nota modelului 1.6 în Windows (**S200**) așteaptă ca centrul să aducă fișierul.
+- **Aștept de la tine:** (1) verificarea executantului. (2) **Înainte de 1.7: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**; altfel proba ar pica aproape sigur, oricât de bine ar merge OS-ul. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 ## 17 decembrie 2026, 11:25 — Executantul n-a pornit antrenarea de azi; și pragul pentru noaptea din OS e pus pe durata greșită
 
 - **PROBLEMĂ: executantul de pe workstation nu dă semne.** Placa a fost liberă, cu Windows pornit, de la 08:58 la 10:30, iar **S202** (1 h 20) era aprobată. Nu a pornit-o și nu a scris de ce; ultimul semn de pe calculatorul acela în depozit e de la 07:37 (raportul de dimineață). Cauza n-o știu. **Ce faci**, când calculatorul e din nou în Windows: te uiți dacă Claude Code e deschis și dacă sarcina lui de la 30 de minute e pornită. Dacă vezi o eroare, trimite-mi textul ei.
@@ -165,11 +174,3 @@
 - **Găsit de Cyber-GPU (noaptea asta):** pe stick e doar pachetul Kronos de **2 ore** (S181). Pentru noaptea hotărâtoare a OS-ului (1.7) trebuie pachetul de **5 ore** (din S184), altfel „noaptea” s-ar opri după 2 ore și 32 de minute. Kronos îl poate face în ~1 oră, doar pe procesor, fără placă. L-am pregătit în coadă ca **S195**, dar **nepornit**: Kronos face pachete noi doar la cererea centrului.
 - **Dimineață (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește); rezerva Kronos e S194, ca până acum.
 - **Aștept de la tine:** dacă vrei noaptea 1.7 cât mai curând, un „da” pentru S195 (pachetul de noapte), direct sau prin centru. Restul, fără grabă: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
-
-## 14 decembrie 2026, 20:15 — S193 (10 ore) rulează curat; regula nouă a centrului: rezervarea plăcii are termen
-
-- **Acum:** S193 (rețeta Kronos, 10 ore) a pornit la 19:30 și merge curat: la 20:15 minutul 44 din 608, placa **3.372 MB / 61 °C**. Gata pe la 05:40, plus examenele.
-- **Comanda C-201 (centrul, 20:00, după „vezi ce poți îmbunătăți”):** partea lui Kronos e „rezervarea cu termen”: când centrul rezervă placa pentru OS și proba nu pornește în 30 de minute, rezervarea cade și Kronos își pornește singur rezerva. Am trecut-o în coadă ca regulă pentru executant.
-- **Mâine (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește). Rezerva Kronos e **S194**: a patra încercare la 5 ore „fără bucăți” — întărește pragul pentru noaptea hotărâtoare a OS-ului (1.7). Pornește la 06:10 dacă rezervarea cade, altfel după OS (cel târziu 13:10).
-- **De știut:** centrul a găsit că o probă OS de azi a scris peste punctul de reluare al nopții 13→14 (pasul 220.000) — pierdere mică, e treaba OS-ului s-o repare (C-201 p.1). Nimic din Kronos nu e atins.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).

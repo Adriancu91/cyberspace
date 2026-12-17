@@ -1,5 +1,13 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 14 decembrie 2026, 20:15 — S193 (10 ore) rulează curat; regula nouă a centrului: rezervarea plăcii are termen
+
+- **Acum:** S193 (rețeta Kronos, 10 ore) a pornit la 19:30 și merge curat: la 20:15 minutul 44 din 608, placa **3.372 MB / 61 °C**. Gata pe la 05:40, plus examenele.
+- **Comanda C-201 (centrul, 20:00, după „vezi ce poți îmbunătăți”):** partea lui Kronos e „rezervarea cu termen”: când centrul rezervă placa pentru OS și proba nu pornește în 30 de minute, rezervarea cade și Kronos își pornește singur rezerva. Am trecut-o în coadă ca regulă pentru executant.
+- **Mâine (15 dec):** OS-ul are placa 05:40–11:00 (cade la 06:10 dacă nu pornește). Rezerva Kronos e **S194**: a patra încercare la 5 ore „fără bucăți” — întărește pragul pentru noaptea hotărâtoare a OS-ului (1.7). Pornește la 06:10 dacă rezervarea cade, altfel după OS (cel târziu 13:10).
+- **De știut:** centrul a găsit că o probă OS de azi a scris peste punctul de reluare al nopții 13→14 (pasul 220.000) — pierdere mică, e treaba OS-ului s-o repare (C-201 p.1). Nimic din Kronos nu e atins.
+- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1), „da”/„nu” la textul despre placă (nr. 6).
+
 ## 14 decembrie 2026, 17:15 — S191 verificată: butonul de oprire de urgență din centru merge și pentru Kronos; la noapte S193 (10 ore)
 
 - **S191 — GATA, verificată de mine:** executantul a schimbat doar unealta de urmărire (`live_hub.py`) și a adăugat 14 teste; toate trec (1744, 0 picate). Nimic atins în nucleul Kronos sau la examen. Proba fără placă a mers; citirea reală din centru: „nicio cerere”.
