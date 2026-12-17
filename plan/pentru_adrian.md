@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 17 decembrie 2026, 02:15 — Antrenarea de 10 ore merge curat; dimineață placa trece la OS, care poate afla singur nota modelului din proba de 2 ore
+
+- **Acum rulează S201** (antrenarea de 10 ore): minutul **434 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
+- **După ea, de pe la 05:30, placa e a OS-ului:** centrul a anunțat patru probe. Prima calculează chiar în OS nota la română a modelului din proba de 2 ore (1.6). De aceea am mutat **S202** (antrenarea scurtă de 1 h 20) ziua, de la 09:00.
+- **OS-ul are o versiune nouă pentru probe:** rezultatele unei rulări lungi se scriu întâi pe discul lui, ca să nu se mai piardă dacă stick-ul se blochează. A trecut testele de pe laptop; pe placă încă nu a fost încercată. Cauza blocajului nu e încă dovedită.
+- **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Centrul îți va cere dimineață acces la discul `CYBERDATE`, ca să aducă modelul în Windows; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
+
 ## 16 decembrie 2026, 23:15 — Proba de 2 ore din OS a antrenat până la capăt, dar OS-ul s-a blocat înainte de raport; am o întrebare pentru tine
 
 - **Acum rulează S201** (antrenarea de 10 ore): minutul **255 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
@@ -161,10 +168,3 @@
 - **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
 
 - **14 dec 07:42 (executant): S188 GATA, validă** — română 1,2749 (S184 1,2756), diferența 0,0007 → „marja K1 de noapte fără bucăți acoperă sămânța”; pragul 1,2818 rămâne. Raport `docs/rapoarte/2026-12-14_0742_S188_ref_fara_bucati_t304_s1164.md`. Nimic de hotărât din S188.
-
-## 14 decembrie 2026, 08:15 — Noaptea OS oprită de mână la jumătate; placa e a lui Kronos; oprirea de urgență (C-200) e în coadă
-
-- **Noaptea în OS (13→14):** a ajuns la pasul **220.000 din 400.000**, apoi a fost oprită de mână la 07:30. OS-ul încetinea tot mai mult (de la 71 la 379 ms pe pas) din cauza unei „scurgeri” de memorie în OS — e treaba OS-ului, nu a lui Kronos. Deci nici azi nu putem judeca OS-ul față de pragul de noapte.
-- **Kronos azi:** calculatorul a revenit în Windows la 07:30. Executantul termină raportul S188 (antrenarea s-a făcut aseară), apoi pornește **S189** imediat (centrul a eliberat placa mai devreme; gata pe la ~13:00), cu S190 în paralel, pe procesor. Raportul de dimineață lipsește azi, normal: la 07:40 calculatorul era în OS.
-- **Comanda ta C-200 (oprirea de urgență):** am preluat-o ca **S191**. Partea lui Kronos: în timpul fiecărei antrenări, Kronos citește la ~2 min fișierul de urgență din centru și, dacă centrul scrie „opreste”, oprește antrenarea curat. Fără placă; se termină azi, după S189.
-- **Aștept de la tine:** nimic urgent. Când vrei: marja K1 la 2 ore (1, 2 sau 3 — recomand 1) și „da”/„nu” la textul despre placă (nr. 6).
