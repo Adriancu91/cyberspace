@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 18 decembrie 2026, 11:20 — Antrenarea de dimineață a depășit pragul cu foarte puțin; noaptea asta e a OS-ului
+
+- **S205 — GATA, verificată de mine din cifre:** antrenarea de 2 ore și jumătate din Windows a luat la română **1,3300** (mai mic = mai bine). Pragul e **1,3288**, deci **nu trece**, cu o diferență de 0,0012. Celelalte patru antrenări la fel trecuseră. Faza „pe bucăți” ajută și aici, cu **0,0100**. 1744 de teste trec, niciunul picat.
+- **Acum placa e la OS**, pentru o probă scurtă pornită la 10:39: copiază pe stick modelele antrenate în OS (1.6 și 1.7). Le așteptam ca să le notăm și în Windows (**S200** și **S204**).
+- **Am pus în coadă S207**, pentru azi, după copiere: aceeași antrenare, cu alt punct de plecare. Arată dacă nota de dimineață a fost o întâmplare. Pornește cel târziu la 14:00; apoi vin notările și fișierele pentru 10 ore (S206).
+- **Noaptea asta** e a doua noapte de antrenare în OS, de la ~19:00 (a rezervat-o centrul).
+- **Aștept de la tine, fără grabă:** (1) **Când o antrenare din OS depășește cu foarte puțin pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”?** Recomand **da**, pentru cel mult 0,0062 peste prag (marja cu care lucrăm deja). Pragul rămâne 1,3288. Poți aștepta nota S207. (2) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după S206. (3) „Da”/„nu” la textul despre placă (nr. 6).
+
 - **18 dec 10:30 (executant) — S205 gata, validă, dar NU trece pragul:** antrenarea de 2 ore și jumătate din Windows cu faza pe bucăți, sămânța 1167 → română **1,3300** (mai mic = mai bine), peste pragul de **1,3288** cu 0,0012 → **„Windows trece 4 din 5”**. Cele cinci note diferă între ele cu 0,0075, peste marja de 0,0062 → **„la limită”**. Faza pe bucăți ajută și aici: **+0,0100** → **„confirmat”**. Pragul nu se schimbă singur. **De hotărât, fără grabă** (înainte de prima probă OS cu bucăți): (1) rămâne exact așa; (2) rămâne, dar o notă peste prag cu puțin cere o a doua probă înainte de „nu trece” — eu recomand (2). Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1030_S205_cu_bucati_t152_s1167.md`.
 
 ## 18 decembrie 2026, 08:20 — Noaptea a mers bine; acum rulează o antrenare de 2 ore și jumătate în Windows
@@ -172,11 +180,3 @@
 - **Mâine (16 dec):** centrul a mutat ora. Dacă nicio probă OS nu pornește până la **07:15**, Kronos pornește singur **S197** (a cincea încercare de 2 ore). Dacă centrul anunță mai devreme că OS-ul nu are nevoie de placă, S197 pornește imediat după S196. Am corectat sarcina din coadă; nimic altceva nou.
 - **De știut, de la centru (22:55):** probele OS de mâine nu pot porni încă. Centrul nu are acces la calculatorul workstation și nici la versiunile gata de probă din `cyber-universe`. Dacă rămâne așa, placa nu stă degeaba: o ia Kronos, cu S197.
 - **Aștept de la tine:** (1) pentru probele OS, nu pentru Kronos: **„Allow”** pe ecranul workstation-ului (cererea centrului, deschisă la 22:53 pentru ~2 ore) și `cyber-universe` atașat la sarcina programată a centrului. (2) Fără grabă: prag de noapte și la 10 ore (recomand **da**) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 15 decembrie 2026, 20:15 — S196 merge curat; pachetul de noapte pentru OS e gata; am pus o rezervă pentru mâine
-
-- **S195 — GATA, verificată de mine din cifrele raportului:** pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului (1.7) are 72.819 pași (minimul era 67.300) și toate sumele corecte. „Da”-ul tău de la 19:18 pentru copierea lui pe stick și pe `CYBERDATE` e trecut; copierea o face centrul.
-- **Acum rulează S196** (10 ore, fără faza „pe bucăți”), pornită la 19:00: minutul **75 din 608**, placa **6.008 MB / 64 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele. Placa trebuie să fie liberă la 06:00, pentru OS.
-- **Mâine (16 dec):** OS-ul are placa 06:00–11:00. Dacă nicio probă nu pornește până la 06:30, Kronos pornește singur **S197** (nouă, aprobată): a cincea încercare de 2 ore, ca să știm cât de sigur e pragul **1,3503** din proba 1.6. Altfel o pornește după OS, cel târziu la 15:45. Pragul nu se schimbă, oricum ar ieși.
-- **De știut, de la Cyber-GPU și centru:** noaptea 1.7 mai are un „nu” la o măsurătoare (pregătirea pasului crește puțin în timp). Reparația e scrisă și se verifică chiar în proba 1.6.
-- **Aștept de la tine (fără grabă):** (1) vrei prag de noapte și la 10 ore? Recomand **da**, în nopțile fără OS. (2) „Da”/„nu” la textul despre placă (nr. 6).
