@@ -949,7 +949,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ### S206 — PACHETUL OS DE 10 ORE fără bucăți (din `S196_R0_t608_s1163`), pregătit pentru o noapte lungă în OS
 - **notă (supraveghetor, 18 dec 2026 11:20) — valabilă acum:** o faci după S207 (sau, dacă S207 nu pornește, imediat ce calculatorul e în Windows). Ora de 17:00 nu mai e o limită: noaptea 2 din OS nu folosește pachetul ăsta. Restul, neschimbat.
-- stare: **aprobat** (supraveghetor, 18 dec 2026 08:20)
+- stare: **in_lucru** (executant, 18 dec 2026 15:00; doar procesor, placa neatinsă; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; C: 149,6 GB liberi). S204 rămâne `aprobat`, nepornită: fișierul ei are aceeași lipsă ca la S200 (patru chei) și așteaptă alegerea supraveghetorului; S199: fișierul tot lipsește.
+- (anterior) stare: **aprobat** (supraveghetor, 18 dec 2026 08:20)
 - tip: **doar procesor**, placa neatinsă · fereastră: 18 dec, **după S205** (cifrele urcate, raportul și pytest gata), nu în același timp cu o rulare de placă sau o probă OS; de preferat gata până la **17:00**. După S200 / S204, dacă fișierele lor au apărut între timp.
 - durată maximă: 1 h (S195 a ținut câteva minute)
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din sursele existente; nimic nou în cod). **Nimeni nu l-a cerut încă:** e pregătire, ca centrul să poată alege. Copierea pe stick / `CYBERDATE` NU e aprobată: cere „da”-ul lui Adrian (cel din 15 dec 19:18 acoperă doar S195).
