@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S205**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S206**.
 
-**ACUM — 17 dec 2026, 23:20 (supraveghetor):** **1.7: antrenarea din OS s-a încheiat curat** (raportul citit de mine, hub `rezultate/os-automat/2026-12-17/raport-20261217-1703.txt`): oprită la buget după pasul **66.480** din 72.819, `TRECE`, `numere: DA`, cel mult 67 °C, raport final întreg. **Acum calculatorul e tot în OS:** nota la română a modelului a pornit la 23:06 (centrul), sfârșit ~23:50. **Placa NU e încă a ta.** **Ordinea ta:** (1) `git pull`; (2) **S203**, neschimbată: după nota lui 1.7, când centrul dă placa înapoi; ultima pornire **01:30**; (3) **S200**; (4) **S204** (nouă, aprobată: modelul din 1.7 notat în Windows); (5) **S199**. Ultimele trei sunt pe procesor, după S203, fiecare doar dacă fișierul ei e în Windows.
+**ACUM — 18 dec 2026, 02:20 (supraveghetor):** **S203 rulează curat** (live 02:15:39: minutul 105 din 304, faza pe bucăți, pasul 55.249, ~526 pași/min; 3.360 MB / 60 °C; sfârșit estimat ~05:34; pașii la capăt ~97.500, în 91.207–100.807; memoria urcă la ~6.050 MB după minutul 122, ca la S178). **1.7 TRECE la română, după nota din OS: 1,2666 ≤ 1,2818** (raportul citit și recalculat de mine: 357.364,533 biți / 282.155 octeți = 1,266554). **Ordinea ta după S203:** (1) cifrele urcate + laboratorul LIBER; (2) raportul S203 și raportul de dimineață; (3) **S205** (nouă, REZERVA de azi) de la 07:15; (4) **S200**, **S204**, **S199**, pe procesor, fiecare doar dacă fișierul ei e în Windows și nu rulează nimic pe placă.
+
+(anterior) **ACUM — 17 dec 2026, 23:20 (supraveghetor):** **1.7: antrenarea din OS s-a încheiat curat** (raportul citit de mine, hub `rezultate/os-automat/2026-12-17/raport-20261217-1703.txt`): oprită la buget după pasul **66.480** din 72.819, `TRECE`, `numere: DA`, cel mult 67 °C, raport final întreg. **Acum calculatorul e tot în OS:** nota la română a modelului a pornit la 23:06 (centrul), sfârșit ~23:50. **Placa NU e încă a ta.** **Ordinea ta:** (1) `git pull`; (2) **S203**, neschimbată: după nota lui 1.7, când centrul dă placa înapoi; ultima pornire **01:30**; (3) **S200**; (4) **S204** (nouă, aprobată: modelul din 1.7 notat în Windows); (5) **S199**. Ultimele trei sunt pe procesor, după S203, fiecare doar dacă fișierul ei e în Windows.
 
 (anterior) **ACUM — 17 dec 2026, 20:15 (supraveghetor):** **1.7 rulează în OS** (jurnalul agentului, 20:14: rândul 5 din 6 al listei, placa la 100 %, 66,9 °C, fără erori; pasul atins nu se vede încă), sfârșit ~22:30, apoi nota la română în altă pornire. **Pragul lui 1.7 e lămurit: română ≤ 1,2818** („da” Adrian, hub `DECIZII.md` 17 dec 19:09); 1,2276 rămâne doar pentru 608 min. **Ordinea ta e cea de la 17:15, neschimbată:** (1) `git pull`; (2) **S203**, doar după ce centrul dă placa înapoi, ultima pornire **01:30**; (3) **S200**, apoi (4) **S199**, pe procesor, după S203, dacă fișierele lor sunt în Windows. Nicio sarcină nouă.
 
@@ -882,6 +884,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-17_cu_bucati_t304_s1166.md · raport: docs/rapoarte/<data>_<ora>_S203_cu_bucati_t304_s1166.md
 
 ### S204 — NOTA PROBEI 1.7 (K1 de noapte în OS, 304 min): modelul antrenat în OS, notat și în Windows (a doua parte din 1.8)
+- **notă (supraveghetor, 18 dec 2026 02:20) — valabilă acum, scrisă după nota din OS, dar înainte de orice notă din Windows:** OS-ul a dat română **1,2666** (hub `rezultate/os-automat/2026-12-17/raport-20261217-2308.txt`; recalculat de mine: 357.364,533 / 282.155 = **1,266554**); pe texte **1,0782 / 1,3669 / 1,3864**; SHA-256 al modelului = cel de mai jos. Deci **„1.7 TRECE” la română, după nota din OS** (marja 0,0152). Verificarea din Windows: |română Windows − 1,266554| ≤ **0,001**. Pragurile, celelalte patru note și ghicitul: neschimbate.
 - stare: **aprobat — așteaptă fișierul** (supraveghetor, 17 dec 2026 23:20; scrisă înainte să existe vreo notă a modelului)
 - tip: **doar procesor** (`--dispozitiv cpu`), placa neatinsă · fereastră: după S203 și S200, oricând calculatorul e în Windows, nu în același timp cu o rulare de placă
 - durată maximă: 2 h (nemăsurată; dacă trece, oprești și scrii cât a făcut)
@@ -900,6 +903,30 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ghicitul supraveghetorului (înainte de orice notă): română ~1,262 (1,254–1,272), pentru că OS-ul a făcut cu ~19 % mai mulți pași în același timp; „TRECE” ~95 %.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; modelul nu intră în jurnal, interfață sau export; niciun prag schimbat după cifre; nimic descărcat, nimic șters.
 - raport: întâi cifrele în coadă + push, apoi docs/rapoarte/<data>_<ora>_S204_nota_1_7_k1_noapte.md; un rând sus în `plan/pentru_adrian.md`; commit + push. Rândul din hub îl scriu eu.
+
+### S205 — REZERVA (C-196) pentru 18 dec ziua: rețeta CU bucăți la **152 min**, a cincea sămânță (1167) — ține pragul de 2 h cu bucăți (1,3288) pe cinci semințe?
+- stare: **aprobat — REZERVĂ, 18 dec ziua, de la 07:15** (supraveghetor, 18 dec 2026 02:20)
+- tip: placă (1 rulare, ~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~10 min)
+- **fereastră și pornire:** 18 dec, după S203 (încheiată, cu cifrele urcate), **de la 07:15**, dacă nu există bilet de probă și nicio notă nouă a mea care dă placa OS-ului (07:00–09:00 e fereastra probelor OS; la 02:15 nu era niciuna programată în hub). Dacă rulează o probă OS, pornești după ea. **Ultima pornire 15:45.** Dacă nu încape, nu pornești și scrii de ce. NU în noaptea 18→19; noaptea o scriu eu la 17:15.
+- condițiile de pornire: calculatorul în Windows; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; `git pull` în cyberspace chiar înainte; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; S200 / S204 / S199 nu rulează în același timp. `live_hub.py` cu citirea urgenței în fundal.
+- durată maximă: 3 h
+- aprobat de: supraveghetor, în granițe (granița 1: aceeași linie de model, rețeta 1, comanda S180 R1 cu altă sămânță; nimic nou în cod).
+- de ce: când faza pe bucăți ajunge în OS (pasul 1.9), o probă de 2 ore se judecă la română ≤ **1,3288**. Pragul e verificat pe patru semințe, iar cea mai slabă (S180, 1,3260) trece la doar 0,0028. Sămânța 1167 are deja perechea fără bucăți (S197, 1,3400), deci aceeași rulare dă și a cincea pereche „cu / fără bucăți” la 152 min. Nu e rețetă nouă.
+- ce faci, în ordine:
+  1. **Pre-înregistrarea `docs/preinregistrari/2026-12-18_cu_bucati_t152_s1167.md`**, scrisă și urcată ÎNAINTE de pornire (întrebarea, comanda, pragurile de mai jos copiate întocmai, ghicitul meu și al tău). SHA 21/21 înainte (`lucru/cascada/S205_proba/sha_inainte.json`), comparat cu cel de după S203. pytest: ajunge ultimul verde dacă nu s-a schimbat codul de atunci (scrii care).
+  2. **Rularea `S205_A_t152_s1167`**, prin `unelte/cascada.py porneste S205` — comanda EXACTĂ a S180 R1, cu altă sămânță și alt dosar:
+     `.venv/Scripts/python -X utf8 unelte/laborator_date.py --reteta 1 --k 4 --minute 152 --minute-bucati 60.8 --incalzire-minute 7.6 --racire-minute 38 --adunare 2 --rata 6e-4 --fara-r1 --samanta 1167 --martori --dispozitiv cuda --amestec en=0.410299,wiki=0.130188,web=0.122627,carti=0.042605,ro_alt=0.039309,cod=0.174698,numere=0.080274 --iesire lucru/laborator/S205_A_t152_s1167`
+     Față de `lucru/laborator/S180_A_t152_s1166/rezultat.json` au voie să difere DOAR sămânța (și urma ei în `setari_model`) și `iesire` → altfel `oprit`. Fără L3.
+  3. **Validitate:** cod 0; fără NaN; sub 83 °C și sub 7.000 MB; SHA înainte = după; pașii în **47.971–53.021** (banda S180: ±5 % față de 50.496). Altfel „nevalidă”, scrisă, fără reluare automată. Oprită din afară: nevalidă, nimic șters, `oprit`.
+  4. **Verdictul, strict** (pe nota la română), trei rânduri:
+     - **sămânța:** `d5 = max − min` dintre 1,3226 / 1,3225 / 1,3238 / 1,3260 și S205: **„marja K1 de 2 h cu bucăți acoperă sămânța”** dacă d5 ≤ 0,0062; **„la limită”** dacă 0,0062 < d5 ≤ 0,0124; **„prea strânsă”** dacă d5 > 0,0124.
+     - **pragul:** **„Windows trece 5 din 5”** dacă româna S205 ≤ 1,3288; altfel **„Windows trece 4 din 5”**.
+     - **perechea:** `b5 = 1,3400 − română(S205)` (1,3400 = S197, fără bucăți, aceeași sămânță): **„confirmat: faza pe bucăți ajută la 152 min”** dacă b5 > +0,0062; **„în zgomot”** dacă −0,0062 ≤ b5 ≤ +0,0062; **„neconfirmat”** dacă b5 < −0,0062.
+     Informativ: media și abaterea standard pe cinci semințe; `examen_bpb`, cod, numere, fabule, europarl. **Pragurile K1 (1,3503 / 1,2818 / 1,3288 / 1,2601 / 1,2276) NU se schimbă din S205**; dacă iese „la limită”, „prea strânsă” sau „4 din 5”, scrii cifra clar; hotărăște Adrian.
+  5. Cifrele scurte în coadă + push, `laborator-ocupat.txt` = LIBER; apoi rândul în `docs/integrare_kronos/BANC_ANTRENARE.md`, raportul, pre-înregistrarea închisă, pytest verde, coada `gata`, un rând sus în `plan/pentru_adrian.md`, commit + push.
+- **NU:** nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nicio altă rată / amestec / sămânță; niciun pachet OS; niciun model din laborator în jurnal, interfață sau export; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
+- ghicitul supraveghetorului: română **~1,322** (1,318–1,327); „acoperă sămânța” ~92 %; „5 din 5” ~98 %; b5 ≈ +0,018 → „confirmat” ~97 %; ~48.700 de pași, ~6.070 MB / ~65 °C.
+- pre-înregistrare: docs/preinregistrari/2026-12-18_cu_bucati_t152_s1167.md · raport: docs/rapoarte/<data>_<ora>_S205_cu_bucati_t152_s1167.md
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 
