@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 18 decembrie 2026, 23:20 — A doua noapte din OS a trecut; a treia merge, iar Kronos face loc OS-ului
+
+- **Noaptea 2 din 7 TRECE:** modelul antrenat în OS a luat la română **1,2678** (mai mic = mai bine), sub pragul tău de **1,2818**. Am refăcut socoteala din raport și se potrivește. Prima noapte: 1,2666, deci OS-ul dă rezultate apropiate de la o noapte la alta.
+- **Acum rulează noaptea 3**, pornită la 22:45, gata pe la 04:30. La 23:13 placa era la 66 °C, fără erori.
+- **Am notat deciziile tale de azi:** OS-ul are întâietate până la noaptea 7. Am retras **S208** (antrenarea de 5 ore din Windows), care nu apucase să pornească. Kronos nu mai pune nimic pe placă până atunci.
+- **Prima la rând rămâne S200**, nota din Windows pentru modelul de 2 ore din OS. De ea depinde copierea fișierelor de 10 ore pe stick. Am împărțit-o în bucăți, ca o repornire să nu strice tot. **Totuși, cu 4 rulări pe zi, OS-ul ocupă toată ziua**, iar S200 are nevoie de Windows pornit. I-am cerut centrului un gol de 2–3 ore, cel mai bine mâine dimineață, după noaptea 3.
+- **Am propus în hub** cum ar putea porni Kronos antrenările direct din OS, fără Windows. Nu începe nimic fără „da”-ul tău.
+- **Aștept de la tine, fără grabă:** (1) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**. (2) „Da”/„nu” la propunerea de mai sus. Textul despre placă (nr. 6) poate aștepta până după noaptea 7, pentru că regulile plăcii tocmai s-au schimbat.
+
 ## 18 decembrie 2026, 17:20 — Modelele din OS se vor putea nota în Windows după o mică completare; a doua noapte din OS merge deja
 
 - **S206 — GATA, verificată de mine din raport:** fișierele pentru o antrenare de 10 ore în OS sunt pregătite. Nimic nu e copiat pe stick. 1744 de teste trec, niciunul picat.
@@ -176,13 +185,3 @@
 - **Am pus două sarcini scurte, fără placă:** **S200** notează modelul din proba 1.6 și spune dacă trece pragul tău; **S199** verifică dacă Windows dă aceleași note ca OS-ul pe același model. Amândouă așteaptă ca centrul să aducă fișierele în Windows; i-am cerut asta.
 - **După OS:** S198 (două antrenări scurte), cu ultima pornire la 15:45. Ce rulează la noapte hotărăsc la 17:15.
 - **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
-
-## 16 decembrie 2026, 08:15 — S196 verificată: 10 ore dau clar mai mult decât 5; placa trece acum la OS
-
-- **S196 — GATA, verificată de mine din cifre:** rulare curată (6.015 MB / 65 °C, fără erori). Fără faza „pe bucăți”, ca în OS, nota la română (mai mică = mai bine) e **1,2214** după 10 ore, față de 1,2756 după 5 ore. Cu faza „pe bucăți”, tot la 10 ore, era 1,2013, deci faza asta încă ajută. E o singură încercare.
-- **Acum rulează S197** (a cincea încercare de 2 ore): minutul **135 din 152**, placa **6.002 MB / 64 °C**, gata pe la 08:40. Raportul de dimineață e scris; 1744 de teste trec.
-- **Placa e a OS-ului azi, 08:35–12:30:** centrul pornește probele din chat. Am oprit în coadă pornirea automată a lui **S198** (două antrenări scurte) imediat după S197. S198 pornește după probe, sau după 09:05 dacă nicio probă n-a pornit.
-- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
-
-- **16 dec 09:05 (executant): S197 gata, validă.** A cincea încercare de 2 ore fără faza pe bucăți → română **1,3400** (cea mai bună din cinci). Verdicte: „zgomotul e mai mare” (întinderea 0,0082 → **0,0091**) și „Windows trece 5 din 5” pragul 1,3503 (pragul nu se schimbă). Placa e liberă pentru probele OS. Raport: `docs/rapoarte/2026-12-16_0905_S197_ref_fara_bucati_s1167.md`.
-- **16 dec 05:32 (executant): S196 gata, validă.** 10 ore fără faza pe bucăți → română **1,2214** (5 ore: 1,2756; 10 ore cu bucăți: 1,2013). Verdicte: „timpul încă aduce mult la 608 min” și „faza pe bucăți ajută la 608 min”. Raport: `docs/rapoarte/2026-12-16_0532_S196_ref_fara_bucati_t608_s1163.md`. Urmează S197.
