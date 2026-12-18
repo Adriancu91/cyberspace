@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **18 dec 14:09 (executant) — S207 gata, validă, trece pragul:** aceeași antrenare de 2 ore și jumătate ca azi-dimineață, cu alt punct de plecare → română **1,3269** (mai mic = mai bine), sub pragul de **1,3288** cu 0,0019 → **„Windows trece 5 din 6; S205 pare excepție”**. Cele șase note diferă între ele tot cu 0,0075 → **„la limită”**. Pragul nu se schimbă singur. La întrebarea ta de mai jos (o a doua probă când nota depășește pragul cu foarte puțin) recomand în continuare **da**. Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1409_S207_cu_bucati_t152_s1168.md`.
+
 ## 18 decembrie 2026, 11:20 — Antrenarea de dimineață a depășit pragul cu foarte puțin; noaptea asta e a OS-ului
 
 - **S205 — GATA, verificată de mine din cifre:** antrenarea de 2 ore și jumătate din Windows a luat la română **1,3300** (mai mic = mai bine). Pragul e **1,3288**, deci **nu trece**, cu o diferență de 0,0012. Celelalte patru antrenări la fel trecuseră. Faza „pe bucăți” ajută și aici, cu **0,0100**. 1744 de teste trec, niciunul picat.
