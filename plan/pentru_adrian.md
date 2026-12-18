@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 18 decembrie 2026, 17:20 — Modelele din OS se vor putea nota în Windows după o mică completare; a doua noapte din OS merge deja
+
+- **S206 — GATA, verificată de mine din raport:** fișierele pentru o antrenare de 10 ore în OS sunt pregătite. Nimic nu e copiat pe stick. 1744 de teste trec, niciunul picat.
+- **S200 — oprită corect:** modelul de 2 ore din OS a ajuns întreg în Windows, dar îi lipsesc patru rânduri care descriu modelul, iar unealta noastră îl refuză. **Am aprobat soluția executantului:** completează rândurile pe o copie, fără să atingă ce a învățat modelul. Întâi încearcă metoda pe un model de-al nostru. La fel și pentru modelul de 5 ore (**S204**). Verdictele „trece” date din OS rămân.
+- **Acum placa e a OS-ului:** a doua noapte de antrenare a pornit mai devreme, la 15:36, și se termină pe la 21:20. La 17:13 mergea fără erori.
+- **Am pus în coadă S208, pentru la noapte, după OS:** 5 ore în Windows, cu „bucăți”. Folosește punctul de plecare care a depășit puțin pragul de 2 ore azi-dimineață, ca să vedem dacă pragul de noapte (**1,2601**) ține și acolo. După ea vin S200 și S204.
+- **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore. Recomand **da**, dar abia după ce S200 arată că modelele din OS se pot nota în Windows. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**; pragul rămâne 1,3288. (3) „Da”/„nu” la textul despre placă (nr. 6).
+
 ## 18 decembrie 2026, 14:20 — A șasea antrenare trece pragul; acum se notează în Windows modelele antrenate în OS
 
 - **S207 — GATA, verificată de mine din cifre:** aceeași antrenare de 2 ore și jumătate, cu alt punct de plecare, a luat la română **1,3269** (mai mic = mai bine). Trece pragul de **1,3288**, cu o diferență mică, de 0,0019. Deci Windows trece **5 din 6**, iar nota de azi-dimineață (1,3300) pare o excepție. 1744 de teste trec, niciunul picat.
@@ -178,10 +186,3 @@
 
 - **16 dec 09:05 (executant): S197 gata, validă.** A cincea încercare de 2 ore fără faza pe bucăți → română **1,3400** (cea mai bună din cinci). Verdicte: „zgomotul e mai mare” (întinderea 0,0082 → **0,0091**) și „Windows trece 5 din 5” pragul 1,3503 (pragul nu se schimbă). Placa e liberă pentru probele OS. Raport: `docs/rapoarte/2026-12-16_0905_S197_ref_fara_bucati_s1167.md`.
 - **16 dec 05:32 (executant): S196 gata, validă.** 10 ore fără faza pe bucăți → română **1,2214** (5 ore: 1,2756; 10 ore cu bucăți: 1,2013). Verdicte: „timpul încă aduce mult la 608 min” și „faza pe bucăți ajută la 608 min”. Raport: `docs/rapoarte/2026-12-16_0532_S196_ref_fara_bucati_t608_s1163.md`. Urmează S197.
-
-## 16 decembrie 2026, 05:15 — S196 și-a terminat antrenarea; placa rămâne azi la Kronos
-
-- **S196** (10 ore, fără faza „pe bucăți”) a terminat antrenarea la 05:08, în parametri: **112.193 de pași**, placa **5.985 MB / 65 °C**. Nota de la examen nu era încă urcată la 05:20; verdictul îl verific la 08:15.
-- **Probele OS de azi dimineață nu se mai fac acum:** centrul a renunțat la rezervare (04:55), pentru că nu are acces la dosarele de pe workstation și la `cyber-universe`. Listele de probă rămân pregătite.
-- **Ca placa să nu stea degeaba:** **S197** (a cincea încercare de 2 ore) pornește imediat după S196. După ea am pus o rezervă nouă, **S198**: două antrenări scurte (~1 h 20 fiecare), care arată la ce notă să ne așteptăm de la o antrenare scurtă în OS. Dacă centrul cere placa pentru OS, OS-ul are întâietate.
-- **Aștept de la tine:** (1) pentru probele OS, nu pentru Kronos: accesul centrului la `C:\Kronos\cyber-test` și la stick („Allow” pe workstation) și `cyber-universe` atașat la sarcina lui programată. (2) Fără grabă: prag de noapte și la 10 ore (recomand **da**) și „da”/„nu” la textul despre placă (nr. 6).
