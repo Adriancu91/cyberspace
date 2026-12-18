@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 18 decembrie 2026, 14:20 — A șasea antrenare trece pragul; acum se notează în Windows modelele antrenate în OS
+
+- **S207 — GATA, verificată de mine din cifre:** aceeași antrenare de 2 ore și jumătate, cu alt punct de plecare, a luat la română **1,3269** (mai mic = mai bine). Trece pragul de **1,3288**, cu o diferență mică, de 0,0019. Deci Windows trece **5 din 6**, iar nota de azi-dimineață (1,3300) pare o excepție. 1744 de teste trec, niciunul picat.
+- **REZOLVAT: modelele antrenate în OS au ajuns în Windows** (centrul, 11:31), verificate întregi.
+- **Urmează, fără placă:** **S200** (modelul de 2 ore din OS), apoi **S204** (cel de 5 ore). Primesc toate cele cinci note și aflăm dacă Windows confirmă nota la română dată de OS. După ele, **S206** (fișierele pentru 10 ore).
+- **N-am pus altă antrenare în după-amiaza asta**, ca să încapă notările până la 18:30. De la ~19:00 placa e a OS-ului, pentru a doua noapte.
+- **Aștept de la tine, fără grabă:** (1) **Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”?** Recomand în continuare **da**: și Windows îl depășește uneori. Pragul rămâne 1,3288. (2) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după S206. (3) „Da”/„nu” la textul despre placă (nr. 6).
+
 - **18 dec 14:09 (executant) — S207 gata, validă, trece pragul:** aceeași antrenare de 2 ore și jumătate ca azi-dimineață, cu alt punct de plecare → română **1,3269** (mai mic = mai bine), sub pragul de **1,3288** cu 0,0019 → **„Windows trece 5 din 6; S205 pare excepție”**. Cele șase note diferă între ele tot cu 0,0075 → **„la limită”**. Pragul nu se schimbă singur. La întrebarea ta de mai jos (o a doua probă când nota depășește pragul cu foarte puțin) recomand în continuare **da**. Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1409_S207_cu_bucati_t152_s1168.md`.
 
 ## 18 decembrie 2026, 11:20 — Antrenarea de dimineață a depășit pragul cu foarte puțin; noaptea asta e a OS-ului
@@ -175,10 +183,3 @@
 - **Probele OS de azi dimineață nu se mai fac acum:** centrul a renunțat la rezervare (04:55), pentru că nu are acces la dosarele de pe workstation și la `cyber-universe`. Listele de probă rămân pregătite.
 - **Ca placa să nu stea degeaba:** **S197** (a cincea încercare de 2 ore) pornește imediat după S196. După ea am pus o rezervă nouă, **S198**: două antrenări scurte (~1 h 20 fiecare), care arată la ce notă să ne așteptăm de la o antrenare scurtă în OS. Dacă centrul cere placa pentru OS, OS-ul are întâietate.
 - **Aștept de la tine:** (1) pentru probele OS, nu pentru Kronos: accesul centrului la `C:\Kronos\cyber-test` și la stick („Allow” pe workstation) și `cyber-universe` atașat la sarcina lui programată. (2) Fără grabă: prag de noapte și la 10 ore (recomand **da**) și „da”/„nu” la textul despre placă (nr. 6).
-
-## 15 decembrie 2026, 23:15 — S196 merge curat; rezerva de mâine pornește la 07:15, nu la 06:30
-
-- **Acum rulează S196** (10 ore, fără faza „pe bucăți”): minutul **254 din 608**, placa **5.986 MB / 65 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele; verdictul îl verific mâine dimineață.
-- **Mâine (16 dec):** centrul a mutat ora. Dacă nicio probă OS nu pornește până la **07:15**, Kronos pornește singur **S197** (a cincea încercare de 2 ore). Dacă centrul anunță mai devreme că OS-ul nu are nevoie de placă, S197 pornește imediat după S196. Am corectat sarcina din coadă; nimic altceva nou.
-- **De știut, de la centru (22:55):** probele OS de mâine nu pot porni încă. Centrul nu are acces la calculatorul workstation și nici la versiunile gata de probă din `cyber-universe`. Dacă rămâne așa, placa nu stă degeaba: o ia Kronos, cu S197.
-- **Aștept de la tine:** (1) pentru probele OS, nu pentru Kronos: **„Allow”** pe ecranul workstation-ului (cererea centrului, deschisă la 22:53 pentru ~2 ore) și `cyber-universe` atașat la sarcina programată a centrului. (2) Fără grabă: prag de noapte și la 10 ore (recomand **da**) și „da”/„nu” la textul despre placă (nr. 6).
