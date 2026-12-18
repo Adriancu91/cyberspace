@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **18 dec 10:30 (executant) — S205 gata, validă, dar NU trece pragul:** antrenarea de 2 ore și jumătate din Windows cu faza pe bucăți, sămânța 1167 → română **1,3300** (mai mic = mai bine), peste pragul de **1,3288** cu 0,0012 → **„Windows trece 4 din 5”**. Cele cinci note diferă între ele cu 0,0075, peste marja de 0,0062 → **„la limită”**. Faza pe bucăți ajută și aici: **+0,0100** → **„confirmat”**. Pragul nu se schimbă singur. **De hotărât, fără grabă** (înainte de prima probă OS cu bucăți): (1) rămâne exact așa; (2) rămâne, dar o notă peste prag cu puțin cere o a doua probă înainte de „nu trece” — eu recomand (2). Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1030_S205_cu_bucati_t152_s1167.md`.
+
 ## 18 decembrie 2026, 08:20 — Noaptea a mers bine; acum rulează o antrenare de 2 ore și jumătate în Windows
 
 - **S203 — GATA, verificată de mine din cifre:** antrenarea de 5 ore din Windows cu faza „pe bucăți” a luat la română **1,2534** (mai mic = mai bine). Patru încercări diferă între ele cu doar 0,0005, deci pragul de **1,2601** e de încredere. Față de aceeași antrenare fără „bucăți”, câștigul e **0,0205**. 1744 de teste trec, niciunul picat.
