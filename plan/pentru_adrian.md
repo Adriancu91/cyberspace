@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **18 dec 06:00 (executant) — S203 gata, validă:** antrenarea de 5 ore din Windows CU faza pe bucăți, sămânța 1166 → română **1,2534** (mai mic = mai bine; fără bucăți, aceeași sămânță: 1,2739). Pragul de noapte **1,2601** ține și pe a patra sămânță: cele patru note diferă între ele cu doar 0,0005 → **„marja acoperă sămânța”**; câștigul fazei pe bucăți e **+0,0205** → **„confirmat”**. Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-18_0601_S203_cu_bucati_t304_s1166.md`.
+
 ## 18 decembrie 2026, 02:20 — Prima noapte „de examen” din OS a trecut; acum rulează antrenarea din Windows
 
 - **1.7 TRECE la română:** modelul antrenat 5 ore în OS-ul tău a luat **1,2666** (mai mic = mai bine), sub pragul tău de **1,2818**. Am refăcut socoteala din raport și se potrivește. E mai bine și decât cele patru antrenări la fel de lungi din Windows (cea mai bună: 1,2739); OS-ul a făcut cu vreo 19 % mai mulți pași în același timp.
