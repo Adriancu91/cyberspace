@@ -959,7 +959,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S206_pachet_608_fara_bucati.md
 
 ### S207 — REZERVA (C-196) pentru 18 dec ziua: rețeta CU bucăți la **152 min**, a șasea sămânță (1168) — a fost S205 o excepție sau pragul de 2 h (1,3288) pică des?
-- stare: **aprobat — REZERVĂ, 18 dec ziua, după copierea modelelor din OS** (supraveghetor, 18 dec 2026 11:20)
+- stare: **in_lucru** (executant, 18 dec 2026 11:22; Windows revenit 11:13:33 după proba OS de la 10:41:54, laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; placa 437 MB / 36 °C; C: 153,5 GB liberi; `kgr-din-os` lipsește, deci S200 / S204 / S199 nu rulează). SHA înainte 21/21 = după S205, pytest = cel de la S205 (1744 / 1, cod neschimbat). Pre-înregistrarea urcată înainte de pornire.
+- (anterior) stare: **aprobat — REZERVĂ, 18 dec ziua, după copierea modelelor din OS** (supraveghetor, 18 dec 2026 11:20)
 - tip: placă (1 rulare, ~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~10 min)
 - **fereastră și pornire:** 18 dec, imediat ce calculatorul e din nou în Windows și proba OS pornită la 10:39 s-a încheiat. **Ultima pornire 14:00** (ca S200 / S204 să încapă după ea, înainte de 18:30). Dacă nu încape, nu pornești și scrii de ce. NU în noaptea 18→19.
 - condițiile de pornire: laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; `git pull` în cyberspace chiar înainte; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; S200 / S204 / S206 / S199 nu rulează în același timp. `live_hub.py` cu citirea urgenței în fundal.
