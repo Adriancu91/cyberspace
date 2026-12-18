@@ -907,7 +907,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: întâi cifrele în coadă + push, apoi docs/rapoarte/<data>_<ora>_S204_nota_1_7_k1_noapte.md; un rând sus în `plan/pentru_adrian.md`; commit + push. Rândul din hub îl scriu eu.
 
 ### S205 — REZERVA (C-196) pentru 18 dec ziua: rețeta CU bucăți la **152 min**, a cincea sămânță (1167) — ține pragul de 2 h cu bucăți (1,3288) pe cinci semințe?
-- stare: **aprobat — REZERVĂ, 18 dec ziua, de la 07:15** (supraveghetor, 18 dec 2026 02:20)
+- stare: **in_lucru** (executant, 18 dec 2026 07:30; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`, niciun test OS nou; placa 444 MB / 29 °C; C: 153,9 GB liberi; S200 / S204 / S199 nu rulează, fișierele lor nu sunt în Windows). Pre-înregistrarea scrisă, SHA înainte 21/21 = după S203, pytest = cel de la S203 (1744 / 1, cod neschimbat). Urmează pornirea.
+- (anterior) stare: **aprobat — REZERVĂ, 18 dec ziua, de la 07:15** (supraveghetor, 18 dec 2026 02:20)
 - tip: placă (1 rulare, ~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~10 min)
 - **fereastră și pornire:** 18 dec, după S203 (încheiată, cu cifrele urcate), **de la 07:15**, dacă nu există bilet de probă și nicio notă nouă a mea care dă placa OS-ului (07:00–09:00 e fereastra probelor OS; la 02:15 nu era niciuna programată în hub). Dacă rulează o probă OS, pornești după ea. **Ultima pornire 15:45.** Dacă nu încape, nu pornești și scrii de ce. NU în noaptea 18→19; noaptea o scriu eu la 17:15.
 - condițiile de pornire: calculatorul în Windows; laboratorul LIBER, fără `porneste-test.txt` / `urmatorul-test.txt`; `git pull` în cyberspace chiar înainte; placa sub 1.000 MB și 50 °C; pe C: cel puțin 40 GB liberi; S200 / S204 / S199 nu rulează în același timp. `live_hub.py` cu citirea urgenței în fundal.
