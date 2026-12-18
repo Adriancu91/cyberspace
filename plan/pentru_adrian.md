@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 18 decembrie 2026, 08:20 — Noaptea a mers bine; acum rulează o antrenare de 2 ore și jumătate în Windows
+
+- **S203 — GATA, verificată de mine din cifre:** antrenarea de 5 ore din Windows cu faza „pe bucăți” a luat la română **1,2534** (mai mic = mai bine). Patru încercări diferă între ele cu doar 0,0005, deci pragul de **1,2601** e de încredere. Față de aceeași antrenare fără „bucăți”, câștigul e **0,0205**. 1744 de teste trec, niciunul picat.
+- **Acum rulează S205** (2 ore și jumătate, cu „bucăți”), pornită la 07:30. La 08:15 era la minutul 45 din 152, la 61 °C, fără probleme. Antrenarea se termină pe la 10:05, apoi vin examenele.
+- **Am pus în coadă S206, fără placă:** pregătește fișierele pentru o antrenare de **10 ore** în OS-ul tău. Pragul pentru ea l-ai aprobat deja (1,2276), dar fișierele lipseau. Nu se copiază nimic pe stick fără „da”-ul tău.
+- **Încă așteptăm** modelele antrenate în OS (1.6 și 1.7), ca să le notăm și în Windows. Centrul le-a cerut din nou azi sesiunii OS.
+- **Noaptea asta** o hotărăsc la 17:15, după ce văd dacă centrul ia placa pentru a doua noapte în OS.
+- **Aștept de la tine:** nimic urgent. Fără grabă: (1) „da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după ce S206 e gata. (2) „da”/„nu” la textul despre placă (nr. 6).
+
 - **18 dec 06:00 (executant) — S203 gata, validă:** antrenarea de 5 ore din Windows CU faza pe bucăți, sămânța 1166 → română **1,2534** (mai mic = mai bine; fără bucăți, aceeași sămânță: 1,2739). Pragul de noapte **1,2601** ține și pe a patra sămânță: cele patru note diferă între ele cu doar 0,0005 → **„marja acoperă sămânța”**; câștigul fazei pe bucăți e **+0,0205** → **„confirmat”**. Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-18_0601_S203_cu_bucati_t304_s1166.md`.
 
 ## 18 decembrie 2026, 02:20 — Prima noapte „de examen” din OS a trecut; acum rulează antrenarea din Windows
@@ -169,11 +178,3 @@
 - **Mâine (16 dec):** OS-ul are placa 06:00–11:00. Dacă nicio probă nu pornește până la 06:30, Kronos pornește singur **S197** (nouă, aprobată): a cincea încercare de 2 ore, ca să știm cât de sigur e pragul **1,3503** din proba 1.6. Altfel o pornește după OS, cel târziu la 15:45. Pragul nu se schimbă, oricum ar ieși.
 - **De știut, de la Cyber-GPU și centru:** noaptea 1.7 mai are un „nu” la o măsurătoare (pregătirea pasului crește puțin în timp). Reparația e scrisă și se verifică chiar în proba 1.6.
 - **Aștept de la tine (fără grabă):** (1) vrei prag de noapte și la 10 ore? Recomand **da**, în nopțile fără OS. (2) „Da”/„nu” la textul despre placă (nr. 6).
-
-## 15 decembrie 2026, 17:15 — pachetul pentru noaptea OS-ului e aprobat (S195); la noapte, Kronos 10 ore „fără bucăți” (S196)
-
-- **Centrul a dat „da” pentru S195** (pachetul de 5 ore pentru noaptea hotărâtoare a OS-ului, 1.7). Executantul îl face acum, ~1 oră, fără placă.
-- **De știut de la OS:** reparația memoriei a trecut pe placă (15:14). Proba notelor lui Kronos în OS (1.5) a căzut: programul n-a avut destulă memorie. O repară sesiunea OS; la Kronos nu e nimic stricat.
-- **La noapte (15→16): S196** — aceeași rețetă fără faza „pe bucăți”, ca în OS, dar 10 ore în loc de 5 (19:00 → ~05:30). Ne spune la ce notă să ne așteptăm de la nopțile lungi din OS. Nu schimbă niciun prag. Placa e liberă înainte de 06:00, când începe OS-ul (probele scurte, apoi proba de 2 ore).
-- **Aștept de la tine (nu acum, dar înainte de noaptea 1.7):** „da” ca centrul să copieze pachetul S195 pe stick și pe discul OS-ului (`CYBERDATE`). „Da”-ul tău din 13 decembrie era doar pentru pachetul de 2 ore.
-- **Fără grabă:** (1) vrei prag de noapte și la 10 ore? După S196 ar mai cere 1–2 nopți; recomand **da**, în nopțile fără OS. (2) „Da”/„nu” la textul despre placă (nr. 6).
