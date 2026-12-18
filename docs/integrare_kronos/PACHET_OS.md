@@ -296,6 +296,55 @@ pe grupe la pasul 55.876 = cea scrisă de rularea S184. Pachetele vechi (S181 et
 `S184_R0_t304_s1163_fara_start\` rămâne pe disc (nu se copiază). Lista pentru `CYBERDATE`:
 `docs/integrare_kronos/LISTA_CYBERDATE_S195.md`.
 
+## 10 ore fără bucăți, pachetul S206 (18 dec 2026)
+
+Pregătit dinainte, ca centrul să poată alege o noapte lungă (608 min); **nimeni nu l-a cerut încă** și nu e copiat nicăieri.
+**O noapte de 10 ore din OS pornită din el se compară cu `S196_R0_t608_s1163`.** Placa n-a fost atinsă: ferestrele și
+rețeta s-au făcut cu `--fara-start`, iar startul e **fișierul S181, copiat neschimbat** (ca la S195). Între `rezultat.json`
+S181 și S196 diferă doar cei 4 timpi + `iesire` (și urma lor în `setari_model`: `incalzire_secunde`, `racire_secunde`).
+
+| dosar (`C:\Kronos\cyberspace\lucru\pachet_os\…`) | sămânța | rularea din Windows | minute | pași în pachet | ferestre |
+|---|---|---|---:|---:|---:|
+| `S196_R0_t608_s1163_start\` | 1163 | `lucru/laborator/S196_R0_t608_s1163` (112.193 pași, toți pe „simboluri”) | 608 | 145.851 (1,3 × 112.193, cea mai lungă din S196 / S201) | 3.500.424 |
+
+Comanda (pe procesor):
+
+```
+python -X utf8 unelte/pachet_os.py --fara-start --din-rulare lucru/laborator/S196_R0_t608_s1163 \
+    --rulari-referinta lucru/laborator/S196_R0_t608_s1163 lucru/laborator/S201_R0_t608_s1164 \
+    --iesire lucru/pachet_os/S196_R0_t608_s1163_fara_start
+```
+
+apoi `FORMAT.md`, `ferestre.bin`, `reteta.json` copiate neschimbate în `S196_R0_t608_s1163_start\`, plus `start_f32.kgr`
+din `S181_R0_t152_s1163_start\` (scriptul `lucru/cascada/S206_proba/s206.py`). Sumele:
+
+```
+S196_R0_t608_s1163_start:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+6d2eed7c4b4afa01e99c61c365550f08e841b3d0448c1d2277408e3c0fcd65db  ferestre.bin
+9dae266312fa6d712206ef2243804b0e488ee3a9647548f58776394933ff306f  reteta.json
+e1207b7e65a5ee8e9b37c1ea0b2c61245bee51bde473323c000dff73f9e292bf  start_f32.kgr
+```
+
+Verificat: `argumente` = cele din `rezultat.json` S196 (nicio diferență); `faze.buget_secunde` 36.480, `bucati_secunde` 0,
+`k_bucata` 1; primele 72.819 × 24 = 1.747.656 de ferestre identice cu pachetul S195; numărătoarea pe grupe la pasul 112.193
+= cea scrisă de rularea S196. La ~273,6 ms pe pas (viteza din 1.7), OS-ul ar face ~133.300 de pași în 608 min, deci
+ferestrele ajung. Ca la S195, `reteta.json` are `"start": null` și nu e editată de mână.
+
+**Pragul:** română ≤ **1,2276** (Adrian, hub `DECIZII.md`, 17 dec 2026 09:49). **Celelalte patru limite NU sunt
+hotărâte**; mai jos sunt doar notele din Windows, nu praguri:
+
+| rularea din Windows | română | `examen_bpb` | cod | numere | fabule |
+|---|---:|---:|---:|---:|---:|
+| `S196_R0_t608_s1163` (aceeași sămânță ca pachetul) | 1,2214 | 0,4103 | 0,8570 | 0,4842 | 0,0952 |
+| `S201_R0_t608_s1164` | 1,2241 | 0,4109 | 0,8598 | 0,4842 | 0,0935 |
+
+**De știut:** fișierele `.kgr` scrise până acum de OS (1.6, 1.7) nu păstrează cheile `kronos.setari`, `kronos.vocabular`,
+`kronos.ordine`, `kronos.metadata` din start, iar `kgr1_in_model_pt.py` le refuză (S200, 18 dec). Dacă OS-ul nu le scrie,
+și modelul de 10 ore va da același refuz la notarea din Windows.
+
+Lista pentru `CYBERDATE`: `docs/integrare_kronos/LISTA_CYBERDATE_S206.md`.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).
