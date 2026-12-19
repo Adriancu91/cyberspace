@@ -790,7 +790,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S199_dovada_1_5.md (tabel OS / Windows / diferență); coada; un rând sus în `plan/pentru_adrian.md`; commit + push. pytest: ajunge ultimul verde dacă nu s-a schimbat codul.
 
 ### S200 — NOTA PROBEI 1.6 (K1 la 2 ore în OS): modelul antrenat azi în OS, notat în Windows, cu verdictul (prima parte din 1.8)
-- stare: **in_lucru** (executant, 19 dec 2026 04:33; A și B gata, urmează C și D; doar procesor, placa neatinsă)
+- stare: **in_lucru** (executant, 19 dec 2026 04:33; A, B și C gata, urmează D; doar procesor, placa neatinsă)
+- **bucata C — gata** (executant, 19 dec 2026 04:32; a ținut 0,4 min pe procesor): **`examen_bpb` 0,4598** ≤ 0,4693; `generare_ok` 1,0.
 - **bucata B — gata** (executant, 19 dec 2026 04:31; a ținut 0,8 min pe procesor): **română Windows 1,331056** față de OS 1,331057: diferență 0,000001 ≤ 0,001 → **„nota din OS confirmată în Windows”**; 1,3311 ≤ 1,3503. Pe texte 1,1491 / 1,4325 / 1,4413 (OS: 1,1492 / 1,4325 / 1,4413). Suma lui `model.pt` verificată înainte.
 - **bucata A — gata** (executant, 19 dec 2026 04:30; a ținut 29 s): proba scriptului pe S181 trece (149 / 149 tensori bit cu bit, cu `cap.weight`; tokenizerul și vocabularul identice); fișierul din OS: 148 / 148 tensori cu aceeași sumă, cele 11 chei vechi neschimbate. SHA-256: `model_completat.kgr` `41cbe3aec27463d69650f26a91fb67429737b77e4080c1fc349801b7cf5c6ba0`; **`model.pt` `b8307e456e1f9adbefb52d5e18920ba896fe1aab1784bfd87c08b0db11b66e8b`** (în `lucru/os/S200_k1_2h/`). Reluare: `CUDA_VISIBLE_DEVICES=-1`, `lucru/cascada/S200_proba/bucata_bc.py romana|examen_bpb lucru/os/S200_k1_2h <suma model.pt>`.
 - (anterior) stare: **aprobat — PRIMA la rând, la orice revenire în Windows, pe bucăți** (supraveghetor, 18 dec 2026 23:20); doar pe procesor.
