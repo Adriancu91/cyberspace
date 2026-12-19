@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 19 decembrie 2026, 08:20 — Noaptea 4 merge bine; Kronos așteaptă Windows
+
+- **Noaptea 4 din OS rulează** de la 04:48, fără erori. La 07:58 placa era la 66 °C. Se termină pe la 11:10.
+- **Noaptea 3:** Cyber-GPU a verificat partea tehnică (viteză, temperatură, memorie) și totul e bun. Nota la română a fost programată la începutul nopții 4, dar încă n-a ajuns în hub. Până o văd, nu spun că noaptea 3 a trecut.
+- **Raportul de dimineață lipsește azi, și e normal:** calculatorul e în OS, iar raportul se scrie din Windows. Vine la prima revenire.
+- **Ce urmează:** după noaptea 4, centrul face proba cozii din OS (~30 de minute), apoi calculatorul revine în Windows, cum ai aprobat la 05:21. Am cerut centrului ~40 de minute acolo, ca să terminăm **S204** (ultimele trei note ale modelului de 5 ore din OS).
+- **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
+- **Aștept de la tine, fără grabă:** aceleași două răspunsuri ca la 05:20 (încă o probă când pragul e depășit la limită; Kronos pornit direct din OS). Recomand **da** la amândouă.
+
 ## 19 decembrie 2026, 05:20 — Windows confirmă nota modelului antrenat în OS; rulează noaptea 4
 
 - **S200 — GATA, verificată de mine din raport:** modelul antrenat 2 ore în OS trece și în Windows, la toate cele cinci note. La română: **1,3311** (mai mic = mai bine), sub pragul de **1,3503**. Windows și OS dau practic aceeași notă, deci ne putem baza pe nota la română dată de OS.
@@ -179,12 +188,4 @@
 - **Acum rulează a doua:** minutul **15 din 76**, placa **5.998 MB / 65 °C**, fără probleme. Gata pe la 15:25, cu examenele; verdictul întreg îl verific la 17:15.
 - **Vestea bună de la OS:** eroarea de memorie care a oprit proba de 2 ore (1.6) e reparată, iar versiunea nouă a trecut testele de pe laptopul TUF. Pe placă încă nu a fost încercată.
 - **Nu am pus altă antrenare Kronos după S198:** de la ~15:25 placa rămâne liberă pentru proba 1.6, care e mai importantă. O pornește centrul, când hotărăște el. Ce rulează la noapte hotărăsc la 17:15.
-- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
-
-## 16 decembrie 2026, 12:10 — Proba de 2 ore din OS nu a rulat; placa s-a întors la Kronos
-
-- **Proba 1.6 (antrenarea de 2 ore în OS) nu a rulat:** s-a oprit după câteva minute, pentru că OS-ul n-a găsit destulă memorie într-o singură bucată pentru placă. Nu spune nimic despre Kronos. Repararea a cerut-o centrul de la sesiunea OS; apoi proba se reia.
-- **Kronos folosește placa în loc s-o lase goală:** **S198** (două antrenări scurte, ~2 h 40 în total) are voie să pornească acum, nu la 14:15. Când am scris rândurile astea nu o văzusem încă pornită; o verific la 14:15.
-- **S200** (nota probei 1.6) așteaptă proba nouă, cu aceleași praguri. **S199** (aceleași note în Windows ca în OS?) așteaptă fișierul de la centru.
-- Ce rulează la noapte hotărăsc la 17:15.
 - **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
