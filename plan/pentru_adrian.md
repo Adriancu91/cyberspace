@@ -2,6 +2,8 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+- **19 dec 04:40 (executant) — S200 gata:** modelul antrenat 2 ore în OS-ul tău **trece** și în Windows: română **1,3311** (limita 1,3503; mai mic = mai bine), iar celelalte patru note sunt și ele sub limite. Windows și OS dau practic aceeași notă. Notarea a ținut ~3 minute, deci pentru S204 ajung ~5 minute de Windows, nu 2–3 ore. Nu ai nimic de hotărât. Raport: `docs/rapoarte/2026-12-19_0440_S200_nota_1_6_k1_2h.md`.
+
 ## 18 decembrie 2026, 23:20 — A doua noapte din OS a trecut; a treia merge, iar Kronos face loc OS-ului
 
 - **Noaptea 2 din 7 TRECE:** modelul antrenat în OS a luat la română **1,2678** (mai mic = mai bine), sub pragul tău de **1,2818**. Am refăcut socoteala din raport și se potrivește. Prima noapte: 1,2666, deci OS-ul dă rezultate apropiate de la o noapte la alta.
