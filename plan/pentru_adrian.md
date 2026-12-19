@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 19 decembrie 2026, 11:20 — A treia noapte din OS a trecut; a patra s-a antrenat până la capăt
+
+- **Noaptea 3 din 7 TRECE:** română **1,2679** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește. Primele două nopți: 1,2666 și 1,2678, deci OS-ul dă note foarte apropiate.
+- **Noaptea 4: antrenarea s-a încheiat normal** la 11:05, fără blocaj; placa a avut cel mult 68 °C. Nota ei se calculează la începutul nopții 5, așa că încă nu spun că a trecut.
+- **Acum rulează proba cozii din OS**, pornită la 11:14. După ea calculatorul revine în Windows, cel mai devreme pe la 11:45. Atunci Kronos termină **S204** (ultimele trei note ale modelului de 5 ore din OS) și scrie raportul de dimineață. Le trebuie ~40 de minute de Windows, cerute centrului; dacă noaptea 5 pornește mai repede, rămân pentru golul următor.
+- **Kronos pornit direct din OS:** sesiunea OS a terminat partea ei în cod, probată doar în simulare. De acum, modelele scrise de versiunea nouă a OS-ului ar trebui să se poată nota în Windows fără completări.
+- **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
+- **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la prima antrenare de 2 ore cerută de Kronos direct din OS, după proba cozii și noaptea 7. Recomand **da**. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**.
+
 ## 19 decembrie 2026, 08:20 — Noaptea 4 merge bine; Kronos așteaptă Windows
 
 - **Noaptea 4 din OS rulează** de la 04:48, fără erori. La 07:58 placa era la 66 °C. Se termină pe la 11:10.
@@ -181,11 +190,3 @@
 - **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; S201 e deja una din cele 1–2 nopți necesare. (2) „Da”/„nu” la textul despre placă (nr. 6).
 
 - **16 dec 15:38 (executant) — S198 gata, ambele antrenări de 76 min valide:** română 1,4339 / 1,4331 → „faza pe bucăți ajută la 76 min” (+0,0186) și „sub zgomotul de la 2 h” (0,0008). Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-16_1538_S198_ref_fara_bucati_t76.md`.
-
-## 16 decembrie 2026, 14:15 — S198 e la jumătate; OS-ul e reparat pentru proba de 2 ore, iar placa îi rămâne liberă după-amiază
-
-- **S198, prima din cele două antrenări scurte (76 de minute): gata, validă, verificată de mine din cifrele executantului.** Nota la română (mai mic = mai bine) e **1,4339**. Cu faza „pe bucăți”, la același timp, era 1,4153, deci faza asta ajută și la antrenări scurte (diferența **0,0186**, peste marja de 0,0062).
-- **Acum rulează a doua:** minutul **15 din 76**, placa **5.998 MB / 65 °C**, fără probleme. Gata pe la 15:25, cu examenele; verdictul întreg îl verific la 17:15.
-- **Vestea bună de la OS:** eroarea de memorie care a oprit proba de 2 ore (1.6) e reparată, iar versiunea nouă a trecut testele de pe laptopul TUF. Pe placă încă nu a fost încercată.
-- **Nu am pus altă antrenare Kronos după S198:** de la ~15:25 placa rămâne liberă pentru proba 1.6, care e mai importantă. O pornește centrul, când hotărăște el. Ce rulează la noapte hotărăsc la 17:15.
-- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**; mai cere 1–2 nopți libere. (2) „Da”/„nu” la textul despre placă (nr. 6).
