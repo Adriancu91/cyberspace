@@ -80,6 +80,7 @@
 - **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
 - **Aștept de la tine, fără grabă:** (1) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**. (2) „Da”/„nu” la propunerea din hub prin care Kronos își cere antrenările direct din OS, fără Windows. Recomand **da**, după ce trece proba cozii din OS.
 
+- **19 dec 04:50 (executant) — S204 gata:** și modelul antrenat 5 ore în OS-ul tău **trece** în Windows: română **1,2666** (limita 1,2818), celelalte patru note sunt sub limite, iar Windows și OS dau practic aceeași notă. Nu ai nimic de hotărât. Raport: `docs/rapoarte/2026-12-19_0450_S204_nota_1_7_k1_noapte.md`.
 - **19 dec 04:40 (executant) — S200 gata:** modelul antrenat 2 ore în OS-ul tău **trece** și în Windows: română **1,3311** (limita 1,3503; mai mic = mai bine), iar celelalte patru note sunt și ele sub limite. Windows și OS dau practic aceeași notă. Notarea a ținut ~3 minute, deci pentru S204 ajung ~5 minute de Windows, nu 2–3 ore. Nu ai nimic de hotărât. Raport: `docs/rapoarte/2026-12-19_0440_S200_nota_1_6_k1_2h.md`.
 
 ## 18 decembrie 2026, 23:20 — A doua noapte din OS a trecut; a treia merge, iar Kronos face loc OS-ului
