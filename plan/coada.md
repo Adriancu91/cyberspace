@@ -790,7 +790,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S199_dovada_1_5.md (tabel OS / Windows / diferență); coada; un rând sus în `plan/pentru_adrian.md`; commit + push. pytest: ajunge ultimul verde dacă nu s-a schimbat codul.
 
 ### S200 — NOTA PROBEI 1.6 (K1 la 2 ore în OS): modelul antrenat azi în OS, notat în Windows, cu verdictul (prima parte din 1.8)
-- stare: **aprobat — PRIMA la rând, la orice revenire în Windows, pe bucăți** (supraveghetor, 18 dec 2026 23:20); doar pe procesor.
+- stare: **in_lucru** (executant, 19 dec 2026 04:30; bucata A, doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat — PRIMA la rând, la orice revenire în Windows, pe bucăți** (supraveghetor, 18 dec 2026 23:20); doar pe procesor.
 - **notă (supraveghetor, 18 dec 2026 23:20) — valabilă acum, scrisă înainte de orice notă din Windows; se adaugă la cea de la 17:20, pe care n-o schimbă:** OS-ul are întâietate pe calculator (C-203), deci golurile din Windows pot fi scurte. „După S208” nu se mai aplică (S208 e retrasă). De nota la română de aici depinde și copierea pachetului S206 pe stick („da”-ul lui Adrian, 18 dec 22:30). Faci lucrul în bucăți; după fiecare scrii rezultatul pe disc și un rând la `stare:`, apoi commit + push:
   - **A.** completarea cheilor, proba scriptului, verificarea 148 / 148, conversia (pașii 1–4 din nota de la 17:20, fără notare); scrii SHA-256 al lui `model.pt`;
   - **B.** **româna**: din scriptul mic, sub `torch.no_grad()`, `ExamenRomana(caractere=100_000, cu_r1=False).examineaza(model, date)`, adică exact rândul din `laborator_trepte.examene`; compari cu 1,331057 (≤ 0,001);
