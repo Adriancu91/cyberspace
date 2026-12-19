@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 19 decembrie 2026, 20:20 — PROBLEMĂ: Kronos s-a oprit într-un conflict de text; îmi trebuie un „da”. Noaptea 4 trece
+
+- **PROBLEMĂ (din ce scrie centrul, 19:27):** Kronos a terminat **S204** pe workstation, dar n-a putut urca rezultatul. S-a oprit la 18:59, pentru că și el, și eu am scris în partea de sus a acestui fișier, iar programul nu știe singur ce să păstreze. Rezultatele sunt pe calculator; până se rezolvă, nu mai ajunge nimic de la el aici.
+- **S204 (modelul de 5 ore din OS):** centrul scrie că toate cele cinci note trec. Eu am văzut doar două dintre ele (română **1,2666**, sub pragul de **1,2818**, și examenul general). Îl închid după ce văd raportul.
+- **Noaptea 4 din 7 TRECE:** română **1,2666** (mai mic = mai bine). Am refăcut socoteala din raport și se potrivește. **Noaptea 5:** antrenarea s-a încheiat normal; nota ei se calculează acum.
+- **Nopțile 6 și 7 pornesc singure din OS**, una după alta, de la 19:29. Totul ar trebui să fie gata mâine pe la 08:50.
+- **N-am pus nimic nou în coadă:** placa e a OS-ului până atunci. Raportul de dimineață va lipsi și mâine, până revine Windows.
+- **Aștept de la tine:** (1) **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text. Se aplică abia când calculatorul e din nou în Windows, deci cel mai devreme mâine pe la 09:00; nu trebuie oprit nimic acum. (2) Fără grabă, cele două răspunsuri de la 14:20: prima antrenare de 2 ore cerută de Kronos direct din OS și încă o probă când pragul de 2 ore cu „bucăți” e depășit la limită. Recomand **da** la amândouă.
+
 ## 19 decembrie 2026, 14:20 — Noaptea 5 din OS merge bine; Kronos primește Windows pe la 18:35
 
 - **Proba cozii din OS a trecut** (centrul, 12:00): OS-ul și-a luat singur din hub două sarcini și le-a terminat. Deci următoarele nopți ar putea porni una după alta, fără oprire în Windows.
@@ -182,11 +191,3 @@
 - **Nota o calculăm din modelul salvat (S200)**, după ce centrul îl aduce în Windows. Nu trebuie antrenat din nou.
 - **Am pus în coadă S202** pentru mâine, ca placa să nu stea: o antrenare scurtă (1 h 20) care verifică a doua oară că faza „pe bucăți” ajută. O probă OS are întâietate.
 - **Aștept de la tine:** (1) **Nou: nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut?** Regula scrisă dinainte spune că fără raport final rularea e „nevalidă”, și nu o schimb singur. Eu recomand **da**: antrenarea s-a terminat fără erori și modelul e întreg. E mai corect să răspunzi înainte să vedem nota; pragul rămâne **1,3503**. (2) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-## 16 decembrie 2026, 20:15 — Antrenarea de 10 ore merge curat; proba de 2 ore din OS s-a încheiat, dar rezultatul nu e încă scris
-
-- **Acum rulează S201** (a doua antrenare de 10 ore, fără faza „pe bucăți”): pornită la 19:00, minutul **74 din 608**, placa **5.988 MB / 64 °C**, fără probleme. Antrenarea se termină pe la 05:10, apoi examenele; verdictul îl verific dimineață.
-- **Proba hotărâtoare din OS (1.6) nu mai rulează:** ultimul semn de la OS e de la 18:47, iar la 19:00 calculatorul era deja în Windows. **Nu știu încă dacă a ajuns la capăt**; rezultatul îl scrie centrul. La 19:03 centrul credea că proba merge încă și cerea ca S201 să aștepte, dar S201 pornise deja, pe placa liberă. N-o opresc; i-am scris centrului.
-- **Nota probei 1.6 (S200)** o calculăm mâine dimineață, după S201, dacă proba s-a terminat bine și centrul aduce modelul în Windows. Pragul tău rămâne **1,3503**.
-- N-am pus sarcini noi: noaptea e ocupată, iar ziua de mâine depinde de rezultatul lui 1.6. O hotărăsc la trecerile de dimineață.
-- **Aștept de la tine (fără grabă):** (1) prag de noapte și la 10 ore pentru OS? Recomand **da**. (2) „Da”/„nu” la textul despre placă (nr. 6).
