@@ -790,7 +790,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/<data>_<ora>_S199_dovada_1_5.md (tabel OS / Windows / diferență); coada; un rând sus în `plan/pentru_adrian.md`; commit + push. pytest: ajunge ultimul verde dacă nu s-a schimbat codul.
 
 ### S200 — NOTA PROBEI 1.6 (K1 la 2 ore în OS): modelul antrenat azi în OS, notat în Windows, cu verdictul (prima parte din 1.8)
-- stare: **in_lucru** (executant, 19 dec 2026 04:35; A, B, C și D gata, urmează testele și raportul; placa neatinsă)
+- stare: **gata** (executant, 19 dec 2026): „1.6 TRECE” (decizia lui Adrian, 17 dec 09:49; fără raport final), „nota din OS confirmată în Windows” (1,331056 față de 1,331057), toate cele cinci limite respectate; notarea întreagă ține ~3 minute pe procesor; pytest 1744 / 1 sărit; raport `docs/rapoarte/2026-12-19_0440_S200_nota_1_6_k1_2h.md`.
+- (anterior) stare: **in_lucru** (executant, 19 dec 2026 04:35)
 - **bucata D — gata** (executant, 19 dec 2026, pe procesor): **cod 0,9433** ≤ 0,9666; **numere 0,5284** ≤ 0,5525; **fabule 0,1143** ≤ 0,1324; europarl 0,9043 (informativ). Toate cele cinci limite sunt respectate: **„1.6 TRECE”** (decizia lui Adrian, 17 dec 09:49; fără raport final), iar nota din OS e confirmată în Windows.
 - **bucata C — gata** (executant, 19 dec 2026 04:32; a ținut 0,4 min pe procesor): **`examen_bpb` 0,4598** ≤ 0,4693; `generare_ok` 1,0.
 - **bucata B — gata** (executant, 19 dec 2026 04:31; a ținut 0,8 min pe procesor): **română Windows 1,331056** față de OS 1,331057: diferență 0,000001 ≤ 0,001 → **„nota din OS confirmată în Windows”**; 1,3311 ≤ 1,3503. Pe texte 1,1491 / 1,4325 / 1,4413 (OS: 1,1492 / 1,4325 / 1,4413). Suma lui `model.pt` verificată înainte.
