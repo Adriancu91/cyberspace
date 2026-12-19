@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 19 decembrie 2026, 23:20 — Noaptea 6 din OS se antrenează fără erori; Kronos tot așteaptă „da”-ul tău
+
+- **Noaptea 6 din 7 rulează** în OS: antrenarea a pornit pe la 20:11 și la 23:15 nu avea nicio eroare. Placa e la circa 67 °C. Se termină pe la 01:50, apoi pornește singură noaptea 7.
+- **Noaptea 5:** Cyber-GPU a verificat partea tehnică (viteză, temperatură, memorie) și totul e bun. Nota la română a fost programată la începutul nopții 6, dar încă n-a ajuns în hub. Până o văd, nu spun că noaptea 5 a trecut.
+- **Kronos e tot oprit** în conflictul de text de la 18:59, iar rezultatele S204 sunt doar pe calculator. Nu se pierde nimic: calculatorul e oricum în OS până mâine pe la 08:50.
+- **N-am pus nimic nou în coadă:** placa e a OS-ului până la sfârșitul nopții 7.
+- **Aștept de la tine, același răspuns ca la 20:20:** „Da, păstrează ambele texte și urcă”, scris în chatul centrului. Ajunge până mâine dimineață, pe la 09:00. Celelalte două întrebări de acolo sunt fără grabă.
+
 ## 19 decembrie 2026, 20:20 — PROBLEMĂ: Kronos s-a oprit într-un conflict de text; îmi trebuie un „da”. Noaptea 4 trece
 
 - **PROBLEMĂ (din ce scrie centrul, 19:27):** Kronos a terminat **S204** pe workstation, dar n-a putut urca rezultatul. S-a oprit la 18:59, pentru că și el, și eu am scris în partea de sus a acestui fișier, iar programul nu știe singur ce să păstreze. Rezultatele sunt pe calculator; până se rezolvă, nu mai ajunge nimic de la el aici.
@@ -183,11 +191,3 @@
 - **După ea, de pe la 05:30, placa e a OS-ului:** centrul a anunțat patru probe. Prima calculează chiar în OS nota la română a modelului din proba de 2 ore (1.6). De aceea am mutat **S202** (antrenarea scurtă de 1 h 20) ziua, de la 09:00.
 - **OS-ul are o versiune nouă pentru probe:** rezultatele unei rulări lungi se scriu întâi pe discul lui, ca să nu se mai piardă dacă stick-ul se blochează. A trecut testele de pe laptop; pe placă încă nu a fost încercată. Cauza blocajului nu e încă dovedită.
 - **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Centrul îți va cere dimineață acces la discul `CYBERDATE`, ca să aducă modelul în Windows; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-## 16 decembrie 2026, 23:15 — Proba de 2 ore din OS a antrenat până la capăt, dar OS-ul s-a blocat înainte de raport; am o întrebare pentru tine
-
-- **Acum rulează S201** (antrenarea de 10 ore): minutul **255 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
-- **LĂMURIT, proba din OS (1.6):** antrenarea a mers fără erori până la sfârșitul timpului ei (**32.990 de pași**), iar modelul e salvat și verificat. Imediat după, OS-ul s-a blocat, așa că raportul final și nota la română lipsesc. OS-ul are deja o reparație, încă neprobată pe placă. Noaptea întreagă din OS (1.7) se amână; în noaptea asta placa e a lui Kronos.
-- **Nota o calculăm din modelul salvat (S200)**, după ce centrul îl aduce în Windows. Nu trebuie antrenat din nou.
-- **Am pus în coadă S202** pentru mâine, ca placa să nu stea: o antrenare scurtă (1 h 20) care verifică a doua oară că faza „pe bucăți” ajută. O probă OS are întâietate.
-- **Aștept de la tine:** (1) **Nou: nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut?** Regula scrisă dinainte spune că fără raport final rularea e „nevalidă”, și nu o schimb singur. Eu recomand **da**: antrenarea s-a terminat fără erori și modelul e întreg. E mai corect să răspunzi înainte să vedem nota; pragul rămâne **1,3503**. (2) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
