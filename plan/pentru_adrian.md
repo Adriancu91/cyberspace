@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 11:25 — Toate cele 7 nopți din OS au trecut; rulează prima antrenare cerută de Kronos direct din OS
+
+- **REZOLVAT: conflictul de text.** Ambele texte s-au păstrat, iar Kronos lucrează din nou. **Nu mai trebuie „da”-ul tău.** Testele trec: 1744, niciunul picat.
+- **Noaptea 7 TRECE:** română **1,2683** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește. Deci **7 nopți din 7**, cu note între 1,2666 și 1,2683.
+- **S204 e închisă:** modelul antrenat 5 ore în OS trece și în Windows la toate cele cinci note. Antrenarea în OS e acum confirmată din Windows și la 2 ore, și la 5 ore.
+- **Acum rulează S209**, prima antrenare de 2 ore cerută de Kronos direct din OS. A pornit la 10:04; la 11:14 nu avea nicio eroare. Notele vin pe la 14:30.
+- **Pentru la noapte am pus S210:** antrenarea de 5 ore din Windows pe care o retrăsesem pe 18 decembrie ca să facem loc OS-ului. Verifică dacă pragul de noapte ține și în cazul care a picat la 2 ore. Dacă S209 iese la limită, a doua ei probă are întâietate și S210 se amână.
+- **Aștept de la tine, până pe 25 decembrie:** reînnoiește autentificarea Claude Code pe workstation. Expiră între 26 și 29 decembrie, apoi Kronos și raportul de dimineață se pot opri. Când calculatorul e în Windows (după ora 15:00 ar trebui să fie), deschizi un terminal și scrii: `claude auth login`
+
 ## 20 decembrie 2026, 08:25 — Noaptea 6 trece; antrenarea nopții 7 s-a terminat; acum „da”-ul tău ține totul pe loc
 
 - **Noaptea 6 din 7 TRECE:** română **1,2671** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
@@ -176,13 +185,3 @@
 - **La noapte:** centrul hotărăște la 17:00. Regula lui de dimineață: noaptea din OS (**1.7**) doar dacă proba D a trecut; altfel noaptea e a lui Kronos. Eu scriu sarcina de noapte la 17:15.
 - **În coadă:** nimic nou. Nota modelului 1.6 în Windows (**S200**) așteaptă ca centrul să aducă fișierul.
 - **Aștept de la tine:** (1) verificarea executantului. (2) **Înainte de 1.7: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**; altfel proba ar pica aproape sigur, oricât de bine ar merge OS-ul. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-## 17 decembrie 2026, 11:25 — Executantul n-a pornit antrenarea de azi; și pragul pentru noaptea din OS e pus pe durata greșită
-
-- **PROBLEMĂ: executantul de pe workstation nu dă semne.** Placa a fost liberă, cu Windows pornit, de la 08:58 la 10:30, iar **S202** (1 h 20) era aprobată. Nu a pornit-o și nu a scris de ce; ultimul semn de pe calculatorul acela în depozit e de la 07:37 (raportul de dimineață). Cauza n-o știu. **Ce faci**, când calculatorul e din nou în Windows: te uiți dacă Claude Code e deschis și dacă sarcina lui de la 30 de minute e pornită. Dacă vezi o eroare, trimite-mi textul ei.
-- **REZOLVAT: operația git neterminată.** Centrul a verificat: s-a încheiat. Mulțumesc.
-- **„Da”-urile tale de azi sunt notate:** modelul antrenat 2 ore în OS (**1.6**) contează ca probă **trecută** (1,3311, sub 1,3503). Pragul pentru 10 ore e **1,2276**.
-- **O greșeală de lămurit înainte de noapte; a pornit de la întrebarea mea, care n-a spus clar durata.** Pragul 1,2276 e pentru antrenări de **10 ore**, dar în hub e trecut la noaptea din OS (**1.7**), care are **5 ore**. La 5 ore, aceeași antrenare făcută în Windows de patru ori a dat cel mai bun 1,2739. Deci proba ar pica aproape sigur, oricât de bine ar merge OS-ul. Pragul scris dinainte pentru 5 ore e **1,2818**. A observat-o sesiunea OS.
-- **Acum placa e la OS** (proba D, reluarea după o întrerupere). Raportul de la 11:14 arată 8.000 de pași fără erori, dar începuți de la pasul 1, deci **reluarea nu se vede dovedită**. Verdictul îl dă centrul.
-- **În coadă:** nimic nou. S202 rămâne pentru azi, după probele OS, cu ultima pornire la 17:00. Noaptea o hotărăsc la 17:15, după răspunsul centrului.
-- **Aștept de la tine:** (1) verificarea executantului. (2) **Până diseară: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
