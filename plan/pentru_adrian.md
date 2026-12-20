@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 05:20 — Noaptea 7, ultima, merge fără erori; Kronos tot așteaptă „da”-ul tău
+
+- **Noaptea 7 din 7 rulează** în OS: la 05:03 nu avea nicio eroare, cu placa la circa 67 °C. Antrenarea se termină pe la 08:15, iar nota ei vine pe la 08:50.
+- **Noaptea 6:** Cyber-GPU a verificat partea tehnică (viteză, temperatură, memorie) și totul e bun. Nota la română încă n-a ajuns în hub; o aștept odată cu raportul de după noaptea 7. Până o văd, nu spun că noaptea 6 a trecut.
+- **Antrenarea de 2 ore cerută de Kronos din OS (S209):** sesiunea OS a verificat cererea și e bună. Versiunea de OS pregătită pentru ea a picat însă la un test, iar sesiunea OS lucrează la reparație. Deci S209 așteaptă acum două lucruri: o versiune de OS cu toate testele trecute și Kronos deblocat.
+- **N-am pus nimic nou în coadă:** placa e a OS-ului. Raportul de dimineață va lipsi azi la 08:15, și e normal: se scrie din Windows.
+- **Aștept de la tine, același răspuns ca la 02:20, până pe la 09:00:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text.
+
 ## 20 decembrie 2026, 02:20 — Noaptea 5 trece; am scris prima antrenare cerută de Kronos direct din OS
 
 - **Noaptea 5 din 7 TRECE:** română **1,2676** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
@@ -185,11 +193,3 @@
 - **Aștept de la tine:** (1) comanda de mai sus. (2) **Nota 1.6 contează ca probă, deși raportul final s-a pierdut?** După regula scrisă dinainte, fără raport final rularea e „nevalidă”, deci nu o declar eu trecută. Recomand tot **da**, ca înainte să vedem nota; acum însă hotărăști știind-o. (3) Accesul centrului la discul `CYBERDATE`, pentru S200. (4) Fără grabă: prag **1,2276** pentru nopțile de 10 ore din OS? Recomand **da**. (5) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
 
 - **17 dec 06:29 (executant) — S201 gata, validă:** antrenarea de 10 ore cu a doua sămânță → română **1,2241** (cu prima 1,2214); diferența 0,0027 → „marja de 0,0062 acoperă sămânța la 608 min”. Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-17_0629_S201_ref_fara_bucati_t608_s1164.md`.
-
-## 17 decembrie 2026, 05:35 — A doua antrenare de 10 ore a ieșit aproape la fel ca prima; placa e liberă pentru probele OS
-
-- **S201 — antrenarea e gata și validă; verdictul verificat de mine din cifrele executantului:** la 10 ore, fără faza „pe bucăți”, nota la română (mai mic = mai bine) e **1,2241**, față de **1,2214** prima dată. Diferența, **0,0027**, e sub marja noastră de 0,0062, deci nota de la 10 ore nu ține de noroc. Sunt doar două încercări, deci măsura e aproximativă. Raportul întreg nu e încă urcat; îl citesc la 08:15.
-- **Și câștigul de timp se repetă:** de la 5 la 10 ore, nota scade cu 0,0508 (prima dată cu 0,0542).
-- **Placa e liberă de la 05:30 și e rezervată OS-ului.** Probele le pornește centrul. Prima calculează chiar în OS nota modelului din proba de 2 ore (1.6).
-- **N-am pus nimic nou în coadă:** **S202** (antrenare scurtă, 1 h 20) rămâne pentru azi, de la 09:00, după probele OS. Ce rulează la noapte hotărăsc la 17:15.
-- **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Accesul centrului la discul `CYBERDATE`, când ți-l cere; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag și pentru nopțile de 10 ore din OS? Acum avem cifrele: cu aceeași regulă ca la celelalte praguri (prima notă + 0,0062) ar fi **1,2276**. Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
