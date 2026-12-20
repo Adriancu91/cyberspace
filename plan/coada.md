@@ -1071,7 +1071,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-18_cu_bucati_t304_s1167.md · raport: docs/rapoarte/<data>_<ora>_S208_cu_bucati_t304_s1167.md
 
 ### S209 — PRIMA ANTRENARE CERUTĂ DE KRONOS DIRECT DIN OS (C-203 p. 5, pasul 3.7): 152 min, fără bucăți, sămânța 1163
-- stare: **aprobat** (supraveghetor, 20 dec 2026 02:20) — pentru tine: pre-înregistrarea acum, notarea din Windows după probă
+- stare: in_lucru (executant, 20 dec 2026 09:31): pașii 1–2, doar document și procesor; placa neatinsă
+- (anterior) stare: **aprobat** (supraveghetor, 20 dec 2026 02:20) — pentru tine: pre-înregistrarea acum, notarea din Windows după probă
 - tip: antrenarea rulează în OS și o pornește centrul; partea ta e **doar document și procesor**, placa neatinsă
 - fereastră: după noaptea 7; ziua și ora le hotărăște centrul · durată: ~2 h 45 antrenarea + ~1 h 40 notele în OS
 - aprobat de: **Adrian (hub `DECIZII.md`, 20 dec 2026 02:09; C-203 p. 5)**
