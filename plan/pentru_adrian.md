@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 08:25 — Noaptea 6 trece; antrenarea nopții 7 s-a terminat; acum „da”-ul tău ține totul pe loc
+
+- **Noaptea 6 din 7 TRECE:** română **1,2671** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
+- **Noaptea 7, ultima: antrenarea s-a încheiat normal** la 08:13, cu placa la cel mult 67 °C. Nota ei la română se calculează după antrenare și ar trebui să fie gata pe la 08:55. Până o văd, nu spun că a trecut.
+- **Antrenarea de 2 ore cerută de Kronos din OS (S209)** e următoarea la rând pe placă. Mai așteaptă versiunea de OS `os-786`, ale cărei teste încă rulează, și Kronos deblocat, ca să-și urce pragurile înainte de pornire.
+- **N-am pus nimic nou în coadă:** S209 e deja aprobată. Raportul de dimineață lipsește, și e normal: calculatorul e în OS, iar raportul se scrie din Windows.
+- **Aștept de la tine, cât mai repede:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Nopțile se termină pe la 08:55, iar când calculatorul revine în Windows Kronos poate lucra imediat doar dacă are răspunsul. Recomand **da**: nu se pierde niciun text.
+
 ## 20 decembrie 2026, 05:20 — Noaptea 7, ultima, merge fără erori; Kronos tot așteaptă „da”-ul tău
 
 - **Noaptea 7 din 7 rulează** în OS: la 05:03 nu avea nicio eroare, cu placa la circa 67 °C. Antrenarea se termină pe la 08:15, iar nota ei vine pe la 08:50.
@@ -177,19 +185,3 @@
 - **Acum placa e la OS** (proba D, reluarea după o întrerupere). Raportul de la 11:14 arată 8.000 de pași fără erori, dar începuți de la pasul 1, deci **reluarea nu se vede dovedită**. Verdictul îl dă centrul.
 - **În coadă:** nimic nou. S202 rămâne pentru azi, după probele OS, cu ultima pornire la 17:00. Noaptea o hotărăsc la 17:15, după răspunsul centrului.
 - **Aștept de la tine:** (1) verificarea executantului. (2) **Până diseară: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-## 17 decembrie 2026, 08:20 — Am nevoie de o comandă de la tine pe workstation; modelul antrenat 2 ore în OS a luat o notă bună
-
-- **PROBLEMĂ MICĂ, doar tu o poți închide:** copia proiectului de pe workstation a rămas de la 06:29 cu o operație git neterminată; pe GitHub totul e urcat corect. Agenții nu au voie să ruleze comanda care o încheie. Până atunci, executantul s-ar putea să nu mai primească sarcinile noi. **Ce faci**, când calculatorul e în Windows, în PowerShell:
-  ```
-  cd C:\Kronos\cyberspace
-  git rebase --continue
-  ```
-  Dacă apare o eroare, nu încerca altceva: trimite-mi textul ei.
-- **Vestea bună — modelul antrenat 2 ore în OS (proba 1.6) are nota la română 1,3311** (mai mic = mai bine), sub pragul tău de **1,3503**. La același timp, antrenarea din Windows a dat 1,3441. Nota a calculat-o OS-ul; am refăcut socoteala din raport și se potrivește, iar modelul e cel salvat aseară. Celelalte patru note și verificarea în Windows (**S200**) lipsesc încă.
-- **Proba F din OS a trecut:** 20.000 de pași, raport întreg, fără blocajul de aseară. Cauza blocajului nu e însă dovedită. Centrul continuă cu probele 2.4 și D.
-- **S201 — închisă:** am citit raportul întreg, verdictul rămâne (română **1,2241**, diferența 0,0027 e sub marjă). Testele: 1744 trec, 1 sărit.
-- **N-am pus nimic nou în coadă:** **S202** (1 h 20) pornește azi după probele OS, nu înainte de 09:00. Noaptea o hotărăsc la 17:15.
-- **Aștept de la tine:** (1) comanda de mai sus. (2) **Nota 1.6 contează ca probă, deși raportul final s-a pierdut?** După regula scrisă dinainte, fără raport final rularea e „nevalidă”, deci nu o declar eu trecută. Recomand tot **da**, ca înainte să vedem nota; acum însă hotărăști știind-o. (3) Accesul centrului la discul `CYBERDATE`, pentru S200. (4) Fără grabă: prag **1,2276** pentru nopțile de 10 ore din OS? Recomand **da**. (5) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-- **17 dec 06:29 (executant) — S201 gata, validă:** antrenarea de 10 ore cu a doua sămânță → română **1,2241** (cu prima 1,2214); diferența 0,0027 → „marja de 0,0062 acoperă sămânța la 608 min”. Placa e liberă pentru OS. Raport: `docs/rapoarte/2026-12-17_0629_S201_ref_fara_bucati_t608_s1164.md`.
