@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 14:20 — Prima antrenare cerută de Kronos din OS s-a terminat cu bine; nota vine pe la 14:45
+
+- **Antrenarea de 2 ore (S209) s-a încheiat normal** la 12:56: fără erori, placa la cel mult 67 °C, 33.085 de pași (ghicisem ~33.000). OS-ul a luat singur cererea din hub și a trimis singur raportul.
+- **Încă nu spun că a trecut:** nota la română se calculează acum în OS. Pragul e cel scris dinainte: cel mult **1,3503** (mai mic = mai bine). Verdictul îl scriu la 17:15.
+- **Kronos n-a mai scris nimic de la 09:31, și e normal:** calculatorul e în OS.
+- **N-am pus nimic nou în coadă:** pentru la noapte rămâne S210, antrenarea de 5 ore din Windows. Are nevoie de calculator în Windows la 19:00; i-am cerut asta centrului. Dacă S209 iese la limită, S210 se amână.
+- **Aștept de la tine, până pe 25 decembrie (același lucru ca la 11:25):** reînnoiește autentificarea Claude Code pe workstation. Când calculatorul e în Windows, deschizi un terminal și scrii: `claude auth login`
+
 ## 20 decembrie 2026, 11:25 — Toate cele 7 nopți din OS au trecut; rulează prima antrenare cerută de Kronos direct din OS
 
 - **REZOLVAT: conflictul de text.** Ambele texte s-au păstrat, iar Kronos lucrează din nou. **Nu mai trebuie „da”-ul tău.** Testele trec: 1744, niciunul picat.
@@ -176,12 +184,3 @@
 - **Aștept de la tine, de preferat până la 22:30, înainte să apară nota:** (1) **Noaptea asta din OS, de 5 ore, se judecă la pragul 1,2818?** Recomand **da**. Centrul a trecut la ea 1,2276, dar acela e pragul pentru 10 ore: la 5 ore, nici antrenările din Windows nu-l ating (cea mai bună: 1,2739). Ajunge să scrii: „da, 1,2818 pentru 5 ore, 1,2276 doar pentru 10 ore”. (2) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
 
 - **17 dec 16:00 (executant) — S202 gata, validă:** executantul merge din nou (oprirea de dimineață a fost conflictul git, rezolvat 14:28). Antrenarea de 76 min CU faza pe bucăți, sămânța 1164 → română **1,4112** (fără bucăți, aceeași sămânță: 1,4331); câștig **+0,0219** → **„confirmat: faza pe bucăți ajută la 76 min”** (prima pereche dăduse +0,0186; media +0,0203). Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-17_1600_S202_cu_bucati_t76_s1164.md`.
-
-## 17 decembrie 2026, 14:20 — Executantul tot nu pornește; acum calculatorul e în Windows, deci îl poți verifica
-
-- **PROBLEMĂ (aceeași de la 11:25, dar acum o poți rezolva): executantul de pe workstation tace din 07:37.** Centrul a încheiat proba OS și a eliberat placa la **11:32**. De atunci placa stă degeaba, deși **S202** (1 h 20) e aprobată. Cauza n-o știu. Calculatorul a fost repornit de mai multe ori azi pentru probele OS, deci poate Claude Code n-a mai fost deschis după o repornire; e doar o bănuială.
-- **Ce faci, cel mai bine până la 17:00:** pe workstation deschizi Claude Code și te uiți dacă sarcina lui de la 30 de minute e pornită. Dacă vezi o eroare, trimite-mi textul ei. După 17:00, S202 nu mai încape azi. **Și noaptea depinde de asta:** dacă placa rămâne la Kronos, antrenarea de la 19:00 tot executantul o pornește.
-- **LĂMURIT, proba D din OS:** cei 8.000 de pași au mers fără erori, iar jurnalul uriaș e reparat. **Reluarea după o întrerupere nu e însă dovedită:** antrenarea a luat-o de la capăt. A confirmat și sesiunea Cyber-GPU; sesiunea OS lucrează la asta (estimat gata 15:30).
-- **La noapte:** centrul hotărăște la 17:00. Regula lui de dimineață: noaptea din OS (**1.7**) doar dacă proba D a trecut; altfel noaptea e a lui Kronos. Eu scriu sarcina de noapte la 17:15.
-- **În coadă:** nimic nou. Nota modelului 1.6 în Windows (**S200**) așteaptă ca centrul să aducă fișierul.
-- **Aștept de la tine:** (1) verificarea executantului. (2) **Înainte de 1.7: pentru noaptea de 5 ore din OS rămâne pragul 1,2818, iar 1,2276 doar pentru cele de 10 ore?** Recomand **da**; altfel proba ar pica aproape sigur, oricât de bine ar merge OS-ul. (3) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
