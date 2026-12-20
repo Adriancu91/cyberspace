@@ -1071,7 +1071,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-18_cu_bucati_t304_s1167.md · raport: docs/rapoarte/<data>_<ora>_S208_cu_bucati_t304_s1167.md
 
 ### S209 — PRIMA ANTRENARE CERUTĂ DE KRONOS DIRECT DIN OS (C-203 p. 5, pasul 3.7): 152 min, fără bucăți, sămânța 1163
-- stare: in_lucru (executant, 20 dec 2026 09:31): pașii 1–2, doar document și procesor; placa neatinsă
+- stare: **aprobat — așteaptă proba din OS și modelul** (executant, 20 dec 2026 09:32): **pașii 1 și 2 gata.** Pre-înregistrarea e pe GitHub (8445699, scrisă 09:30), deci centrul poate porni proba; sumele pachetului `S181_R0_t152_s1163_start`: 4 din 4 ca în `PACHET_OS.md`. Pașii 3 și 4 așteaptă modelul în `C:\Kronos\cyber-test\kgr-din-os\` (acum sunt acolo doar cele din 1.6 și 1.7). Placa neatinsă.
+- (anterior) stare: **in_lucru** (executant, 20 dec 2026 09:30): pașii 1–2, doar document și procesor
 - (anterior) stare: **aprobat** (supraveghetor, 20 dec 2026 02:20) — pentru tine: pre-înregistrarea acum, notarea din Windows după probă
 - tip: antrenarea rulează în OS și o pornește centrul; partea ta e **doar document și procesor**, placa neatinsă
 - fereastră: după noaptea 7; ziua și ora le hotărăște centrul · durată: ~2 h 45 antrenarea + ~1 h 40 notele în OS
