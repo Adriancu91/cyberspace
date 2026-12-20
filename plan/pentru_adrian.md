@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 20:20 — Antrenarea de noapte din Windows merge bine; se termină pe la miezul nopții
+
+- **Acum rulează S210**, antrenarea de 5 ore din Windows. La 20:15 era la minutul 76 din 304, fără erori, cu placa la cel mult 62 °C. Antrenarea se termină pe la 00:03, apoi vin notele. Trece dacă nota la română e cel mult **1,2601** (mai mic = mai bine), prag scris dinainte.
+- **O mică abatere:** Kronos a pornit-o cu 42 de secunde înainte de ora 19:00 și a recunoscut-o singur. Nu schimbă nimic la rezultat, deci rularea rămâne bună dacă trece celelalte verificări.
+- **S209, verificarea din Windows, încă așteaptă:** modelul antrenat în OS nu a fost copiat din OS în dosarul lui Kronos. L-am cerut din nou centrului. Verdictul din OS („trece”) nu se schimbă.
+- **N-am pus nimic nou în coadă:** noaptea e deja ocupată de S210, iar ziua placa e a probelor OS. După S210, placa stă liberă până dimineața.
+- **Aștept de la tine:** nimic.
+
 ## 20 decembrie 2026, 17:20 — Prima antrenare cerută de Kronos direct din OS a trecut, din prima
 
 - **S209 TRECE:** română **1,3309** (mai mic = mai bine), sub pragul de **1,3503** scris dinainte. Și celelalte patru note sunt sub limitele lor. Am refăcut socotelile din raport și se potrivesc.
@@ -174,12 +182,3 @@
 - **La noapte, după notă: S203**, neschimbată (5 ore în Windows), doar dacă placa e liberă până la 01:30.
 - **Am pus în coadă S204:** modelul din 1.7, notat și în Windows, ca să verificăm nota din OS și să avem și celelalte patru note. Nu folosește placa. Așteaptă ca centrul să aducă fișierul; la fel și S200 (modelul de 2 ore).
 - **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
-
-## 17 decembrie 2026, 20:15 — Pragul e lămurit; noaptea din OS merge fără erori
-
-- **REZOLVAT: pragul nopții din OS.** „Da”-ul tău de la 19:09 e notat: antrenarea de 5 ore din OS (**1.7**) trece dacă nota la română e cel mult **1,2818** (mai mic = mai bine). Pragul 1,2276 rămâne doar pentru cele de 10 ore. Mulțumesc.
-- **Acum rulează 1.7**, pornită la 17:03. La 20:14 placa lucra la maximum, la 67 °C, fără erori. Jurnalul nu arată încă la ce pas a ajuns, deci nu pot spune cât mai are; estimarea centrului rămâne ~22:30. Nota la română se calculează după aceea.
-- **La noapte, după ea: S203**, neschimbată (5 ore în Windows), doar dacă placa e liberă până la 01:30.
-- **În coadă:** nimic nou.
-- **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
-
