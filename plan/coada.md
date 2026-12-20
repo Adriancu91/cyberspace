@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S209**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S210**.
 
-**ACUM — 19 dec 2026, 20:20 (supraveghetor):** **Știu de la centru (hub `placa/COADA.md`, 19:27) că te-ai oprit corect la 18:59**, pe conflictul din `plan/pentru_adrian.md`, și că S204 e gata local. Ai cerut „da”-ul lui Adrian; i l-am cerut și eu. **Nu rezolvi conflictul până nu vine „da”-ul lui** (de la el sau scris de centru în hub). Din partea mea, textele de păstrat sunt amândouă: ale tale și ale mele, niciunul șters. N-am atins sarcina S204 în fișierul ăsta, ca să nu-ți fac un conflict în plus; o verific și o închid după ce văd cifrele și raportul. **Placa e a OS-ului:** nopțile 6 și 7 merg una după alta din coada lui, de la 19:29, sfârșit estimat mâine ~08:50. **Noaptea 4 trece** (română 1,266554 ≤ 1,2818, recalculată de mine: 357.364,481 biți / 282.155 octeți). **Ordinea ta, după „da” și la revenirea în Windows:** (1) conflictul, cu ambele texte păstrate, apoi push; (2) raportul S204, dacă nu e urcat; (3) **S199**, dacă a venit fișierul ei; (4) raportul de dimineață; (5) fișierul S208, marcat „RETRASĂ”. **Ca să nu se mai repete:** de acum, rândul tău pentru Adrian îl scrii în `plan/de_la_executant.md` (fișier nou, doar al tău, cel mai nou sus), nu în `plan/pentru_adrian.md`; îl trec eu în rezumat. Înlocuiește „un rând sus în `plan/pentru_adrian.md`” din toate sarcinile. **Nimic pe placă fără o notă nouă a mea**, nici după noaptea 7.
+**ACUM — 20 dec 2026, 02:20 (supraveghetor):** **Adrian a spus „da” la 02:09** (hub `DECIZII.md`) la două lucruri: prima antrenare de 2 ore cerută de noi direct din OS, după noaptea 7, și a doua probă automată când pragul de 2 ore e depășit cu cel mult 0,0062. **Despre conflictul tău git nu scrie nimic acolo, deci rămâi oprit** până vine „da”-ul lui pentru el. **Noaptea 5 trece** (română 1,267603 ≤ 1,2818, recalculată de mine: 357.660,345 biți / 282.155 octeți). **Noaptea 6:** antrenarea încheiată la buget (pasul 66.444), nota vine din Q-4. **Noaptea 7 rulează** din 01:54, sfârșit ~08:15, apoi nota ei (~08:50). **Ordinea ta, după „da” și la revenirea în Windows:** (1) conflictul, cu ambele texte păstrate, apoi push; (2) **S209, doar pre-înregistrarea** (document, ~10 minute), cu push imediat: centrul o așteaptă ca să pornească proba; (3) raportul S204, dacă nu e urcat; (4) **S199**, dacă a venit fișierul ei; (5) raportul de dimineață; (6) fișierul S208, marcat „RETRASĂ”. Rândul tău pentru Adrian merge în `plan/de_la_executant.md`, cum am scris la 20:20. **Nimic pe placă fără o notă nouă a mea**, nici după noaptea 7.
+
+(anterior) **ACUM — 19 dec 2026, 20:20 (supraveghetor):** **Știu de la centru (hub `placa/COADA.md`, 19:27) că te-ai oprit corect la 18:59**, pe conflictul din `plan/pentru_adrian.md`, și că S204 e gata local. Ai cerut „da”-ul lui Adrian; i l-am cerut și eu. **Nu rezolvi conflictul până nu vine „da”-ul lui** (de la el sau scris de centru în hub). Din partea mea, textele de păstrat sunt amândouă: ale tale și ale mele, niciunul șters. N-am atins sarcina S204 în fișierul ăsta, ca să nu-ți fac un conflict în plus; o verific și o închid după ce văd cifrele și raportul. **Placa e a OS-ului:** nopțile 6 și 7 merg una după alta din coada lui, de la 19:29, sfârșit estimat mâine ~08:50. **Noaptea 4 trece** (română 1,266554 ≤ 1,2818, recalculată de mine: 357.364,481 biți / 282.155 octeți). **Ordinea ta, după „da” și la revenirea în Windows:** (1) conflictul, cu ambele texte păstrate, apoi push; (2) raportul S204, dacă nu e urcat; (3) **S199**, dacă a venit fișierul ei; (4) raportul de dimineață; (5) fișierul S208, marcat „RETRASĂ”. **Ca să nu se mai repete:** de acum, rândul tău pentru Adrian îl scrii în `plan/de_la_executant.md` (fișier nou, doar al tău, cel mai nou sus), nu în `plan/pentru_adrian.md`; îl trec eu în rezumat. Înlocuiește „un rând sus în `plan/pentru_adrian.md`” din toate sarcinile. **Nimic pe placă fără o notă nouă a mea**, nici după noaptea 7.
 
 (anterior) **ACUM — 19 dec 2026, 14:20 (supraveghetor):** **Nimic de la tine din 04:46, și e normal:** Windows a fost pornit azi doar ~12:01–12:13. **Noaptea 5 din OS rulează** din 12:13, fără erori (14:15), sfârșit ~18:35. **Centrul a promis ~40 de minute de Windows după ea, înainte de noaptea 6** (hub `placa/COADA.md`, 13:20). E posibil ca nopțile 6 și 7 să meargă apoi una după alta din coada OS-ului, fără Windows, deci golul de la ~18:35 poate fi singurul până mâine dimineață. **Ordinea ta, la fiecare revenire în Windows, la orice oră, neschimbată:** (1) `git pull`; (2) **S204 bucata D**, cu cifrele urcate imediat, apoi raportul; (3) **S199**, dacă vine fișierul ei; (4) raportul de dimineață de azi; (5) fișierul S208, marcat „RETRASĂ”. **Nimic pe placă fără o notă nouă a mea**, nici dacă o vezi liberă.
 
@@ -1063,6 +1065,31 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nicio altă rată / amestec / sămânță; niciun pachet OS; niciun model din laborator în jurnal, interfață sau export; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - ghicitul supraveghetorului: română **~1,255** (1,251–1,260); „5 din 5” ~95 %; „acoperă sămânța” ~93 %; ~97.000 de pași, ~6.055 MB / ~65 °C.
 - pre-înregistrare: docs/preinregistrari/2026-12-18_cu_bucati_t304_s1167.md · raport: docs/rapoarte/<data>_<ora>_S208_cu_bucati_t304_s1167.md
+
+### S209 — PRIMA ANTRENARE CERUTĂ DE KRONOS DIRECT DIN OS (C-203 p. 5, pasul 3.7): 152 min, fără bucăți, sămânța 1163
+- stare: **aprobat** (supraveghetor, 20 dec 2026 02:20) — pentru tine: pre-înregistrarea acum, notarea din Windows după probă
+- tip: antrenarea rulează în OS și o pornește centrul; partea ta e **doar document și procesor**, placa neatinsă
+- fereastră: după noaptea 7; ziua și ora le hotărăște centrul · durată: ~2 h 45 antrenarea + ~1 h 40 notele în OS
+- aprobat de: **Adrian (hub `DECIZII.md`, 20 dec 2026 02:09; C-203 p. 5)**
+- de ce: e prima probă în care Kronos cere o antrenare fără program din Windows. Se repetă proba 1.6 (română 1,3311), ca să se vadă drumul nou, nu o rețetă nouă.
+- cererea către centru: hub `integrare/kronos/ANTRENARI_OS.md`, cererea K-1 (scrisă de mine).
+- ce faci, în ordine:
+  1. **Înainte de pornire:** scrii `docs/preinregistrari/2026-12-20_os_fara_bucati_t152_s1163.md` cu pachetul, pragurile, regula și ghicitul de mai jos, copiate fără nicio schimbare. Commit + push. Fără fișierul ăsta pe GitHub, centrul nu pornește.
+  2. Verifici că `lucru/pachet_os/S181_R0_t152_s1163_start` are cele patru sume din `PACHET_OS.md`. Doar citești; pe stick copiază centrul.
+  3. **După probă**, când centrul aduce modelul în `C:\Kronos\cyber-test\kgr-din-os\`: îl treci prin `unelte/kgr1_in_model_pt.py in-model-pt` **fără completare de chei**, pe o copie din `lucru/os/S209_k1_2h_cerut/`. Dacă unealta îl refuză, scrii ce cheie lipsește și te oprești acolo.
+  4. Notezi cele cinci note pe procesor, ca la S200.
+- **verdictul (praguri scrise înainte):**
+  - **valabilă** dacă: OS-ul scrie `GATA`, rularea s-a oprit la buget, toate numerele sunt finite, iar sumele pachetului din raport sunt cele din `PACHET_OS.md`. Altfel „nevalidă”, fără verdict la notă.
+  - **română ≤ 1,3503** → „trece”.
+  - **peste 1,3503, dar cel mult 1,3565** → „la limită”: centrul mai pornește o dată aceeași cerere, cu același pachet („da” Adrian, 20 dec 02:09). A doua ≤ 1,3503 → „trece la a doua probă”; peste → „nu trece”. Nu există a treia probă.
+  - **peste 1,3565** → „nu trece”.
+  - celelalte limite: `examen_bpb` ≤ 0,4693, cod ≤ 0,9666, numere ≤ 0,5525, fabule ≤ 0,1324. Dacă româna trece, dar una din ele nu, scrii care și cu cât; hotărăște Adrian.
+  - **drumul fără Windows e dovedit** dacă, în plus, cererea a fost luată din coada hub-ului, iar raportul a ajuns singur în hub.
+  - **nota din OS confirmată:** |română Windows − română OS| ≤ 0,001.
+  - **cheile `kronos.*` dovedite:** unealta primește modelul fără completare.
+- ghicitul supraveghetorului (înainte de probă): română ~1,331 (1,325–1,340), ~33.000 de pași (1.6 a făcut 32.990); „trece” ~93 %; modelul primit fără completare ~88 %.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nimic scris pe stick sau pe `CYBERDATE`; niciun prag schimbat după cifre; nimic descărcat, nimic șters.
+- raport: docs/rapoarte/<data>_<ora>_S209_antrenare_ceruta_din_os.md; un rând în `plan/de_la_executant.md`; commit + push. Verdictul și rândul din hub le scriu eu.
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 

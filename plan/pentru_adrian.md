@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 02:20 — Noaptea 5 trece; am scris prima antrenare cerută de Kronos direct din OS
+
+- **Noaptea 5 din 7 TRECE:** română **1,2676** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
+- **Noaptea 6:** antrenarea s-a încheiat normal la 01:47; nota ei se calculează acum. **Noaptea 7 a pornit singură** la 01:54, fără Windows între ele. Totul ar trebui să fie gata pe la 08:50.
+- **Am primit „da”-urile tale de la 02:09.** Am scris cererea pentru antrenarea de 2 ore din OS (**S209**), cu pragul hotărât dinainte: română cel mult **1,3503**. Centrul o pornește după noaptea 7.
+- **A doua probă automată:** am trecut regula în S209, chiar dacă proba asta e fără „bucăți”, iar întrebarea mea era despre cele cu „bucăți”. Decizia scrisă în hub spune „pragul de 2 ore”, fără deosebire. Dacă ai vrut-o doar pentru cele cu „bucăți”, spune-mi.
+- **Kronos e tot oprit** în conflictul de text: răspunsul tău din hub nu pomenește de el. Acum ține pe loc și S209, pentru că pragurile trebuie puse și în dosarul Kronos înainte de pornire.
+- **Aștept de la tine, până pe la 09:00:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text.
+
 ## 19 decembrie 2026, 23:20 — Noaptea 6 din OS se antrenează fără erori; Kronos tot așteaptă „da”-ul tău
 
 - **Noaptea 6 din 7 rulează** în OS: antrenarea a pornit pe la 20:11 și la 23:15 nu avea nicio eroare. Placa e la circa 67 °C. Se termină pe la 01:50, apoi pornește singură noaptea 7.
@@ -184,10 +193,3 @@
 - **Placa e liberă de la 05:30 și e rezervată OS-ului.** Probele le pornește centrul. Prima calculează chiar în OS nota modelului din proba de 2 ore (1.6).
 - **N-am pus nimic nou în coadă:** **S202** (antrenare scurtă, 1 h 20) rămâne pentru azi, de la 09:00, după probele OS. Ce rulează la noapte hotărăsc la 17:15.
 - **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Accesul centrului la discul `CYBERDATE`, când ți-l cere; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag și pentru nopțile de 10 ore din OS? Acum avem cifrele: cu aceeași regulă ca la celelalte praguri (prima notă + 0,0062) ar fi **1,2276**. Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-## 17 decembrie 2026, 02:15 — Antrenarea de 10 ore merge curat; dimineață placa trece la OS, care poate afla singur nota modelului din proba de 2 ore
-
-- **Acum rulează S201** (antrenarea de 10 ore): minutul **434 din 608**, placa **6.033 MB / 65 °C**, fără probleme. Se termină pe la 05:10, apoi examenele.
-- **După ea, de pe la 05:30, placa e a OS-ului:** centrul a anunțat patru probe. Prima calculează chiar în OS nota la română a modelului din proba de 2 ore (1.6). De aceea am mutat **S202** (antrenarea scurtă de 1 h 20) ziua, de la 09:00.
-- **OS-ul are o versiune nouă pentru probe:** rezultatele unei rulări lungi se scriu întâi pe discul lui, ca să nu se mai piardă dacă stick-ul se blochează. A trecut testele de pe laptop; pe placă încă nu a fost încercată. Cauza blocajului nu e încă dovedită.
-- **Aștept de la tine:** (1) **Cel mai bine înainte să vezi nota, care poate apărea azi-dimineață:** nota modelului din 1.6 contează ca probă, chiar dacă raportul final s-a pierdut? Eu recomand **da**; pragul rămâne **1,3503**. (2) Centrul îți va cere dimineață acces la discul `CYBERDATE`, ca să aducă modelul în Windows; fără el nu pot face nota noastră (**S200**). (3) Fără grabă: prag de noapte și la 10 ore pentru OS? Recomand **da**. (4) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
