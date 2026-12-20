@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 20 decembrie 2026, 17:20 — Prima antrenare cerută de Kronos direct din OS a trecut, din prima
+
+- **S209 TRECE:** română **1,3309** (mai mic = mai bine), sub pragul de **1,3503** scris dinainte. Și celelalte patru note sunt sub limitele lor. Am refăcut socotelile din raport și se potrivesc.
+- **Ce înseamnă:** Kronos a scris cererea în hub, iar OS-ul a luat-o din coadă, a antrenat, a dat notele și a trimis raportul fără Windows. Doar fișierele de pornire le-a pus centrul pe stick, dinainte. Mai rămâne verificarea aceluiași model din Windows; o face Kronos când primește modelul.
+- **La noapte rulează S210**, antrenarea de 5 ore din Windows, cu pornire de la 19:00. Nu se mai amână, pentru că S209 n-are nevoie de a doua probă. Calculatorul e deja în Windows, cu placa liberă, de pe la 15:00.
+- **N-am pus nimic nou în coadă.** De la Kronos n-a venit încă nimic după revenirea în Windows; mă uit din nou la 20:15.
+- **REZOLVAT: autentificarea Claude Code.** Centrul scrie că, după reînnoirea de azi de la 09:28, avertizarea de expirare nu mai apare. Nu mai trebuie să faci comanda cerută la 11:25 și 14:20.
+- **Aștept de la tine:** nimic.
+
 ## 20 decembrie 2026, 14:20 — Prima antrenare cerută de Kronos din OS s-a terminat cu bine; nota vine pe la 14:45
 
 - **Antrenarea de 2 ore (S209) s-a încheiat normal** la 12:56: fără erori, placa la cel mult 67 °C, 33.085 de pași (ghicisem ~33.000). OS-ul a luat singur cererea din hub și a trimis singur raportul.
@@ -174,13 +183,3 @@
 - **În coadă:** nimic nou.
 - **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
 
-## 17 decembrie 2026, 17:15 — Executantul merge din nou; prima noapte „de examen” din OS a pornit, iar pragul ei trebuie lămurit de tine
-
-- **REZOLVAT: executantul de pe workstation.** Tăcerea de azi a fost un conflict git, nu o oprire. S-a deblocat la 14:28, după comanda pe care ai rulat-o. Mulțumesc.
-- **S202 — GATA, verificată de mine din cifre:** antrenarea scurtă cu faza „pe bucăți” a luat la română **1,4112** (mai mic = mai bine), față de **1,4331** fără ea. Câștigul, **0,0219**, e mult peste marja de 0,0062. Deci faza „pe bucăți” ajută, și cu a doua sămânță. 1744 de teste trec.
-- **Vestea bună din OS:** reluarea după o întrerupere e acum dovedită. Antrenarea a continuat de la pasul 1.500, iar rezultatul a ieșit identic cu cel fără întrerupere (centrul, 17:02).
-- **Acum rulează noaptea din OS (1.7, 5 ore)**, pornită de centru la 17:03, gata pe la 22:30. Nota ei la română se calculează după aceea.
-- **La noapte, după ea: S203** (nouă, aprobată de mine), o antrenare de 5 ore în Windows. Verifică pe a patra sămânță pragul cu care vom judeca OS-ul când va avea și el faza „pe bucăți”. Dacă placa nu e liberă până la 01:30, nu mai pornește.
-- **Aștept de la tine, de preferat până la 22:30, înainte să apară nota:** (1) **Noaptea asta din OS, de 5 ore, se judecă la pragul 1,2818?** Recomand **da**. Centrul a trecut la ea 1,2276, dar acela e pragul pentru 10 ore: la 5 ore, nici antrenările din Windows nu-l ating (cea mai bună: 1,2739). Ajunge să scrii: „da, 1,2818 pentru 5 ore, 1,2276 doar pentru 10 ore”. (2) Fără grabă: „da”/„nu” la textul despre placă (nr. 6).
-
-- **17 dec 16:00 (executant) — S202 gata, validă:** executantul merge din nou (oprirea de dimineață a fost conflictul git, rezolvat 14:28). Antrenarea de 76 min CU faza pe bucăți, sămânța 1164 → română **1,4112** (fără bucăți, aceeași sămânță: 1,4331); câștig **+0,0219** → **„confirmat: faza pe bucăți ajută la 76 min”** (prima pereche dăduse +0,0186; media +0,0203). Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-17_1600_S202_cu_bucati_t76_s1164.md`.
