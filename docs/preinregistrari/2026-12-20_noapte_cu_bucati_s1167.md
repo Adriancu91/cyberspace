@@ -98,3 +98,36 @@ sămânța” ~93 %; ~97.000 de pași, ~6.055 MB / ~65 °C.
 - Nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nicio altă rată / amestec / sămânță; fără L3;
   niciun pachet OS; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-21 00:30, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+| rulare | buget | bucăți | sămânța | română | wiki / web / cărți | `examen_bpb` | cod | numere | fabule | europarl | pași |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **S210** | 304 | da | 1167 | **1,2557** | 1,0630 / 1,3566 / 1,3806 | **0,4183** | 0,8841 | 0,4889 | 0,0994 | 0,8146 | **96.883** |
+
+- Validitate: cod 0 (18:59:18 → 00:03:47); fără NaN în `progres.csv` (304 rânduri); vârf 6.093 MB / 65 °C (martorul:
+  6.088 MB / 65 °C); SHA 21/21 identic după (`lucru/cascada/S210_proba/sha_dupa_A_t304_s1167.json`); pași 96.883 în
+  91.207–100.807 (63.364 pe bucăți + 33.519 pe simboluri); argumentele față de `S203_A_t304_s1166`: diferă doar `samanta`
+  (și în `setari_model`) și `iesire`; în log „rețeta (1)”. → **VALIDĂ**. (Abaterea de la pornire, cu 42 s înainte de
+  19:00, e scrisă în coadă și acceptată de supraveghetor; nu e condiție de validitate.)
+- Pragul: 1,2557 ≤ 1,2601 (cu 0,0044 sub).
+- d5 = max − min (1,2539 / 1,2538 / 1,2536 / 1,2534 / 1,2557) = 1,2557 − 1,2534 = **0,0023** (exact: 0,00235).
+- Informativ, pe cinci semințe: media **1,2541**, abaterea standard (n − 1) **0,0009**. S210 e cea mai slabă dintre cele
+  cinci, cu 0,0018 peste următoarea (1,2539).
+- Față de ghicit: româna 1,2557 în ambele ferestre (supraveghetorul ~1,255, 1,251–1,260; eu ~1,2555, 1,252–1,260);
+  pașii 96.883 (ghicit ~97.000 / ~97.200); memoria 6.093 MB (ghicit ~6.055); 65 °C cum ghicisem; `examen_bpb` 0,4183
+  (~0,419), cod 0,8841 (~0,887), numere 0,4889 (~0,489), fabule 0,0994 (~0,100).
+
+## Verdictul
+
+- **Pragul: „Windows trece 5 din 5 la noapte”** — română 1,2557 ≤ 1,2601.
+- **Sămânța: „marja acoperă sămânța”** — d5 = 0,0023 ≤ 0,0062.
+
+Pragurile K1 (1,3503 / 1,2818 / 1,3288 / 1,2601 / 1,2276) nu se schimbă din S210. Nu e nevoie de nicio propunere.
+Sămânța 1167, care a picat la 2 ore (S205: 1,3300 > 1,3288), trece la noapte, dar rămâne cea mai slabă și aici.

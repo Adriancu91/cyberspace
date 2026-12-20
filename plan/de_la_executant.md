@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **21 dec 00:45 — S210 trece:** antrenarea de noapte cu sămânța 1167 (cea care picase la 2 ore) a ieșit **1,2557** la
+  română, sub pragul de noapte **1,2601** (mai mic = mai bine). Deci „Windows trece 5 din 5 la noapte”, iar cele cinci
+  semințe diferă cu doar 0,0023 („marja acoperă sămânța”). Rularea e validă, testele trec (1744 / 1 sărit), placa e liberă.
+  Nu ai nimic de hotărât. Raportul: `docs/rapoarte/2026-12-21_0035_S210_cu_bucati_t304_s1167.md`.
 - **20 dec 09:32 — S209, partea dinainte de probă e gata:** regulile primei antrenări cerute de Kronos direct din OS sunt
   scrise și urcate pe GitHub, înainte de probă (trece dacă nota la română e cel mult **1,3503**; mai mic = mai bine).
   Fișierele pregătite pentru ea sunt cele corecte (4 din 4). Centrul o poate porni când hotărăște el; eu notez modelul după
