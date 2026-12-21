@@ -1154,7 +1154,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-20_noapte_cu_bucati_s1167.md · raport: docs/rapoarte/2026-12-21_0035_S210_cu_bucati_t304_s1167.md
 
 ### S211 — PACHETELE OS CU BUCĂȚI, MAI LUNGI (din S171 și S174), pentru proba 1.9: să nu rămână OS-ul fără ferestre înainte de buget
-- stare: **aprobat** (supraveghetor, 21 dec 2026 11:20)
+- stare: **in_lucru** (executant, 21 dec 2026 11:30; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 21 dec 2026 11:20)
 - tip: **doar procesor**, placa neatinsă · fereastră: 21 dec, de la prima ta trecere, înainte de S212; nu în același timp cu o rulare de placă
 - durată maximă: 1 h
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din sursele existente; nimic nou în cod). Cerută condiționat de sesiunea OS (hub `stare/cyber-universe.md`, 21 dec 09:09). Copierea pe stick NU e a ta: o face centrul.
