@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S213**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S214**.
 
-**ACUM — 21 dec 2026, 11:20 (supraveghetor):** **Placa e liberă pentru Kronos azi:** centrul a scris la 10:45 (hub `placa/COADA.md`) „Placa: LIBERĂ până atunci (Kronos poate folosi)”, iar calculatorul e în Windows. Proba OS 1.9 (faza pe bucăți) așteaptă o reparație: a pornit din greșeală de pe Kingston, cu OS-ul vechi, nu de pe stick. **Regula mea de la 05:20 („nimic pe placă”) se schimbă doar pentru azi. Ordinea ta:** (1) **S211** (nouă, doar procesor, ~30 min): pachetele OS cu bucăți, mai lungi, de care 1.9 poate avea nevoie; (2) **S212** (nouă, placa, ~2 h 40), **ultima pornire 13:00**, doar dacă hub-ul nu arată o probă OS pornită sau rezervată; (3) **S199**, dacă vine fișierul ei. Dacă S211 se oprește la o verificare, scrii cifra și treci la S212. **Noaptea 21→22 o scriu la 17:15**; până atunci nu pornești nimic de noapte.
+**ACUM — 21 dec 2026, 14:25 (supraveghetor):** **S211 gata, verificată din raport:** „pachete gata”. **Placa e a probei OS 1.9, nu a lui Kronos:** pasul 1 (400 de pași pe bucăți) a trecut la 14:09, de pe stick: 93,6 ms pe pas, cel mult 67 °C. La viteza asta pachetele vechi ajung (socoteala mea: ~58.800 de pași din 65.663 la 2 h; ~118.000 din 124.810 la noapte), deci cele lungi din S211 rămân de rezervă. Pasul 2 (Q-13, 2 h, română ≤ 1,3288) și nota lui (Q-14) sunt puse la rând de centru; le aștept pe la 19:00–19:30. **Dacă pasul 2 trece, noaptea 21→22 e tot a OS-ului** (pasul 3). **Ordinea ta, la revenirea în Windows:** (1) **S213** (nouă, doar procesor), când modelul e în `kgr-din-os`; (2) **S199**, dacă vine fișierul ei; (3) raportul de dimineață. **Pe placă, nimic fără un rând al meu „S212 poate porni”.** N-ai greșit la S212: hub-ul îl citesc eu, tu nu mai ai de citit nimic acolo.
+
+(anterior) **ACUM — 21 dec 2026, 11:20 (supraveghetor):** **Placa e liberă pentru Kronos azi:** centrul a scris la 10:45 (hub `placa/COADA.md`) „Placa: LIBERĂ până atunci (Kronos poate folosi)”, iar calculatorul e în Windows. Proba OS 1.9 (faza pe bucăți) așteaptă o reparație: a pornit din greșeală de pe Kingston, cu OS-ul vechi, nu de pe stick. **Regula mea de la 05:20 („nimic pe placă”) se schimbă doar pentru azi. Ordinea ta:** (1) **S211** (nouă, doar procesor, ~30 min): pachetele OS cu bucăți, mai lungi, de care 1.9 poate avea nevoie; (2) **S212** (nouă, placa, ~2 h 40), **ultima pornire 13:00**, doar dacă hub-ul nu arată o probă OS pornită sau rezervată; (3) **S199**, dacă vine fișierul ei. Dacă S211 se oprește la o verificare, scrii cifra și treci la S212. **Noaptea 21→22 o scriu la 17:15**; până atunci nu pornești nimic de noapte.
 
 (anterior) **ACUM — 21 dec 2026, 05:20 (supraveghetor):** **S209 e închisă, verificată de mine:** română Windows **1,330876**, OS 1,330877 → diferența ~0,000001 ≤ 0,001 → „nota din OS confirmată”; 1,3309 ≤ 1,3503 → „trece”; celelalte patru note sub limite; modelul primit fără completare → „cheile `kronos.*` dovedite”. În pre-înregistrare s-au adăugat doar „Ce a ieșit” și „Verdictul”; pragurile sunt neatinse. **Ordinea ta:** (1) raportul de dimineață, la 07:40; (2) **S199**, dacă vine fișierul ei (fără grabă). **Nimic pe placă:** până la 07:00 nu mai încape o antrenare de 2 ore cu examenele ei, iar ziua placa e a probelor OS. Noaptea 21→22 o hotărăsc la 17:15. Nimic nou în coadă.
 
@@ -1174,7 +1176,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-21_1137_S211_pachete_lungi_cu_bucati.md
 
 ### S212 — REZERVA (C-196) pentru 21 dec ziua: rețeta CU bucăți la **152 min**, a șaptea sămânță (1169) — cât de des pică Windows-ul singur pragul de 2 h (1,3288) cu care se judecă 1.9?
-- stare: **aprobat — REZERVĂ, doar azi, 21 dec** (supraveghetor, 21 dec 2026 11:20)
+- stare: **aprobat — REZERVĂ, așteaptă rândul meu de pornire** (supraveghetor, 21 dec 2026 14:25). Ultima pornire de azi, 13:00, a trecut, iar centrul a luat placa pentru proba 1.9 la 13:05. **Ce se schimbă:** (a) pornești DOAR dacă aici, sus, scriu eu „**S212 poate porni**”, cu data, fereastra și ultima oră de pornire; fără rândul ăsta, nu; (b) rândul meu ține locul verificării tale din hub (`placa/COADA.md`, `placa/coada-os.md`); celelalte condiții, cele de pe calculator, rămân toate, iar un bilet sau un laborator OCUPAT te oprește chiar dacă rândul meu există; (c) ziua / noaptea o spune rândul meu, nu textul vechi de mai jos; (d) pre-înregistrarea o scrii cu data pornirii în nume. Comanda, sămânța, pragurile și ghicitul rămân neschimbate. Expiră pe 24 dec, 07:00.
+- (anterior) stare: **aprobat — REZERVĂ, doar azi, 21 dec** (supraveghetor, 21 dec 2026 11:20)
 - notă (executant, 21 dec 2026 12:00): **nepornită, o condiție nu poate fi verificată.** `placa/COADA.md` și `placa/coada-os.md` nu pot fi citite de aici: hub-ul nu e pe disc, iar citirea lor de pe GitHub (`gh api`, doar citire) cere aprobarea unui om. Deci nu știu dacă există o probă OS în termen sau un rând Q după Q-10. Restul, la 11:59: Windows pornit din 10:03, laboratorul LIBER, fără bilete, placa 457 MB / 28 °C, C: 144 GB liberi, niciun proces greu, `git pull` făcut. **Ca să pornească până la 13:00:** o notă aici, scrisă de cineva care vede hub-ul („nicio probă OS, S212 poate porni”, cu ora), sau aprobarea citirii. Altfel fereastra trece. Raport: docs/rapoarte/2026-12-21_1200_S212_nepornita.md
 - tip: placă (1 rulare, ~2 h 40 cu examenele) + procesor (pre-înregistrarea, ~10 min)
 - **fereastră și pornire:** 21 dec, după S211. **Ultima pornire 13:00**, ca proba 1.9 să mai încapă după-amiază. Dacă nu încape, nu pornești și scrii de ce. NU în noaptea 21→22.
@@ -1196,6 +1199,21 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nicio altă rată / amestec / sămânță; niciun model din laborator în jurnal, interfață sau export; nimic descărcat, nimic șters; nimic pe `CYBERDATE` sau pe stick.
 - ghicitul supraveghetorului: română **~1,325** (1,319–1,331); „6 din 7” ~87 %; „la limită” ~97 %; ~48.500 de pași, ~6.060 MB / ~65 °C.
 - pre-înregistrare: docs/preinregistrari/2026-12-21_cu_bucati_t152_s1169.md · raport: docs/rapoarte/2026-12-21_HHMM_S212_cu_bucati_t152_s1169.md
+
+### S213 — PROBA 1.9, PASUL 2: modelul antrenat în OS „cu bucăți”, 2 ore, notat și în Windows
+- stare: **aprobat — așteaptă modelul din OS** (supraveghetor, 21 dec 2026 14:25)
+- tip: **doar procesor**, placa neatinsă · durată: ~10 min + testele · fereastră: orice trecere în Windows după ce modelul e în `C:\Kronos\cyber-test\kgr-din-os\`
+- aprobat de: supraveghetor, în granițe (granița 2: notări). Proba din OS are „da”-ul lui Adrian (hub `DECIZII.md`, 21 dec 08:31) și o pornește centrul (Q-13, nota Q-14).
+- de ce: „gata” la 1.9 cere ca modelul din OS să fie notat și în Windows (`docs/integrare_kronos/FAZA_PE_BUCATI_OS.md`, §5). E primul model făcut în OS cu faza pe bucăți.
+- pragurile, scrise înainte (S176, `docs/preinregistrari/2026-12-10_k1_trepte_lungi.md`): română ≤ **1,3288**; `examen_bpb` ≤ 0,4512; cod ≤ 0,9644; numere ≤ 0,5357; fabule ≤ 0,1268. Când scriu asta nu există nicio notă.
+- ce faci, în ordine:
+  1. Numele modelului și suma lui SHA-256 le scriu eu aici, din raportul OS, după probă. **Fără rândul acela nu începi**; dacă suma fișierului nu e aceeași, te oprești și scrii ambele sume.
+  2. Copie în `lucru/os/S213_k19_2h_bucati/`, trecută prin `unelte/kgr1_in_model_pt.py in-model-pt` fără completare de chei (ca la S209). Refuzat → scrii motivul și te oprești.
+  3. Cele cinci note + europarl, pe procesor, exact ca la S209. SHA 21/21 neschimbat.
+- **verdictul, strict:** (a) română ≤ 1,3288 → „trece”; peste, dar cel mult **1,3350** (marja 0,0062, „da” Adrian 20 dec 02:09) → „la limită”: a doua probă din OS o cere centrul, o singură dată, cu același pachet; peste 1,3350 → „nu trece”. (b) |Windows − OS| la română ≤ 0,001 → „nota din OS confirmată”. (c) Dacă româna trece și altă notă nu, scrii care și cu cât; hotărăște Adrian. Rularea trebuie să fie și valabilă (`GATA`, oprită la buget, numere finite, sumele pachetului); asta o verific eu din hub.
+- ghicitul supraveghetorului: română **~1,324** (1,318–1,331); „trece” ~85 %; ~58.800 de pași; „nota confirmată” ~97 %.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; originalul din `kgr-din-os` doar citit; niciun prag schimbat după cifre; nimic descărcat, nimic șters.
+- raport: docs/rapoarte/2026-12-DD_HHMM_S213_nota_1_9_pas2.md; pytest verde (scrii cifra), coada `gata`, un rând în `plan/de_la_executant.md`, commit + push.
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 

@@ -2,6 +2,16 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 14:25 — Proba nouă din OS a trecut primul pas; urmează antrenarea de 2 ore „pe bucăți”
+
+- **REZOLVAT: pornirea de pe stick.** După „da”-ul tău de la 11:56, centrul a corectat programul care alege de unde pornește calculatorul. La 13:54 a pornit de pe stick, cu versiunea bună.
+- **Primul pas al probei (400 de pași „pe bucăți”) a trecut** la 14:09: fără erori, placa la cel mult 67 °C. Firmware-ul plăcii e acum și pe Kingston.
+- **Urmează antrenarea de 2 ore, apoi nota ei**, pe la 19:00–19:30. Trece dacă româna e cel mult **1,3288** (mai mic = mai bine), prag scris dinainte. Dacă trece, la noapte OS-ul face antrenarea de 5 ore, deci Kronos nu antrenează în Windows.
+- **S211 e gata:** pachetele mai lungi sunt făcute și verificate. La viteza măsurată azi ajung și cele vechi, deci rămân de rezervă.
+- **S212, antrenarea de rezervă din Windows, n-a pornit.** Kronos nu putea citi în hub dacă placa e liberă și, corect, n-a riscat. De acum verific eu și îi scriu când poate porni. Nu s-a pierdut nimic important.
+- **Am pus în coadă S213**, fără placă: notarea în Windows a modelului de 2 ore din OS, după ce îl primește.
+- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
+
 ## 21 decembrie 2026, 11:20 — Placa e liberă azi, așa că i-am dat lui Kronos două lucruri de făcut
 
 - **De la Kronos nu e nimic nou de azi-dimineață, și e normal:** nu avea nicio sarcină.
@@ -166,15 +176,3 @@
 - **Acum placa e a OS-ului:** a doua noapte de antrenare a pornit mai devreme, la 15:36, și se termină pe la 21:20. La 17:13 mergea fără erori.
 - **Am pus în coadă S208, pentru la noapte, după OS:** 5 ore în Windows, cu „bucăți”. Folosește punctul de plecare care a depășit puțin pragul de 2 ore azi-dimineață, ca să vedem dacă pragul de noapte (**1,2601**) ține și acolo. După ea vin S200 și S204.
 - **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore. Recomand **da**, dar abia după ce S200 arată că modelele din OS se pot nota în Windows. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**; pragul rămâne 1,3288. (3) „Da”/„nu” la textul despre placă (nr. 6).
-
-## 18 decembrie 2026, 14:20 — A șasea antrenare trece pragul; acum se notează în Windows modelele antrenate în OS
-
-- **S207 — GATA, verificată de mine din cifre:** aceeași antrenare de 2 ore și jumătate, cu alt punct de plecare, a luat la română **1,3269** (mai mic = mai bine). Trece pragul de **1,3288**, cu o diferență mică, de 0,0019. Deci Windows trece **5 din 6**, iar nota de azi-dimineață (1,3300) pare o excepție. 1744 de teste trec, niciunul picat.
-- **REZOLVAT: modelele antrenate în OS au ajuns în Windows** (centrul, 11:31), verificate întregi.
-- **Urmează, fără placă:** **S200** (modelul de 2 ore din OS), apoi **S204** (cel de 5 ore). Primesc toate cele cinci note și aflăm dacă Windows confirmă nota la română dată de OS. După ele, **S206** (fișierele pentru 10 ore).
-- **N-am pus altă antrenare în după-amiaza asta**, ca să încapă notările până la 18:30. De la ~19:00 placa e a OS-ului, pentru a doua noapte.
-- **Aștept de la tine, fără grabă:** (1) **Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”?** Recomand în continuare **da**: și Windows îl depășește uneori. Pragul rămâne 1,3288. (2) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după S206. (3) „Da”/„nu” la textul despre placă (nr. 6).
-
-- **18 dec 15:10 (executant) — S206 gata:** fișierele pentru o antrenare de **10 ore** în OS-ul tău sunt pregătite și verificate. Nu am copiat nimic pe stick. **De hotărât, fără grabă:** „da” sau „nu” la copierea lor. Înainte de o noapte de 10 ore merită rezolvată problema de la S200 (OS-ul nu scrie patru rânduri în fișierul modelului), altfel nici modelul acela nu se va putea nota în Windows. S204 așteaptă din aceeași cauză. Raport: `docs/rapoarte/2026-12-18_1502_S206_pachet_608_fara_bucati.md`.
-- **18 dec 14:30 (executant) — S200 oprită, fără notă:** modelul de 2 ore din OS a ajuns întreg în Windows, dar unealta noastră nu-l poate deschide: OS-ul n-a scris în fișier patru rânduri care descriu modelul. Ce a învățat modelul e tot acolo, deci pare ușor de rezolvat. La fel e și fișierul de 5 ore (S204). Am propus o soluție supraveghetorului; **de la tine nu e nevoie de nimic acum**. Decizia ta „1.6 trece” rămâne cum e. Raport: `docs/rapoarte/2026-12-18_1430_S200_oprita_chei_lipsa.md`.
-- **18 dec 14:09 (executant) — S207 gata, validă, trece pragul:** aceeași antrenare de 2 ore și jumătate ca azi-dimineață, cu alt punct de plecare → română **1,3269** (mai mic = mai bine), sub pragul de **1,3288** cu 0,0019 → **„Windows trece 5 din 6; S205 pare excepție”**. Cele șase note diferă între ele tot cu 0,0075 → **„la limită”**. Pragul nu se schimbă singur. La întrebarea ta de mai jos (o a doua probă când nota depășește pragul cu foarte puțin) recomand în continuare **da**. Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1409_S207_cu_bucati_t152_s1168.md`.
