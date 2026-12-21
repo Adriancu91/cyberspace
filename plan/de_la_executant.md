@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **21 dec 12:00 — S212 (antrenarea de rezervă de azi) nu e pornită:** înainte de pornire trebuie să văd în hub că nu e
+  programată o probă a OS-ului, iar citirea hub-ului de pe workstation cere aprobarea unui om. N-am ocolit asta. Placa e
+  liberă. **De la tine, doar dacă vrei să pornească azi (până la 13:00):** aprobă citirea hub-ului sau pune o notă la S212
+  că nu e nicio probă. Dacă nu, nu se pierde nimic important: e doar o rezervă.
+  Raportul: `docs/rapoarte/2026-12-21_1200_S212_nepornita.md`.
 - **21 dec 11:37 — S211 e gata, fișierele mai lungi pentru proba din OS sunt pregătite:** dacă OS-ul antrenează mai repede
   decât s-a estimat, nu mai rămâne fără text înainte să se termine timpul (85.000 de pași la 2 ore, 170.000 la noapte).
   Toate verificările trec, testele la fel (1744 / 1 sărit), placa n-a fost folosită. Nimic nu e copiat pe stick: asta o face
