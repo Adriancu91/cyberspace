@@ -2,12 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
-## 21 decembrie 2026, 08:20 — Raportul de dimineață e curat; acum se instalează OS-ul pe Kingston, cu tine de față
+## 21 decembrie 2026, 08:20 — Raportul de dimineață e curat; OS-ul e instalat pe Kingston
 
 - **Raportul de dimineață a venit** (06:50): 1744 de teste trec, 1 sărit, niciunul picat. Notele din el se potrivesc cu ce am verificat azi-noapte: S210 română **1,2557** (prag 1,2601) și S209 română **1,3309** (prag 1,3503); mai mic = mai bine.
-- **Acum:** calculatorul e pornit în OS. Centrul a pornit la 08:12 instalarea pe SSD-ul Kingston; rezultatul ei încă nu e în hub.
+- **Acum:** calculatorul e pornit în OS. Centrul scrie că instalarea pe SSD-ul Kingston a reușit. Urmează proba de pornire de pe Kingston, cu stick-ul scos, pe care o faceți împreună (rezultatul ei încă nu e în hub).
 - **Cât timp calculatorul stă în OS, Kronos din Windows nu lucrează și nu scrie nimic.** E normal, nu e o defecțiune. Nu are nicio sarcină în lucru, deci nu se pierde nimic.
-- **N-am pus nimic nou în coadă.** Ziua placa e a probelor OS. Noaptea o hotărăsc la 17:15, după cum iese instalarea; dacă va fi o antrenare în Windows, calculatorul trebuie să fie repornit în Windows până la 19:00.
+- **N-am pus nimic nou în coadă.** Ziua placa e a probelor OS. Noaptea o hotărăsc la 17:15, după cum iese proba de pornire; dacă va fi o antrenare în Windows, calculatorul trebuie să fie repornit în Windows până la 19:00.
 - **Aștept de la tine:** nimic.
 
 ## 21 decembrie 2026, 05:20 — Modelul antrenat în OS ia aceeași notă și în Windows; proba e închisă
