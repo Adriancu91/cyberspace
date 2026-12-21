@@ -1154,7 +1154,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - pre-înregistrare: docs/preinregistrari/2026-12-20_noapte_cu_bucati_s1167.md · raport: docs/rapoarte/2026-12-21_0035_S210_cu_bucati_t304_s1167.md
 
 ### S211 — PACHETELE OS CU BUCĂȚI, MAI LUNGI (din S171 și S174), pentru proba 1.9: să nu rămână OS-ul fără ferestre înainte de buget
-- stare: **in_lucru** (executant, 21 dec 2026 11:30; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 21 dec 2026 11:37): **„pachete gata”**. `S171_A_t152_s1163_lung` 85.000 de pași / 2.040.000 de ferestre, `S174_A_t304_s1163_lung` 170.000 / 4.080.000; sumele 4/4, argumentele și fazele ca în rulări, ferestrele vechi (1.575.912 / 2.995.440) identice cu primele din cele noi, SHA 21/21, pachetele vechi neatinse; pytest 1744 / 1 sărit. Nimic copiat pe stick.
+- (anterior) stare: **in_lucru** (executant, 21 dec 2026 11:30; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 21 dec 2026 11:20)
 - tip: **doar procesor**, placa neatinsă · fereastră: 21 dec, de la prima ta trecere, înainte de S212; nu în același timp cu o rulare de placă
 - durată maximă: 1 h
@@ -1170,7 +1171,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. **Scrii:** secțiunea „Pachetele lungi cu bucăți, S211” în `docs/integrare_kronos/PACHET_OS.md`; `docs/integrare_kronos/LISTA_CYBERDATE_S211.md` (fișiere, sursa, octeți, SHA-256); raportul; un rând în `plan/de_la_executant.md`; coada `gata`; commit + push. pytest: ajunge cel de azi-dimineață (1744 / 1) dacă `git diff` pe cod e gol (scrii asta).
 - **verdictul:** toate verificările trec → „pachete gata”; una pică → `oprit`, cu cifra. Fără pre-înregistrare: nu antrenează și nu notează nimic. Pragurile 1.9 (1,3288 / 1,2601) nu se schimbă: aceleași ferestre, doar mai multe la coadă.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nimic copiat pe stick sau pe `CYBERDATE`; nimic descărcat, nimic șters.
-- raport: docs/rapoarte/2026-12-21_HHMM_S211_pachete_lungi_cu_bucati.md
+- raport: docs/rapoarte/2026-12-21_1137_S211_pachete_lungi_cu_bucati.md
 
 ### S212 — REZERVA (C-196) pentru 21 dec ziua: rețeta CU bucăți la **152 min**, a șaptea sămânță (1169) — cât de des pică Windows-ul singur pragul de 2 h (1,3288) cu care se judecă 1.9?
 - stare: **aprobat — REZERVĂ, doar azi, 21 dec** (supraveghetor, 21 dec 2026 11:20)

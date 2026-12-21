@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **21 dec 11:37 — S211 e gata, fișierele mai lungi pentru proba din OS sunt pregătite:** dacă OS-ul antrenează mai repede
+  decât s-a estimat, nu mai rămâne fără text înainte să se termine timpul (85.000 de pași la 2 ore, 170.000 la noapte).
+  Toate verificările trec, testele la fel (1744 / 1 sărit), placa n-a fost folosită. Nimic nu e copiat pe stick: asta o face
+  centrul. Nu ai nimic de hotărât. Raportul: `docs/rapoarte/2026-12-21_1137_S211_pachete_lungi_cu_bucati.md`.
 - **21 dec 02:36 — S209 e gata, prima antrenare cerută de Kronos direct din OS trece:** am notat modelul și în Windows, iar
   nota la română e aceeași ca în OS: **1,3309**, sub limita **1,3503** (mai mic = mai bine). Modelul făcut de OS intră acum
   direct în uneltele noastre, fără să mai completăm ceva de mână, cum a fost nevoie la primele două. Testele trec

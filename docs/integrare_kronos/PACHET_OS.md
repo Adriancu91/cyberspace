@@ -345,6 +345,52 @@ hotărâte**; mai jos sunt doar notele din Windows, nu praguri:
 
 Lista pentru `CYBERDATE`: `docs/integrare_kronos/LISTA_CYBERDATE_S206.md`.
 
+## Pachetele lungi cu bucăți, S211 (21 dec 2026, pentru 1.9)
+
+Aceleași antrenări ca la S176 (2 h și o noapte, **cu** faza pe bucăți), cu mai multe ferestre la coadă, ca OS-ul să nu le
+termine înainte de buget dacă merge mai repede decât estimarea de ~90 ms pe pas pe bucăți. Ajung și la 60 ms pe bucăți cu
+240 ms pe simboluri (~83.600 / ~167.200 de pași). **Rulările cu care se compară și pragurile sunt cele de la S176,
+neschimbate** (română ≤ 1,3288 / ≤ 1,2601). Placa n-a fost atinsă; nimic nu e copiat pe stick sau pe `CYBERDATE`.
+
+| dosar (`C:\Kronos\cyberspace\lucru\pachet_os\…`) | sămânța | rularea din Windows | minute | pași în pachet (vechi → nou) | ferestre |
+|---|---|---|---:|---:|---:|
+| `S171_A_t152_s1163_lung\` | 1163 | `lucru/laborator/S171_A_t152` (50.496 pași) | 152 | 65.663 → 85.000 | 2.040.000 |
+| `S174_A_t304_s1163_lung\` | 1163 | `lucru/laborator/S174_A_t304` (96.007 pași) | 304 | 124.810 → 170.000 | 4.080.000 |
+
+Comenzile (pe procesor):
+
+```
+python -X utf8 unelte/pachet_os.py --fara-start --pasi 85000 --din-rulare lucru/laborator/S171_A_t152 \
+    --rulari-referinta lucru/laborator/S171_A_t152 lucru/laborator/S173_A_t152_s1164 --iesire lucru/pachet_os/S171_A_t152_s1163_lung_fara_start
+python -X utf8 unelte/pachet_os.py --fara-start --pasi 170000 --din-rulare lucru/laborator/S174_A_t304 \
+    --rulari-referinta lucru/laborator/S174_A_t304 --iesire lucru/pachet_os/S174_A_t304_s1163_lung_fara_start
+```
+
+apoi `FORMAT.md`, `ferestre.bin`, `reteta.json` copiate neschimbate în dosarele `…_lung\`, plus `start_f32.kgr` din
+pachetul vechi al aceleiași rulări (scriptul `lucru/cascada/S211_proba/s211.py`). Sumele:
+
+```
+S171_A_t152_s1163_lung:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+19f29fd9356143fb33be755b0ac4eba60160d41b9a7c3a11df9ebff102096085  ferestre.bin
+7d91aca16cf86402b98485e6f08a97eb3cdc5b4b3fed3a88a23e512162c81cdc  reteta.json
+3b2b7c896f09da0823e37f7d1f3daa4da11181513a7598c35a748a99e8d0bb91  start_f32.kgr
+
+S174_A_t304_s1163_lung:
+4df1d0d9da5ec10d51bcb3d563f45426e7fa1101b50e9ae22e1db37ec4252a60  FORMAT.md
+f9ac6868b6d90f6e5eb8ca22ad68b5650d4cb2dea2b92da845dde2443bc2853e  ferestre.bin
+c7eaf895c71ec569740dea51258c783128416e14a29ce9a172762c0f4d69626d  reteta.json
+e9b64f0c8f15619d73ac807a82d3001f78530a6851f20e45a7f9f48c0efdccf9  start_f32.kgr
+```
+
+Verificat, la ambele: `argumente` și `setari_model` = cele din `rezultat.json`; `faze.buget_secunde` 9.120 / 18.240,
+`bucati_secunde` 3.648 / 7.296, `k_bucata` 4; **toate ferestrele pachetului vechi (1.575.912 / 2.995.440, începuturi și
+grupe) sunt identice cu primele din cel nou**; numărătoarea pe grupe la pasul 50.496 / 96.007 = cea scrisă de rulare.
+Pachetele vechi sunt neatinse și rămân bune. Ca la S195, `reteta.json` are `"start": null` și nu e editată de mână.
+Dosarele `…_lung_fara_start\` sunt intermediare (nu se copiază).
+
+Lista pentru `CYBERDATE`: `docs/integrare_kronos/LISTA_CYBERDATE_S211.md`.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).
