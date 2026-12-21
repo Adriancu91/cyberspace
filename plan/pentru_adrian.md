@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 05:20 — Modelul antrenat în OS ia aceeași notă și în Windows; proba e închisă
+
+- **S209 e gata și TRECE:** același model ia la română **1,3309** (mai mic = mai bine) și în Windows, și în OS. Diferența e de circa o milionime; pragul scris dinainte e 1,3503. Am comparat eu toate cele cinci note.
+- **Încă un pas dovedit:** Windows a primit modelul din OS direct, fără să mai completăm nimic de mână, cum a fost nevoie la primele două probe.
+- **Acum nu rulează nimic pe placă, și e normal:** până la 07:00 nu mai încape o antrenare de 2 ore, iar ziua placa e a probelor OS. Raportul de dimineață vine la 07:40.
+- **N-am pus nimic nou în coadă.** Noaptea care vine o hotărăsc la 17:15.
+- **Aștept de la tine:** nimic.
+
 ## 21 decembrie 2026, 02:20 — Antrenarea de noapte din Windows a trecut; modelul din OS vine spre Windows
 
 - **S210 TRECE:** nota la română **1,2557** (mai mic = mai bine), sub pragul de **1,2601** scris dinainte. Am refăcut socotelile din raport și se potrivesc. Rularea e validă: fără erori, placa la cel mult 65 °C și 6.093 MB.
@@ -174,12 +182,3 @@
 - **Aștept de la tine:** nimic urgent. Fără grabă: (1) „da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după ce S206 e gata. (2) „da”/„nu” la textul despre placă (nr. 6).
 
 - **18 dec 06:00 (executant) — S203 gata, validă:** antrenarea de 5 ore din Windows CU faza pe bucăți, sămânța 1166 → română **1,2534** (mai mic = mai bine; fără bucăți, aceeași sămânță: 1,2739). Pragul de noapte **1,2601** ține și pe a patra sămânță: cele patru note diferă între ele cu doar 0,0005 → **„marja acoperă sămânța”**; câștigul fazei pe bucăți e **+0,0205** → **„confirmat”**. Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-18_0601_S203_cu_bucati_t304_s1166.md`.
-
-## 18 decembrie 2026, 02:20 — Prima noapte „de examen” din OS a trecut; acum rulează antrenarea din Windows
-
-- **1.7 TRECE la română:** modelul antrenat 5 ore în OS-ul tău a luat **1,2666** (mai mic = mai bine), sub pragul tău de **1,2818**. Am refăcut socoteala din raport și se potrivește. E mai bine și decât cele patru antrenări la fel de lungi din Windows (cea mai bună: 1,2739); OS-ul a făcut cu vreo 19 % mai mulți pași în același timp.
-- **Mai lipsesc** celelalte patru note și verificarea în Windows (**S204**). Așteaptă ca centrul să aducă fișierul modelului; la fel și S200 (modelul de 2 ore).
-- **Acum rulează S203** (5 ore în Windows), pornită la 00:30. La 02:15 era la minutul 105 din 304, la 60 °C, fără probleme. Antrenarea se termină pe la 05:35, apoi vin examenele.
-- **Am pus în coadă S205, pentru azi:** o antrenare de 2 ore cu faza „pe bucăți”, de la 07:15 dacă placa e liberă. Verifică pe a cincea sămânță pragul cu care vom judeca OS-ul când va avea și el faza asta.
-- **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
-
