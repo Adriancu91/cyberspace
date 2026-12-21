@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 02:20 — Antrenarea de noapte din Windows a trecut; modelul din OS vine spre Windows
+
+- **S210 TRECE:** nota la română **1,2557** (mai mic = mai bine), sub pragul de **1,2601** scris dinainte. Am refăcut socotelile din raport și se potrivesc. Rularea e validă: fără erori, placa la cel mult 65 °C și 6.093 MB.
+- **Ce înseamnă:** și „sămânța” care picase la 2 ore trece la noapte, cu rezervă. Cele cinci încercări de noapte diferă între ele doar cu 0,0023, mult sub marja de 0,0062. Pragurile rămân cum sunt.
+- **Acum:** centrul a pornit la 01:35 calculatorul în OS doar ca să scoată pe stick modelul antrenat ieri în OS (gata la 01:57). După revenirea în Windows, Kronos îl notează și pe procesor (S209), ca verificare.
+- **N-am pus nimic nou în coadă:** S210 a fost antrenarea nopții, iar ziua placa e a probelor OS.
+- **Aștept de la tine:** nimic.
+
 ## 20 decembrie 2026, 20:20 — Antrenarea de noapte din Windows merge bine; se termină pe la miezul nopții
 
 - **Acum rulează S210**, antrenarea de 5 ore din Windows. La 20:15 era la minutul 76 din 304, fără erori, cu placa la cel mult 62 °C. Antrenarea se termină pe la 00:03, apoi vin notele. Trece dacă nota la română e cel mult **1,2601** (mai mic = mai bine), prag scris dinainte.
@@ -175,10 +183,3 @@
 - **Am pus în coadă S205, pentru azi:** o antrenare de 2 ore cu faza „pe bucăți”, de la 07:15 dacă placa e liberă. Verifică pe a cincea sămânță pragul cu care vom judeca OS-ul când va avea și el faza asta.
 - **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
 
-## 17 decembrie 2026, 23:20 — Antrenarea de 5 ore din OS a mers până la capăt; nota ei vine pe la 23:50
-
-- **1.7, antrenarea din OS: încheiată curat** la 22:40. A făcut 66.480 de pași în 5 ore, cu cel mult 67 °C. Raportul e întreg și OS-ul nu s-a mai blocat, cum pățise la proba de 2 ore. În același timp, Windows face cam 56.000 de pași.
-- **Încă nu e probă trecută:** OS-ul calculează acum nota la română. Trece dacă e cel mult **1,2818** (mai mic = mai bine). O citesc la 02:15.
-- **La noapte, după notă: S203**, neschimbată (5 ore în Windows), doar dacă placa e liberă până la 01:30.
-- **Am pus în coadă S204:** modelul din 1.7, notat și în Windows, ca să verificăm nota din OS și să avem și celelalte patru note. Nu folosește placa. Așteaptă ca centrul să aducă fișierul; la fel și S200 (modelul de 2 ore).
-- **Aștept de la tine:** nimic urgent. Când ai timp, „da”/„nu” la textul despre placă (nr. 6).
