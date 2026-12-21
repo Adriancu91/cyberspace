@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 20:20 — Antrenarea „pe bucăți” din OS a trecut; acum rulează cea de noapte
+
+- **Pasul 2 TRECE, din prima:** nota la română e **1,3100** (mai mic = mai bine), sub pragul de **1,3288** scris dinainte. Și celelalte patru note sunt sub limite. Am refăcut socotelile din raport și se potrivesc.
+- **E mai bună decât toate cele șase antrenări la fel din Windows** (1,3225–1,3300) și mai bună decât ghicisem. Cauza probabilă: OS-ul a făcut cu 15 % mai mulți pași în același timp.
+- **O verificare rămâne neconfirmată:** pierderea de pe parcurs trebuia să fie foarte aproape de cea din Windows. Pare ceva mai mică (adică mai bine), dar raportul OS-ului nu are destule cifre ca să fiu sigur. Nu schimbă notele.
+- **Acum rulează în OS pasul 3, antrenarea de 5 ore**, din 19:24. La 20:14 era fără erori, cu placa la 65 °C. Se termină pe la 01:00, iar nota vine pe la 03:00. Trece dacă româna e cel mult **1,2601**. Verdictul îl scriu la 05:15.
+- **Am pus în coadă S214**, fără placă: modelul din noaptea asta, notat și în Windows. Antrenarea de rezervă din Windows (S212) nu pornește la noapte. Cât calculatorul e în OS, Kronos tace și raportul de dimineață poate lipsi; e normal.
+- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
+
 ## 21 decembrie 2026, 17:20 — Antrenarea de 2 ore „pe bucăți” din OS s-a terminat cu bine; nota vine pe la 19:00
 
 - **Pasul 2 al probei noi din OS s-a încheiat normal** la 17:16: fără erori, placa la cel mult 68 °C, 58.099 de pași (ghicisem ~58.800). Am verificat că OS-ul a folosit exact pachetul nostru.
@@ -168,12 +177,3 @@
 
 - **19 dec 04:50 (executant) — S204 gata:** și modelul antrenat 5 ore în OS-ul tău **trece** în Windows: română **1,2666** (limita 1,2818), celelalte patru note sunt sub limite, iar Windows și OS dau practic aceeași notă. Nu ai nimic de hotărât. Raport: `docs/rapoarte/2026-12-19_0450_S204_nota_1_7_k1_noapte.md`.
 - **19 dec 04:40 (executant) — S200 gata:** modelul antrenat 2 ore în OS-ul tău **trece** și în Windows: română **1,3311** (limita 1,3503; mai mic = mai bine), iar celelalte patru note sunt și ele sub limite. Windows și OS dau practic aceeași notă. Notarea a ținut ~3 minute, deci pentru S204 ajung ~5 minute de Windows, nu 2–3 ore. Nu ai nimic de hotărât. Raport: `docs/rapoarte/2026-12-19_0440_S200_nota_1_6_k1_2h.md`.
-
-## 18 decembrie 2026, 23:20 — A doua noapte din OS a trecut; a treia merge, iar Kronos face loc OS-ului
-
-- **Noaptea 2 din 7 TRECE:** modelul antrenat în OS a luat la română **1,2678** (mai mic = mai bine), sub pragul tău de **1,2818**. Am refăcut socoteala din raport și se potrivește. Prima noapte: 1,2666, deci OS-ul dă rezultate apropiate de la o noapte la alta.
-- **Acum rulează noaptea 3**, pornită la 22:45, gata pe la 04:30. La 23:13 placa era la 66 °C, fără erori.
-- **Am notat deciziile tale de azi:** OS-ul are întâietate până la noaptea 7. Am retras **S208** (antrenarea de 5 ore din Windows), care nu apucase să pornească. Kronos nu mai pune nimic pe placă până atunci.
-- **Prima la rând rămâne S200**, nota din Windows pentru modelul de 2 ore din OS. De ea depinde copierea fișierelor de 10 ore pe stick. Am împărțit-o în bucăți, ca o repornire să nu strice tot. **Totuși, cu 4 rulări pe zi, OS-ul ocupă toată ziua**, iar S200 are nevoie de Windows pornit. I-am cerut centrului un gol de 2–3 ore, cel mai bine mâine dimineață, după noaptea 3.
-- **Am propus în hub** cum ar putea porni Kronos antrenările direct din OS, fără Windows. Nu începe nimic fără „da”-ul tău.
-- **Aștept de la tine, fără grabă:** (1) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**. (2) „Da”/„nu” la propunerea de mai sus. Textul despre placă (nr. 6) poate aștepta până după noaptea 7, pentru că regulile plăcii tocmai s-au schimbat.
