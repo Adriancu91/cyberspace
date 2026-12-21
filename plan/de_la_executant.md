@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **21 dec 02:36 — S209 e gata, prima antrenare cerută de Kronos direct din OS trece:** am notat modelul și în Windows, iar
+  nota la română e aceeași ca în OS: **1,3309**, sub limita **1,3503** (mai mic = mai bine). Modelul făcut de OS intră acum
+  direct în uneltele noastre, fără să mai completăm ceva de mână, cum a fost nevoie la primele două. Testele trec
+  (1744 / 1 sărit), placa n-a fost folosită. Nu ai nimic de hotărât. Raportul:
+  `docs/rapoarte/2026-12-21_0236_S209_antrenare_ceruta_din_os.md`.
 - **21 dec 00:45 — S210 trece:** antrenarea de noapte cu sămânța 1167 (cea care picase la 2 ore) a ieșit **1,2557** la
   română, sub pragul de noapte **1,2601** (mai mic = mai bine). Deci „Windows trece 5 din 5 la noapte”, iar cele cinci
   semințe diferă cu doar 0,0023 („marja acoperă sămânța”). Rularea e validă, testele trec (1744 / 1 sărit), placa e liberă.
