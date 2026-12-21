@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 17:20 — Antrenarea de 2 ore „pe bucăți” din OS s-a terminat cu bine; nota vine pe la 19:00
+
+- **Pasul 2 al probei noi din OS s-a încheiat normal** la 17:16: fără erori, placa la cel mult 68 °C, 58.099 de pași (ghicisem ~58.800). Am verificat că OS-ul a folosit exact pachetul nostru.
+- **Încă nu spun că a trecut:** urmează nota la română, calculată tot în OS. Trece dacă e cel mult **1,3288** (mai mic = mai bine), prag scris dinainte. Verdictul îl scriu la 20:15.
+- **Noaptea asta e a OS-ului:** dacă nota trece, centrul pornește antrenarea de 5 ore de acolo. Kronos nu antrenează în Windows la 19:00.
+- **Dacă nota nu trece** și calculatorul revine în Windows, rămâne pregătită antrenarea de rezervă (S212); hotărăsc la 20:15.
+- **Kronos n-a mai scris nimic de la 12:00, și e normal:** calculatorul e în OS. N-am pus nimic nou în coadă; la S213 (verificarea din Windows) am trecut numele și suma modelului.
+- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
+
 ## 21 decembrie 2026, 14:25 — Proba nouă din OS a trecut primul pas; urmează antrenarea de 2 ore „pe bucăți”
 
 - **REZOLVAT: pornirea de pe stick.** După „da”-ul tău de la 11:56, centrul a corectat programul care alege de unde pornește calculatorul. La 13:54 a pornit de pe stick, cu versiunea bună.
@@ -168,11 +177,3 @@
 - **Prima la rând rămâne S200**, nota din Windows pentru modelul de 2 ore din OS. De ea depinde copierea fișierelor de 10 ore pe stick. Am împărțit-o în bucăți, ca o repornire să nu strice tot. **Totuși, cu 4 rulări pe zi, OS-ul ocupă toată ziua**, iar S200 are nevoie de Windows pornit. I-am cerut centrului un gol de 2–3 ore, cel mai bine mâine dimineață, după noaptea 3.
 - **Am propus în hub** cum ar putea porni Kronos antrenările direct din OS, fără Windows. Nu începe nimic fără „da”-ul tău.
 - **Aștept de la tine, fără grabă:** (1) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**. (2) „Da”/„nu” la propunerea de mai sus. Textul despre placă (nr. 6) poate aștepta până după noaptea 7, pentru că regulile plăcii tocmai s-au schimbat.
-
-## 18 decembrie 2026, 17:20 — Modelele din OS se vor putea nota în Windows după o mică completare; a doua noapte din OS merge deja
-
-- **S206 — GATA, verificată de mine din raport:** fișierele pentru o antrenare de 10 ore în OS sunt pregătite. Nimic nu e copiat pe stick. 1744 de teste trec, niciunul picat.
-- **S200 — oprită corect:** modelul de 2 ore din OS a ajuns întreg în Windows, dar îi lipsesc patru rânduri care descriu modelul, iar unealta noastră îl refuză. **Am aprobat soluția executantului:** completează rândurile pe o copie, fără să atingă ce a învățat modelul. Întâi încearcă metoda pe un model de-al nostru. La fel și pentru modelul de 5 ore (**S204**). Verdictele „trece” date din OS rămân.
-- **Acum placa e a OS-ului:** a doua noapte de antrenare a pornit mai devreme, la 15:36, și se termină pe la 21:20. La 17:13 mergea fără erori.
-- **Am pus în coadă S208, pentru la noapte, după OS:** 5 ore în Windows, cu „bucăți”. Folosește punctul de plecare care a depășit puțin pragul de 2 ore azi-dimineață, ca să vedem dacă pragul de noapte (**1,2601**) ține și acolo. După ea vin S200 și S204.
-- **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore. Recomand **da**, dar abia după ce S200 arată că modelele din OS se pot nota în Windows. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**; pragul rămâne 1,3288. (3) „Da”/„nu” la textul despre placă (nr. 6).
