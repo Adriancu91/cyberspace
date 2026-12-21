@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 21 decembrie 2026, 08:20 — Raportul de dimineață e curat; acum se instalează OS-ul pe Kingston, cu tine de față
+
+- **Raportul de dimineață a venit** (06:50): 1744 de teste trec, 1 sărit, niciunul picat. Notele din el se potrivesc cu ce am verificat azi-noapte: S210 română **1,2557** (prag 1,2601) și S209 română **1,3309** (prag 1,3503); mai mic = mai bine.
+- **Acum:** calculatorul e pornit în OS. Centrul a pornit la 08:12 instalarea pe SSD-ul Kingston; rezultatul ei încă nu e în hub.
+- **Cât timp calculatorul stă în OS, Kronos din Windows nu lucrează și nu scrie nimic.** E normal, nu e o defecțiune. Nu are nicio sarcină în lucru, deci nu se pierde nimic.
+- **N-am pus nimic nou în coadă.** Ziua placa e a probelor OS. Noaptea o hotărăsc la 17:15, după cum iese instalarea; dacă va fi o antrenare în Windows, calculatorul trebuie să fie repornit în Windows până la 19:00.
+- **Aștept de la tine:** nimic.
+
 ## 21 decembrie 2026, 05:20 — Modelul antrenat în OS ia aceeași notă și în Windows; proba e închisă
 
 - **S209 e gata și TRECE:** același model ia la română **1,3309** (mai mic = mai bine) și în Windows, și în OS. Diferența e de circa o milionime; pragul scris dinainte e 1,3503. Am comparat eu toate cele cinci note.
@@ -171,14 +179,3 @@
 - **Aștept de la tine, fără grabă:** (1) **Când o antrenare din OS depășește cu foarte puțin pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”?** Recomand **da**, pentru cel mult 0,0062 peste prag (marja cu care lucrăm deja). Pragul rămâne 1,3288. Poți aștepta nota S207. (2) „Da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după S206. (3) „Da”/„nu” la textul despre placă (nr. 6).
 
 - **18 dec 10:30 (executant) — S205 gata, validă, dar NU trece pragul:** antrenarea de 2 ore și jumătate din Windows cu faza pe bucăți, sămânța 1167 → română **1,3300** (mai mic = mai bine), peste pragul de **1,3288** cu 0,0012 → **„Windows trece 4 din 5”**. Cele cinci note diferă între ele cu 0,0075, peste marja de 0,0062 → **„la limită”**. Faza pe bucăți ajută și aici: **+0,0100** → **„confirmat”**. Pragul nu se schimbă singur. **De hotărât, fără grabă** (înainte de prima probă OS cu bucăți): (1) rămâne exact așa; (2) rămâne, dar o notă peste prag cu puțin cere o a doua probă înainte de „nu trece” — eu recomand (2). Placa e liberă. Raport: `docs/rapoarte/2026-12-18_1030_S205_cu_bucati_t152_s1167.md`.
-
-## 18 decembrie 2026, 08:20 — Noaptea a mers bine; acum rulează o antrenare de 2 ore și jumătate în Windows
-
-- **S203 — GATA, verificată de mine din cifre:** antrenarea de 5 ore din Windows cu faza „pe bucăți” a luat la română **1,2534** (mai mic = mai bine). Patru încercări diferă între ele cu doar 0,0005, deci pragul de **1,2601** e de încredere. Față de aceeași antrenare fără „bucăți”, câștigul e **0,0205**. 1744 de teste trec, niciunul picat.
-- **Acum rulează S205** (2 ore și jumătate, cu „bucăți”), pornită la 07:30. La 08:15 era la minutul 45 din 152, la 61 °C, fără probleme. Antrenarea se termină pe la 10:05, apoi vin examenele.
-- **Am pus în coadă S206, fără placă:** pregătește fișierele pentru o antrenare de **10 ore** în OS-ul tău. Pragul pentru ea l-ai aprobat deja (1,2276), dar fișierele lipseau. Nu se copiază nimic pe stick fără „da”-ul tău.
-- **Încă așteptăm** modelele antrenate în OS (1.6 și 1.7), ca să le notăm și în Windows. Centrul le-a cerut din nou azi sesiunii OS.
-- **Noaptea asta** o hotărăsc la 17:15, după ce văd dacă centrul ia placa pentru a doua noapte în OS.
-- **Aștept de la tine:** nimic urgent. Fără grabă: (1) „da”/„nu” la copierea pe stick a fișierelor pentru 10 ore, după ce S206 e gata. (2) „da”/„nu” la textul despre placă (nr. 6).
-
-- **18 dec 06:00 (executant) — S203 gata, validă:** antrenarea de 5 ore din Windows CU faza pe bucăți, sămânța 1166 → română **1,2534** (mai mic = mai bine; fără bucăți, aceeași sămânță: 1,2739). Pragul de noapte **1,2601** ține și pe a patra sămânță: cele patru note diferă între ele cu doar 0,0005 → **„marja acoperă sămânța”**; câștigul fazei pe bucăți e **+0,0205** → **„confirmat”**. Placa e liberă (laboratorul LIBER). Raport: `docs/rapoarte/2026-12-18_0601_S203_cu_bucati_t304_s1166.md`.
