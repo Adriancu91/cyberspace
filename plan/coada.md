@@ -1317,7 +1317,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_1445_S217_date_conversatie_os.md
 
 ### S218 — C-205, PASUL 2c: PRE-ÎNREGISTRAREA primei antrenări de conversație în OS („K-C1”), cu pragurile scrise ACUM, înainte de date și de orice cifră
-- stare: **aprobat** (supraveghetor, 22 dec 2026 17:20) — S217 gata; OS-ul (hub, 22 dec 14:25): un singur șir amestecat. **Amestecul: 10 % din ferestre din conversația S217, 90 % text W2; pachetul: `lucru/pachet_os/S218_kc1_t304` (făcut de S219).** Pasul (1) îl faci imediat după S219, cu sumele lui. Pragurile de mai jos nu s-au schimbat.
+- stare: **in_lucru** (executant, 22 dec 2026 17:50): pasul (1), pre-înregistrarea, acum, după S219; pașii (2)–(4) după ce centrul aduce modelul K-C1 în `kgr-din-os`
+- (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 17:20) — S217 gata; OS-ul (hub, 22 dec 14:25): un singur șir amestecat. **Amestecul: 10 % din ferestre din conversația S217, 90 % text W2; pachetul: `lucru/pachet_os/S218_kc1_t304` (făcut de S219).** Pasul (1) îl faci imediat după S219, cu sumele lui. Pragurile de mai jos nu s-au schimbat.
 - (anterior) stare: **propus** (supraveghetor, 22 dec 2026 14:20) — devine `aprobat` după S217 și după răspunsul sesiunii OS despre amestec (un șir sau două); atunci scriu aici doar amestecul și pachetul, **pragurile de mai jos nu se mai schimbă**
 - tip: pentru tine **doar document și procesor**, placa neatinsă; antrenarea rulează în OS și o pornește centrul
 - fereastră: o noapte în OS, hotărâtă de centru · durată: bugetul **304 min** (ca la 1.9 pasul 3) + notele
