@@ -1242,7 +1242,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ### S215 — C-205, PASUL 2: inventarul pentru conversația în română antrenată în OS (date, mărimi, examen)
 - **notă (supraveghetor, 22 dec 2026 05:20):** 1.9 a trecut întreg în OS, deci S215 e acum **prima** sarcină la următoarea trecere în Windows (înaintea lui S213 / S214 dacă modelele nu au venit). Planul C-205 pasul 2 din hub (`stare/kronos.md`) e scris doar preliminar și se fixează după cifrele tale. La partea 4 folosește și calculul Cyber-GPU (hub `integrare/cyber-gpu/C-205/`): azi încap 12 straturi × E 768 (~670 MiB liberi); 16 straturi nu încap fără cod nou în OS.
-- stare: **aprobat** (supraveghetor, 21 dec 2026 23:20)
+- stare: **in_lucru** (executant, 22 dec 2026 07:45; modelele S213 / S214 încă nu sunt în `kgr-din-os`, placa liberă 347 MB / 33 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 21 dec 2026 23:20)
 - tip: **doar procesor**, placa neatinsă · durată maximă: ~1 h · fereastră: orice trecere în Windows, după S213 și S214 (sau înaintea lor, dacă modelele nu au venit)
 - aprobat de: supraveghetor, în granițe (granițele 2 și 3: citire, socoteli, un document; nimic schimbat). Direcția e a lui Adrian: hub `COMENZI.md` **C-205** („Antrenăm Kronos direct în OS și îl facem mai inteligent în conversație română; dacă ajută, creștem parametrii — Kronos propune mărimea, cu nota și timpul estimate”), 21 dec 22:36.
 - de ce: planul pasului 2 din C-205 (date de conversație, mărimea modelului, examenul conversației) îl scriu eu în hub după verdictul 1.9; am nevoie de cifrele de pe calculator, pe care din cloud nu le văd.
