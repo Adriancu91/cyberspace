@@ -391,9 +391,48 @@ Dosarele `…_lung_fara_start\` sunt intermediare (nu se copiază).
 
 Lista pentru `CYBERDATE`: `docs/integrare_kronos/LISTA_CYBERDATE_S211.md`.
 
+## Pachetul K-C1, S219 (22 dec 2026): prima antrenare de conversație în OS
+
+Pentru S218 (K-C1, C-205). Făcut de executant cu `unelte/pachet_os_amestec.py` (unealtă nouă; `pachet_os.py` și pachetele
+vechi neatinse — sumele lui `S174_A_t304_s1163_lung` și `…_lung_fara_start` verificate din nou, la fel).
+
+**Locul:** `lucru/pachet_os/S218_kc1_t304/` + șirul `lucru/bucati/w2conv_kc1_be12/`.
+
+```
+e0a4ecd228502baed39847f6beaed8dbdb9314e19d6a0c58b297ac84eaf8e224  FORMAT.md
+db77b0f5050decd910f0eb1232ce2177b9bb3dd90166d3949ccf61faa9157a02  ferestre.bin
+fb5501ecbe5f459ee9fa15edd1b21c098ac8f7dbfb2875e253eb8bd22533ef25  index.json
+8541adb8ca6c2f22c62b1f71a051cd337ff6a2df8453e64d926ea07e4a453188  reteta.json
+c014a83e623b1a9064b36d7488c8998ce8a762995bdf5a7bc16e6c13c484c31e  start_f32.kgr
+```
+
+Ce e nou față de pachetul 1.9 de noapte (`S174_A_t304_s1163_lung`):
+
+1. **Șirul unic** `w2conv_kc1_be12`: cele 27 de bucăți W2 (aceleași nume `bucata_00000…00026.bin`, aceleași sume — legate
+   tare, nu copiate) + bucata conversației S217 ca `bucata_00027.bin` (aceeași sumă `6ff1b2c7…1023`). Total
+   **1.350.104.642** simboluri (W2 1.341.190.791 + conversație 8.913.851), `sha256_tot`
+   `79ee50f0a294f52424d435e4b39a716126df6a296e0de97760eb9513a68dfec5`. Granița: simbolul **1.341.190.791**. Indexul
+   (`index.json`, același în pachet și în dosarul șirului) are `inceput` pentru fiecare bucată și `sursa.surse` cu
+   granițele; OS-ul îl ia din `SHA256SUMS`.
+2. **Ferestrele:** aceleași 170.000 de pași × 2 × 12 = 4.080.000 ca la `…_lung`; **408.000 (exact 10,000 %)**, cu indicii
+   aleși cu `random.Random(2219).sample`, au acum începuturi trase cu același generator (`randint`) în
+   [1.341.190.791, 1.350.104.126], deci fereastra întreagă (context + K = 516) e în conversație. Grupa lor e a 8-a,
+   `conversatie` (G = 8 în antet; la 1.9 G = 7). Celelalte 3.672.000 sunt identice cu `…_lung`, la aceleași poziții, și
+   niciuna nu trece granița.
+3. **Startul antrenat:** `start_f32.kgr` = modelul 1.9 de noapte (S214, `kgr-din-os/model_513_pas_117156.kgr`,
+   `c014a83e…c31e`), copiat neschimbat; 148 de tensori, 12 × 768, aceleași nume și forme ca `start_f32.kgr` din S174.
+   Nu are momentele AdamW (nici cel din S174 nu le are): AdamW și rata (încălzirea) pornesc de la zero.
+4. **Pierderea** se socotește pe tot textul ferestrei, și în conversație (nu doar pe răspunsuri), ca la W2.
+5. `reteta.json`: aceleași `argumente`, `setari_model`, `faze` (buget 18.240 s, bucăți 7.296 s, K 4), sămânța 1163; în plus
+   `amestec_conversatie`, `sir`, `start` și `date.bucati` pe cele 28 de bucăți.
+
+Lista pentru `CYBERDATE`: `docs/integrare_kronos/LISTA_CYBERDATE_S219.md`.
+
 ## Unde e codul
 
 - `unelte/pachet_os.py` — face pachetul (importă `laborator_date`, `laborator_trepte`, `exporta_greutati`, neschimbate).
+- `unelte/pachet_os_amestec.py` — S219: șirul unic din mai multe șiruri, ferestrele cu p % mutate, startul verificat;
+  testul `teste/test_pachet_os_amestec.py`.
 - `unelte/kgr1_in_model_pt.py` — model.pt ↔ KGR1 F32.
 - `teste/test_pachet_os.py` — dus-întors bit cu bit, ferestrele = bucla reală pe 200 de pași (peste trecerea din faza pe
   bucăți), startul = pasul 0, rețeta = toate argumentele.

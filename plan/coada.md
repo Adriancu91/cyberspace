@@ -1337,7 +1337,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-DD_HHMM_S218_kc1_conversatie_os.md
 
 ### S219 — C-205, PASUL 2d: PACHETUL OS AL PRIMEI ANTRENĂRI DE CONVERSAȚIE (K-C1): un singur șir W2 + conversație, 10 % ferestre de conversație, startul = modelul 1.9 de noapte
-- stare: **in_lucru** (executant, 22 dec 2026 17:30; placa 462 MB / 33 °C, nicio rulare grea)
+- stare: **gata** (executant, 22 dec 2026 17:44): **„pachet gata”**: `lucru/pachet_os/S218_kc1_t304` (ferestre `db77b0f5…7a02`, index `fb5501ec…ef25`, rețeta `8541adb8…3188`, start `c014a83e…c31e` = S214 neschimbat, 148 tensori 12 × 768); șirul unic `lucru/bucati/w2conv_kc1_be12` prin hard link (27 bucăți W2 cu aceleași nume și sume + `bucata_00027.bin` = conversația `6ff1b2c7…`), 1.350.104.642 simboluri, `sha256_tot` `79ee50f0…dfec5`, granița 1.341.190.791; 408.000 / 4.080.000 ferestre = 10,000 % în conversație, toate înăuntru, restul = `…_lung` la aceleași poziții; unealtă nouă `unelte/pachet_os_amestec.py` + 3 teste; pachetele vechi neatinse; SHA 21/21; pytest 1755 / 1 sărit.
+- (anterior) stare: **in_lucru** (executant, 22 dec 2026 17:30; placa 462 MB / 33 °C, nicio rulare grea)
 - (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 17:20)
 - tip: **doar procesor**, placa neatinsă · fereastră: acum, cât calculatorul e în Windows · durată maximă: **2 h**
 - aprobat de: supraveghetor, în granițe (granița 3: datele din surse deja pe disc; granița 5: o unealtă nouă sau o opțiune nouă în `unelte/`, cu teste, fără `kronos/` și examen; granița 1 pentru antrenarea care urmează: aceeași linie #513, alt amestec). Direcția: hub **C-205**. Răspunsul OS (hub `stare/cyber-universe.md`, 22 dec 14:25): două șiruri azi nu; un șir amestecat, OS-ul primește indexul trecut în `SHA256SUMS`.
@@ -1351,7 +1352,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   6. **Scrii:** secțiunea „Pachetul K-C1, S219” în `docs/integrare_kronos/PACHET_OS.md` (numele, locul, sumele, ce e nou față de 1.9: șirul unic, ferestrele de conversație, startul antrenat, pierderea socotită pe tot textul, nu doar pe răspunsuri); `docs/integrare_kronos/LISTA_CYBERDATE_S219.md` (doar fișierele noi de copiat, cu octeți și SHA-256); raportul; un rând în `plan/de_la_executant.md`; coada `gata`; commit + push. **Apoi imediat S218 pasul (1)**, pre-înregistrarea, cu sumele de aici.
 - **verdictul:** toate verificările trec → „pachet gata”; una pică → `oprit`, cu cifra. Fără antrenare, fără note.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, manifestul EC-1, paznic, jurnal; nimic copiat pe stick sau pe `CYBERDATE` (o face centrul); nimic descărcat, nimic șters (pachetele 1.9 și șirurile vechi rămân neatinse).
-- raport: docs/rapoarte/2026-12-DD_HHMM_S219_pachet_kc1.md
+- raport: `docs/rapoarte/2026-12-22_1744_S219_pachet_kc1.md`
 
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)

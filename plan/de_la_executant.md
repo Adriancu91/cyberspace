@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **22 dec 17:44 — S219 e gata: pachetul pentru prima antrenare de conversație în OS (K-C1) e pregătit.** Un singur șir
+  de text (cel din 1.9 plus conversația de la S217), în care 10 % din bucățile de antrenare sunt conversații, iar restul
+  sunt exact cele de la antrenarea 1.9 de noapte. Pornește de la cel mai bun model de până acum (1.9 de noapte). Nimic
+  copiat în plus pe disc; centrul are de copiat pe CYBERDATE doar câteva fișiere noi (lista e în
+  `docs/integrare_kronos/LISTA_CYBERDATE_S219.md`). Testele: 1755 trec. Nu ai nimic de hotărât.
+  Raportul: `docs/rapoarte/2026-12-22_1744_S219_pachet_kc1.md`.
 - **22 dec 14:45 — S217 e gata: datele de conversație pentru antrenarea din OS sunt pregătite.** Un șir de 8,9 milioane de
   simboluri (130.504 conversații), fără niciuna din cele 1.500 ale examenului EC-1 și fără bucăți din examene. Am scos
   35.971 de rânduri. Cele mai multe (26.645) erau instrucțiuni formulate la fel ca în examenul R1 („scrie doar anul în care…”),
