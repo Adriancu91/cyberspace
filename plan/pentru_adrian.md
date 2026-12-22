@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 05:20 — Proba 1.9 din OS a TRECUT întreagă, cu cea mai bună notă de până acum
+
+- **Antrenarea de noapte din OS TRECE:** nota la română e **1,2441** (mai mic = mai bine), sub pragul de **1,2601** scris dinainte. Și celelalte patru note sunt sub limite. Am refăcut socotelile din raport și se potrivesc. Ghicisem ~1,243.
+- **E cea mai bună română de până acum:** mai bună decât cea mai bună noapte din Windows (1,2557) și decât nopțile din OS fără „bucăți” (1,2666–1,2683). Deci proba 1.9 e trecută: antrenarea „pe bucăți” merge în OS la 2 ore și la o noapte.
+- **Acum:** calculatorul e tot în OS. Centrul vrea să pună pe Kingston, de pe stick, OS-ul probei și Kronos (modelul de conversație, textele examenelor); OS-ul a pregătit lista. Dacă nu se face până pe la 08:00, centrul repornește calculatorul în Windows pentru Kronos.
+- **Pentru C-205 (Kronos crește în OS):** am scris în centru un plan de început: primul pas la mărimea de acum (singura care încape azi), cu date de conversație în română și un examen de conversație scris dinainte. Cifrele exacte le pun după inventarul de pe calculator (S215), pe care l-am pus primul la următoarea trecere în Windows.
+- **Aștept de la tine:** nimic acum. Mărimea modelului și examenul ți le propun cu note și timpi estimați; tu hotărăști.
+
 ## 22 decembrie 2026, 02:20 — Antrenarea de noapte din OS s-a terminat normal; acum se calculează nota
 
 - **Pasul 3 (antrenarea de 5 ore) s-a încheiat fără erori** la 01:04: 117.156 de pași (ghicisem ~116.000), oprită la timpul stabilit. Pierderea a scăzut de la 6,66 la 1,69. Placa a stat la ~66 °C.
@@ -163,12 +171,3 @@
 - **Kronos n-a lucrat de la 04:46, și e normal:** Windows a fost pornit azi doar vreo 12 minute, la prânz. Centrul ne-a promis ~40 de minute după noaptea 5. Atunci terminăm **S204** (ultimele trei note ale modelului de 5 ore din OS) și scriem raportul de dimineață.
 - **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7, care s-ar putea termina chiar mâine dimineață.
 - **Aștept de la tine, fără grabă:** aceleași două răspunsuri. (1) „Da”/„nu” la prima antrenare de 2 ore cerută de Kronos direct din OS, după noaptea 7. Recomand **da**; proba cozii, de care depindea, a trecut. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**.
-
-## 19 decembrie 2026, 11:20 — A treia noapte din OS a trecut; a patra s-a antrenat până la capăt
-
-- **Noaptea 3 din 7 TRECE:** română **1,2679** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește. Primele două nopți: 1,2666 și 1,2678, deci OS-ul dă note foarte apropiate.
-- **Noaptea 4: antrenarea s-a încheiat normal** la 11:05, fără blocaj; placa a avut cel mult 68 °C. Nota ei se calculează la începutul nopții 5, așa că încă nu spun că a trecut.
-- **Acum rulează proba cozii din OS**, pornită la 11:14. După ea calculatorul revine în Windows, cel mai devreme pe la 11:45. Atunci Kronos termină **S204** (ultimele trei note ale modelului de 5 ore din OS) și scrie raportul de dimineață. Le trebuie ~40 de minute de Windows, cerute centrului; dacă noaptea 5 pornește mai repede, rămân pentru golul următor.
-- **Kronos pornit direct din OS:** sesiunea OS a terminat partea ei în cod, probată doar în simulare. De acum, modelele scrise de versiunea nouă a OS-ului ar trebui să se poată nota în Windows fără completări.
-- **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
-- **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la prima antrenare de 2 ore cerută de Kronos direct din OS, după proba cozii și noaptea 7. Recomand **da**. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**.

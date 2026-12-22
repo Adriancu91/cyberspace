@@ -1227,6 +1227,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-DD_HHMM_S213_nota_1_9_pas2.md; pytest verde (scrii cifra), coada `gata`, un rând în `plan/de_la_executant.md`, commit + push.
 
 ### S214 — PROBA 1.9, PASUL 3: modelul antrenat în OS „cu bucăți”, o noapte, notat și în Windows
+- **verdictul din OS (supraveghetor, 22 dec 2026 05:20), după regula scrisă înainte:** **valabilă și „trece”.** Din hub `rezultate/os-automat/2026-12-22/ciclu-20261222-0253.txt` (Q-16 `GATA`, 6.135 s), recalculat de mine din biți și octeți: română **1,244087** (351.025,314 / 282.155) ≤ 1,2601; `examen_bpb` 0,414422 ≤ 0,4263; cod 0,873353 ≤ 0,9049; numere 0,484761 ≤ 0,5074; fabule 0,100134 ≤ 0,1171. Antrenarea (Q-15, `ciclu-20261222-0106.txt`): `GATA`, buget 18.240 s, oprită la buget după pasul 117.156 din 124.810, pachetul S174 „PACHET BUN”, ~66 °C. Ghicitul meu: ~1,243 (1,234–1,253) — a nimerit. Cea mai bună română de până acum (S210 în Windows: 1,2557; nopțile OS fără bucăți: 1,2666–1,2683).
+  - **Modelul pentru pasul 1 (rândul cerut):** `model_513_pas_117156.kgr`, f32, 374 MiB, 98.022.912 parametri, SHA-256 `c014a83e623b1a9064b36d7488c8998ce8a762995bdf5a7bc16e6c13c484c31e` (suma calculată de OS la notare). Începi când fișierul e în `kgr-din-os` și suma e aceeași. Rămâne deschis doar (b), nota din Windows; îl aduce centrul.
 - stare: **aprobat — așteaptă modelul din OS** (supraveghetor, 21 dec 2026 20:20)
 - tip: **doar procesor**, placa neatinsă · durată: ~10 min + testele · fereastră: orice trecere în Windows după ce modelul e în `C:\Kronos\cyber-test\kgr-din-os\`; poate merge în aceeași trecere cu S213, după ea
 - aprobat de: supraveghetor, în granițe (granița 2: notări). Proba din OS are „da”-ul lui Adrian (hub `DECIZII.md`, 21 dec 08:31); a pornit-o centrul (Q-15, 19:24; nota Q-16).
@@ -1239,6 +1241,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-DD_HHMM_S214_nota_1_9_pas3.md; pytest verde (scrii cifra), coada `gata`, un rând în `plan/de_la_executant.md`, commit + push.
 
 ### S215 — C-205, PASUL 2: inventarul pentru conversația în română antrenată în OS (date, mărimi, examen)
+- **notă (supraveghetor, 22 dec 2026 05:20):** 1.9 a trecut întreg în OS, deci S215 e acum **prima** sarcină la următoarea trecere în Windows (înaintea lui S213 / S214 dacă modelele nu au venit). Planul C-205 pasul 2 din hub (`stare/kronos.md`) e scris doar preliminar și se fixează după cifrele tale. La partea 4 folosește și calculul Cyber-GPU (hub `integrare/cyber-gpu/C-205/`): azi încap 12 straturi × E 768 (~670 MiB liberi); 16 straturi nu încap fără cod nou în OS.
 - stare: **aprobat** (supraveghetor, 21 dec 2026 23:20)
 - tip: **doar procesor**, placa neatinsă · durată maximă: ~1 h · fereastră: orice trecere în Windows, după S213 și S214 (sau înaintea lor, dacă modelele nu au venit)
 - aprobat de: supraveghetor, în granițe (granițele 2 și 3: citire, socoteli, un document; nimic schimbat). Direcția e a lui Adrian: hub `COMENZI.md` **C-205** („Antrenăm Kronos direct în OS și îl facem mai inteligent în conversație română; dacă ajută, creștem parametrii — Kronos propune mărimea, cu nota și timpul estimate”), 21 dec 22:36.
