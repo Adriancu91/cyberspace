@@ -1270,6 +1270,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ### S216 — C-205, PASUL 2a: EXAMENUL CONVERSAȚIEI „EC-1”, scris și fixat ÎNAINTE de orice antrenare de conversație în OS, + notele de pornire
 - stare: **in_lucru** (executant, 22 dec 2026 11:35)
+- **nota executantului (22 dec 2026 12:35):** rularea de la 11:28 s-a oprit după 4 minute fără să scrie nimic; am reluat-o la 12:22. Pașii 1–4 făcuți (commit `826c701`): setul de 1.500 (600 / 300 / 300 dialog din 1.287 unice / 150 / 150), `MANIFEST.json`, `unelte/examen_ec1.py`, `teste/test_examen_ec1.py` (8 trec); pasul 4: în `.kgr`-ul S214 nu lipsește și nu se adaugă nimic (148 de tensori = 98.032.128; `cap.weight` doar legat). Pasul 5 (notele a–d) rulează desprins: `lucru/cascada/S216.json`, ultima pornire a unui model nou până la **15:25** (3 h de la reluare). Generarea se oprește la primul rând complet (răspunsul tăiat identic, verificat de test).
 - (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 11:20)
 - tip: **doar procesor** (`--dispozitiv cpu`), placa neatinsă · fereastră: oricând calculatorul e în Windows, nu în același timp cu o rulare de placă · durată maximă: **3 h** (dacă trece, oprești după partea în lucru și scrii cât ai făcut)
 - aprobat de: supraveghetor, în granițe (granița 2: examene și notări; granița 5: o unealtă nouă în `unelte/` și teste noi, fără `kronos/` și fără examenul păzit). Direcția: hub `COMENZI.md` **C-205** (Adrian, 21 dec 22:36: „îl facem mai inteligent în conversație română … fiecare cu examenul lui, scris dinainte”).
