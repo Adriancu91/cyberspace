@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **22 dec 14:09 — S216 e gata: examenul conversației „EC-1” e scris și fixat înainte de antrenarea de conversație din OS.**
+  1.500 de conversații puse deoparte (nu vor intra în nicio antrenare), sume de control pentru toate seturile, o unealtă care
+  notează automat (fără alt AI). Nota principală (mai mic = mai bine): modelul de noapte din OS **1,21**, #513 **1,53**, #651
+  **1,24**; #736 are 0,18, dar a văzut deja 1.050 din cele 1.500 la antrenare, deci cifra lui nu contează. Modelul din OS știe
+  limba, dar încă nu știe să răspundă la întrebări (6 din 200 la chat) — asta va învăța. Testele: 1752 trec. Nu ai nimic de
+  hotărât; poți bifa „e bine?” la cele 20 de răspunsuri. Raportul: `docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md`.
 - **22 dec 10:45 — S213 și S214 sunt gata: proba 1.9 e încheiată și pe partea Kronos.** Am notat în Windows cele două modele
   antrenate în OS „cu bucăți” și ies aceleași note ca acolo (diferențe de ~0,000001). Modelul de 2 ore: română **1,3100**
   (limita 1,3288); modelul de o noapte: **1,2441** (limita 1,2601), cea mai bună română de până acum. Toate notele sunt sub

@@ -1269,7 +1269,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_0930_S215_inventar_conversatie.md
 
 ### S216 — C-205, PASUL 2a: EXAMENUL CONVERSAȚIEI „EC-1”, scris și fixat ÎNAINTE de orice antrenare de conversație în OS, + notele de pornire
-- stare: **in_lucru** (executant, 22 dec 2026 11:35)
+- stare: **gata** (executant, 22 dec 2026 14:09): **„EC-1 gata”** — unealta trece testele și refuză un set schimbat; note pe toate patru: N1 `conv_bpb` S214 **1,2057**, #513 **1,5302**, #651 **1,2431**, #736 **0,1831 ⚠** (1.050 din cele 1.500 sunt în chat5, datele lui #736 → nu e notă pe nevăzute); N2/N3/N4/R1: S214 6/0/7/44,33, #513 26/0/44/99,27, #651 25/1/41/99,47, #736 51/90/108/98,73. Pasul 4: în `.kgr` nu lipsește și nu se adaugă nimic (148 tensori = 98.032.128). Notele 12:33–13:43, cod 0. pytest 1752 / 1 sărit.
+- (anterior) stare: **in_lucru** (executant, 22 dec 2026 11:35)
 - **nota executantului (22 dec 2026 12:35):** rularea de la 11:28 s-a oprit după 4 minute fără să scrie nimic; am reluat-o la 12:22. Pașii 1–4 făcuți (commit `826c701`): setul de 1.500 (600 / 300 / 300 dialog din 1.287 unice / 150 / 150), `MANIFEST.json`, `unelte/examen_ec1.py`, `teste/test_examen_ec1.py` (8 trec); pasul 4: în `.kgr`-ul S214 nu lipsește și nu se adaugă nimic (148 de tensori = 98.032.128; `cap.weight` doar legat). Pasul 5 (notele a–d) rulează desprins: `lucru/cascada/S216.json`, ultima pornire a unui model nou până la **15:25** (3 h de la reluare). Generarea se oprește la primul rând complet (răspunsul tăiat identic, verificat de test).
 - (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 11:20)
 - tip: **doar procesor** (`--dispozitiv cpu`), placa neatinsă · fereastră: oricând calculatorul e în Windows, nu în același timp cu o rulare de placă · durată maximă: **3 h** (dacă trece, oprești după partea în lucru și scrii cât ai făcut)
@@ -1290,7 +1291,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ghicitul supraveghetorului (scris înainte): N1 la (a) / (b) mult mai slab decât la (c) (modelele fără conversație n-au văzut forma „Întrebare / Răspuns”), N2–N4 aproape de 0 la (a); (c) aproape de cifrele vechi ale lui #651 (chat 25, calcule 1, formulări ~20 %).
 - testele: `python -m pytest` întreg după unealtă (`CUDA_VISIBLE_DEVICES=-1`); nu spui „gata” dacă nu trec.
 - **NU:** placa; nimic în `kronos/`, `module/` (inclusiv `examen_bpb.py` și `examen_romana.py`, doar citite), `config/`, paznic, jurnal; nu schimbi uneltele de examen existente și seturile lor; nimic descărcat, nimic șters; nicio antrenare; nu folosești Qwen sau alt AI la notare.
-- raport: docs/rapoarte/2026-12-DD_HHMM_S216_examen_ec1.md
+- raport: docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md
 
 ### S217 — C-205, PASUL 2b: datele de conversație curate pentru antrenarea din OS (șirul de simboluri, fără examen în el)
 - stare: **aprobat** (supraveghetor, 22 dec 2026 11:20) — **după S216** (are nevoie de `conv_tinut_deoparte.jsonl`)
