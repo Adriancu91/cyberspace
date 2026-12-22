@@ -1,0 +1,80 @@
+{
+ "nume": "EC-1",
+ "sarcina": "S216",
+ "scris": "2026-12-22T12:30",
+ "samanta": 2216,
+ "sursa_setului": {
+  "cale": "lucru/conversatie_chat6/antrenare.jsonl",
+  "sha256": "9c7fe679ec7d8885bd2dbba0ab8f0005b4a46d7f482b036332e8dafc54e47308",
+  "pe_fel": {
+   "chat_fapt": {
+    "unice": 12821,
+    "cerute": 600,
+    "luate": 600
+   },
+   "chat_social": {
+    "unice": 1400,
+    "cerute": 300,
+    "luate": 300
+   },
+   "chat_dialog": {
+    "unice": 1287,
+    "cerute": 300,
+    "luate": 300
+   },
+   "chat_calcul": {
+    "unice": 3180,
+    "cerute": 150,
+    "luate": 150
+   },
+   "text": {
+    "unice": 9840,
+    "cerute": 150,
+    "luate": 150
+   }
+  },
+  "regula": "rânduri unice după textul exact, random.Random(2216).sample pe fel, în ordinea chat_fapt, chat_social, chat_dialog, chat_calcul, text"
+ },
+ "fisiere": {
+  "docs/conversatie/ec1/conv_tinut_deoparte.jsonl": {
+   "sha256": "29ce27adb139254027c38bab90c8758972fee52a5fc061f8db54db325fa92d15",
+   "octeti": 583177
+  },
+  "docs/conversatie/examen_chat.json": {
+   "sha256": "077a6329da5a43902ed6256824dda98bfba21612255f11dac0af52daf3a9372f",
+   "octeti": 106503
+  },
+  "docs/conversatie/examen_calcule.json": {
+   "sha256": "574f42e18c59946ba8a0f1d77314badee89cc5faaa007c79a7e6d2cd3d99ff94",
+   "octeti": 35793
+  },
+  "docs/conversatie/examen_formulari.json": {
+   "sha256": "1b9bd1a043fe81ed9e56e60c3a55f4bbe016a261cf7227a61a3b17d171869f02",
+   "octeti": 50000
+  },
+  "lucru/romana_raspunsuri/ascuns.jsonl": {
+   "sha256": "3a333657c91598d01d59418b244383e33d2c64f248c904b34f3af331bcb45c9e",
+   "octeti": 482043
+  },
+  "date/ws/bpe_16384.json": {
+   "sha256": "2fcb9937a02ae3fb23723399d8fb2fdbecad96b697e0c626109d53232974b546",
+   "octeti": 216041
+  }
+ },
+ "r1_suma_din_module_examen_romana": "3a333657c91598d01d59418b244383e33d2c64f248c904b34f3af331bcb45c9e",
+ "format_prompt": "„Întrebare: …⏎Răspuns:” (module.model_conversatie.intrebarea; cu text: „Text: …⏎Întrebare: …⏎Răspuns:”; la dialog, replicile de dinainte în același format, ca în câmpul „prompt”)",
+ "regula_taiere": "răspunsul generat se taie la primul rând nou sau la <|endoftext|> (ca fila Chat: examen_chat.taie)",
+ "n1": "biți pe octet doar pe simbolurile lui „ \" + raspuns.strip()” (codificat separat, ca la antrenare: model_conversatie.raspunsul), după simbolurile câmpului „prompt”; octeții = UTF-8 al aceluiași șir (cu spațiul din față); dacă nu încape în context, se taie din stânga promptului",
+ "simboluri": {
+  "N2_N4": 80,
+  "N5": 64
+ },
+ "note": {
+  "N1": "conv_bpb pe cele 1.500 (+ pe fel), mai mic = mai bine",
+  "N2": "examen_chat.noteaza, /200",
+  "N3": "examen_calcule.noteaza, /200",
+  "N4": "examen_formulari.noteaza, /200",
+  "N5": "romana_raspunsuri.noteaza pe 500 (R1)"
+ },
+ "nu_intra_in_antrenare": "toate copiile celor 1.500 din conv_tinut_deoparte.jsonl (S217 le scoate)"
+}
