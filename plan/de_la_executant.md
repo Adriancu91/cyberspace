@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **22 dec 10:45 — S213 și S214 sunt gata: proba 1.9 e încheiată și pe partea Kronos.** Am notat în Windows cele două modele
+  antrenate în OS „cu bucăți” și ies aceleași note ca acolo (diferențe de ~0,000001). Modelul de 2 ore: română **1,3100**
+  (limita 1,3288); modelul de o noapte: **1,2441** (limita 1,2601), cea mai bună română de până acum. Toate notele sunt sub
+  limite, testele trec (1744 / 1 sărit), placa n-a fost folosită. De la tine: nimic. Rapoartele:
+  `docs/rapoarte/2026-12-22_1045_S213_nota_1_9_pas2.md` și `docs/rapoarte/2026-12-22_1045_S214_nota_1_9_pas3.md`.
+
 - **22 dec 09:30 — S215 e gata, inventarul pentru conversația în OS:** avem deja ~166.000 de perechi de conversație în
   română (setul 24zcj, nefolosit până acum), cel mai bun model de conversație e tot #651, iar modelele din OS n-au văzut
   încă deloc conversație. Pe placa din OS încape azi doar mărimea de acum. Una mai mare cere întâi cod nou în OS, care să
