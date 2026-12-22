@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 02:20 — Antrenarea de noapte din OS s-a terminat normal; acum se calculează nota
+
+- **Pasul 3 (antrenarea de 5 ore) s-a încheiat fără erori** la 01:04: 117.156 de pași (ghicisem ~116.000), oprită la timpul stabilit. Pierderea a scăzut de la 6,66 la 1,69. Placa a stat la ~66 °C.
+- **Încă nu spun că a trecut:** nota la română se calculează acum în OS (din 01:11) și vine pe la 03:00. Trece dacă e cel mult **1,2601** (mai mic = mai bine). Verdictul îl scriu la 05:15.
+- **Pentru C-205:** Cyber-GPU a socotit că azi pe placă în OS încape modelul de mărimea de acum (12 straturi); unul mai mare cere întâi cod nou în OS. Țin cont de asta când propun mărimea.
+- **N-am pus nimic nou în coadă.** Kronos din Windows tace, pentru că calculatorul e în OS; e normal.
+- **Aștept de la tine:** nimic.
+
 ## 21 decembrie 2026, 23:20 — Antrenarea de noapte din OS merge bine; am preluat „da”-ul tău de la C-205
 
 - **Antrenarea de 5 ore din OS (pasul 3) merge fără erori:** la 23:12, placa la cel mult 68 °C. Prima parte („pe bucăți”) s-a terminat; a doua se termină pe la 01:00, iar nota vine pe la 03:00. Verdictul îl scriu la 05:15.
@@ -164,13 +172,3 @@
 - **Kronos pornit direct din OS:** sesiunea OS a terminat partea ei în cod, probată doar în simulare. De acum, modelele scrise de versiunea nouă a OS-ului ar trebui să se poată nota în Windows fără completări.
 - **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
 - **Aștept de la tine, fără grabă:** (1) „Da”/„nu” la prima antrenare de 2 ore cerută de Kronos direct din OS, după proba cozii și noaptea 7. Recomand **da**. (2) Când o antrenare din OS depășește cu cel mult 0,0062 pragul de 2 ore cu „bucăți”, mai facem o probă înainte să spunem „nu trece”? Recomand **da**.
-
-## 19 decembrie 2026, 08:20 — Noaptea 4 merge bine; Kronos așteaptă Windows
-
-- **Noaptea 4 din OS rulează** de la 04:48, fără erori. La 07:58 placa era la 66 °C. Se termină pe la 11:10.
-- **Noaptea 3:** Cyber-GPU a verificat partea tehnică (viteză, temperatură, memorie) și totul e bun. Nota la română a fost programată la începutul nopții 4, dar încă n-a ajuns în hub. Până o văd, nu spun că noaptea 3 a trecut.
-- **Raportul de dimineață lipsește azi, și e normal:** calculatorul e în OS, iar raportul se scrie din Windows. Vine la prima revenire.
-- **Ce urmează:** după noaptea 4, centrul face proba cozii din OS (~30 de minute), apoi calculatorul revine în Windows, cum ai aprobat la 05:21. Am cerut centrului ~40 de minute acolo, ca să terminăm **S204** (ultimele trei note ale modelului de 5 ore din OS).
-- **N-am pus nimic nou în coadă:** placa e a OS-ului până la noaptea 7.
-- **Aștept de la tine, fără grabă:** aceleași două răspunsuri ca la 05:20 (încă o probă când pragul e depășit la limită; Kronos pornit direct din OS). Recomand **da** la amândouă.
-
