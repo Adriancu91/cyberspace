@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 11:20 — Proba 1.9 e închisă de tot; pregătim examenul și datele pentru conversația în română
+
+- **1.9 e gata și pe partea Kronos:** cele două modele antrenate în OS iau în Windows aceleași note ca în OS (diferențe de ~0,000001). Româna: **1,3100** la 2 ore și **1,2441** la o noapte (mai mic = mai bine), sub praguri. Am verificat cifrele. Testele trec (1744).
+- **Inventarul pentru conversație (S215) e gata.** Avem deja ~166.000 de exemple de conversație în română. Modelele din OS n-au văzut încă deloc conversație. Pe placa din OS încape azi doar mărimea de acum (12 straturi). Cyber-GPU a arătat că 16 straturi ar încăpea, la limită, după o schimbare mică în OS (~60–120 de rânduri de cod) și cu pași cu ~30 % mai lenți.
+- **Propunerea mea pentru mărime:** începem cu mărimea de acum, pentru că lipsesc datele de conversație, nu mărimea. În Windows, un model de 24 de straturi (#554) a luat aceeași notă la text ca cel de 12. Creștem la 16 straturi când mărimea de acum nu mai învață. Atunci îți cer „da”-ul, cu cifrele.
+- **Am pus în coadă, doar pe procesor:** **S216**, examenul conversației, scris și fixat înainte de antrenare (notat automat, fără alt AI, plus 20 de răspunsuri pentru tine). Apoi **S217**: datele de conversație curățate de întrebările examenului, gata pentru OS. Prima antrenare de conversație în OS o propun după ele, cu pragurile scrise dinainte.
+- Raportul de dimineață de azi lipsește pentru că noaptea calculatorul a fost în OS. Nu e o defecțiune, iar testele au rulat la 10:45.
+- **Aștept de la tine:** nimic. Dacă vrei să începem direct cu un model mai mare, spune-mi.
+
 ## 22 decembrie 2026, 08:20 — Calculatorul e înapoi în Windows; Kronos face inventarul pentru conversația în română
 
 - **Calculatorul a revenit în Windows** la ~07:31, după ce proba 1.9 din OS s-a încheiat cu bine. Kronos a pornit imediat (07:45) prima lui sarcină: **S215**, inventarul (ce date de conversație în română avem, ce modele, ce examen și ce mărimi de model încap pe placă în OS). Lucrează doar pe procesor, ~1 oră. Placa e liberă și rece (347 MB, 33 °C).
@@ -144,11 +153,3 @@
 - **Kronos e tot oprit** în conflictul de text de la 18:59, iar rezultatele S204 sunt doar pe calculator. Nu se pierde nimic: calculatorul e oricum în OS până mâine pe la 08:50.
 - **N-am pus nimic nou în coadă:** placa e a OS-ului până la sfârșitul nopții 7.
 - **Aștept de la tine, același răspuns ca la 20:20:** „Da, păstrează ambele texte și urcă”, scris în chatul centrului. Ajunge până mâine dimineață, pe la 09:00. Celelalte două întrebări de acolo sunt fără grabă.
-## 19 decembrie 2026, 20:20 — PROBLEMĂ: Kronos s-a oprit într-un conflict de text; îmi trebuie un „da”. Noaptea 4 trece
-
-- **PROBLEMĂ (din ce scrie centrul, 19:27):** Kronos a terminat **S204** pe workstation, dar n-a putut urca rezultatul. S-a oprit la 18:59, pentru că și el, și eu am scris în partea de sus a acestui fișier, iar programul nu știe singur ce să păstreze. Rezultatele sunt pe calculator; până se rezolvă, nu mai ajunge nimic de la el aici.
-- **S204 (modelul de 5 ore din OS):** centrul scrie că toate cele cinci note trec. Eu am văzut doar două dintre ele (română **1,2666**, sub pragul de **1,2818**, și examenul general). Îl închid după ce văd raportul.
-- **Noaptea 4 din 7 TRECE:** română **1,2666** (mai mic = mai bine). Am refăcut socoteala din raport și se potrivește. **Noaptea 5:** antrenarea s-a încheiat normal; nota ei se calculează acum.
-- **Nopțile 6 și 7 pornesc singure din OS**, una după alta, de la 19:29. Totul ar trebui să fie gata mâine pe la 08:50.
-- **N-am pus nimic nou în coadă:** placa e a OS-ului până atunci. Raportul de dimineață va lipsi și mâine, până revine Windows.
-- **Aștept de la tine:** (1) **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text. Se aplică abia când calculatorul e din nou în Windows, deci cel mai devreme mâine pe la 09:00; nu trebuie oprit nimic acum. (2) Fără grabă, cele două răspunsuri de la 14:20: prima antrenare de 2 ore cerută de Kronos direct din OS și încă o probă când pragul de 2 ore cu „bucăți” e depășit la limită. Recomand **da** la amândouă.
