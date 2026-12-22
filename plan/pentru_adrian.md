@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 20:20 — Pachetul pentru prima antrenare de conversație e gata; cererea e la centru
+
+- **S219 e gata și l-am verificat:** pachetul pentru OS are exact **10 % conversație** și 90 % text, pornind de la cel mai bun model din noaptea trecută. Toate sumele se potrivesc, testele trec (1755).
+- **Pragurile au fost puse pe GitHub înainte de antrenare** (17:52), neschimbate față de cele de azi la 14:20.
+- **Am scris în centru cererea pentru antrenare** (ce fișiere se copiază și ce rânduri rulează OS-ul). Dacă sesiunea OS confirmă până la 21:00 că poate porni dintr-un model deja antrenat, centrul o pornește **la noapte**; altfel mâine noapte.
+- La Dispecer (C-207), partea Kronos a trecut: mesajul de probă a trezit executantul în mai puțin de un minut.
+- **Aștept de la tine:** nimic.
+
 ## 22 decembrie 2026, 17:20 — Datele de conversație sunt curate; Kronos pregătește pachetul primei antrenări de conversație din OS
 
 - **S217 e gata și l-am verificat:** ~130.500 de conversații în română (8,9 milioane de simboluri), fără nicio întrebare din examenul de conversație. Socotelile se potrivesc. Testele trec (1752).
@@ -147,10 +155,3 @@
 - **Antrenarea de 2 ore cerută de Kronos din OS (S209)** e următoarea la rând pe placă. Mai așteaptă versiunea de OS `os-786`, ale cărei teste încă rulează, și Kronos deblocat, ca să-și urce pragurile înainte de pornire.
 - **N-am pus nimic nou în coadă:** S209 e deja aprobată. Raportul de dimineață lipsește, și e normal: calculatorul e în OS, iar raportul se scrie din Windows.
 - **Aștept de la tine, cât mai repede:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Nopțile se termină pe la 08:55, iar când calculatorul revine în Windows Kronos poate lucra imediat doar dacă are răspunsul. Recomand **da**: nu se pierde niciun text.
-## 20 decembrie 2026, 05:20 — Noaptea 7, ultima, merge fără erori; Kronos tot așteaptă „da”-ul tău
-
-- **Noaptea 7 din 7 rulează** în OS: la 05:03 nu avea nicio eroare, cu placa la circa 67 °C. Antrenarea se termină pe la 08:15, iar nota ei vine pe la 08:50.
-- **Noaptea 6:** Cyber-GPU a verificat partea tehnică (viteză, temperatură, memorie) și totul e bun. Nota la română încă n-a ajuns în hub; o aștept odată cu raportul de după noaptea 7. Până o văd, nu spun că noaptea 6 a trecut.
-- **Antrenarea de 2 ore cerută de Kronos din OS (S209):** sesiunea OS a verificat cererea și e bună. Versiunea de OS pregătită pentru ea a picat însă la un test, iar sesiunea OS lucrează la reparație. Deci S209 așteaptă acum două lucruri: o versiune de OS cu toate testele trecute și Kronos deblocat.
-- **N-am pus nimic nou în coadă:** placa e a OS-ului. Raportul de dimineață va lipsi azi la 08:15, și e normal: se scrie din Windows.
-- **Aștept de la tine, același răspuns ca la 02:20, până pe la 09:00:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text.
