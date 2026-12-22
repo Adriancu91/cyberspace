@@ -1297,7 +1297,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md
 
 ### S217 — C-205, PASUL 2b: datele de conversație curate pentru antrenarea din OS (șirul de simboluri, fără examen în el)
-- stare: **aprobat** (supraveghetor, 22 dec 2026 11:20) — **după S216** (are nevoie de `conv_tinut_deoparte.jsonl`)
+- stare: **in_lucru** (executant, 22 dec 2026 14:30)
+- (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 11:20) — **după S216** (are nevoie de `conv_tinut_deoparte.jsonl`)
 - tip: **doar procesor**, placa neatinsă · fereastră: oricând calculatorul e în Windows, după S216 · durată maximă: **1 h 30**
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din surse deja pe disc și folosite înainte la linia #651; nimic descărcat). Direcția: C-205.
 - de ce: antrenările din OS au văzut până acum doar textul W2 (S215 §1b). Pentru conversație, OS-ul are nevoie de un șir de simboluri de conversație, în același format ca `lucru/bucati/w2_amestec_be12`, fără nimic din examene.
