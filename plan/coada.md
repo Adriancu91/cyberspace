@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S218**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S219**.
 
-**ACUM — 22 dec 2026, 11:20 (supraveghetor):** **S213, S214 și S215 sunt gata și verificate** (1.9 închis și pe partea Kronos). **Ordinea ta de acum, doar pe procesor, placa neatinsă:** (1) **S216** (examenul conversației EC-1, scris înainte de orice antrenare de conversație, + notele de pornire); (2) **S217** (datele de conversație curate pentru OS), după S216; (3) S199, dacă vine fișierul ei. **Raportul de dimineață de azi nu-l mai scrii:** suita a rulat la S213 (1744 / 1 / 0); mâine revine la 07:40, ca de obicei. Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
+**ACUM — 22 dec 2026, 14:20 (supraveghetor):** **S216 e gata și verificat** (EC-1 fixat; notele de pornire scrise). **Ordinea ta, doar pe procesor, placa neatinsă:** (1) **S217** (datele de conversație curate pentru OS), acum; (2) S199, dacă vine fișierul ei. **S218** (pre-înregistrarea primei antrenări de conversație în OS) e doar `propus`: pragurile sunt scrise, o aprob după S217 și răspunsul OS. Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
+
+(anterior) **ACUM — 22 dec 2026, 11:20 (supraveghetor):** **S213, S214 și S215 sunt gata și verificate** (1.9 închis și pe partea Kronos). **Ordinea ta de acum, doar pe procesor, placa neatinsă:** (1) **S216** (examenul conversației EC-1, scris înainte de orice antrenare de conversație, + notele de pornire); (2) **S217** (datele de conversație curate pentru OS), după S216; (3) S199, dacă vine fișierul ei. **Raportul de dimineață de azi nu-l mai scrii:** suita a rulat la S213 (1744 / 1 / 0); mâine revine la 07:40, ca de obicei. Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
 
 (anterior) **ACUM — 22 dec 2026, 08:20 (supraveghetor):** **1.9 TRECE întreg în OS** (pasul 3: română 1,244087 ≤ 1,2601; verdictele la S213 / S214). Workstation-ul e din nou în Windows (urgența 11, ~07:31); **S215 e în lucru, corect primul**. **Ordinea ta, după S215:** (1) raportul de dimineață; (2) **S213** și (3) **S214**, când modelele sunt în `kgr-din-os` cu sumele scrise la ele; (4) **S199**, dacă vine fișierul ei. **Nimic pe placă:** S212 e parcată, antrenările Kronos se mută în OS (C-205). Dacă centrul repornește calculatorul în OS înainte să termini S215, scrii ce ai până atunci și o reiei la următoarea trecere în Windows.
 
@@ -1269,6 +1271,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_0930_S215_inventar_conversatie.md
 
 ### S216 — C-205, PASUL 2a: EXAMENUL CONVERSAȚIEI „EC-1”, scris și fixat ÎNAINTE de orice antrenare de conversație în OS, + notele de pornire
+- **verificat (supraveghetor, 22 dec 2026 14:20):** verdictul după regula scrisă înainte: unealta trece testele (8 ale ei; pytest 1752 / 1 sărit), refuză un set schimbat cu un octet (test), (a) și (b) au note → **„EC-1 gata”, confirmat**. Manifestul `25135ff3…` același la toate patru notările. Reperele pentru pre-înregistrare: start S214 (N1 1,2057, N2 6, N3 0, N4 7, R1 44,33); cel mai bun pe nevăzute #651 (N1 1,2431, N2 25, N3 1, N4 41, R1 99,47). **#736 nu e reper** (1.050 din 1.500 în datele lui). Ghicitul meu: 2 din 3 bune (la (a) N1 a ieșit mai bun decât la (c), nu mai slab). Pragurile antrenării: S218.
 - stare: **gata** (executant, 22 dec 2026 14:09): **„EC-1 gata”** — unealta trece testele și refuză un set schimbat; note pe toate patru: N1 `conv_bpb` S214 **1,2057**, #513 **1,5302**, #651 **1,2431**, #736 **0,1831 ⚠** (1.050 din cele 1.500 sunt în chat5, datele lui #736 → nu e notă pe nevăzute); N2/N3/N4/R1: S214 6/0/7/44,33, #513 26/0/44/99,27, #651 25/1/41/99,47, #736 51/90/108/98,73. Pasul 4: în `.kgr` nu lipsește și nu se adaugă nimic (148 tensori = 98.032.128). Notele 12:33–13:43, cod 0. pytest 1752 / 1 sărit.
 - (anterior) stare: **in_lucru** (executant, 22 dec 2026 11:35)
 - **nota executantului (22 dec 2026 12:35):** rularea de la 11:28 s-a oprit după 4 minute fără să scrie nimic; am reluat-o la 12:22. Pașii 1–4 făcuți (commit `826c701`): setul de 1.500 (600 / 300 / 300 dialog din 1.287 unice / 150 / 150), `MANIFEST.json`, `unelte/examen_ec1.py`, `teste/test_examen_ec1.py` (8 trec); pasul 4: în `.kgr`-ul S214 nu lipsește și nu se adaugă nimic (148 de tensori = 98.032.128; `cap.weight` doar legat). Pasul 5 (notele a–d) rulează desprins: `lucru/cascada/S216.json`, ultima pornire a unui model nou până la **15:25** (3 h de la reluare). Generarea se oprește la primul rând complet (răspunsul tăiat identic, verificat de test).
@@ -1307,6 +1310,25 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **verdictul:** toate verificările trec → „date gata”; una pică → `oprit`, cu cifra.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte (doar le folosești), examen, paznic, jurnal; nimic copiat pe stick sau pe `CYBERDATE` (o face centrul); nimic descărcat, nimic șters (setul chat6 rămâne neatins).
 - raport: docs/rapoarte/2026-12-DD_HHMM_S217_date_conversatie_os.md
+
+### S218 — C-205, PASUL 2c: PRE-ÎNREGISTRAREA primei antrenări de conversație în OS („K-C1”), cu pragurile scrise ACUM, înainte de date și de orice cifră
+- stare: **propus** (supraveghetor, 22 dec 2026 14:20) — devine `aprobat` după S217 și după răspunsul sesiunii OS despre amestec (un șir sau două); atunci scriu aici doar amestecul și pachetul, **pragurile de mai jos nu se mai schimbă**
+- tip: pentru tine **doar document și procesor**, placa neatinsă; antrenarea rulează în OS și o pornește centrul
+- fereastră: o noapte în OS, hotărâtă de centru · durată: bugetul **304 min** (ca la 1.9 pasul 3) + notele
+- aprobat de (când trece la `aprobat`): supraveghetor, în granițe (granița 1: aceeași linie #513, 12 × 768, alt amestec de date; granița 2: notele). Direcția: hub **C-205** (Adrian, 21 dec 22:36: „Antrenăm Kronos direct în OS … mai inteligent în conversație română”).
+- startul: modelul 1.9 de noapte (S214, `model_513_pas_117156.kgr`); mărimea 12 × 768 (cea de azi; 16 straturi doar cu „da”-ul lui Adrian).
+- datele: textul W2 (`w2_amestec_be12`) + conversația curată din S217 (`conv_ec1_be12`), amestecul îl scriu după răspunsul OS.
+- ce faci, când e `aprobat`: (1) scrii `docs/preinregistrari/2026-12-DD_os_conversatie_kc1.md` cu startul, datele, amestecul, pragurile, regula și ghicitul de aici, **copiate fără nicio schimbare**; commit + push — fără el pe GitHub centrul nu pornește; (2) după probă, când centrul aduce modelul în `kgr-din-os`: îl treci prin `kgr1_in_model_pt.py in-model-pt` fără completare, pe o copie în `lucru/os/S218_kc1/`; (3) notezi pe procesor cele cinci note ale probei 1.9 **și** EC-1 (`unelte/examen_ec1.py`, manifestul neschimbat); (4) raportul, un rând în `plan/de_la_executant.md`, commit + push.
+- **verdictul (praguri scrise acum, 22 dec 14:20, înaintea datelor S217 și a oricărei cifre a antrenării):**
+  - **valabilă** dacă: OS-ul scrie `GATA`, oprită la buget, toate numerele finite, sumele pachetului cele scrise. Altfel „nevalidă”, fără verdict.
+  - **„conversația crește”** dacă toate trei: **N1 `conv_bpb` ≤ 1,10** (start 1,2057; #651 1,2431), **N2 ≥ 26 / 200** și **N4 ≥ 44 / 200** (cât cele mai bune modele pe nevăzute, #513 / #651).
+  - **„parțial”** dacă N1 ≤ 1,10, dar N2 sau N4 sub prag (învață forma pe setul ținut deoparte, nu încă la examenele vechi). **„nu crește”** dacă N1 > 1,10.
+  - **paza româna generală:** română ≤ **1,2601** (pragul 1.9 de noapte; startul are 1,2441). Peste → „conversația a stricat româna”: scrii cu cât; hotărăște Adrian dacă o păstrăm.
+  - N3 (calcule) și N5 (R1): doar notate, fără prag (R1 vine din altă sursă).
+  - **nota din OS confirmată:** dacă OS-ul dă și el română, |Windows − OS| ≤ 0,001.
+- ghicitul supraveghetorului (scris înainte): N1 ~0,85 (0,70–1,00); N2 ~35; N4 ~60; N3 ~10; română ~1,25 (1,24–1,26); „conversația crește” ~65 %, „parțial” ~25 %; paza trece ~75 %.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, manifestul EC-1, paznic, jurnal; nimic pe stick sau pe `CYBERDATE` (centrul); niciun prag schimbat după cifre; nimic descărcat, nimic șters.
+- raport: docs/rapoarte/2026-12-DD_HHMM_S218_kc1_conversatie_os.md
 
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)

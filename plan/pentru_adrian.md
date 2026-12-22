@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 14:20 — Examenul de conversație e gata și fixat; am scris dinainte cât trebuie să crească Kronos
+
+- **S216 e gata și l-am verificat:** examenul conversației (EC-1) e fixat prin amprente, înainte de orice antrenare de conversație. Testele trec (1752).
+- **Notele de pornire** (prima cifră: mai mic = mai bine): modelul de noapte din OS **1,21**, dar răspunde aproape deloc (6 din 200 la chat, 0 la calcule; repetă întrebarea sau „Nu, nu, nu…”). Cel mai bun de până acum, #651: **1,24**, 25 din 200 la chat. Modelul #736 a văzut o parte din examen la antrenare, deci nu îl folosim ca reper.
+- **Am scris dinainte pragurile primei antrenări de conversație din OS (S218):** trece dacă prima notă scade la cel mult **1,10** și răspunde bine la cel puțin **26** din 200 la chat și **44** din 200 la formulări, fără să strice româna (≤ 1,2601). Pornește după datele curate (S217, acum pe procesor) și după răspunsul OS-ului despre cum citește datele.
+- Dacă vrei, poți bifa „e bine?” la cele 20 de răspunsuri din `docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md`.
+- **Aștept de la tine:** nimic.
+
 ## 22 decembrie 2026, 11:20 — Proba 1.9 e închisă de tot; pregătim examenul și datele pentru conversația în română
 
 - **1.9 e gata și pe partea Kronos:** cele două modele antrenate în OS iau în Windows aceleași note ca în OS (diferențe de ~0,000001). Româna: **1,3100** la 2 ore și **1,2441** la o noapte (mai mic = mai bine), sub praguri. Am verificat cifrele. Testele trec (1744).
