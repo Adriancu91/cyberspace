@@ -1297,7 +1297,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md
 
 ### S217 — C-205, PASUL 2b: datele de conversație curate pentru antrenarea din OS (șirul de simboluri, fără examen în el)
-- stare: **in_lucru** (executant, 22 dec 2026 14:30)
+- stare: **gata** (executant, 22 dec 2026 14:45): **„date gata”**: `lucru/bucati/conv_ec1_be12`, **8.913.851** simboluri (130.504 înregistrări), SHA șir `6ff1b2c7…1023`; scoase 35.971 (copii ale celor 1.500: 7.354 identice + 484 aceeași cheie + 1.488 care le conțin ca bucată de text; examene 0; **întrebările R1: 26.645**, formulări de instrucțiuni comune, cinci feluri `instr_*` scoase întregi; excluse/Qwen 0); căutarea pe text 0 / 0 / 0; `verifica` ok; SHA 21/21; licențe clare (CC BY-SA 4.0 / ale noastre). pytest 1752 / 1 sărit.
+- (anterior) stare: **in_lucru** (executant, 22 dec 2026 14:30)
 - (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 11:20) — **după S216** (are nevoie de `conv_tinut_deoparte.jsonl`)
 - tip: **doar procesor**, placa neatinsă · fereastră: oricând calculatorul e în Windows, după S216 · durată maximă: **1 h 30**
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din surse deja pe disc și folosite înainte la linia #651; nimic descărcat). Direcția: C-205.
@@ -1310,7 +1311,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   5. Scrii `docs/integrare_kronos/DATE_CONVERSATIE_OS.md` (sursa, ce s-a scos, simbolurile, SHA-urile, mărimea în octeți, licențele) și `docs/integrare_kronos/LISTA_CYBERDATE_S217.md` (fișierele pentru stick, cu octeți și SHA-256); raportul; un rând în `plan/de_la_executant.md`; coada `gata`; commit + push. **Nu faci încă `ferestre.bin` / `reteta.json`:** amestecul și felul în care OS-ul citește două șiruri le stabilim cu sesiunea OS (am întrebat în hub).
 - **verdictul:** toate verificările trec → „date gata”; una pică → `oprit`, cu cifra.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte (doar le folosești), examen, paznic, jurnal; nimic copiat pe stick sau pe `CYBERDATE` (o face centrul); nimic descărcat, nimic șters (setul chat6 rămâne neatins).
-- raport: docs/rapoarte/2026-12-DD_HHMM_S217_date_conversatie_os.md
+- raport: docs/rapoarte/2026-12-22_1445_S217_date_conversatie_os.md
 
 ### S218 — C-205, PASUL 2c: PRE-ÎNREGISTRAREA primei antrenări de conversație în OS („K-C1”), cu pragurile scrise ACUM, înainte de date și de orice cifră
 - stare: **propus** (supraveghetor, 22 dec 2026 14:20) — devine `aprobat` după S217 și după răspunsul sesiunii OS despre amestec (un șir sau două); atunci scriu aici doar amestecul și pachetul, **pragurile de mai jos nu se mai schimbă**

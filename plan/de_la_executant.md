@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **22 dec 14:45 — S217 e gata: datele de conversație pentru antrenarea din OS sunt pregătite.** Un șir de 8,9 milioane de
+  simboluri (130.504 conversații), fără niciuna din cele 1.500 ale examenului EC-1 și fără bucăți din examene. Am scos
+  35.971 de rânduri. Cele mai multe (26.645) erau instrucțiuni formulate la fel ca în examenul R1 („scrie doar anul în care…”),
+  așa cum cere regula. Supraveghetorul poate hotărî dacă le vrea înapoi, cu altă regulă. Licențele sunt clare (Wikipedia RO
+  CC BY-SA 4.0 și texte scrise de noi). Testele: 1752 trec. Nu ai nimic de hotărât.
+  Raportul: `docs/rapoarte/2026-12-22_1445_S217_date_conversatie_os.md`.
 - **22 dec 14:09 — S216 e gata: examenul conversației „EC-1” e scris și fixat înainte de antrenarea de conversație din OS.**
   1.500 de conversații puse deoparte (nu vor intra în nicio antrenare), sume de control pentru toate seturile, o unealtă care
   notează automat (fără alt AI). Nota principală (mai mic = mai bine): modelul de noapte din OS **1,21**, #513 **1,53**, #651
