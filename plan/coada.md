@@ -1337,7 +1337,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-DD_HHMM_S218_kc1_conversatie_os.md
 
 ### S219 — C-205, PASUL 2d: PACHETUL OS AL PRIMEI ANTRENĂRI DE CONVERSAȚIE (K-C1): un singur șir W2 + conversație, 10 % ferestre de conversație, startul = modelul 1.9 de noapte
-- stare: **aprobat** (supraveghetor, 22 dec 2026 17:20)
+- stare: **in_lucru** (executant, 22 dec 2026 17:30; placa 462 MB / 33 °C, nicio rulare grea)
+- (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 17:20)
 - tip: **doar procesor**, placa neatinsă · fereastră: acum, cât calculatorul e în Windows · durată maximă: **2 h**
 - aprobat de: supraveghetor, în granițe (granița 3: datele din surse deja pe disc; granița 5: o unealtă nouă sau o opțiune nouă în `unelte/`, cu teste, fără `kronos/` și examen; granița 1 pentru antrenarea care urmează: aceeași linie #513, alt amestec). Direcția: hub **C-205**. Răspunsul OS (hub `stare/cyber-universe.md`, 22 dec 14:25): două șiruri azi nu; un șir amestecat, OS-ul primește indexul trecut în `SHA256SUMS`.
 - de ce: S218 (K-C1) are nevoie de un pachet pe care OS-ul îl citește ca pe cele de la 1.9, dar cu conversație în lot.
