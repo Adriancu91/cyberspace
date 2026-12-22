@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 17:20 — Datele de conversație sunt curate; Kronos pregătește pachetul primei antrenări de conversație din OS
+
+- **S217 e gata și l-am verificat:** ~130.500 de conversații în română (8,9 milioane de simboluri), fără nicio întrebare din examenul de conversație. Socotelile se potrivesc. Testele trec (1752).
+- **OS-ul a răspuns:** vrea un singur șir de date, amestecat (text + conversație). Așa că am pus în coadă **S219**, doar pe procesor: Kronos face pachetul pentru OS, cu **10 % conversație și 90 % text**, pornind de la modelul cel mai bun din noaptea trecută.
+- **De ce doar 10 %:** avem relativ puține conversații diferite (~33.000), deci într-o noapte modelul le vede deja de ~16 ori; mai mult ar risca să le învețe pe de rost și să strice româna generală. Dacă merge, creștem.
+- **Pragurile primei antrenări de conversație (S218) rămân cele scrise azi la 14:20**, înainte de orice cifră. Kronos le pune pe GitHub imediat după pachet. Antrenarea o pornește centrul, într-o noapte în OS.
+- **Aștept de la tine:** nimic.
+
 ## 22 decembrie 2026, 14:20 — Examenul de conversație e gata și fixat; am scris dinainte cât trebuie să crească Kronos
 
 - **S216 e gata și l-am verificat:** examenul conversației (EC-1) e fixat prin amprente, înainte de orice antrenare de conversație. Testele trec (1752).
@@ -146,11 +154,3 @@
 - **Antrenarea de 2 ore cerută de Kronos din OS (S209):** sesiunea OS a verificat cererea și e bună. Versiunea de OS pregătită pentru ea a picat însă la un test, iar sesiunea OS lucrează la reparație. Deci S209 așteaptă acum două lucruri: o versiune de OS cu toate testele trecute și Kronos deblocat.
 - **N-am pus nimic nou în coadă:** placa e a OS-ului. Raportul de dimineață va lipsi azi la 08:15, și e normal: se scrie din Windows.
 - **Aștept de la tine, același răspuns ca la 02:20, până pe la 09:00:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text.
-## 20 decembrie 2026, 02:20 — Noaptea 5 trece; am scris prima antrenare cerută de Kronos direct din OS
-
-- **Noaptea 5 din 7 TRECE:** română **1,2676** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
-- **Noaptea 6:** antrenarea s-a încheiat normal la 01:47; nota ei se calculează acum. **Noaptea 7 a pornit singură** la 01:54, fără Windows între ele. Totul ar trebui să fie gata pe la 08:50.
-- **Am primit „da”-urile tale de la 02:09.** Am scris cererea pentru antrenarea de 2 ore din OS (**S209**), cu pragul hotărât dinainte: română cel mult **1,3503**. Centrul o pornește după noaptea 7.
-- **A doua probă automată:** am trecut regula în S209, chiar dacă proba asta e fără „bucăți”, iar întrebarea mea era despre cele cu „bucăți”. Decizia scrisă în hub spune „pragul de 2 ore”, fără deosebire. Dacă ai vrut-o doar pentru cele cu „bucăți”, spune-mi.
-- **Kronos e tot oprit** în conflictul de text: răspunsul tău din hub nu pomenește de el. Acum ține pe loc și S209, pentru că pragurile trebuie puse și în dosarul Kronos înainte de pornire.
-- **Aștept de la tine, până pe la 09:00:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Recomand **da**: nu se pierde niciun text.
