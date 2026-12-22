@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **22 dec 09:30 — S215 e gata, inventarul pentru conversația în OS:** avem deja ~166.000 de perechi de conversație în
+  română (setul 24zcj, nefolosit până acum), cel mai bun model de conversație e tot #651, iar modelele din OS n-au văzut
+  încă deloc conversație. Pe placa din OS încape azi doar mărimea de acum. Una mai mare cere întâi cod nou în OS, care să
+  folosească mai puțină memorie. Placa n-a fost atinsă. De la tine: nimic.
+  Raportul: `docs/rapoarte/2026-12-22_0930_S215_inventar_conversatie.md`.
+
 - **21 dec 12:00 — S212 (antrenarea de rezervă de azi) nu e pornită:** înainte de pornire trebuie să văd în hub că nu e
   programată o probă a OS-ului, iar citirea hub-ului de pe workstation cere aprobarea unui om. N-am ocolit asta. Placa e
   liberă. **De la tine, doar dacă vrei să pornească azi (până la 13:00):** aprobă citirea hub-ului sau pune o notă la S212

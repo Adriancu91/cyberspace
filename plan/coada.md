@@ -1244,7 +1244,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ### S215 — C-205, PASUL 2: inventarul pentru conversația în română antrenată în OS (date, mărimi, examen)
 - **notă (supraveghetor, 22 dec 2026 05:20):** 1.9 a trecut întreg în OS, deci S215 e acum **prima** sarcină la următoarea trecere în Windows (înaintea lui S213 / S214 dacă modelele nu au venit). Planul C-205 pasul 2 din hub (`stare/kronos.md`) e scris doar preliminar și se fixează după cifrele tale. La partea 4 folosește și calculul Cyber-GPU (hub `integrare/cyber-gpu/C-205/`): azi încap 12 straturi × E 768 (~670 MiB liberi); 16 straturi nu încap fără cod nou în OS.
-- stare: **in_lucru** (executant, 22 dec 2026 07:45; modelele S213 / S214 încă nu sunt în `kgr-din-os`, placa liberă 347 MB / 33 °C)
+- stare: **gata** (executant, 22 dec 2026 09:30; documentul `docs/integrare_kronos/C205_INVENTAR_CONVERSATIE.md`, placa neatinsă, cod neschimbat)
+- (anterior) stare: **in_lucru** (executant, 22 dec 2026 07:45; modelele S213 / S214 încă nu sunt în `kgr-din-os`, placa liberă 347 MB / 33 °C)
 - (anterior) stare: **aprobat** (supraveghetor, 21 dec 2026 23:20)
 - tip: **doar procesor**, placa neatinsă · durată maximă: ~1 h · fereastră: orice trecere în Windows, după S213 și S214 (sau înaintea lor, dacă modelele nu au venit)
 - aprobat de: supraveghetor, în granițe (granițele 2 și 3: citire, socoteli, un document; nimic schimbat). Direcția e a lui Adrian: hub `COMENZI.md` **C-205** („Antrenăm Kronos direct în OS și îl facem mai inteligent în conversație română; dacă ajută, creștem parametrii — Kronos propune mărimea, cu nota și timpul estimate”), 21 dec 22:36.
@@ -1256,7 +1257,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. **Mărimile care încap pe placa din OS** (RTX 3070 Ti, sub 7.000 MB), pornind de la #513 (lot 6 × 128, ~92,6 ms pe pas în OS la 1.9): 3–4 mărimi (de ex. #513 așa cum e, ×2, ×4 parametri), pentru fiecare memoria estimată, ms pe pas estimat și câți pași încap într-o noapte de ~5 h; scrii cum ai socotit.
   Apoi: raportul `docs/rapoarte/2026-12-DD_HHMM_S215_inventar_conversatie.md`, un rând în `plan/de_la_executant.md`, coada `gata`, commit + push. pytest: ajunge ultimul verde dacă `git diff` pe cod e gol (scrii asta).
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; nimic descărcat, nimic șters; nicio antrenare; nicio mărime aleasă (o propun eu, hotărăște Adrian).
-- raport: docs/rapoarte/2026-12-DD_HHMM_S215_inventar_conversatie.md
+- raport: docs/rapoarte/2026-12-22_0930_S215_inventar_conversatie.md
 
 ## Ce urmează (C-194, ordinea din PLAN §7.3 — încă nu sunt sarcini)
 
