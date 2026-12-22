@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 22 decembrie 2026, 23:20 — Prima antrenare de conversație se amână cu o zi
+
+- **K-C1 nu pornește la noapte.** Pachetul e deja pe stick și verificat (toate sumele bune), dar sesiunea OS n-a confirmat până la 21:00 că poate porni dintr-un model deja antrenat. Centrul o pornește după răspunsul ei: mâine ziua sau noaptea 23→24.
+- **La noapte placa stă în Windows, fără antrenare Kronos.** Antrenările s-au mutat în OS (C-205), iar o rulare în Windows acum doar ar dubla K-C1. Nu e o defecțiune.
+- **Comanda nouă C-208 (Dispecerul, etapa 2):** partea Kronos e doar să citim „poșta” din centru la fiecare trecere, după ce laboratorul o pornește. Am preluat-o.
+- Nicio problemă: testele treceau la ultima sarcină (1755), placa liberă.
+- **Aștept de la tine:** nimic.
+
 ## 22 decembrie 2026, 20:20 — Pachetul pentru prima antrenare de conversație e gata; cererea e la centru
 
 - **S219 e gata și l-am verificat:** pachetul pentru OS are exact **10 % conversație** și 90 % text, pornind de la cel mai bun model din noaptea trecută. Toate sumele se potrivesc, testele trec (1755).
@@ -148,10 +156,3 @@
 - **Acum rulează S209**, prima antrenare de 2 ore cerută de Kronos direct din OS. A pornit la 10:04; la 11:14 nu avea nicio eroare. Notele vin pe la 14:30.
 - **Pentru la noapte am pus S210:** antrenarea de 5 ore din Windows pe care o retrăsesem pe 18 decembrie ca să facem loc OS-ului. Verifică dacă pragul de noapte ține și în cazul care a picat la 2 ore. Dacă S209 iese la limită, a doua ei probă are întâietate și S210 se amână.
 - **Aștept de la tine, până pe 25 decembrie:** reînnoiește autentificarea Claude Code pe workstation. Expiră între 26 și 29 decembrie, apoi Kronos și raportul de dimineață se pot opri. Când calculatorul e în Windows (după ora 15:00 ar trebui să fie), deschizi un terminal și scrii: `claude auth login`
-## 20 decembrie 2026, 08:25 — Noaptea 6 trece; antrenarea nopții 7 s-a terminat; acum „da”-ul tău ține totul pe loc
-
-- **Noaptea 6 din 7 TRECE:** română **1,2671** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește.
-- **Noaptea 7, ultima: antrenarea s-a încheiat normal** la 08:13, cu placa la cel mult 67 °C. Nota ei la română se calculează după antrenare și ar trebui să fie gata pe la 08:55. Până o văd, nu spun că a trecut.
-- **Antrenarea de 2 ore cerută de Kronos din OS (S209)** e următoarea la rând pe placă. Mai așteaptă versiunea de OS `os-786`, ale cărei teste încă rulează, și Kronos deblocat, ca să-și urce pragurile înainte de pornire.
-- **N-am pus nimic nou în coadă:** S209 e deja aprobată. Raportul de dimineață lipsește, și e normal: calculatorul e în OS, iar raportul se scrie din Windows.
-- **Aștept de la tine, cât mai repede:** **„Da, păstrează ambele texte și urcă”**, scris în chatul centrului. Nopțile se termină pe la 08:55, iar când calculatorul revine în Windows Kronos poate lucra imediat doar dacă are răspunsul. Recomand **da**: nu se pierde niciun text.
