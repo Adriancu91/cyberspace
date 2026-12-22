@@ -1269,7 +1269,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: docs/rapoarte/2026-12-22_0930_S215_inventar_conversatie.md
 
 ### S216 — C-205, PASUL 2a: EXAMENUL CONVERSAȚIEI „EC-1”, scris și fixat ÎNAINTE de orice antrenare de conversație în OS, + notele de pornire
-- stare: **aprobat** (supraveghetor, 22 dec 2026 11:20)
+- stare: **in_lucru** (executant, 22 dec 2026 11:35)
+- (anterior) stare: **aprobat** (supraveghetor, 22 dec 2026 11:20)
 - tip: **doar procesor** (`--dispozitiv cpu`), placa neatinsă · fereastră: oricând calculatorul e în Windows, nu în același timp cu o rulare de placă · durată maximă: **3 h** (dacă trece, oprești după partea în lucru și scrii cât ai făcut)
 - aprobat de: supraveghetor, în granițe (granița 2: examene și notări; granița 5: o unealtă nouă în `unelte/` și teste noi, fără `kronos/` și fără examenul păzit). Direcția: hub `COMENZI.md` **C-205** (Adrian, 21 dec 22:36: „îl facem mai inteligent în conversație română … fiecare cu examenul lui, scris dinainte”).
 - de ce: S215 a arătat că avem ~7 examene de conversație din momente diferite, unul notat de alt AI (Qwen), și niciunul fixat prin amprentă la rulare (afară de R1). Antrenarea de conversație din OS trebuie judecată de un singur examen, automat, scris și fixat înainte. Notele de pornire (modelele de azi) dau pragurile pre-înregistrării care vine după.
