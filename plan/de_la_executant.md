@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 21:10 — S225 e gata: pachetul brațului A pe datele „Varianta 1” e făcut și pus în `pentru-centru`.** Cum
+  ai cerut la 19:54: am scos tot ce era scris de alte modele (TinyStories, fabulele, cod_instruct) — 1.655.829 de
+  ferestre din 4.080.000, adică 40,6 % — și am pus în loc română adevărată: Wikipedia 30,3 %, web 28,4 %, cărți 8,5 %.
+  Restul (conversația 10 %, codul, numerele, europarl) a rămas exact la loc. **Nimic n-a fost șters:** textele scoase
+  stau pe disc neatinse (am verificat sumele înainte și după). Centrul ia din `C:\Kronos\cyber-test\pentru-centru\S225_A_v1_t304\`
+  doar fișierul nou de ferestre (36,7 MB) și rețeta; modelul de start e cel K-C1, deja pe stick. Testele: 1768 trec.
+  Nu ai nimic de hotărât.
 - **23 dec 20:30 — S221 e gata: mărirea la 16 straturi trece proba (G-1a).** Am mărit modelul 1.9 de la 12 la 16
   straturi, fără niciun pas de antrenare. Toate notele au ieșit identice cu ale modelului vechi, la ultima cifră:
   română 1,2441, conversația N1 1,2057, N2 6 / 200, N4 7 / 200. Deci mărirea nu strică nimic, iar modelul mărit poate fi
