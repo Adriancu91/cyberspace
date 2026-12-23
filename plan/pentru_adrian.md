@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 23:20 — Brațul A pe română adevărată rulează în OS; proba măririi a trecut
+
+- **Proba măririi (S221) a trecut, verificată de mine pe cifre:** Kronos mărit la 16 straturi dă exact aceleași note ca cel de 12 (diferența 0, pragul era 0,002). Deci mărirea e făcută corect.
+- **Pachetul cu datele noi (S225) e bun:** au ieșit 40,6 % din ferestre (textele scrise de alte modele), înlocuite cu Wikipedia, web și cărți în română, exact în proporțiile scrise dinainte. Nimic șters. **Centrul a pornit brațul A în OS la 21:44**; se termină pe la 03:00, apoi nota.
+- **Proba A-1 (S223) se oprise** pentru că executantul nu poate citi centrul. Am pus eu fișierul cu cele 247 de întrebări în depozitul Kronos (aceeași sumă de control), deci o face la revenirea în Windows.
+- **Am pus în coadă:** S228 — notele brațului A, când centrul aduce modelul în Windows; S227 — aducerea surselor de conversație scrise de oameni (Oracolul și Cafeneaua Wikipedia, XQuAD, Tatoeba, MASSIVE; ~0,84 GB), pentru care ai spus „da” la 22:41. **Doar le aduce și numără cât se suprapun cu examenele; nu intră în antrenare.**
+- **Propunerea mea pentru când intră** (o hotărăști tu, fără grabă, după comparația „mărit / nemărit”, ca s-o păstrăm cinstită): Oracolul, Cafeneaua (până în 2022) și Tatoeba în aceeași felie de 10 % conversație; XQuAD rămâne deocamdată examen, nu hrană. Wikipedia nouă de pe TUF: o vreau, dar doar articolele care nu sunt deja la Kronos, după ce Echipa 25 măsoară cât costă repetarea.
+- Nicio problemă. **Aștept de la tine:** nimic acum.
+
 ## 23 decembrie 2026, 20:05 — Ai spus „da” la datele noi; brațul de la noapte pornește pe română adevărată
 
 - **Am preluat „da”-ul tău de la 19:54 (Varianta 1):** din antrenare ies poveștile TinyStories, fabulele și `cod_instruct` (textele scrise de alte modele, ~41 % din ce vedea Kronos); în locul lor intră Wikipedia, web și cărți în română, deja pe disc. Același amestec la brațul „lăsat la 12” și la cel mărit, ca singura diferență să rămână mărimea.
@@ -149,12 +158,4 @@
 - **O verificare rămâne neconfirmată:** pierderea de pe parcurs trebuia să fie foarte aproape de cea din Windows. Pare ceva mai mică (adică mai bine), dar raportul OS-ului nu are destule cifre ca să fiu sigur. Nu schimbă notele.
 - **Acum rulează în OS pasul 3, antrenarea de 5 ore**, din 19:24. La 20:14 era fără erori, cu placa la 65 °C. Se termină pe la 01:00, iar nota vine pe la 03:00. Trece dacă româna e cel mult **1,2601**. Verdictul îl scriu la 05:15.
 - **Am pus în coadă S214**, fără placă: modelul din noaptea asta, notat și în Windows. Antrenarea de rezervă din Windows (S212) nu pornește la noapte. Cât calculatorul e în OS, Kronos tace și raportul de dimineață poate lipsi; e normal.
-- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
-## 21 decembrie 2026, 17:20 — Antrenarea de 2 ore „pe bucăți” din OS s-a terminat cu bine; nota vine pe la 19:00
-
-- **Pasul 2 al probei noi din OS s-a încheiat normal** la 17:16: fără erori, placa la cel mult 68 °C, 58.099 de pași (ghicisem ~58.800). Am verificat că OS-ul a folosit exact pachetul nostru.
-- **Încă nu spun că a trecut:** urmează nota la română, calculată tot în OS. Trece dacă e cel mult **1,3288** (mai mic = mai bine), prag scris dinainte. Verdictul îl scriu la 20:15.
-- **Noaptea asta e a OS-ului:** dacă nota trece, centrul pornește antrenarea de 5 ore de acolo. Kronos nu antrenează în Windows la 19:00.
-- **Dacă nota nu trece** și calculatorul revine în Windows, rămâne pregătită antrenarea de rezervă (S212); hotărăsc la 20:15.
-- **Kronos n-a mai scris nimic de la 12:00, și e normal:** calculatorul e în OS. N-am pus nimic nou în coadă; la S213 (verificarea din Windows) am trecut numele și suma modelului.
 - **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.

@@ -1,0 +1,67 @@
+{
+ "scris": "2026-12-23T21:33:40",
+ "lista": "surse_lista.json",
+ "fisiere": [
+  {
+   "id": "xquad_ro",
+   "fisier": "xquad.ro.json",
+   "url": "https://raw.githubusercontent.com/google-deepmind/xquad/7d30520c717524000f0d9d2f9c10a069acd9d285/xquad.ro.json",
+   "octeti": 661158,
+   "sha256": "94f8d54e93ad2b7dd2e76dd921a666b5b8eff2d4379df9f179c42b445f09643f",
+   "sha1": "c467dc903243f80d942125850785cb52b83669b9",
+   "licenta": "CC BY-SA 4.0",
+   "licenta_la_sursa": "https://github.com/google-deepmind/xquad (README, § License: „distributed under the CC BY-SA 4.0 license”; „SQuAD v1.1 professionally translated to Romanian”)",
+   "stare": "bun",
+   "data_accesarii": "2026-12-23"
+  },
+  {
+   "id": "tatoeba_ron",
+   "fisier": "ron_sentences_detailed.tsv.bz2",
+   "url": "https://downloads.tatoeba.org/exports/per_language/ron/ron_sentences_detailed.tsv.bz2",
+   "octeti": 877008,
+   "sha256": "bfda1a6dfbdf608d14f57b4e8f1c60355a3503626823aa2461161231f2a0168f",
+   "sha1": "59e86984dc9b5db538fa575506d572a93621b91c",
+   "licenta": "CC BY 2.0 FR (cu numele autorului fiecărei propoziții)",
+   "licenta_la_sursa": "https://tatoeba.org/en/downloads („These files are released under CC BY 2.0 FR”) și https://tatoeba.org/en/terms_of_use",
+   "stare": "bun",
+   "data_accesarii": "2026-12-23"
+  },
+  {
+   "id": "tatoeba_ron_eng",
+   "fisier": "ron-eng_links.tsv.bz2",
+   "url": "https://downloads.tatoeba.org/exports/per_language/ron/ron-eng_links.tsv.bz2",
+   "octeti": 222225,
+   "sha256": "9b8ec48d2bb8a07c49f5932d3b8ff68172bce9b0bbc6c566de2d823272e99b7b",
+   "sha1": "ecad3c471e53b5d691b48186506eb0dde518d4a9",
+   "licenta": "CC BY 2.0 FR",
+   "licenta_la_sursa": "ca mai sus; legăturile spun care propoziții române au traducere engleză (perechile en–ro sunt deja în W2)",
+   "stare": "bun",
+   "data_accesarii": "2026-12-23"
+  },
+  {
+   "id": "massive_ro",
+   "fisier": "amazon-massive-dataset-1.1.tar.gz",
+   "url": "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz",
+   "octeti": 40251390,
+   "sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+   "sha1": "19266b62dce3aeaa8805fda0e444ff3ec13ab9ba",
+   "licenta": "CC BY 4.0",
+   "licenta_la_sursa": "https://huggingface.co/datasets/AmazonScience/massive (fișierul LICENSE: „Attribution 4.0 International”; README: localizat de oameni, MTurk)",
+   "stare": "bun",
+   "data_accesarii": "2026-12-23"
+  },
+  {
+   "id": "rowiki_20261201",
+   "fisier": "rowiki-20261201-pages-articles.xml.bz2",
+   "url": "https://dumps.wikimedia.org/rowiki/20261201/rowiki-20261201-pages-articles.xml.bz2",
+   "octeti": 796568860,
+   "sha256": "94929cf0156ff4557458b07cdac36185df4e56d353734d462ff8dd224b5291a2",
+   "sha1": "da1369ffdaf6242b10f2258149b3376c9c20dfff",
+   "licenta": "CC BY-SA 4.0 și GFDL (textele Wikipedia)",
+   "licenta_la_sursa": "https://dumps.wikimedia.org/legal.html",
+   "stare": "bun",
+   "data_accesarii": "2026-12-23"
+  }
+ ],
+ "nota": "Rularea din cloud, 23 dec 2026 (agentul examene). Primele patru: aduse de aduna.py. Copia Wikipedia: adusă cu curl de la aceeași adresă (înainte să fie scris aduna.py); SHA-1 = cel publicat de Wikimedia (rowiki-20261201-sha1sums.txt), SHA-256 calculat aici și trecut în surse_lista.json."
+}
