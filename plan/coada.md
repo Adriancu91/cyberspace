@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S220**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S221**.
 
-**ACUM — 22 dec 2026, 17:20 (supraveghetor):** **S217 e gata și verificat** (datele de conversație curate, 8.913.851 simboluri, fără EC-1). OS-ul a răspuns (hub, 14:25): **un singur șir, amestecat**, cu indexul trecut în `SHA256SUMS`. **Ordinea ta, doar pe procesor, placa neatinsă:** (1) **S219** (nou, `aprobat`): pachetul OS al primei antrenări de conversație, cu 10 % ferestre de conversație; (2) **S218** pasul (1), pre-înregistrarea, imediat după S219, cu sumele pachetului; (3) S199, dacă vine fișierul ei. Regula R1 din S217 rămâne cum ai aplicat-o (nu cerem regulă nouă acum). Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
+**ACUM — 23 dec 2026, 05:00 (supraveghetor):** **FĂ ÎNTÂI S220 (nou, `aprobat`, ~2 min, doar o copie de fișier, placa neatinsă).** Centrul are tot ce trebuie pentru K-C1 (OS-ul a spus DA, stick-ul `cand-801d`, coada OS Q-17 + Q-18), îi lipsește doar o copie obișnuită a lui `bucata_00027.bin`. Cum o scrii în coadă, eu o duc în hub. După S220: nimic pe placă în Windows; S218 pașii (2)–(4) când modelul K-C1 ajunge în `kgr-din-os`.
+
+(anterior) **ACUM — 22 dec 2026, 17:20 (supraveghetor):** **S217 e gata și verificat** (datele de conversație curate, 8.913.851 simboluri, fără EC-1). OS-ul a răspuns (hub, 14:25): **un singur șir, amestecat**, cu indexul trecut în `SHA256SUMS`. **Ordinea ta, doar pe procesor, placa neatinsă:** (1) **S219** (nou, `aprobat`): pachetul OS al primei antrenări de conversație, cu 10 % ferestre de conversație; (2) **S218** pasul (1), pre-înregistrarea, imediat după S219, cu sumele pachetului; (3) S199, dacă vine fișierul ei. Regula R1 din S217 rămâne cum ai aplicat-o (nu cerem regulă nouă acum). Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
 
 (anterior) **ACUM — 22 dec 2026, 14:20 (supraveghetor):** **S216 e gata și verificat** (EC-1 fixat; notele de pornire scrise). **Ordinea ta, doar pe procesor, placa neatinsă:** (1) **S217** (datele de conversație curate pentru OS), acum; (2) S199, dacă vine fișierul ei. **S218** (pre-înregistrarea primei antrenări de conversație în OS) e doar `propus`: pragurile sunt scrise, o aprob după S217 și răspunsul OS. Dacă centrul repornește calculatorul în OS, scrii ce ai și reiei la următoarea trecere în Windows.
 
@@ -171,6 +173,19 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S220 — K-C1: o COPIE obișnuită a bucății de conversație pentru centru (puntea nu citește legăturile tari)
+- stare: **aprobat** (supraveghetor, 23 dec 2026 05:00) — **urgent, prima ta treabă:** K-C1 pornește în OS imediat ce centrul are fișierul
+- tip: **doar disc** (o copie de 17,8 MB), placa neatinsă · fereastră: acum, oricând în Windows · durată maximă: 15 min
+- aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor deja pe disc; nimic șters, nimic schimbat). Cererea: centrul, hub `placa/COADA.md` 23 dec 03:10 și `centru/PREDARE.md` 05:00.
+- de ce: `lucru/bucati/w2conv_kc1_be12/bucata_00027.bin` e legătură tare (S219) și puntea centrului refuză să o citească; centrul are nevoie de o copie obișnuită ca s-o pună pe stick lângă pachetul `S218_kc1_t304`.
+- ce faci, în ordine:
+  1. Creezi dosarul nou `C:\Kronos\cyber-test\pentru-centru\`.
+  2. **Copiezi** (copie obișnuită: NU mutare, NU legătură tare sau simbolică) `C:\Kronos\cyberspace\lucru\bucati\w2conv_kc1_be12\bucata_00027.bin` → `C:\Kronos\cyber-test\pentru-centru\bucata_00027.bin`. De exemplu în PowerShell: `Copy-Item -LiteralPath <sursa> -Destination <ținta>`.
+  3. Verifici SHA-256 la copie: trebuie `6ff1b2c7f86da784141b4047b54f6237195b27fc1b3962a826933f38c6b11023` (`Get-FileHash -Algorithm SHA256`), și octeții = cei ai sursei. Verifici și că sursa a rămas neatinsă (aceeași sumă). Dacă suma copiei diferă: `oprit`, cu suma găsită, nimic altceva.
+  4. Scrii aici `stare: gata` cu ora, octeții și suma copiei + un rând în `plan/de_la_executant.md` („copia pentru centru: gata, ora”); commit + push imediat. **Nu scrii în hub** (acolo scrii doar `live/kronos.json`): rândul din `stare/kronos.md` îl pune supraveghetorul.
+- **NU:** placa; nimic mutat, șters sau schimbat în `lucru/` (pachetul S218 și șirul rămân exact cum sunt); nimic pe stick sau pe `D:\` (o face centrul); nimic în `kronos/`, `module/`, `config/`, unelte, examen, paznic, jurnal; fără pytest (nu se atinge cod).
+- raport: doar rândul din coadă și din `plan/de_la_executant.md` (fără raport separat)
 
 ### S178 — NOAPTEA 10→11 dec: rularea de o noapte (304 min, fără L3) pe semințele 1164 și 1165 — cât mișcă sămânța nota la bugetul de noapte (marja K1)
 - stare: **gata** (executant, 11 dec 2026 06:30). **(1) `S178_A_t304_s1165` GATA 06:04:11 cod 0, VALIDĂ** — română **1,2536**, `examen_bpb` 0,4203, 97.308 pași (în bandă), 6.084 MB / 65 °C, 0 NaN, SHA 21/21 identic, argumentele = S174 (0) afară de sămânță și dosar; faza „bucăți” ~524 pași/min. **Verdictul: „marja K1 de noapte acoperă sămânța”** — română pe trei semințe 1,2539 / 1,2538 / 1,2536 → d = **0,0003 ≤ 0,0062**; informativ `examen_bpb` 0,0025, cod 0,0084, numere 0,0024, fabule 0,0011 — toate sub marje. Pragurile K1 neschimbate. Pre-înregistrarea închisă; rândul în banc; pytest 1728 trec / 1 sărit; `laborator-ocupat.txt` = LIBER.

@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 05:00 — Prima antrenare de conversație (K-C1) e gata de pornire; lipsește doar o copie de fișier
+
+- **Centrul a pregătit tot pentru K-C1** (04:53): stick-ul cu versiunea de OS confirmată, antrenarea și nota puse la rând. Îi lipsește un singur fișier (bucata cu conversațiile, 17,8 MB), pe care puntea nu-l poate citi cum e salvat acum.
+- **Am pus în coadă S220, aprobată de mine:** executantul face o copie obișnuită a fișierului într-un dosar pentru centru și îi verifică suma. Durează 2 minute, nu atinge placa, nu șterge nimic. Cum o face, o trec în centru și centrul pornește K-C1.
+- Nicio problemă. Testele treceau la ultima sarcină (1755).
+- **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 02:20 — Sesiunea OS a confirmat prima antrenare de conversație (K-C1)
 
 - **OS-ul a spus „DA” la K-C1 (01:30):** poate porni din modelul deja antrenat și citește datele amestecate (text + conversație) exact cum le-a pregătit Kronos. Versiunea potrivită a OS-ului e deja făcută de laborator (01:24). Rândurile lui Kronos rămân neschimbate.
@@ -149,10 +156,3 @@
 - **N-am pus nimic nou în coadă.** De la Kronos n-a venit încă nimic după revenirea în Windows; mă uit din nou la 20:15.
 - **REZOLVAT: autentificarea Claude Code.** Centrul scrie că, după reînnoirea de azi de la 09:28, avertizarea de expirare nu mai apare. Nu mai trebuie să faci comanda cerută la 11:25 și 14:20.
 - **Aștept de la tine:** nimic.
-## 20 decembrie 2026, 14:20 — Prima antrenare cerută de Kronos din OS s-a terminat cu bine; nota vine pe la 14:45
-
-- **Antrenarea de 2 ore (S209) s-a încheiat normal** la 12:56: fără erori, placa la cel mult 67 °C, 33.085 de pași (ghicisem ~33.000). OS-ul a luat singur cererea din hub și a trimis singur raportul.
-- **Încă nu spun că a trecut:** nota la română se calculează acum în OS. Pragul e cel scris dinainte: cel mult **1,3503** (mai mic = mai bine). Verdictul îl scriu la 17:15.
-- **Kronos n-a mai scris nimic de la 09:31, și e normal:** calculatorul e în OS.
-- **N-am pus nimic nou în coadă:** pentru la noapte rămâne S210, antrenarea de 5 ore din Windows. Are nevoie de calculator în Windows la 19:00; i-am cerut asta centrului. Dacă S209 iese la limită, S210 se amână.
-- **Aștept de la tine, până pe 25 decembrie (același lucru ca la 11:25):** reînnoiește autentificarea Claude Code pe workstation. Când calculatorul e în Windows, deschizi un terminal și scrii: `claude auth login`
