@@ -196,7 +196,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/preinregistrari/2026-12-23_marire_16x768.md` (e și raportul)
 
 ### S221 — C-210 G-1a: MĂRIREA 12 → 16 × 768 a modelului antrenat, pe procesor, FĂRĂ niciun pas de antrenare — rămân notele la fel?
-- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- stare: **in_lucru** (executant, 23 dec 2026 18:30; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
 - tip: **procesor** (notări), placa neatinsă · fereastră: oricând în Windows, **după S222** · durată maximă: 4 h
 - aprobat de: supraveghetor, în granițe (granița 2: notări; granița 5: o unealtă nouă în `unelte/` cu teste, fără `kronos/` și examen). Direcția: Adrian, C-205 nota 10:40 (16 × 768 aprobat) și C-210 (probele de pârghie, „Da” 09:06); pragul G-1a e scris dinainte de centru în hub `studiu/2026-12-23_programul-x10/PROBE-1.md`.
 - ce faci:
