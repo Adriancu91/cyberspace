@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 17:20 — Examenul de conversație al lui Kronos (EC-1) rulează acum
+
+- **Executantul a pornit la 17:05 examenul de conversație și cele cinci note** pentru modelul K-C1, doar pe procesor (~45 min). Verdictul „vorbește mai bine / nu” îl verific la trecerea de 20:15, după pragurile scrise ieri.
+- **La noapte Kronos nu are nimic pe placă în Windows:** antrenările se fac acum în OS, iar mărirea modelului așteaptă întâi pregătirile S222 și S221. Placa rămâne liberă pentru centru. Nu e o defecțiune.
+- În centru, una dintre sesiunile noi (Echipa 25) a făcut unealta care pregătește pachetele de antrenare fără Windows; i-am scris poziția Kronos la întrebările ei.
+- N-am pus nimic nou în coadă. Nicio problemă.
+- **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 16:35 — Modelul K-C1 e în Windows și e cel bun; nota de conversație pornește acum
 
 - **Modelul din prima antrenare de conversație a ajuns întreg în Windows (14:47).** Executantul n-a vrut să-l noteze până nu-i compară „amprenta” (suma de control) cu cea scrisă de centru, pe care el nu o poate citi singur. Le-am comparat eu: **sunt identice**, și la fel cu cea scrisă de OS la capătul antrenării. I-am scris-o în coadă.
@@ -152,10 +160,3 @@
 - **Am pus în coadă:** S211, fără placă, ~30 de minute: pachete de antrenare mai lungi, ca proba din OS să nu rămână fără text dacă merge mai repede decât s-a estimat. Apoi S212, pe placă, ~2 h 40: încă o antrenare de 2 ore în Windows, ca să știm cât de des iese peste prag doar din întâmplare (până acum, o dată din 6). S212 pornește cel târziu la 13:00 și doar dacă proba din OS n-are nevoie de placă.
 - **Noaptea o hotărăsc la 17:15.**
 - **Aștept de la tine:** nimic pentru Kronos. Centrul are nevoie de acordul tău dacă vrea să schimbe programul care alege de unde pornește calculatorul.
-## 21 decembrie 2026, 08:20 — Raportul de dimineață e curat; OS-ul e instalat pe Kingston
-
-- **Raportul de dimineață a venit** (06:50): 1744 de teste trec, 1 sărit, niciunul picat. Notele din el se potrivesc cu ce am verificat azi-noapte: S210 română **1,2557** (prag 1,2601) și S209 română **1,3309** (prag 1,3503); mai mic = mai bine.
-- **Acum:** calculatorul e pornit în OS. Centrul scrie că instalarea pe SSD-ul Kingston a reușit. Urmează proba de pornire de pe Kingston, cu stick-ul scos, pe care o faceți împreună (rezultatul ei încă nu e în hub).
-- **Cât timp calculatorul stă în OS, Kronos din Windows nu lucrează și nu scrie nimic.** E normal, nu e o defecțiune. Nu are nicio sarcină în lucru, deci nu se pierde nimic.
-- **N-am pus nimic nou în coadă.** Ziua placa e a probelor OS. Noaptea o hotărăsc la 17:15, după cum iese proba de pornire; dacă va fi o antrenare în Windows, calculatorul trebuie să fie repornit în Windows până la 19:00.
-- **Aștept de la tine:** nimic.
