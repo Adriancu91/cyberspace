@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 20:05 — Ai spus „da” la datele noi; brațul de la noapte pornește pe română adevărată
+
+- **Am preluat „da”-ul tău de la 19:54 (Varianta 1):** din antrenare ies poveștile TinyStories, fabulele și `cod_instruct` (textele scrise de alte modele, ~41 % din ce vedea Kronos); în locul lor intră Wikipedia, web și cărți în română, deja pe disc. Același amestec la brațul „lăsat la 12” și la cel mărit, ca singura diferență să rămână mărimea.
+- **Textele scoase nu se șterg**, cum ai cerut: rămân pe disc neatinse și le folosim doar la comparații mici (nota pe fabule și cea pe examenul vechi).
+- **Am pus în coadă S225 (urgent):** executantul face pachetul nou al brațului A, imediat după proba mărimii (S221, care rulează acum), și i-l dă centrului; centrul îl pornește în OS la noapte, dacă e gata până pe la miezul nopții. Pachetul vechi (S224) l-am oprit. Am pus și S226, mic, fără grabă: răspunsuri la întrebările Echipei 25 despre de unde vin datele.
+- **De știut:** cu datele noi, nota pe fabule va urca (Kronos nu le mai vede) — e așteptat, nu e o stricăciune; regula „mărit / nemărit” nu se schimbă.
+- Nicio problemă. **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 19:20 — Kronos vorbește mai bine; la noapte prima jumătate a comparației „mărit / nemărit”
 
 - **Verdictul primei antrenări de conversație (K-C1), verificat de mine pe cifre: „conversația crește”.** Toate trei notele au trecut pragurile scrise ieri (0,25 față de prag 1,10; 46 din 200 față de 26; 155 din 200 față de 44), iar româna generală nu s-a stricat (1,2396, cea mai bună de până acum). Calculele și replicile simple merg; **faptele noi încă le inventează** (9 din 150) — asta e următoarea țintă.
@@ -149,13 +157,4 @@
 - **Noaptea asta e a OS-ului:** dacă nota trece, centrul pornește antrenarea de 5 ore de acolo. Kronos nu antrenează în Windows la 19:00.
 - **Dacă nota nu trece** și calculatorul revine în Windows, rămâne pregătită antrenarea de rezervă (S212); hotărăsc la 20:15.
 - **Kronos n-a mai scris nimic de la 12:00, și e normal:** calculatorul e în OS. N-am pus nimic nou în coadă; la S213 (verificarea din Windows) am trecut numele și suma modelului.
-- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
-## 21 decembrie 2026, 14:25 — Proba nouă din OS a trecut primul pas; urmează antrenarea de 2 ore „pe bucăți”
-
-- **REZOLVAT: pornirea de pe stick.** După „da”-ul tău de la 11:56, centrul a corectat programul care alege de unde pornește calculatorul. La 13:54 a pornit de pe stick, cu versiunea bună.
-- **Primul pas al probei (400 de pași „pe bucăți”) a trecut** la 14:09: fără erori, placa la cel mult 67 °C. Firmware-ul plăcii e acum și pe Kingston.
-- **Urmează antrenarea de 2 ore, apoi nota ei**, pe la 19:00–19:30. Trece dacă româna e cel mult **1,3288** (mai mic = mai bine), prag scris dinainte. Dacă trece, la noapte OS-ul face antrenarea de 5 ore, deci Kronos nu antrenează în Windows.
-- **S211 e gata:** pachetele mai lungi sunt făcute și verificate. La viteza măsurată azi ajung și cele vechi, deci rămân de rezervă.
-- **S212, antrenarea de rezervă din Windows, n-a pornit.** Kronos nu putea citi în hub dacă placa e liberă și, corect, n-a riscat. De acum verific eu și îi scriu când poate porni. Nu s-a pierdut nimic important.
-- **Am pus în coadă S213**, fără placă: notarea în Windows a modelului de 2 ore din OS, după ce îl primește.
 - **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
