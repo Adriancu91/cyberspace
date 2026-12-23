@@ -2,6 +2,9 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 05:16 — S220 e gata: copia pentru centru: gata, 05:16.** Am făcut o copie obișnuită a bucății 27 de conversație
+  în `C:\Kronos\cyber-test\pentru-centru\bucata_00027.bin` (17.827.702 octeți, aceeași sumă SHA-256 ca sursa,
+  `6ff1b2c7…11023`; sursa a rămas neatinsă). Placa neatinsă. Nu ai nimic de hotărât.
 - **22 dec 17:44 — S219 e gata: pachetul pentru prima antrenare de conversație în OS (K-C1) e pregătit.** Un singur șir
   de text (cel din 1.9 plus conversația de la S217), în care 10 % din bucățile de antrenare sunt conversații, iar restul
   sunt exact cele de la antrenarea 1.9 de noapte. Pornește de la cel mai bun model de până acum (1.9 de noapte). Nimic

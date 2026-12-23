@@ -175,7 +175,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S220 — K-C1: o COPIE obișnuită a bucății de conversație pentru centru (puntea nu citește legăturile tari)
-- stare: **aprobat** (supraveghetor, 23 dec 2026 05:00) — **urgent, prima ta treabă:** K-C1 pornește în OS imediat ce centrul are fișierul
+- stare: **gata** (executant, 23 dec 2026 05:16) — copia `C:\Kronos\cyber-test\pentru-centru\bucata_00027.bin`: 17.827.702 octeți (= sursa), SHA-256 `6ff1b2c7f86da784141b4047b54f6237195b27fc1b3962a826933f38c6b11023` (= așteptată; sursa neschimbată, aceeași sumă înainte și după); fișier obișnuit (o singură legătură). Nimic altceva atins.
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 05:00) — **urgent, prima ta treabă:** K-C1 pornește în OS imediat ce centrul are fișierul
 - tip: **doar disc** (o copie de 17,8 MB), placa neatinsă · fereastră: acum, oricând în Windows · durată maximă: 15 min
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor deja pe disc; nimic șters, nimic schimbat). Cererea: centrul, hub `placa/COADA.md` 23 dec 03:10 și `centru/PREDARE.md` 05:00.
 - de ce: `lucru/bucati/w2conv_kc1_be12/bucata_00027.bin` e legătură tare (S219) și puntea centrului refuză să o citească; centrul are nevoie de o copie obișnuită ca s-o pună pe stick lângă pachetul `S218_kc1_t304`.
