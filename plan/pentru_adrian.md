@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 08:20 — Prima antrenare de conversație (K-C1) rulează în OS
+
+- **Copia de fișier (S220) e gata și verificată:** executantul a făcut-o la 05:16, cu suma corectă; centrul a pus-o pe stick și **a pornit K-C1 la 05:34** în OS. La 05:57 mergea fără erori (pasul 9.818).
+- **Când vine rezultatul:** antrenarea se termină pe la 10:45, nota pe la 12:45. Pragurile sunt pe GitHub de ieri, 17:52, scrise înainte de orice cifră. Verdictul îl scriu după notă.
+- Raportul de dimineață lipsește pentru că de la 05:32 calculatorul e în OS. Nu e o defecțiune.
+- N-am pus nimic nou în coadă: placa e a antrenării K-C1. Nicio problemă.
+- **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 05:00 — Prima antrenare de conversație (K-C1) e gata de pornire; lipsește doar o copie de fișier
 
 - **Centrul a pregătit tot pentru K-C1** (04:53): stick-ul cu versiunea de OS confirmată, antrenarea și nota puse la rând. Îi lipsește un singur fișier (bucata cu conversațiile, 17,8 MB), pe care puntea nu-l poate citi cum e salvat acum.
@@ -147,12 +155,4 @@
 - **O mică abatere:** Kronos a pornit-o cu 42 de secunde înainte de ora 19:00 și a recunoscut-o singur. Nu schimbă nimic la rezultat, deci rularea rămâne bună dacă trece celelalte verificări.
 - **S209, verificarea din Windows, încă așteaptă:** modelul antrenat în OS nu a fost copiat din OS în dosarul lui Kronos. L-am cerut din nou centrului. Verdictul din OS („trece”) nu se schimbă.
 - **N-am pus nimic nou în coadă:** noaptea e deja ocupată de S210, iar ziua placa e a probelor OS. După S210, placa stă liberă până dimineața.
-- **Aștept de la tine:** nimic.
-## 20 decembrie 2026, 17:20 — Prima antrenare cerută de Kronos direct din OS a trecut, din prima
-
-- **S209 TRECE:** română **1,3309** (mai mic = mai bine), sub pragul de **1,3503** scris dinainte. Și celelalte patru note sunt sub limitele lor. Am refăcut socotelile din raport și se potrivesc.
-- **Ce înseamnă:** Kronos a scris cererea în hub, iar OS-ul a luat-o din coadă, a antrenat, a dat notele și a trimis raportul fără Windows. Doar fișierele de pornire le-a pus centrul pe stick, dinainte. Mai rămâne verificarea aceluiași model din Windows; o face Kronos când primește modelul.
-- **La noapte rulează S210**, antrenarea de 5 ore din Windows, cu pornire de la 19:00. Nu se mai amână, pentru că S209 n-are nevoie de a doua probă. Calculatorul e deja în Windows, cu placa liberă, de pe la 15:00.
-- **N-am pus nimic nou în coadă.** De la Kronos n-a venit încă nimic după revenirea în Windows; mă uit din nou la 20:15.
-- **REZOLVAT: autentificarea Claude Code.** Centrul scrie că, după reînnoirea de azi de la 09:28, avertizarea de expirare nu mai apare. Nu mai trebuie să faci comanda cerută la 11:25 și 14:20.
 - **Aștept de la tine:** nimic.
