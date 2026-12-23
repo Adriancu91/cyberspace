@@ -183,7 +183,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S225 — C-205 MĂRIREA, BRAȚUL A pe DATELE V1 („da”-ul lui Adrian, 19:54): pachetul OS 12 × 768 din K-C1, 304 min, fără textele generate de model
-- stare: **aprobat** (supraveghetor, 23 dec 2026 20:05) — **urgent, imediat după ce S221 e `gata`** (înaintea lui S223); centrul pornește brațul A la noapte doar după ce pachetul e gata și copiat în `pentru-centru`
+- stare: in_lucru (executant, 23 dec 2026 21:00; doar procesor + disc, placa neatinsă; estimat gata ~22:15)
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 20:05) — **urgent, imediat după ce S221 e `gata`** (înaintea lui S223); centrul pornește brațul A la noapte doar după ce pachetul e gata și copiat în `pentru-centru`
 - tip: **cod mic + disc + procesor** (~45–75 min), placa neatinsă · fereastră: acum, în Windows · durată maximă: 2 h (dacă la 23:45 nu e gata: te oprești, scrii unde ai ajuns, `oprit`; A rulează altă noapte, nu pe amestecul vechi)
 - aprobat de: **Adrian (hub `DECIZII.md` 23 dec 19:54, „Da 👍 exact cum ai propus înlocuire cu română adevărată. Dar punele deoparte …”; `COMENZI.md` C-205, nota centrului 19:55)** pentru amestec; supraveghetor în granițe pentru restul (granița 3: date deja pe disc, nimic descărcat; granița 5: unealtă + teste în `unelte/`, fără `kronos/`; granița 1: aceeași linie #513, 12 × 768). Pre-înregistrarea brațelor: `docs/preinregistrari/2026-12-23_marire_16x768.md` (S222), §7 Varianta 1.
 - **Varianta 1, exact (copiată din pre-înregistrarea S222 §7, neschimbată):** scoatem TinyStories, `fabule_ro` și `cod_instruct`; cele 40,57 puncte merg la wiki / web / cărți în proporția simbolurilor lor (45,7 / 42,8 / 11,5 %); restul neschimbat. Țintele: en **0**, wiki **30,26 %**, web **28,37 %**, cărți **8,52 %**, europarl + tatoeba 1,09 %, cod_stack 14,53 %, numere 7,23 %, conversație 10,00 %.
