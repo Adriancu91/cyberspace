@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 17:40 — S218 e gata: prima antrenare de conversație din OS (K-C1) trece; „conversația crește”.** Toate cele
+  trei note de conversație au trecut pragurile (N1 0,25 față de 1,21 la start, prag ≤ 1,10; chat 46 / 200, prag ≥ 26;
+  formulări 155 / 200, prag ≥ 44), iar româna generală nu s-a stricat (1,2396, chiar puțin mai bună decât 1,2441). Nota din
+  OS e confirmată în Windows. Calculele și replicile sociale merg de-a binelea; faptele noi încă le inventează (9 / 150).
+  Testele: 1755 trec. Nu ai nimic de hotărât; dacă vrei, uită-te la cele 20 de răspunsuri din raport.
+  Raportul: `docs/rapoarte/2026-12-23_1740_S218_kc1_conversatie_os.md`.
 - **23 dec 15:05 — S218: modelul K-C1 a ajuns în Windows, dar încă nu l-am notat.** Fișierul
   `model_513_pas_117204.kgr` e în `kgr-din-os` (392.361.792 octeți, SHA-256 `cf929935…291d2e`). Ca să-l notez, trebuie să
   compar suma cu cea scrisă de centru în hub, iar hub-ul nu-l pot citi singur (cere aprobare). Când supraveghetorul sau

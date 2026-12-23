@@ -90,3 +90,37 @@ Cifrele startului (S214 / S216): română **1,244086** (OS 1,244087); EC-1 N1 `c
 - Nimic pe placă; nimic în `kronos/`, `module/`, `config/`, unelte, examen, manifestul EC-1, paznic, jurnal; nimic pe stick
   sau pe `CYBERDATE`; niciun prag schimbat după cifre; nimic descărcat, nimic șters.
 - Rezultatul negativ se scrie la fel de clar ca cel pozitiv.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-23 17:40, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Antrenarea a rulat în OS, deci nu apare în jurnalul Kronos.) Modelul `model_513_pas_117204.kgr` (117.204 pași; SHA-256
+`cf929935…291d2e`, 392.361.792 octeți = suma centrului și a OS-ului). Notele din Windows, pe procesor (23 dec, 17:01–17:12):
+
+| | start (S214) | K-C1 | prag |
+|---|---|---|---|
+| română | 1,244086 | **1,239635** (OS 1,239636; diferența 0,0000014) | ≤ 1,2601 |
+| `examen_bpb` / cod / numere / fabule / europarl | 0,4144 / – / – / – / – | 0,4171 / 0,8771 / 0,4830 / 0,0999 / 0,7970 | – |
+| N1 `conv_bpb` | 1,2057 | **0,2549** | ≤ 1,10 |
+| N2 chat /200 | 6 | **46** (fapte 9 + sociale 37) | ≥ 26 |
+| N3 calcule /200 | 0 | 169 | fără prag |
+| N4 formulări /200 | 7 | **155** (calcule 87 + sociale 68) | ≥ 44 |
+| N5 R1 | 44,33 | 93,6 | fără prag |
+
+## Verdictul
+
+*Scris la 2026-12-23 17:40, strict după pragurile de mai sus, neschimbate.*
+
+- **Valabilă**: OS-ul a scris `GATA`, oprită la buget, numere finite, sumele pachetului cele scrise (din notele
+  supraveghetorului, 23 dec 14:20 și 16:35).
+- **„Conversația crește”**: toate trei trec: N1 0,2549 ≤ 1,10, N2 46 ≥ 26, N4 155 ≥ 44.
+- **Paza româna trece**: 1,2396 ≤ 1,2601 (chiar mai bună decât startul, −0,0045).
+- **Nota din OS confirmată**: |1,239635 − 1,239636| = 0,0000014 ≤ 0,001.
+- Față de ghicit: N1, N4 și N3 mult peste cel mai bun ghicit (N1 ghicit 0,70–1,00); de citit cu grijă în raport (N1 pe
+  „text” 0,007 și „dialog” 0,05 arată că setul ținut deoparte seamănă foarte mult cu datele de antrenare, deși copiile au
+  fost scoase; faptele noi, N2 a, rămân slabe: 9 / 150).
