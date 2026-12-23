@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 19:20 — Kronos vorbește mai bine; la noapte prima jumătate a comparației „mărit / nemărit”
+
+- **Verdictul primei antrenări de conversație (K-C1), verificat de mine pe cifre: „conversația crește”.** Toate trei notele au trecut pragurile scrise ieri (0,25 față de prag 1,10; 46 din 200 față de 26; 155 din 200 față de 44), iar româna generală nu s-a stricat (1,2396, cea mai bună de până acum). Calculele și replicile simple merg; **faptele noi încă le inventează** (9 din 150) — asta e următoarea țintă.
+- **Regula comparației „Kronos mărit la 16 straturi / lăsat la 12” e scrisă dinainte (S222), verificată.** La noapte centrul pornește în OS **brațul „lăsat la 12”** (încă o noapte din K-C1). Executantul îi face pachetul (S224, ~15 min, după proba mărimii S221, care rulează acum). Brațul mărit vine după ce proba S221 trece și centrul verifică memoria plăcii.
+- O greșeală găsită de Echipa 25 în OS (o limită de siguranță la antrenare era la jumătate) se repară înainte de noapte; ambele brațe rulează pe varianta reparată, ca singura diferență să fie mărimea.
+- **Aștept de la tine (fără grabă, doar dacă vrei):** ce date intră odată cu mărirea. Fără „da”, rămân cele de azi. Propunerea executantului: scoatem textele scrise de alte modele (poveștile TinyStories, fabulele, cod_instruct — ~41 % din ce vede Kronos acum) și punem în loc română adevărată din Wikipedia, web și cărți, deja pe disc. Dacă spui „da”, brațul de la noapte se reface pe datele noi (o noapte în plus).
+
 ## 23 decembrie 2026, 17:20 — Examenul de conversație al lui Kronos (EC-1) rulează acum
 
 - **Executantul a pornit la 17:05 examenul de conversație și cele cinci note** pentru modelul K-C1, doar pe procesor (~45 min). Verdictul „vorbește mai bine / nu” îl verific la trecerea de 20:15, după pragurile scrise ieri.
@@ -152,11 +159,3 @@
 - **S212, antrenarea de rezervă din Windows, n-a pornit.** Kronos nu putea citi în hub dacă placa e liberă și, corect, n-a riscat. De acum verific eu și îi scriu când poate porni. Nu s-a pierdut nimic important.
 - **Am pus în coadă S213**, fără placă: notarea în Windows a modelului de 2 ore din OS, după ce îl primește.
 - **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
-## 21 decembrie 2026, 11:20 — Placa e liberă azi, așa că i-am dat lui Kronos două lucruri de făcut
-
-- **De la Kronos nu e nimic nou de azi-dimineață, și e normal:** nu avea nicio sarcină.
-- **Vestea bună:** OS-ul a pornit de pe Kingston fără stick, cu tine de față (08:20).
-- **Proba nouă din OS (antrenarea „pe bucăți”, cu „da”-ul tău de la 08:31) încă n-a rulat:** calculatorul a pornit de pe Kingston, cu OS-ul vechi, în loc de stick. Centrul a găsit cauza, iar sesiunea OS lucrează la ea. Între timp, centrul a lăsat placa lui Kronos.
-- **Am pus în coadă:** S211, fără placă, ~30 de minute: pachete de antrenare mai lungi, ca proba din OS să nu rămână fără text dacă merge mai repede decât s-a estimat. Apoi S212, pe placă, ~2 h 40: încă o antrenare de 2 ore în Windows, ca să știm cât de des iese peste prag doar din întâmplare (până acum, o dată din 6). S212 pornește cel târziu la 13:00 și doar dacă proba din OS n-are nevoie de placă.
-- **Noaptea o hotărăsc la 17:15.**
-- **Aștept de la tine:** nimic pentru Kronos. Centrul are nevoie de acordul tău dacă vrea să schimbe programul care alege de unde pornește calculatorul.
