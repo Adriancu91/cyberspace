@@ -254,7 +254,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/preinregistrari/2026-12-23_marire_16x768.md` (e și raportul)
 
 ### S221 — C-210 G-1a: MĂRIREA 12 → 16 × 768 a modelului antrenat, pe procesor, FĂRĂ niciun pas de antrenare — rămân notele la fel?
-- stare: **in_lucru** (executant, 23 dec 2026 19:01; doar procesor, placa neatinsă): pașii 1–2 făcuți — `unelte/mareste_model.py` + `teste/test_mareste_model.py` (7 trec), `lucru/marire/S221_16x768_spread.pt` / `.kgr` / `.json`, identitatea pe 3 secvențe: |Δ| max **0,0** (prag 1e-5). Pasul 3 (notele vechi + mărit, cinci note + EC-1) pornit prin cascadă la 19:00:47 (proces 12876, `lucru/cascada/S221_proba/s221.py`).
+- stare: **gata** (executant, 23 dec 2026 20:30): **G-1a TRECE** — toate notele mărit 16 × 768 = vechi 12 × 768 la ultima cifră: română 1,2440858759 (Δ 0), N1 1,2057056 (Δ 0), N2 6 = 6, N4 7 = 7; la fel `examen_bpb` 0,4144, cod 0,8734, fabule 0,1001, europarl 0,8011, numere 0,4848, N3 0, N5 44,33. Mărit: `lucru/marire/S221_16x768_spread.pt` `afc5abc971313c58c17df5aab8f4e50b3cf18a1140576d4499072bf71d86102d`, `.kgr` `94168f280cb6d5a4e114d7e4289ca0a4372e568786a0635667fa9548d3c8bf5d`; S214 neschimbat (`557698…13256`). Notarea pe procesor ~30 % mai lentă (EC-1 40,5 față de 31,0 min). pytest 1762 trec / 1 sărit. `date/conversatie/exceptii_ortografie.txt` nu există pe disc (pentru S223).
+- raport: `docs/rapoarte/2026-12-23_2030_S221_G1a_marire.md`
+- (anterior) stare: in_lucru (executant, 23 dec 2026 19:01; doar procesor, placa neatinsă): pașii 1–2 făcuți — `unelte/mareste_model.py` + `teste/test_mareste_model.py` (7 trec), `lucru/marire/S221_16x768_spread.pt` / `.kgr` / `.json`, identitatea pe 3 secvențe: |Δ| max **0,0** (prag 1e-5). Pasul 3 (notele vechi + mărit, cinci note + EC-1) pornit prin cascadă la 19:00:47 (proces 12876, `lucru/cascada/S221_proba/s221.py`).
 - (anterior) stare: in_lucru (executant, 23 dec 2026 18:30; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
 - tip: **procesor** (notări), placa neatinsă · fereastră: oricând în Windows, **după S222** · durată maximă: 4 h

@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 20:30 — S221 e gata: mărirea la 16 straturi trece proba (G-1a).** Am mărit modelul 1.9 de la 12 la 16
+  straturi, fără niciun pas de antrenare. Toate notele au ieșit identice cu ale modelului vechi, la ultima cifră:
+  română 1,2441, conversația N1 1,2057, N2 6 / 200, N4 7 / 200. Deci mărirea nu strică nimic, iar modelul mărit poate fi
+  antrenat (brațul B). Notarea lui pe procesor e cu ~30 % mai lentă. Testele: 1762 trec. Nu ai nimic de hotărât.
+  Raportul: `docs/rapoarte/2026-12-23_2030_S221_G1a_marire.md`.
 - **23 dec 18:25 — S222 e gata: comparația „Kronos mărit la 16 straturi / lăsat la 12, același timp de placă” e
   pre-înregistrată, înainte de orice cifră.** Regula supraveghetorului e copiată neschimbată. Modelul mărit ar face cam
   78.000 de pași în loc de 117.000. Două lucruri de verificat de centru înainte de pornire: memoria plăcii (cu lotul de
