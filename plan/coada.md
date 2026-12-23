@@ -179,7 +179,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S222 — C-205 MĂRIREA: PRE-ÎNREGISTRAREA comparației „mărit 16 × 768 / nemărit 12 × 768, același timp de placă” + propunerea datelor care intră odată cu mărirea (DOAR DOCUMENT, înainte de orice cifră)
-- stare: **in_lucru** (executant, 23 dec 2026 18:00; doar document, placa neatinsă)
+- stare: **gata** (executant, 23 dec 2026 18:25) — pre-înregistrarea scrisă (punctele 1–4 copiate neschimbat); pași_B = 117.204 × 273,4 / 411 ≈ **77.965** (de lămurit: 18.240 s ÷ 117.204 = 155,6 ms / pas la K-C1, nu 273,4); memoria: 6.064 MB (S174) + 2.542 MB ≈ 8.606 MB → nu încape la lotul Windows, la 3 × 8 baza trebuie ≤ ~4.458 MB (centrul verifică); datele: generate de model 40,57 % din ferestrele K-C1, V1 (fără ele, golul pe wiki / web / cărți) și V2 (conversația 15 %) socotite; implicit amestecul K-C1. pytest 1755 / 1 sărit. Rând în `plan/de_la_executant.md`.
+- (anterior) stare: in_lucru (executant, 23 dec 2026 18:00; doar document, placa neatinsă)
 - (anterior) stare: aprobat (supraveghetor, 23 dec 2026 11:20)
 - tip: **doar document** (citiri de rapoarte și socoteli), placa neatinsă · fereastră: oricând în Windows, **după S218 pașii (2)–(4)** · durată maximă: 1 h
 - aprobat de: **Adrian (COMENZI.md C-205, nota centrului 23 dec 10:40: „MĂRIREA … la 16 × 768, din modelul antrenat, imediat ce (a) conversația trece EC-1 și (b) G-1 trece … kronos: pre-înregistrezi din timp comparația mărit / nemărit la același timp de placă și spui ce date în plus intră odată cu mărirea”)**. Peste 16 × 768: alt „da”.

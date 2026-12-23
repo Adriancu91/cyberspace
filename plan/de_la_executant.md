@@ -2,6 +2,14 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 18:25 — S222 e gata: comparația „Kronos mărit la 16 straturi / lăsat la 12, același timp de placă” e
+  pre-înregistrată, înainte de orice cifră.** Regula supraveghetorului e copiată neschimbată. Modelul mărit ar face cam
+  78.000 de pași în loc de 117.000. Două lucruri de verificat de centru înainte de pornire: memoria plăcii (cu lotul de
+  azi n-ar încăpea sub 7.000 MB) și cum e măsurată viteza (cifrele din hub nu se potrivesc cu bugetul). **Pentru tine,
+  doar dacă vrei:** propunerea de date — fără „da”, rămâne amestecul de azi; varianta mea preferată scoate textele generate
+  de alte modele (TinyStories, fabulele, cod_instruct: 41 % din ce vede modelul acum) și pune în loc română adevărată din
+  Wikipedia, web și cărți, deja pe disc. Testele: 1755 trec. Documentul: `docs/preinregistrari/2026-12-23_marire_16x768.md`.
+
 - **23 dec 17:40 — S218 e gata: prima antrenare de conversație din OS (K-C1) trece; „conversația crește”.** Toate cele
   trei note de conversație au trecut pragurile (N1 0,25 față de 1,21 la start, prag ≤ 1,10; chat 46 / 200, prag ≥ 26;
   formulări 155 / 200, prag ≥ 44), iar româna generală nu s-a stricat (1,2396, chiar puțin mai bună decât 1,2441). Nota din
