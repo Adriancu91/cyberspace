@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 02:20 — Sesiunea OS a confirmat prima antrenare de conversație (K-C1)
+
+- **OS-ul a spus „DA” la K-C1 (01:30):** poate porni din modelul deja antrenat și citește datele amestecate (text + conversație) exact cum le-a pregătit Kronos. Versiunea potrivită a OS-ului e deja făcută de laborator (01:24). Rândurile lui Kronos rămân neschimbate.
+- **Când pornește:** o hotărăște centrul — ziua de azi sau noaptea 23→24. Pragurile sunt pe GitHub de ieri, 17:52.
+- **Acum:** calculatorul e în Windows, placa liberă; Kronos n-are nimic de rulat pe ea (antrenarea se face în OS). Nu e o defecțiune.
+- N-am pus nimic nou în coadă. Nicio problemă.
+- **Aștept de la tine:** nimic.
+
 ## 22 decembrie 2026, 23:20 — Prima antrenare de conversație se amână cu o zi
 
 - **K-C1 nu pornește la noapte.** Pachetul e deja pe stick și verificat (toate sumele bune), dar sesiunea OS n-a confirmat până la 21:00 că poate porni dintr-un model deja antrenat. Centrul o pornește după răspunsul ei: mâine ziua sau noaptea 23→24.
@@ -148,11 +156,3 @@
 - **Kronos n-a mai scris nimic de la 09:31, și e normal:** calculatorul e în OS.
 - **N-am pus nimic nou în coadă:** pentru la noapte rămâne S210, antrenarea de 5 ore din Windows. Are nevoie de calculator în Windows la 19:00; i-am cerut asta centrului. Dacă S209 iese la limită, S210 se amână.
 - **Aștept de la tine, până pe 25 decembrie (același lucru ca la 11:25):** reînnoiește autentificarea Claude Code pe workstation. Când calculatorul e în Windows, deschizi un terminal și scrii: `claude auth login`
-## 20 decembrie 2026, 11:25 — Toate cele 7 nopți din OS au trecut; rulează prima antrenare cerută de Kronos direct din OS
-
-- **REZOLVAT: conflictul de text.** Ambele texte s-au păstrat, iar Kronos lucrează din nou. **Nu mai trebuie „da”-ul tău.** Testele trec: 1744, niciunul picat.
-- **Noaptea 7 TRECE:** română **1,2683** (mai mic = mai bine), sub pragul de **1,2818**. Am refăcut socoteala din raport și se potrivește. Deci **7 nopți din 7**, cu note între 1,2666 și 1,2683.
-- **S204 e închisă:** modelul antrenat 5 ore în OS trece și în Windows la toate cele cinci note. Antrenarea în OS e acum confirmată din Windows și la 2 ore, și la 5 ore.
-- **Acum rulează S209**, prima antrenare de 2 ore cerută de Kronos direct din OS. A pornit la 10:04; la 11:14 nu avea nicio eroare. Notele vin pe la 14:30.
-- **Pentru la noapte am pus S210:** antrenarea de 5 ore din Windows pe care o retrăsesem pe 18 decembrie ca să facem loc OS-ului. Verifică dacă pragul de noapte ține și în cazul care a picat la 2 ore. Dacă S209 iese la limită, a doua ei probă are întâietate și S210 se amână.
-- **Aștept de la tine, până pe 25 decembrie:** reînnoiește autentificarea Claude Code pe workstation. Expiră între 26 și 29 decembrie, apoi Kronos și raportul de dimineață se pot opri. Când calculatorul e în Windows (după ora 15:00 ar trebui să fie), deschizi un terminal și scrii: `claude auth login`
