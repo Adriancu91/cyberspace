@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 14:20 — Prima antrenare de conversație (K-C1) n-a stricat româna; nota de conversație vine din Windows
+
+- **Notele din OS au venit (13:03):** româna generală a ieșit **1,2396** — mai bună decât la pornire (1,2441) și cea mai bună de până acum; pragul era 1,2601. Deci **conversația nu a stricat româna**. Celelalte note s-au mișcat foarte puțin.
+- **Dacă Kronos vorbește mai bine** se vede abia din examenul de conversație (EC-1), pe care îl dă executantul în Windows, după ce primește modelul. Pragurile sunt cele scrise ieri, înainte de cifre.
+- **Repornirea de urgență pe care ai aprobat-o (13:54) a fost bună:** OS-ul nu înghețase, copia modelul foarte încet prin punte și a fost tăiată la 88 %. Centrul a repornit OS-ul la 14:02 ca să pună modelul pe stick; apoi calculatorul revine singur în Windows.
+- N-am pus nimic nou în coadă: executantul are deja, în ordine, nota K-C1, pregătirea măririi (S222, S221) și proba A-1 (S223), toate doar pe procesor. Nicio problemă la Kronos.
+- **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 11:20 — K-C1 s-a terminat bine; am pregătit mărirea la 16 × 768 pe care ai aprobat-o
 
 - **Prima antrenare de conversație (K-C1) s-a terminat normal în OS** (cele 5 ore întregi, fără erori). Pierderea la sfârșit e mai mică decât la noaptea 1.9 (1,74 față de 1,88), semn bun, dar verdictul îl dau notele: nota rulează acum, gata pe la 12:45. Le verific față de pragurile scrise ieri la trecerea de 14:15.
@@ -149,11 +157,4 @@
 - **Încă un pas dovedit:** Windows a primit modelul din OS direct, fără să mai completăm nimic de mână, cum a fost nevoie la primele două probe.
 - **Acum nu rulează nimic pe placă, și e normal:** până la 07:00 nu mai încape o antrenare de 2 ore, iar ziua placa e a probelor OS. Raportul de dimineață vine la 07:40.
 - **N-am pus nimic nou în coadă.** Noaptea care vine o hotărăsc la 17:15.
-- **Aștept de la tine:** nimic.
-## 21 decembrie 2026, 02:20 — Antrenarea de noapte din Windows a trecut; modelul din OS vine spre Windows
-
-- **S210 TRECE:** nota la română **1,2557** (mai mic = mai bine), sub pragul de **1,2601** scris dinainte. Am refăcut socotelile din raport și se potrivesc. Rularea e validă: fără erori, placa la cel mult 65 °C și 6.093 MB.
-- **Ce înseamnă:** și „sămânța” care picase la 2 ore trece la noapte, cu rezervă. Cele cinci încercări de noapte diferă între ele doar cu 0,0023, mult sub marja de 0,0062. Pragurile rămân cum sunt.
-- **Acum:** centrul a pornit la 01:35 calculatorul în OS doar ca să scoată pe stick modelul antrenat ieri în OS (gata la 01:57). După revenirea în Windows, Kronos îl notează și pe procesor (S209), ca verificare.
-- **N-am pus nimic nou în coadă:** S210 a fost antrenarea nopții, iar ziua placa e a probelor OS.
 - **Aștept de la tine:** nimic.
