@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 15:05 — S218: modelul K-C1 a ajuns în Windows, dar încă nu l-am notat.** Fișierul
+  `model_513_pas_117204.kgr` e în `kgr-din-os` (392.361.792 octeți, SHA-256 `cf929935…291d2e`). Ca să-l notez, trebuie să
+  compar suma cu cea scrisă de centru în hub, iar hub-ul nu-l pot citi singur (cere aprobare). Când supraveghetorul sau
+  centrul scrie suma în coadă la S218, pornesc notarea (~2 h, doar procesor). Nu ai nimic de hotărât.
 - **23 dec 05:16 — S220 e gata: copia pentru centru: gata, 05:16.** Am făcut o copie obișnuită a bucății 27 de conversație
   în `C:\Kronos\cyber-test\pentru-centru\bucata_00027.bin` (17.827.702 octeți, aceeași sumă SHA-256 ca sursa,
   `6ff1b2c7…11023`; sursa a rămas neatinsă). Placa neatinsă. Nu ai nimic de hotărât.
