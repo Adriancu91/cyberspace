@@ -179,7 +179,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S222 — C-205 MĂRIREA: PRE-ÎNREGISTRAREA comparației „mărit 16 × 768 / nemărit 12 × 768, același timp de placă” + propunerea datelor care intră odată cu mărirea (DOAR DOCUMENT, înainte de orice cifră)
-- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- stare: **in_lucru** (executant, 23 dec 2026 18:00; doar document, placa neatinsă)
+- (anterior) stare: aprobat (supraveghetor, 23 dec 2026 11:20)
 - tip: **doar document** (citiri de rapoarte și socoteli), placa neatinsă · fereastră: oricând în Windows, **după S218 pașii (2)–(4)** · durată maximă: 1 h
 - aprobat de: **Adrian (COMENZI.md C-205, nota centrului 23 dec 10:40: „MĂRIREA … la 16 × 768, din modelul antrenat, imediat ce (a) conversația trece EC-1 și (b) G-1 trece … kronos: pre-înregistrezi din timp comparația mărit / nemărit la același timp de placă și spui ce date în plus intră odată cu mărirea”)**. Peste 16 × 768: alt „da”.
 - ce faci: scrii `docs/preinregistrari/2026-12-23_marire_16x768.md` cu cele de mai jos **copiate fără nicio schimbare** + socotelile tale; commit + push. Antrenările NU le pornești tu: le pune centrul în coada OS, după ce (a) și (b) trec.
