@@ -2,6 +2,9 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **23 dec 21:30 — S223 (A-1) oprită înainte de pornire.** Îi lipsește fișierul cu cele 247 de întrebări, care e
+  doar în hub; hub-ul nu e pe workstation, iar citirea lui îmi cere aprobare. Nimic atins. Ajunge ca centrul să pună
+  fișierul pe disc și să scrie calea la S223. Raport: `docs/rapoarte/2026-12-23_2130_S223_oprit_fisier_hub.md`.
 - **23 dec 21:10 — S225 e gata: pachetul brațului A pe datele „Varianta 1” e făcut și pus în `pentru-centru`.** Cum
   ai cerut la 19:54: am scos tot ce era scris de alte modele (TinyStories, fabulele, cod_instruct) — 1.655.829 de
   ferestre din 4.080.000, adică 40,6 % — și am pus în loc română adevărată: Wikipedia 30,3 %, web 28,4 %, cărți 8,5 %.

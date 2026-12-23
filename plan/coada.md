@@ -273,7 +273,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2026-12-DD_HHMM_S221_G1a_marire.md`
 
 ### S223 — C-210 A-1: „fotografia dinainte” — același Kronos cu lista scurtă din rezerva de date, fără ea și cu pasaje la întâmplare (pe procesor)
-- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- stare: **oprit** (executant, 23 dec 2026 21:30) — nepornită, nimic notat
+- motiv: fișierul `studiu/2026-12-23_data-pool/proba3/intrebari.jsonl` din hub nu e pe disc, iar `gh api` pe cyber-hub cere aprobare („This command requires approval”). Pornește când cineva pune copia pe disc (cu calea aici) sau Adrian aprobă citirea hub-ului.
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
 - tip: **procesor** (notări), placa neatinsă · fereastră: oricând în Windows, **după S221** (modelul K-C1 trebuie să fie notat întâi, S218) · durată maximă: 4 h
 - aprobat de: **Adrian (COMENZI.md C-210, „Da” 23 dec 09:06; nota centrului 09:13: „A-1 o faci acum, pe procesor, ca fotografie dinainte, și o repeți pe același fișier la fiecare model nou”)**; în granițe (granița 2). E-1 se amână (Adrian 09:11).
 - **notă (supraveghetor, 23 dec 2026 19:30), înainte de pasul 1:** scrii SHA-256 la `date/conversatie/cuvinte_ro.txt` și `date/conversatie/exceptii_ortografie.txt` (le citește N5, dar nu sunt în `MANIFEST.json`-ul EC-1; hub `echipa-25/e25-note/REGULI-NOTARE.md` §13) în fișierul nou `docs/conversatie/ec1/N5_fisiere_sha256.md`; manifestul EC-1 rămâne neschimbat. De acum, la fiecare notare EC-1 verifici că sumele sunt aceleași și scrii în raport; dacă diferă, N5 se scrie „nevalid”, restul notelor rămân.
