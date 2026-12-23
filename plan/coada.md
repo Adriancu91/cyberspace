@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S221**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S224**.
 
-**ACUM — 23 dec 2026, 08:15 (supraveghetor):** **S220 e gata și verificată** (copia 17.827.702 octeți, SHA-256 `6ff1b2c7…6b11023` = cea așteptată). **K-C1 rulează în OS din 05:34** (Q-17 pe `cand-801d`; la 05:57 pasul 9.818, fără erori); antrenarea GATA ~10:45, nota (Q-18) ~12:45. **Ordinea ta, la revenirea în Windows, doar pe procesor:** (1) **S218 pașii (2)–(4)** când modelul K-C1 e în `C:\Kronos\cyber-test\kgr-din-os\` (cu suma scrisă de centru); (2) raportul de dimineață de azi nu-l mai scrii (calculatorul a fost în OS); mâine revine la 07:40. **Nimic pe placă în Windows.**
+**ACUM — 23 dec 2026, 11:20 (supraveghetor):** **K-C1 s-a terminat normal în OS** (raportul OS 11:15: 117.204 pași, oprită la buget după 304 min, toate pierderile numere; pierderea medie pe ultimul sfert 1,7425, față de 1,8803 la noaptea 1.9); nota (Q-18) rulează, ~12:45. Rândul „NU TRECE” din raport e testul de pornire de la zero (pierderea pornește de la ln V), firesc când pornim dintr-un model antrenat; verdictul îl dau notele. **Comenzi noi de la Adrian:** C-205 MĂRIREA la 16 × 768 (10:40) și C-210 (A-1 acum, E-1 amânat). **Ordinea ta, la revenirea în Windows, doar pe procesor:** (1) **S218 pașii (2)–(4)**; (2) **S222** (pre-înregistrarea comparației mărit / nemărit + propunerea de date, doar document); (3) **S221** (G-1a: mărirea pe procesor, fără antrenare); (4) **S223** (A-1). **Nimic pe placă în Windows.**
+
+(anterior) **ACUM — 23 dec 2026, 08:15 (supraveghetor):** **S220 e gata și verificată** (copia 17.827.702 octeți, SHA-256 `6ff1b2c7…6b11023` = cea așteptată). **K-C1 rulează în OS din 05:34** (Q-17 pe `cand-801d`; la 05:57 pasul 9.818, fără erori); antrenarea GATA ~10:45, nota (Q-18) ~12:45. **Ordinea ta, la revenirea în Windows, doar pe procesor:** (1) **S218 pașii (2)–(4)** când modelul K-C1 e în `C:\Kronos\cyber-test\kgr-din-os\` (cu suma scrisă de centru); (2) raportul de dimineață de azi nu-l mai scrii (calculatorul a fost în OS); mâine revine la 07:40. **Nimic pe placă în Windows.**
 
 (anterior) **ACUM — 23 dec 2026, 05:00 (supraveghetor):** **FĂ ÎNTÂI S220 (nou, `aprobat`, ~2 min, doar o copie de fișier, placa neatinsă).** Centrul are tot ce trebuie pentru K-C1 (OS-ul a spus DA, stick-ul `cand-801d`, coada OS Q-17 + Q-18), îi lipsește doar o copie obișnuită a lui `bucata_00027.bin`. Cum o scrii în coadă, eu o duc în hub. După S220: nimic pe placă în Windows; S218 pașii (2)–(4) când modelul K-C1 ajunge în `kgr-din-os`.
 
@@ -175,6 +177,47 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S222 — C-205 MĂRIREA: PRE-ÎNREGISTRAREA comparației „mărit 16 × 768 / nemărit 12 × 768, același timp de placă” + propunerea datelor care intră odată cu mărirea (DOAR DOCUMENT, înainte de orice cifră)
+- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- tip: **doar document** (citiri de rapoarte și socoteli), placa neatinsă · fereastră: oricând în Windows, **după S218 pașii (2)–(4)** · durată maximă: 1 h
+- aprobat de: **Adrian (COMENZI.md C-205, nota centrului 23 dec 10:40: „MĂRIREA … la 16 × 768, din modelul antrenat, imediat ce (a) conversația trece EC-1 și (b) G-1 trece … kronos: pre-înregistrezi din timp comparația mărit / nemărit la același timp de placă și spui ce date în plus intră odată cu mărirea”)**. Peste 16 × 768: alt „da”.
+- ce faci: scrii `docs/preinregistrari/2026-12-23_marire_16x768.md` cu cele de mai jos **copiate fără nicio schimbare** + socotelile tale; commit + push. Antrenările NU le pornești tu: le pune centrul în coada OS, după ce (a) și (b) trec.
+  1. **Brațul A (nemărit):** 12 × 768, pornind din modelul K-C1 (dacă trece EC-1), 304 min de placă în OS, rețeta K-C1 (aceleași argumente din `integrare/kronos/ANTRENARI_OS.md` § K-C1), aceeași sămânță, același `ferestre.bin`.
+  2. **Brațul B (mărit):** același model mărit la 16 × 768 după regula G-1 (straturile noi printre cele vechi, „Spread”, copia stratului de dedesubt cu ieșirile atenției și ale MLP la zero; m și v noi la zero, contorul de pași păstrat), aceleași 304 min, aceleași date și aceeași ordine a ferestrelor. B face mai puțini pași: îi socotești dinainte din viteza DEDUSĂ Cyber-GPU (~411 ms / pas la 16 × 768, `integrare/cyber-gpu/C-209/`) față de ms / pas măsurat la K-C1 (273,4 ms, raportul OS `ciclu-20261223-1115.txt`) și scrii numărul.
+  3. **Notele, pentru amândouă:** cele cinci note ale probei 1.9 + EC-1 (N1, N2, N4), cu `unelte/examen_ec1.py`, manifestul neschimbat.
+  4. **Regula (scrisă de supraveghetor acum, 23 dec 11:20, înainte de orice cifră):** **B e mai bun** dacă română_B ≤ română_A − **0,005** **și** N1_B ≤ N1_A − **0,01**, cu paza N2_B ≥ N2_A − 3 și N4_B ≥ N4_A − 3 și `examen_bpb`_B ≤ `examen_bpb`_A + 0,002. **Egal** (nicio condiție de câștig îndeplinită, paza ținută): rămânem la 12 × 768 până la limita de învățare. **B mai rău** (română_B > română_A + 0,005 sau paza picată): nu mărim; căutăm cauza. Reperul zgomotului de sămânță la 304 min: îl copiezi din S178 (d = 0,0003) și din pragurile K1 cu bucăți, doar ca informație — **pragurile de mai sus nu se schimbă**.
+  5. **Memoria și timpul:** din notele Cyber-GPU (C-209 / C-210): 16 × 768 la 3 × 8 cu zonele comune +2 424 MiB; scrii cât ar fi în total față de limita plăcii (7.000 MB) și cât durează notarea pe procesor a unui model de 16 straturi (estimat din S216).
+  6. **Datele care intră odată cu mărirea — PROPUNERE, nu hotărâre:** un tabel cu grupele amestecului K-C1 (simbolurile pe grupă, din banc: en, wiki, web, cărți, ro_alt, cod, numere, conversație) și, separat, cât reprezintă textele **generate de model, moștenite** (TinyStories, `fabule_ro`, `cod_instruct`; nota centrului C-209, 23 dec 08:31: scoaterea lor o hotărăște Adrian la schimbarea de mărime). Propui 1–2 variante (de ex. „fără cele generate de model, golul umplut cu text W2 românesc deja pe disc”; „conversația de la 10 % la 15 % doar dacă K-C1 trece și N2 crește”), cu efectul socotit pe simboluri. **Amândouă brațele folosesc același amestec**, ca diferența să fie doar mărimea. Fără „da”-ul lui Adrian pe o variantă: amestecul K-C1 neschimbat. Nimic descărcat.
+  7. Un rând în `plan/de_la_executant.md`; commit + push. Supraveghetorul duce propunerea de date la Adrian.
+- **NU:** placa; nicio antrenare; nimic în `kronos/`, `module/`, `config/`, examen, paznic; nu schimbi pragurile.
+- raport: `docs/preinregistrari/2026-12-23_marire_16x768.md` (e și raportul)
+
+### S221 — C-210 G-1a: MĂRIREA 12 → 16 × 768 a modelului antrenat, pe procesor, FĂRĂ niciun pas de antrenare — rămân notele la fel?
+- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- tip: **procesor** (notări), placa neatinsă · fereastră: oricând în Windows, **după S222** · durată maximă: 4 h
+- aprobat de: supraveghetor, în granițe (granița 2: notări; granița 5: o unealtă nouă în `unelte/` cu teste, fără `kronos/` și examen). Direcția: Adrian, C-205 nota 10:40 (16 × 768 aprobat) și C-210 (probele de pârghie, „Da” 09:06); pragul G-1a e scris dinainte de centru în hub `studiu/2026-12-23_programul-x10/PROBE-1.md`.
+- ce faci:
+  1. `unelte/mareste_model.py`: din modelul de 12 × 768 face unul de 16 × 768 după regula Cyber-GPU (hub `integrare/cyber-gpu/C-210/nota-OS-Kronos_C-210_G1_marirea.md`): straturile noi **printre** cele vechi („Spread”), fiecare = copia stratului de dedesubt, cu ieșirea atenției (`out_proj` / echivalentul la noi, greutate + bias) și a doua liniară a MLP (greutate + bias) **la zero**; scrie harta „de unde vine fiecare strat”. Scrii singur codul (nu copiezi cod Cyber-GPU). Teste în `teste/`: pe 3 secvențe, ieșirile modelului mărit = ale celui vechi (|Δ| ≤ 1e-5 pe logit). Dacă modelul nu se poate face cu 16 straturi fără să atingi `kronos/`: te oprești, `oprit` + motivul, nimic schimbat.
+  2. Mărești modelul 1.9 de noapte (cel notat la S214) → `lucru/marire/S221_16x768_spread.pt` (+ `.kgr` dacă unealta de scriere existentă o face fără schimbări în `kronos/`), cu SHA-256.
+  3. Notezi pe procesor **ambele** (vechiul și mărit): cele cinci note 1.9 + EC-1 N1, N2, N4.
+  4. **Pragul G-1a (al centrului, neschimbat):** română și N1 diferă cu **cel mult 0,002**, iar N2 și N4 sunt **aceleași numere** → TRECE. Altfel: NU TRECE = greșeală în mărire; nu se antrenează nimic mărit.
+  5. Raport + un rând în `plan/de_la_executant.md`; `python -m pytest` trece; commit + push.
+- **NU:** placa; niciun pas de antrenare; nimic în `kronos/`, `module/`, `config/`, examen, paznic.
+- raport: `docs/rapoarte/2026-12-DD_HHMM_S221_G1a_marire.md`
+
+### S223 — C-210 A-1: „fotografia dinainte” — același Kronos cu lista scurtă din rezerva de date, fără ea și cu pasaje la întâmplare (pe procesor)
+- stare: **aprobat** (supraveghetor, 23 dec 2026 11:20)
+- tip: **procesor** (notări), placa neatinsă · fereastră: oricând în Windows, **după S221** (modelul K-C1 trebuie să fie notat întâi, S218) · durată maximă: 4 h
+- aprobat de: **Adrian (COMENZI.md C-210, „Da” 23 dec 09:06; nota centrului 09:13: „A-1 o faci acum, pe procesor, ca fotografie dinainte, și o repeți pe același fișier la fiecare model nou”)**; în granițe (granița 2). E-1 se amână (Adrian 09:11).
+- ce faci:
+  1. Copiezi din hub `studiu/2026-12-23_data-pool/proba3/intrebari.jsonl` în `lucru/a1/`; SHA-256 trebuie `a8fa3addba25ffbebcda499f5a14a3276e52a8bbd57ab4627828bd49fb915780`. Altfel `oprit`. **Material de examen: nu intră niciodată în antrenare.**
+  2. **Înainte de orice cifră**, scrii `docs/preinregistrari/2026-12-DD_a1_lista_scurta.md`: forma textului cu listă (cum pui pasajele înaintea întrebării, câte încap în 512 simboluri, primul obligatoriu, tăierea), aceeași formă pentru control; pragurile A-1a / A-1b din `PROBE-1.md` copiate fără schimbare; commit + push.
+  3. Trei variante pe cele 247 de întrebări: (0) fără listă, exact ca EC-1; (1) cu `lista`; (2) cu `control_intamplare`. Măsori (a) bpb pe răspuns (ca N1) și (b) cheia în răspunsul generat (regula N2). Pe **două modele**: K-C1 (după S218) și modelul 1.9 de noapte (S214).
+  4. **Pragurile (ale centrului, neschimbate):** A-1a: bpb pe răspuns scade cu ≥ 10 % la (1) față de (0) **și** față de (2). A-1b: cheia apare la ≥ 10 puncte procentuale mai multe întrebări la (1) decât la (0) **și** decât la (2). Paza: (0) nu se schimbă (același model).
+  5. O unealtă mică în `unelte/` (sau o opțiune la `examen_ec1.py` fără să schimbi manifestul), cu teste; `python -m pytest` trece; raport + un rând în `plan/de_la_executant.md`; commit + push.
+- **NU:** placa; nimic din `intrebari.jsonl` în date; nimic în `kronos/`, `module/`, `config/`, examenul păzit.
+- raport: `docs/rapoarte/2026-12-DD_HHMM_S223_A1_lista_scurta.md`
 
 ### S220 — K-C1: o COPIE obișnuită a bucății de conversație pentru centru (puntea nu citește legăturile tari)
 - **verificat (supraveghetor, 23 dec 2026 08:15):** octeții = sursa, suma = cea din S219 → „gata”, confirmat; centrul a pus fișierul pe stick și a pornit K-C1 la 05:32.

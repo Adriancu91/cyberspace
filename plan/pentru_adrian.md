@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 23 decembrie 2026, 11:20 — K-C1 s-a terminat bine; am pregătit mărirea la 16 × 768 pe care ai aprobat-o
+
+- **Prima antrenare de conversație (K-C1) s-a terminat normal în OS** (cele 5 ore întregi, fără erori). Pierderea la sfârșit e mai mică decât la noaptea 1.9 (1,74 față de 1,88), semn bun, dar verdictul îl dau notele: nota rulează acum, gata pe la 12:45. Le verific față de pragurile scrise ieri la trecerea de 14:15.
+- **Ai spus „da” la mărirea la 16 × 768 (10:40).** Am pus în coadă, doar pe procesor: **S222**, regula scrisă dinainte pentru comparația „mărit / nemărit, același timp de placă” (mărit câștigă doar dacă româna scade cu cel puțin 0,005), plus o propunere cu ce date se schimbă odată cu mărirea; **S221**, proba că mărirea nu strică nimic din ce a învățat Kronos (G-1).
+- **C-210:** am pus și **S223** (A-1): verificăm dacă Kronos se descurcă mai bine când primește în față câteva pasaje din rezerva de date. E doar o „fotografie dinainte”, pe procesor.
+- Propunerea de date (de exemplu scoaterea textelor scrise de alte modele) ți-o aduc când e gata; până atunci nu se schimbă nimic. Nicio problemă.
+- **Aștept de la tine:** nimic acum.
+
 ## 23 decembrie 2026, 08:20 — Prima antrenare de conversație (K-C1) rulează în OS
 
 - **Copia de fișier (S220) e gata și verificată:** executantul a făcut-o la 05:16, cu suma corectă; centrul a pus-o pe stick și **a pornit K-C1 la 05:34** în OS. La 05:57 mergea fără erori (pasul 9.818).
@@ -148,11 +156,4 @@
 - **Ce înseamnă:** și „sămânța” care picase la 2 ore trece la noapte, cu rezervă. Cele cinci încercări de noapte diferă între ele doar cu 0,0023, mult sub marja de 0,0062. Pragurile rămân cum sunt.
 - **Acum:** centrul a pornit la 01:35 calculatorul în OS doar ca să scoată pe stick modelul antrenat ieri în OS (gata la 01:57). După revenirea în Windows, Kronos îl notează și pe procesor (S209), ca verificare.
 - **N-am pus nimic nou în coadă:** S210 a fost antrenarea nopții, iar ziua placa e a probelor OS.
-- **Aștept de la tine:** nimic.
-## 20 decembrie 2026, 20:20 — Antrenarea de noapte din Windows merge bine; se termină pe la miezul nopții
-
-- **Acum rulează S210**, antrenarea de 5 ore din Windows. La 20:15 era la minutul 76 din 304, fără erori, cu placa la cel mult 62 °C. Antrenarea se termină pe la 00:03, apoi vin notele. Trece dacă nota la română e cel mult **1,2601** (mai mic = mai bine), prag scris dinainte.
-- **O mică abatere:** Kronos a pornit-o cu 42 de secunde înainte de ora 19:00 și a recunoscut-o singur. Nu schimbă nimic la rezultat, deci rularea rămâne bună dacă trece celelalte verificări.
-- **S209, verificarea din Windows, încă așteaptă:** modelul antrenat în OS nu a fost copiat din OS în dosarul lui Kronos. L-am cerut din nou centrului. Verdictul din OS („trece”) nu se schimbă.
-- **N-am pus nimic nou în coadă:** noaptea e deja ocupată de S210, iar ziua placa e a probelor OS. După S210, placa stă liberă până dimineața.
 - **Aștept de la tine:** nimic.
