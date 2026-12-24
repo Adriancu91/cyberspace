@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 07:30 — S228 e gata: brațul A (12 × 768, fără textele generate) e notat în Windows.** Româna a scăzut
+  mult, la 1,1440 (K-C1 1,2396; mai mic = mai bine), iar nota din OS se confirmă. Conversația ține (N1 0,2408, N2 50,
+  N4 153). Engleza simplă și fabulele au urcat mult (`examen_bpb` 1,509, `fabule` 0,844), fiindcă nu mai sunt în
+  antrenare — așteptat, dar mai mult decât ghiceam. Verdictul vine după brațul B. Nu ai nimic de hotărât.
+  Raport: `docs/rapoarte/2026-12-24_0730_S228_note_bratA.md`.
 - **24 dec 06:35 — S223 (A-1) e gata: lista scurtă ajută, dar nu pe ambele măsuri.** La K-C1, cu cele 3 pasaje
   din listă puse înaintea întrebării, răspunsul corect apare la 46,6 % din întrebări (fără nimic 26,7 %, cu pasaje la
   întâmplare 10,9 %) → A-1b trece; dar bpb pe răspuns crește cu 8,6 % în loc să scadă cu 10 % → A-1a nu trece. La 1.9

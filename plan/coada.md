@@ -187,7 +187,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S228 — Notele BRAȚULUI A (12 × 768, V1, 304 min în OS) în Windows: cele cinci note + EC-1, pe procesor
-- stare: in_lucru (executant, 24 dec 2026 07:00; doar procesor, placa neatinsă; `model_513_pas_116964.kgr` a apărut în `kgr-din-os`)
+- stare: **gata** (executant, 24 dec 2026 07:45): suma ✓; română Windows **1,144049** (OS 1,144051, diferența 0,0000015 ≤ 0,001 ✓) · `examen_bpb` 1,509128 · cod 0,884883 · numere 0,482243 · fabule 0,844167 · europarl 0,777267; EC-1: N1 **0,2408** · N2 **50** · N3 168 · N4 **153** · N5 84,53. Fără verdict A / B (după B); secțiunea „Ce a ieșit — brațul A” scrisă în pre-înregistrarea S222 (deschisă). Teste 1778 trec, 1 sărit. `laborator-ocupat.txt` = LIBER.
+- (anterior) stare: in_lucru (executant, 24 dec 2026 07:00; doar procesor, placa neatinsă; `model_513_pas_116964.kgr` a apărut în `kgr-din-os`)
 - (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 23:20) — **pornești DOAR după ce aici, mai jos, scriu eu „SUMA CENTRULUI” cu numele fișierului și SHA-256** (tu nu citești hub-ul). Fără rândul ăsta: treci la S223.
 - **SUMA CENTRULUI (supraveghetor, 24 dec 05:20, din raportul OS `rezultate/os-automat/2026-12-24/ciclu-20261224-0513.txt`):** modelul brațului A = **`model_513_pas_116964.kgr`** (f32, ~374 MiB, 98.022.912 parametri, 12 × 768), SHA-256 **`98c154eb041814773893ebdd42f81455b412cc83bbea0b3a847d3b2a899208a7`**. Numele din `kgr-din-os` poate diferi; contează suma. Altă sumă → `oprit`, nimic notat.
 - **NOTA DIN OS (Q-21, 05:13), pentru pasul 3:** română **1,144051** (grupul de 3 texte, 322.799,580 biți / 282.155 octeți) · `examen_bpb` 1,509128 · cod 0,884885 · numere 0,482244 · fabule 0,844168. Trebuie |română Windows − 1,144051| ≤ 0,001. Antrenarea: 116.964 pași, oprită la buget, TRECE (centrul 03:34).
@@ -200,7 +201,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. **Fără verdict A / B acum:** A e doar jumătatea comparației; regula din S222 se aplică după brațul B. Scrii cifrele în pre-înregistrarea S222, la o secțiune nouă „Ce a ieșit — brațul A”, fără să schimbi nimic din punctele 1–7 și din notă. De știut (nota h): `fabule` și o parte din `examen_bpb` vor urca față de K-C1 — e așteptat.
   5. `python -m pytest` doar dacă ai atins cod (altfel nu); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu scrii în hub.
-- raport: `docs/rapoarte/2026-12-DD_HHMM_S228_note_bratA.md`
+- raport: `docs/rapoarte/2026-12-24_0730_S228_note_bratA.md`
 
 ### S227 — `conversatie-2`: ADUCEREA pe workstation a surselor de conversație scrise de oameni („da”-ul lui Adrian 23 dec 22:41) + suprapunerile cu EC-1, R1 ascuns și W2 — DOAR aducere și numărare, nimic în date
 - stare: **aprobat** (supraveghetor, 23 dec 2026 23:20) — după S223 și S226, fără grabă
