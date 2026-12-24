@@ -88,3 +88,38 @@ toate 247 (și răspunsul la fel), modelul are aceeași sumă înainte și după
 
 Deci ghicesc: la K-C1 **A-1a și A-1b TREC**; la 1.9 (fără antrenare de conversație) **A-1a trece la limită, A-1b nu**.
 Durată estimată: ~40–60 min pe model pe procesor (cele două modele în paralel).
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-24 06:30, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Proba A-1 e o notare, nu un experiment: cifrele sunt în `lucru/a1/kc1.json` și `lucru/a1/k19.json`, rulate prin cascadă
+06:04:35–06:25:40, cod 0, pe procesor.)
+
+| model | (0) bpb | (1) bpb | (2) bpb | (0) cheie | (1) cheie | (2) cheie |
+|---|---|---|---|---|---|---|
+| K-C1 | 0,4434 | 0,4815 | 0,5970 | 26,7 % (66) | 46,6 % (115) | 10,9 % (27) |
+| 1.9 de noapte | 1,1391 | 0,7177 | 1,1718 | 0,4 % (1) | 6,1 % (15) | 0,0 % (0) |
+
+Pasaje încăpute: 3 din 3 la toate 247, la (1) și (2), pe ambele modele; primul pasaj n-a fost tăiat niciodată.
+Paza: promptul și răspunsul (0) = EC-1 la caracter (0 lipsă, 0 diferite), (0) refăcut pe primele 20 identic, SHA-256 model
+înainte = după (K-C1 `5edfe311…2995c`, 1.9 `55769866…13256`), manifestul EC-1 neschimbat.
+
+## Verdictul
+
+Strict după pragurile de mai sus:
+
+- **K-C1: A-1a NU TRECE, A-1b TRECE.** bpb la (1) față de (0): **−8,6 %** (urcă, nu scade; prag ≥ +10 %); față de (2):
+  +19,4 %. Cheia: +19,8 puncte față de (0) și +35,6 față de (2) (prag ≥ 10 la amândouă).
+- **1.9 de noapte: A-1a TRECE, A-1b NU TRECE.** bpb scade cu 37,0 % față de (0) și 38,8 % față de (2). Cheia: +5,7
+  puncte față de (0) și +6,1 față de (2) (prag 10).
+- **Paza:** trece pe ambele modele (verdictele sunt valide).
+
+Ghicitul meu a fost greșit la K-C1 pe A-1a (ghicisem 0,33 la (1); a ieșit 0,48) și la 1.9 pe A-1a (ghicisem „la limită”;
+a trecut larg). Informativ (fără schimbarea pragului): la K-C1, pe cele 202 cu pasajul bun în listă bpb scade doar 4,6 %
+(0,4448 → 0,4244) și cheia urcă 30,2 % → 55,4 %; pe cele 45 fără pasajul bun bpb urcă mult (0,436 → 0,793) și cheia scade
+(11,1 % → 6,7 %).

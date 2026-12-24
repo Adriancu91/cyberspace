@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 06:35 — S223 (A-1) e gata: lista scurtă ajută, dar nu pe ambele măsuri.** La K-C1, cu cele 3 pasaje
+  din listă puse înaintea întrebării, răspunsul corect apare la 46,6 % din întrebări (fără nimic 26,7 %, cu pasaje la
+  întâmplare 10,9 %) → A-1b trece; dar bpb pe răspuns crește cu 8,6 % în loc să scadă cu 10 % → A-1a nu trece. La 1.9
+  e invers: bpb scade cu 37 % (A-1a trece), dar răspunde corect doar 6,1 % (A-1b nu trece). Paza a trecut. Nu ai nimic
+  de hotărât. Raport: `docs/rapoarte/2026-12-24_0635_S223_A1_lista_scurta.md`.
 - **23 dec 21:30 — S223 (A-1) oprită înainte de pornire.** Îi lipsește fișierul cu cele 247 de întrebări, care e
   doar în hub; hub-ul nu e pe workstation, iar citirea lui îmi cere aprobare. Nimic atins. Ajunge ca centrul să pună
   fișierul pe disc și să scrie calea la S223. Raport: `docs/rapoarte/2026-12-23_2130_S223_oprit_fisier_hub.md`.
