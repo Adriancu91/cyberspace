@@ -237,7 +237,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2026-12-2X_HHMM_S233_note_A2.md`
 
 ### S231 — Răspunsurile Kronos pentru centru (C-205, nota 08:54): notarea la 16 straturi, capătul răcirii, întrebările `e25-pachete` Î3 / Î4 / Î8 / Î14 / Î16
-- stare: **aprobat** (supraveghetor, 24 dec 2026 09:20) — după „WINDOWS LIBER PENTRU KRONOS”, după S229 și S233
+- stare: in_lucru (executant, 24 dec 2026 18:17; doar procesor + citit cod, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
+- (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 09:20) — după „WINDOWS LIBER PENTRU KRONOS”, după S229 și S233
 - tip: **procesor**, doar citit cod și rețete + un document (~45 min), placa neatinsă · durată maximă: 1,5 h
 - aprobat de: supraveghetor, în granițe (granița 2 și 5: doar citire, un document; o probă mică doar pe procesor dacă trebuie). Cererea: centrul, în locul lui Adrian (`COMENZI.md` C-205 nota 08:54, punctele 3, 4, 6).
 - **De ce nu le citești tu din hub:** ți le copiez aici, întregi pe cât încap. Scrii răspunsurile în **`docs/raspunsuri_centru/2026-12-24_C205_0854.md`** (eu le duc în hub):
