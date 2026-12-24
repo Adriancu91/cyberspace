@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 17:45 — S236 e gata: A2 e închisă ca nevalidă, iar lotul la care a căzut arată obișnuit.** Regula reluării
+  (scrisă de supraveghetor la 16:20) e copiată neschimbat în regulile nopții A2, iar acolo scrie acum: A2 nevalidă, fără
+  verdict (a căzut de două ori la același pas). Cele 24 de bucăți de text de la pasul căderii seamănă cu 24 alese la
+  întâmplare: nimic repetat, nimic ieșit din comun. Testele trec (1799 / 1 sărit). Nu ai nimic de hotărât.
+  Raportul: `docs/rapoarte/2026-12-24_1735_S236_caderea_A2.md`.
 - **24 dec 09:32 — S229 e gata: „memoria numărată” ajută — după pragurile centrului, „merită legat”.** Un tabel care
   numără ce simbol urmează după ultimele 1–4 simboluri, din textul citit de model, amestecat 7 % cu modelul: româna
   1,144049 → **1,109182 (−3,05 %)**, conversația (N1) 0,2408 → **0,2174** (mai bună). Ajută și pe text nevăzut (−2,7 %);

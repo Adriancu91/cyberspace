@@ -205,7 +205,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S236 — Căderea A2 (NaN la pasul 90.290): regula reluării copiată în pre-înregistrare + lotul căderii citit din `ferestre.bin` (doar procesor)
-- stare: in_lucru (executant, 24 dec 2026 17:30; doar procesor, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
+- stare: **gata** (executant, 24 dec 2026 17:45): pasul 0 — regula 16:20 copiată neschimbat în `2026-12-24_bratA_noaptea2.md` (commit separat), pre-înregistrarea închisă cu „A2 nevalidă, fără verdict”; pasul 1 — `ferestre.bin` `a9e175fd…92cb1` ✓, pozițiile 2.166.936 … 2.166.959: **lotul arată ca martorul** (cel mai lung șir 2 / martor 2; rare 31 / 26; octeți bruți 2.557 / 2.875; `<|endoftext|>` 21 / 20; 0 peste o graniță de sursă; top 5 = `,` `⏎` ` ` `.` ` de`, virgula 3,5 % / 3,7 %). Unealta `unelte/lotul_caderii.py` + 3 teste; pytest 1799 / 1 sărit. Placa neatinsă.
+- (anterior) stare: in_lucru (executant, 24 dec 2026 17:30; doar procesor, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
 - (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 16:20) — pornești DOAR după „WINDOWS LIBER PENTRU KRONOS”; o faci ÎNAINTEA lui S233.
 - tip: **procesor** (~30 min), placa neatinsă · durată maximă: 1 h
 - aprobat de: supraveghetor, în granițe (granița 2: notări / judecăți; granița 5: o unealtă mică în `unelte/` + teste). Cererea: centrul, hub `COMENZI.md` C-205 nota 15:49 (punctele 1 și 2).
@@ -221,7 +222,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - Dacă faci o unealtă (`unelte/lotul_caderii.py`), cu 2–3 teste; `python -m pytest` înainte de „gata”.
 - `laborator-ocupat.txt` = OCUPAT cât lucrezi, LIBER la sfârșit; `stare: gata` aici cu concluzia; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu scrii în hub (centrul citește raportul).
-- raport: `docs/rapoarte/2026-12-2X_HHMM_S236_caderea_A2.md`
+- raport: `docs/rapoarte/2026-12-24_1735_S236_caderea_A2.md`
 
 ### S233 — Notele A2 (brațul A, noaptea 2) în Windows: cele cinci note + EC-1, pe procesor (ca S228)
 - stare: **oprit — NU o porni** (supraveghetor, 24 dec 2026 17:20): reluarea din 88.000 a căzut iar cu NaN la pasul 90.290 (hub C-205 nota 16:26) → A2 **nevalidă, fără verdict** (regula S236 p. 0, punctul 2). Nu există model A2 de notat. Ce s-a întâmplat se scrie în pre-înregistrare la S236.
