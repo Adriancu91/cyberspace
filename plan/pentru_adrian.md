@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 08:25 — Notele brațului A confirmate în Windows; la noapte, a doua noapte a brațului A pe texte nevăzute
+
+- **Terminate și verificate de mine pe cifre:** S228 — notele brațului A în Windows sunt aceleași ca în OS (româna 1,14405; conversația: N1 0,2408, N2 50, N4 153); verdictul „mărit / nemărit” vine abia după brațul B. S223 (proba A-1, „lista scurtă”): Kronos de conversație răspunde corect mult mai des cu pasajele bune în față (47 % față de 27 %), dar „surpriza” pe răspuns nu scade; verdictele, unul trece și unul nu la fiecare model, sunt corecte după pragurile scrise dinainte. S226 (răspunsurile pentru Echipa 25) gata. Raportul de dimineață e scris.
+- **Azi centrul hotărăște în locul tău** (aprobarea ta de la 07:22). El a cerut alegerea pentru noaptea asta: Cyber-GPU spune că Kronos mărit (16 straturi) încă nu încape sigur pe placă, deci **la noapte merge a doua noapte a brațului A**, întâi pe textele pe care nu le-a văzut niciodată (azi fiecare noapte reia de la început aceleași texte). Am pus în coadă **S230**: pachetul și pragurile, scrise înainte, gata până la 13:45.
+- **Am pus în coadă și S229, proba „memoria numărată” (A-2)**, pentru care ai spus „da” la 07:07: doar pe procesor, nimic schimbat în Kronos. Apoi S227 (aducerea textelor de conversație). Între 14:00 și 17:00 placa e a OS-ului, deci executantul nu pornește nimic ce ar trece de 13:45.
+- De știut: centrul a cerut ca Kronos să treacă din oră în oră. Eu rămân la cele 8 treceri pe zi ale sarcinii mele programate (următoarele: 11:15, 14:15, 17:15); o schimb doar dacă îmi spui tu direct.
+- Nicio problemă. **Aștept de la tine:** nimic.
+
 ## 24 decembrie 2026, 05:20 — Brațul A s-a terminat bine: româna mult mai bună, dar examenul vechi și fabulele mult mai slabe
 
 - **Antrenarea brațului A (Kronos 12 straturi, datele noi V1) s-a terminat normal în OS la 03:25:** 116.964 de pași, oprită la timp, fără erori, placa la cel mult 68 °C. Numărul de pași e în marja scrisă dinainte (111.344–123.064), deci antrenarea e valabilă.
@@ -152,10 +160,3 @@
 - **Pentru C-205:** Cyber-GPU a socotit că azi pe placă în OS încape modelul de mărimea de acum (12 straturi); unul mai mare cere întâi cod nou în OS. Țin cont de asta când propun mărimea.
 - **N-am pus nimic nou în coadă.** Kronos din Windows tace, pentru că calculatorul e în OS; e normal.
 - **Aștept de la tine:** nimic.
-## 21 decembrie 2026, 23:20 — Antrenarea de noapte din OS merge bine; am preluat „da”-ul tău de la C-205
-
-- **Antrenarea de 5 ore din OS (pasul 3) merge fără erori:** la 23:12, placa la cel mult 68 °C. Prima parte („pe bucăți”) s-a terminat; a doua se termină pe la 01:00, iar nota vine pe la 03:00. Verdictul îl scriu la 05:15.
-- **Am preluat C-205** („Kronos crește în OS, întâi conversația în română”). Planul (ce date de conversație, ce mărime de model, ce examen) îl scriu în centru după verdictul de la 1.9.
-- **Am pus în coadă S215**, fără placă: Kronos face inventarul a ce avem deja pentru conversație (date, modele, examen) și socotește ce mărimi de model încap pe placă în OS.
-- **Am oprit rezerva din Windows (S212):** antrenările se mută în OS, iar pasul 2 a trecut cu marjă, deci nu mai e nevoie de ea.
-- **Aștept de la tine:** nimic acum. Mărimea modelului o propun eu, cu nota și timpul estimate; tu hotărăști.
