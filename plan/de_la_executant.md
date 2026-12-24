@@ -2,6 +2,14 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 18:45 — S231 e gata: răspunsurile pentru centru sunt scrise.** Pe scurt: unealta de note citește și
+  modelul mare (16 straturi); răcirea nopții coboară rata până la 0; câmpurile de ceas din rețetă sunt în secunde.
+  Am găsit două lucruri pe care echipa le credea altfel: titlurile ținute deoparte nu se potrivesc „exact”, ci fără
+  diacritice și fără majuscule; iar două examene de conversație lipsesc din listele vechi de texte de ferit. Codul
+  `note_r4` al echipei nu e la noi, așa că l-am judecat doar din ce avem. Propuneri mici (doar dacă vor centrul / echipa):
+  la `note_r4` (c) `casefold()` sau bucăți tăiate la un spațiu; la `--biti` de hotărât oprire vs. sărirea itemului prea
+  lung. Nu ai nimic de hotărât. Documentul: `docs/raspunsuri_centru/2026-12-24_C205_0854.md`;
+  raportul: `docs/rapoarte/2026-12-24_1834_S231_raspunsuri_centru.md`.
 - **24 dec 17:45 — S236 e gata: A2 e închisă ca nevalidă, iar lotul la care a căzut arată obișnuit.** Regula reluării
   (scrisă de supraveghetor la 16:20) e copiată neschimbat în regulile nopții A2, iar acolo scrie acum: A2 nevalidă, fără
   verdict (a căzut de două ori la același pas). Cele 24 de bucăți de text de la pasul căderii seamănă cu 24 alese la
