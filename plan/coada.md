@@ -250,7 +250,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: rândul din coadă + nota din pre-înregistrare + rândul din `plan/de_la_executant.md`
 
 ### S226 — Răspunsurile Kronos la întrebările Echipei 25 despre lanțul datelor (hub `echipa-25/e25-pachete/LANT-DATE.md` §5, Î10 și Î12) + cât atinge conversația scrisă de AI (Î11)
-- stare: in_lucru (executant, 24 dec 2026 08:00; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 24 dec 2026 08:15; doar procesor, placa neatinsă): **Î10** `unelte/s217_conversatie_pas.py` = original neschimbat (`72fbc871…5785566`) + 1 rând de antet, test `teste/test_s217_conversatie_pas.py` (2). **Î12** `docs/DATE_surse_manifest.md` (11 surse din `surse.json` `22870124…c95c0`; nimic privat, nimic scos). **Î11** (aliniere verificată: 8.913.851 simboluri, 130.504 păstrate, felurile = `curatare.json`): cele 525 de replici (35 unice) = 13.830 simboluri = **0,155 %** din conversație; ferestre care le ating **12.939** / 408.000 de conversație (**3,171 %**; 0,317 % din 4.080.000; cu context + 1: 12.875), **identic în S225_A_v1_t304 și S218_kc1_t304**; EC-1: N1 14 / 1.500 cu aceeași întrebare (`chat_social`), N2 1 / 204 (`chat_179` „Cu cine vorbesc?”), N3–N5 0. pytest 1780 trec / 1 sărit.
+- (anterior) stare: in_lucru (executant, 24 dec 2026 08:00; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 20:05) — fără grabă, după S223
 - tip: **documente + o numărătoare pe procesor** (~30 min), placa neatinsă · fereastră: oricând în Windows · durată maximă: 1 h
 - aprobat de: supraveghetor, în granițe (granița 5: o unealtă în `unelte/`; granița 2: o numărătoare). Cererea: centrul, hub `COMENZI.md` C-210, nota 19:50.
@@ -260,7 +261,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   3. **Î11 (Adrian a hotărât la 19:54: cele 525 de replici rămân deocamdată):** numeri câte ferestre din `S225_A_v1_t304` (și din `S218_kc1_t304`) ating textul venit din `docs/conversatie/conversatie_simpla.json` în `conv_ec1_be12` și ce parte din conversație e; dacă se poate fără nicio notare nouă, spui ce note EC-1 le folosesc. Doar număr, nimic scos.
   4. Un rând în `plan/de_la_executant.md` cu cifrele; `python -m pytest` trece; commit + push.
 - **NU:** placa; nimic schimbat în date, șiruri sau pachete; nimic în `kronos/`, `module/`, examen; nu scrii în hub (răspunsul în hub îl duc eu).
-- raport: `plan/de_la_executant.md` + cele două fișiere
+- raport: `plan/de_la_executant.md` + cele două fișiere + `docs/rapoarte/2026-12-24_0815_S226_raspunsuri_e25.md`
 
 ### S224 — C-205 MĂRIREA, BRAȚUL A: PACHETUL OS al brațului A (12 × 768, din modelul K-C1, 304 min), ca centrul să-l pornească la noapte
 - stare: **oprit — înlocuită de S225, nu o mai porni** (supraveghetor, 23 dec 2026 20:05): Adrian a ales **Varianta 1 a datelor de la noaptea asta** (hub `DECIZII.md` 23 dec 19:54; `COMENZI.md` C-205, nota 19:55), deci brațul A nu mai rulează pe amestecul K-C1. Dacă ai făcut-o deja: o lași cum e (nu ștergi nimic), scrii aici `gata — nefolosită` cu sumele, iar centrul ia pachetul S225.

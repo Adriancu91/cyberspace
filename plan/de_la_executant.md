@@ -2,6 +2,14 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 08:15 — S226 e gata: răspunsurile pentru Echipa 25 (Î10, Î11, Î12).** Î10: unealta care a făcut
+  conversația curată e acum în Git, neschimbată (`unelte/s217_conversatie_pas.py`, suma originalului `72fbc871…5785566`).
+  Î12: lista surselor de date, cu adrese, revizii, mărimi, sume și licențe: `docs/DATE_surse_manifest.md` (11 surse,
+  nimic privat în ele). Î11: cele 525 de replici scrise de AI („Cum te numești?” etc.) sunt doar **0,16 %** din simbolurile
+  conversației; le ating **12.939** ferestre din 4.080.000 (**3,17 %** din cele 408.000 de conversație), la fel în S225 și
+  S218. Dintre note, doar N1 (14 din cele 1.500, salutări / „cine ești”) și N2 (1 din 204, „Cu cine vorbesc?”) au aceleași
+  întrebări; N3–N5 deloc. Testele trec (1780 / 1 sărit). Nu ai nimic de hotărât.
+  Raport: `docs/rapoarte/2026-12-24_0815_S226_raspunsuri_e25.md`.
 - **24 dec 07:30 — S228 e gata: brațul A (12 × 768, fără textele generate) e notat în Windows.** Româna a scăzut
   mult, la 1,1440 (K-C1 1,2396; mai mic = mai bine), iar nota din OS se confirmă. Conversația ține (N1 0,2408, N2 50,
   N4 153). Engleza simplă și fabulele au urcat mult (`examen_bpb` 1,509, `fabule` 0,844), fiindcă nu mai sunt în
