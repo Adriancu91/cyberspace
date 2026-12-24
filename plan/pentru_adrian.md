@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 12:20 — A doua noapte a brațului A rulează acum în OS (de la 11:54)
+
+- **Rulează:** a doua „noapte” a lui Kronos (brațul A, 12 straturi), pornită de centru în OS la **11:54**, pe textele pe care nu le-a văzut niciodată întâi. Placa e la ~66 °C, fără erori. Se termină pe la **17:00**, notele în OS până pe la 18:45, iar calculatorul revine la Kronos în Windows pe la **19:15**.
+- O probă a altui proiect (M-1, de la Cyber-GPU) a fost oprită de ceas azi dimineață, fără rezultat; centrul a amânat celelalte probe ca să nu pună în pericol antrenarea lui Kronos. Nu ne afectează.
+- **Regula după care judecăm brațul mărit (16 straturi) față de noaptea asta e deja scrisă** (de la 10:20), înainte de orice cifră, cum a cerut centrul.
+- **Diseară, după 19:15**, executantul face pe procesor: notele nopții de azi, răspunsurile pentru centru, apoi pachetul brațului mărit (ținta: noaptea 25 → 26).
+- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
+
 ## 24 decembrie 2026, 10:20 — Proba „memoria numărată” a ieșit foarte bine; azi totul s-a mutat cu ~3 ore mai devreme
 
 - **Terminat și verificat de mine pe cifre:** S229, proba ta „memoria numărată” (un tabel care ține minte ce cuvânt urmează, pus lângă Kronos). Nota la română s-a îmbunătățit cu **3,05 %** (1,1440 → 1,1092; pragul pentru „merită legat” era 2 %), iar conversația s-a îmbunătățit și ea (0,2408 → 0,2174). Verdictul: **„merită legat”**. Ajută și pe textele nevăzute (−2,7 %), nu doar pe cele repetate; la cifre strică foarte puțin (+0,2 %). **Legarea în Kronos e hotărârea ta**, fără grabă; centrul ți-o spune diseară.
@@ -152,12 +160,3 @@
 - **Am pus în coadă, doar pe procesor:** **S216**, examenul conversației, scris și fixat înainte de antrenare (notat automat, fără alt AI, plus 20 de răspunsuri pentru tine). Apoi **S217**: datele de conversație curățate de întrebările examenului, gata pentru OS. Prima antrenare de conversație în OS o propun după ele, cu pragurile scrise dinainte.
 - Raportul de dimineață de azi lipsește pentru că noaptea calculatorul a fost în OS. Nu e o defecțiune, iar testele au rulat la 10:45.
 - **Aștept de la tine:** nimic. Dacă vrei să începem direct cu un model mai mare, spune-mi.
-
-## 22 decembrie 2026, 08:20 — Calculatorul e înapoi în Windows; Kronos face inventarul pentru conversația în română
-
-- **Calculatorul a revenit în Windows** la ~07:31, după ce proba 1.9 din OS s-a încheiat cu bine. Kronos a pornit imediat (07:45) prima lui sarcină: **S215**, inventarul (ce date de conversație în română avem, ce modele, ce examen și ce mărimi de model încap pe placă în OS). Lucrează doar pe procesor, ~1 oră. Placa e liberă și rece (347 MB, 33 °C).
-- **Raportul de dimineață încă lipsește, și e normal:** calculatorul a stat în OS toată noaptea, iar Kronos îl scrie după S215. Nu e o defecțiune.
-- **Notarea în Windows a celor două modele din OS (S213, S214) așteaptă** ca centrul să le aducă de pe discul OS-ului; numele și sumele lor sunt deja scrise în coadă.
-- **N-am pus nimic nou în coadă.** Placa nu mai lucrează pentru Kronos în Windows (antrenările se mută în OS, după „da”-ul tău de la C-205). Planul mărimii modelului ți-l propun după inventar.
-- **Aștept de la tine:** nimic.
-
