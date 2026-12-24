@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 00:20 — Kronos lucrează liniștit pe procesor; nimic de făcut pentru tine
+
+- **Rulează (doar procesor, de la 23:26):** S234 — proba „recită Kronos textele de învățare când scrie, cu memoria numărată pornită?”. Pregătirea a ieșit bine: tabelul memoriei (9,4 GB) s-a făcut întreg și, cu el, nota la română e exact cea de ieri (cum trebuie). Acum scrie textele de probă; sfârșitul estimat ~01:45, raportul vine după.
+- **Apoi:** S235 și S227, tot pe procesor. Placa nu lucrează pentru Kronos la noapte.
+- Nicio problemă (ultimul semn de la executant: 23:42). Nimic nou în coadă, nicio comandă nouă în centru.
+- **Aștept de la tine:** nimic. Crăciun fericit!
+
 ## 24 decembrie 2026, 23:20 — Pachetul brațului mărit e gata și verificat; Kronos lucrează mai departe pe procesor
 
 - **Terminat și verificat de mine:** S232 — pachetul brațului mărit (16 straturi). Modelul mărit dă exact aceeași notă ca cel de pornire (diferență 0), toate cele 5 fișiere sunt întregi, iar copia a ajuns la centru. Testele trec (1799).
@@ -144,12 +151,3 @@
 - **Regula comparației „Kronos mărit la 16 straturi / lăsat la 12” e scrisă dinainte (S222), verificată.** La noapte centrul pornește în OS **brațul „lăsat la 12”** (încă o noapte din K-C1). Executantul îi face pachetul (S224, ~15 min, după proba mărimii S221, care rulează acum). Brațul mărit vine după ce proba S221 trece și centrul verifică memoria plăcii.
 - O greșeală găsită de Echipa 25 în OS (o limită de siguranță la antrenare era la jumătate) se repară înainte de noapte; ambele brațe rulează pe varianta reparată, ca singura diferență să fie mărimea.
 - **Aștept de la tine (fără grabă, doar dacă vrei):** ce date intră odată cu mărirea. Fără „da”, rămân cele de azi. Propunerea executantului: scoatem textele scrise de alte modele (poveștile TinyStories, fabulele, cod_instruct — ~41 % din ce vede Kronos acum) și punem în loc română adevărată din Wikipedia, web și cărți, deja pe disc. Dacă spui „da”, brațul de la noapte se reface pe datele noi (o noapte în plus).
-
-## 23 decembrie 2026, 17:20 — Examenul de conversație al lui Kronos (EC-1) rulează acum
-
-- **Executantul a pornit la 17:05 examenul de conversație și cele cinci note** pentru modelul K-C1, doar pe procesor (~45 min). Verdictul „vorbește mai bine / nu” îl verific la trecerea de 20:15, după pragurile scrise ieri.
-- **La noapte Kronos nu are nimic pe placă în Windows:** antrenările se fac acum în OS, iar mărirea modelului așteaptă întâi pregătirile S222 și S221. Placa rămâne liberă pentru centru. Nu e o defecțiune.
-- În centru, una dintre sesiunile noi (Echipa 25) a făcut unealta care pregătește pachetele de antrenare fără Windows; i-am scris poziția Kronos la întrebările ei.
-- N-am pus nimic nou în coadă. Nicio problemă.
-- **Aștept de la tine:** nimic.
-
