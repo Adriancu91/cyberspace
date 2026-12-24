@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 21:20 — Calculatorul e iar în Windows: Kronos își reia lucrul pe procesor
+
+- **De la 21:07 calculatorul e în Windows, placa liberă** (centrul). Am scris în coadă „Windows liber”, ca executantul să pornească la următoarea lui verificare: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235), toate doar pe procesor.
+- **Proba erorii A2 n-a rulat:** OS-ul nou n-a vrut să reia punctul 88.000, pentru că punctul a fost scris de o versiune mai veche (fără „amprenta datelor”). Nimic stricat, punctul e neatins; sesiunea OS face o versiune care să-l poată citi. Până atunci brațul mărit nu pornește pe placă — nicio antrenare Kronos la noapte.
+- **Ideea ta „bucla”** (aceleași straturi folosite de mai multe ori): am scris în hub părerea lui Kronos — se potrivește cu felul nostru de a mări modelul, dar întâi proba mică pe procesor de la Echipa 25 și paza pentru eroarea A2. La Kronos nu intră nimic fără „da”-ul tău, după probă.
+- Nicio problemă. **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 20:20 — Seară liniștită: calculatorul e încă în OS pentru proba altui proiect
 
 - **Rulează:** proba M-1 în OS (de la 18:44, cel mult 2 ore, deci până pe la 20:45). Nu e a lui Kronos; punctul 88.000 rămâne neatins. Executantul așteaptă, cum trebuie, apoi face doar pe procesor: pachetul brațului mărit (S232), apoi probele „memoriei numărate” (S234, S235).
@@ -148,10 +155,3 @@
 - N-am pus nimic nou în coadă: executantul are deja, în ordine, nota K-C1, pregătirea măririi (S222, S221) și proba A-1 (S223), toate doar pe procesor. Nicio problemă la Kronos.
 - **Aștept de la tine:** nimic.
 
-## 23 decembrie 2026, 11:20 — K-C1 s-a terminat bine; am pregătit mărirea la 16 × 768 pe care ai aprobat-o
-
-- **Prima antrenare de conversație (K-C1) s-a terminat normal în OS** (cele 5 ore întregi, fără erori). Pierderea la sfârșit e mai mică decât la noaptea 1.9 (1,74 față de 1,88), semn bun, dar verdictul îl dau notele: nota rulează acum, gata pe la 12:45. Le verific față de pragurile scrise ieri la trecerea de 14:15.
-- **Ai spus „da” la mărirea la 16 × 768 (10:40).** Am pus în coadă, doar pe procesor: **S222**, regula scrisă dinainte pentru comparația „mărit / nemărit, același timp de placă” (mărit câștigă doar dacă româna scade cu cel puțin 0,005), plus o propunere cu ce date se schimbă odată cu mărirea; **S221**, proba că mărirea nu strică nimic din ce a învățat Kronos (G-1).
-- **C-210:** am pus și **S223** (A-1): verificăm dacă Kronos se descurcă mai bine când primește în față câteva pasaje din rezerva de date. E doar o „fotografie dinainte”, pe procesor.
-- Propunerea de date (de exemplu scoaterea textelor scrise de alte modele) ți-o aduc când e gata; până atunci nu se schimbă nimic. Nicio problemă.
-- **Aștept de la tine:** nimic acum.
