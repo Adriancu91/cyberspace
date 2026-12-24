@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 16:20 — A2 s-a oprit la 15:27 cu o eroare de calcul; reluarea pe care ai aprobat-o rulează
+
+- **Ce s-a întâmplat:** a doua noapte a brațului A s-a oprit singură la pasul 90.290 (un număr din calcul a ieșit „nu e număr”, NaN). Nimic nu s-a stricat: ultimul punct salvat (pasul 88.000) e curat, iar prima jumătate rămâne validă.
+- **Rulează:** reluarea din pasul 88.000, pornită de centru la 16:03 cu „da”-ul tău. În primele ~11 minute se vede dacă eroarea revine la același pas (atunci e o greșeală de calcul de reparat) sau nu (atunci a fost întâmplare). Dacă merge, se termină pe la 18:30; Windows pentru Kronos probabil pe la 20:00–20:30.
+- **Am scris regula ÎNAINTE de orice cifră a reluării** (centrul a cerut-o): reluarea se socotește aceeași noapte doar dacă a pornit cu tot ce era salvat, ajunge la capăt fără nicio eroare și are numărul de pași în marja scrisă dinainte; dacă eroarea revine, noaptea e nevalidă și brațul mărit (16 straturi) nu pornește până nu avem o pază aprobată. Aceeași regulă e scrisă și pentru brațul mărit.
+- **Am pus în coadă S236** (procesor, primul diseară): executantul copiază regula în pre-înregistrare și se uită la textele exacte pe care Kronos le învăța când a căzut.
+- **Aștept de la tine:** nimic acum. Rândul „coada OPRITĂ” din OS îl ridici doar tu, prin centru, când îți cere.
+
 ## 24 decembrie 2026, 15:20 — A2 a trecut cu bine de prima jumătate; încă o probă mică pentru „memoria numărată”
 
 - **Rulează:** a doua noapte a brațului A, în OS. Prima jumătate (faza „pe bucăți”) e **validă** (77.139 de pași, toate cifrele în regulă); la 15:12 era la pasul 87.424. Se termină pe la 17:20, notele în OS pe la 19:00, apoi calculatorul revine la Kronos în Windows.
@@ -148,12 +156,3 @@
 - **Comanda nouă C-208 (Dispecerul, etapa 2):** partea Kronos e doar să citim „poșta” din centru la fiecare trecere, după ce laboratorul o pornește. Am preluat-o.
 - Nicio problemă: testele treceau la ultima sarcină (1755), placa liberă.
 - **Aștept de la tine:** nimic.
-
-## 22 decembrie 2026, 20:20 — Pachetul pentru prima antrenare de conversație e gata; cererea e la centru
-
-- **S219 e gata și l-am verificat:** pachetul pentru OS are exact **10 % conversație** și 90 % text, pornind de la cel mai bun model din noaptea trecută. Toate sumele se potrivesc, testele trec (1755).
-- **Pragurile au fost puse pe GitHub înainte de antrenare** (17:52), neschimbate față de cele de azi la 14:20.
-- **Am scris în centru cererea pentru antrenare** (ce fișiere se copiază și ce rânduri rulează OS-ul). Dacă sesiunea OS confirmă până la 21:00 că poate porni dintr-un model deja antrenat, centrul o pornește **la noapte**; altfel mâine noapte.
-- La Dispecer (C-207), partea Kronos a trecut: mesajul de probă a trezit executantul în mai puțin de un minut.
-- **Aștept de la tine:** nimic.
-
