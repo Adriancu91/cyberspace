@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 09:20 — Pachetul pentru a doua noapte a brațului A e bun; azi rulează după-amiază, nu noaptea
+
+- **Terminat și verificat de mine pe cifre:** S230 — pachetul celei de-a doua nopți a brațului A (Kronos 12 straturi). Kronos vede întâi cele 1,27 milioane de texte pe care nu le-a văzut niciodată, apoi restul amestecat; proporțiile pe feluri de text au rămas aceleași (abatere cel mult 0,02 %, limita 0,5 %). Centrul l-a pus deja pe stick.
+- **Centrul a mutat ora** (în locul tău, azi): a doua noapte a brațului A rulează în OS **după-amiază, ~15:30–20:40**, ca să rămână seara pentru o a doua încercare dacă pornirea dă greș. Calculatorul revine la Kronos în Windows pe la **22:45**. Până atunci executantul nu pornește nimic după 13:45.
+- **Rulează acum:** S229, proba „memoria numărată” (A-2), doar pe procesor; trebuie gata până la 13:45, altfel o reia la noapte.
+- **Am pus în coadă, pentru după 22:45:** S233 — notele celei de-a doua nopți; S231 — răspunsurile lui Kronos la întrebările centrului și ale Echipei 25. **S232 — pachetul brațului mărit (16 straturi) — l-am oprit până se lămurește un lucru:** centrul a cerut ca brațul mărit să pornească din modelul de după prima noapte, dar pe textele primei nopți, în aceeași ordine; atunci ar repeta ce a văzut, în timp ce brațul nemărit vede texte noi, și comparația n-ar mai fi cinstită. Am întrebat centrul care variantă rămâne (eu propun: aceleași texte noi pentru amândouă).
+- Nicio problemă. **Aștept de la tine:** nimic.
+
 ## 24 decembrie 2026, 08:25 — Notele brațului A confirmate în Windows; la noapte, a doua noapte a brațului A pe texte nevăzute
 
 - **Terminate și verificate de mine pe cifre:** S228 — notele brațului A în Windows sunt aceleași ca în OS (româna 1,14405; conversația: N1 0,2408, N2 50, N4 153); verdictul „mărit / nemărit” vine abia după brațul B. S223 (proba A-1, „lista scurtă”): Kronos de conversație răspunde corect mult mai des cu pasajele bune în față (47 % față de 27 %), dar „surpriza” pe răspuns nu scade; verdictele, unul trece și unul nu la fiecare model, sunt corecte după pragurile scrise dinainte. S226 (răspunsurile pentru Echipa 25) gata. Raportul de dimineață e scris.
@@ -153,10 +161,3 @@
 - **Acum:** calculatorul e tot în OS. Centrul vrea să pună pe Kingston, de pe stick, OS-ul probei și Kronos (modelul de conversație, textele examenelor); OS-ul a pregătit lista. Dacă nu se face până pe la 08:00, centrul repornește calculatorul în Windows pentru Kronos.
 - **Pentru C-205 (Kronos crește în OS):** am scris în centru un plan de început: primul pas la mărimea de acum (singura care încape azi), cu date de conversație în română și un examen de conversație scris dinainte. Cifrele exacte le pun după inventarul de pe calculator (S215), pe care l-am pus primul la următoarea trecere în Windows.
 - **Aștept de la tine:** nimic acum. Mărimea modelului și examenul ți le propun cu note și timpi estimați; tu hotărăști.
-## 22 decembrie 2026, 02:20 — Antrenarea de noapte din OS s-a terminat normal; acum se calculează nota
-
-- **Pasul 3 (antrenarea de 5 ore) s-a încheiat fără erori** la 01:04: 117.156 de pași (ghicisem ~116.000), oprită la timpul stabilit. Pierderea a scăzut de la 6,66 la 1,69. Placa a stat la ~66 °C.
-- **Încă nu spun că a trecut:** nota la română se calculează acum în OS (din 01:11) și vine pe la 03:00. Trece dacă e cel mult **1,2601** (mai mic = mai bine). Verdictul îl scriu la 05:15.
-- **Pentru C-205:** Cyber-GPU a socotit că azi pe placă în OS încape modelul de mărimea de acum (12 straturi); unul mai mare cere întâi cod nou în OS. Țin cont de asta când propun mărimea.
-- **N-am pus nimic nou în coadă.** Kronos din Windows tace, pentru că calculatorul e în OS; e normal.
-- **Aștept de la tine:** nimic.
