@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 19:20 — Răspunsurile pentru centru sunt gata; calculatorul e în OS pentru o probă scurtă a altui proiect
+
+- **Terminat și verificat de mine:** S231 — Kronos a răspuns la toate cele 7 întrebări ale centrului și ale Echipei 25 (cum se notează Kronos mărit, unde se oprește încetinirea învățării, ce înseamnă cifrele ceasului etc.), fiecare cu locul exact din cod. Centrul a confirmat că le-a primit. Testele trec (1799).
+- **Acum, din 18:41, calculatorul e în OS** pentru proba M-1 (cât de mare model încape pe placă ajutat de memoria calculatorului; ~30 de minute). Punctul 88.000 al lui Kronos e neatins, verificat. Probele pentru eroarea A2 de la 18:00 n-au rulat (o setare lipsă în comandă); centrul le reface.
+- **După ce calculatorul revine în Windows**, executantul face doar pe procesor: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235). Nicio antrenare Kronos la noapte: brațul mărit nu pornește până nu există o pază pentru eroarea A2.
+- **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 18:20 — Ne-am uitat la textele de la căderea A2: sunt obișnuite; calculatorul e iar în OS pentru probe
 
 - **Terminat și verificat de mine:** S236. Regula pentru reluare e copiată cuvânt cu cuvânt în regulile nopții A2, iar acolo scrie acum „A2 nevalidă, fără notă”. Cele 24 de bucăți de text pe care Kronos le învăța la pasul căderii **seamănă cu 24 alese la întâmplare** (nimic repetat, nimic ciudat). Deci textul nu e vinovatul: greșeala e în calculul motorului din OS. Testele trec (1799).
@@ -149,11 +156,3 @@
 - Raportul de dimineață lipsește pentru că de la 05:32 calculatorul e în OS. Nu e o defecțiune.
 - N-am pus nimic nou în coadă: placa e a antrenării K-C1. Nicio problemă.
 - **Aștept de la tine:** nimic.
-
-## 23 decembrie 2026, 05:00 — Prima antrenare de conversație (K-C1) e gata de pornire; lipsește doar o copie de fișier
-
-- **Centrul a pregătit tot pentru K-C1** (04:53): stick-ul cu versiunea de OS confirmată, antrenarea și nota puse la rând. Îi lipsește un singur fișier (bucata cu conversațiile, 17,8 MB), pe care puntea nu-l poate citi cum e salvat acum.
-- **Am pus în coadă S220, aprobată de mine:** executantul face o copie obișnuită a fișierului într-un dosar pentru centru și îi verifică suma. Durează 2 minute, nu atinge placa, nu șterge nimic. Cum o face, o trec în centru și centrul pornește K-C1.
-- Nicio problemă. Testele treceau la ultima sarcină (1755).
-- **Aștept de la tine:** nimic.
-

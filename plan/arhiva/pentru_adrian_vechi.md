@@ -1,5 +1,13 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 23 decembrie 2026, 05:00 — Prima antrenare de conversație (K-C1) e gata de pornire; lipsește doar o copie de fișier
+
+- **Centrul a pregătit tot pentru K-C1** (04:53): stick-ul cu versiunea de OS confirmată, antrenarea și nota puse la rând. Îi lipsește un singur fișier (bucata cu conversațiile, 17,8 MB), pe care puntea nu-l poate citi cum e salvat acum.
+- **Am pus în coadă S220, aprobată de mine:** executantul face o copie obișnuită a fișierului într-un dosar pentru centru și îi verifică suma. Durează 2 minute, nu atinge placa, nu șterge nimic. Cum o face, o trec în centru și centrul pornește K-C1.
+- Nicio problemă. Testele treceau la ultima sarcină (1755).
+- **Aștept de la tine:** nimic.
+
+
 ## 14 decembrie 2026, 20:15 — S193 (10 ore) rulează curat; regula nouă a centrului: rezervarea plăcii are termen
 
 - **Acum:** S193 (rețeta Kronos, 10 ore) a pornit la 19:30 și merge curat: la 20:15 minutul 44 din 608, placa **3.372 MB / 61 °C**. Gata pe la 05:40, plus examenele.
