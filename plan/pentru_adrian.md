@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 22:20 — Kronos pregătește pe procesor brațul mărit; la noapte placa nu lucrează pentru el
+
+- **Rulează (doar procesor):** S232, pachetul brațului mărit (16 straturi). Pașii 1–4 sunt gata și verificați: modelul mărit dă exact aceeași notă ca cel de pornire (cum trebuie), pachetul e întreg (5 din 5 verificări). Acum se face nota de pornire (~40 min), apoi S234 și S235.
+- **Între timp:** OS-ul a făcut proba de viteză a altui proiect (21:33–21:51); a eliberat ~1,1 GB pe placă, fără să schimbe vreun număr. Punctul 88.000 al lui Kronos e neatins.
+- **Centrul a întrebat** dacă Kronos, când scrie, refă de fiecare dată tot textul. Da — dar asta încetinește doar mostrele și poveștile, nu notele. Am propus să-l facem mai rapid mai târziu, după S227, doar cu „da”-ul tău și doar dacă scrie exact aceleași cuvinte.
+- Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 21:20 — Calculatorul e iar în Windows: Kronos își reia lucrul pe procesor
 
 - **De la 21:07 calculatorul e în Windows, placa liberă** (centrul). Am scris în coadă „Windows liber”, ca executantul să pornească la următoarea lui verificare: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235), toate doar pe procesor.
@@ -146,12 +153,3 @@
 - Ideea ta „Memoria numărată” e în plan (14:22); primul ei pas se face în proiectul tău de studii, deci Kronos nu are încă nimic de făcut la ea.
 - N-am pus nimic nou în coadă. Nicio problemă.
 - **Aștept de la tine:** nimic.
-
-## 23 decembrie 2026, 14:20 — Prima antrenare de conversație (K-C1) n-a stricat româna; nota de conversație vine din Windows
-
-- **Notele din OS au venit (13:03):** româna generală a ieșit **1,2396** — mai bună decât la pornire (1,2441) și cea mai bună de până acum; pragul era 1,2601. Deci **conversația nu a stricat româna**. Celelalte note s-au mișcat foarte puțin.
-- **Dacă Kronos vorbește mai bine** se vede abia din examenul de conversație (EC-1), pe care îl dă executantul în Windows, după ce primește modelul. Pragurile sunt cele scrise ieri, înainte de cifre.
-- **Repornirea de urgență pe care ai aprobat-o (13:54) a fost bună:** OS-ul nu înghețase, copia modelul foarte încet prin punte și a fost tăiată la 88 %. Centrul a repornit OS-ul la 14:02 ca să pună modelul pe stick; apoi calculatorul revine singur în Windows.
-- N-am pus nimic nou în coadă: executantul are deja, în ordine, nota K-C1, pregătirea măririi (S222, S221) și proba A-1 (S223), toate doar pe procesor. Nicio problemă la Kronos.
-- **Aștept de la tine:** nimic.
-
