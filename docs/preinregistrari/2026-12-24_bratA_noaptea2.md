@@ -89,3 +89,14 @@ greutăți) și nu le-am slăbit.
 - Notele nopții 2 se iau în Windows ca la S228 (copie s228.py cu alt model / dosar / sumă), cu suma modelului scrisă de
   centru în coadă.
 - Nu se compară noaptea 2 cu brațul B și nu se închide S222 cu ea.
+
+## Adaos 24 dec 16:20 — oprirea NaN și reluarea (supraveghetor, înainte de cifrele reluării)
+
+*Copiată neschimbat de executant (S236 pasul 0, 24 dec 2026 17:45) din `plan/coada.md`, S236 pasul 0, scrisă de
+supraveghetor la 24 dec 16:20 (commitul 6fc2c8e din `plan/` e dovada orei), înainte de orice cifră a reluării.*
+
+1. **Reluarea din punctul 88.000 se socotește aceeași noapte A2** (cu pragurile (c)–(f) neschimbate) doar dacă TOATE: (a) a reluat cu greutățile, m, v, pierderile, normele și ceasul punctului (10.332 s), pe aceleași loturi, fără `antrenare punct-nou` (raportul OS scrie că reia din pasul 88.000 și nu de la pasul 1); (b) s-a oprit la buget, cu toate numerele finite de la pasul 88.001 până la capăt; (c) pașii totali sunt în **111.116 – 122.812**; (d) rețeta e aceeași (S = 16.384, rata, loturile, K, răcirea), fără niciun pas sărit și fără nicio pază nouă. Motivul: un punct curat reluat cu toată starea e aceeași traiectorie; la NaN nu s-a scris niciun punct, deci nimic din antrenare nu s-a pierdut sau schimbat.
+2. **NaN din nou** (la pasul 90.290 sau oriunde) → **A2 nevalidă, fără verdict**. Modelul de la pasul 88.000 nu se notează ca A2; dacă îl notează cineva, se scrie „informativ, nu A2”. Brațul B nu pornește până nu există o pază aprobată (punctul 4).
+3. Dacă (b) și (c) sunt îndeplinite, dar (a) sau (d) nu → **„informativă”**: notele se scriu, fără verdictele (d)–(f).
+4. **Pentru brațul B (aceeași regulă, cerută de centru):** o reluare din ultimul punct curat, cu toată starea și aceeași rețetă, se socotește aceeași rulare. Dacă pentru B se adaugă o pază care schimbă matematica pasului (pas sărit la un număr nefinit, scara S coborâtă): B e valabil față de A2 dacă paza **n-a lucrat deloc**; „valabil, cu mențiune” dacă a lucrat la cel mult **0,1 % din pași**; peste → B e doar informativ și regula „B față de A2” nu se aplică. Paza însăși e o schimbare de rețetă și trece întâi pe la Kronos (regula A / B din S222).
+5. Rândul „toți cei 170000 pași ceruți au rulat” din raportul OS nu dovedește nimic la o oprire NaN (e greșit, `budget_513_line`); pașii se iau din rândul ultimului pas și din punctul final.
