@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 22:40 — S232 e gata: pachetul brațului B (modelul mărit la 16 straturi) e la centru.** Modelul mărit, fără
+  niciun pas de antrenare, dă exact aceleași note ca modelul din care a pornit (româna la ultima cifră), deci mărirea
+  n-a stricat nimic. Are aceleași texte de învățare ca A2. Brațul B nu pornește până nu e gata paza pentru NaN și nu se
+  poate compara cu A2 cât A2 e nevalidă. Nu ai nimic de hotărât. Testele: 1799 trec. Raport:
+  `docs/rapoarte/2026-12-24_2240_S232_pachet_B.md`.
 - **24 dec 18:45 — S231 e gata: răspunsurile pentru centru sunt scrise.** Pe scurt: unealta de note citește și
   modelul mare (16 straturi); răcirea nopții coboară rata până la 0; câmpurile de ceas din rețetă sunt în secunde.
   Am găsit două lucruri pe care echipa le credea altfel: titlurile ținute deoparte nu se potrivesc „exact”, ci fără
