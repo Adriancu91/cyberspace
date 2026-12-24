@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 09:32 — S229 e gata: „memoria numărată” ajută — după pragurile centrului, „merită legat”.** Un tabel care
+  numără ce simbol urmează după ultimele 1–4 simboluri, din textul citit de model, amestecat 7 % cu modelul: româna
+  1,144049 → **1,109182 (−3,05 %)**, conversația (N1) 0,2408 → **0,2174** (mai bună). Ajută și pe text nevăzut (−2,7 %);
+  la cifre nu ajută. Doar pe procesor, ~7 minute. Legarea în Kronos / OS e hotărârea ta (un tabel întreg ar cere
+  ~15–65 GB RAM, estimare). Testele: 1796 trec. Raport: `docs/rapoarte/2026-12-24_0919_S229_A2_memoria_numarata.md`.
 - **24 dec 08:43 — S230 e gata: pachetul pentru a doua noapte a brațului A.** Aceleași ferestre ca la noaptea 1, doar
   în altă ordine: întâi cele 1.267.104 pe care noaptea 1 nu le-a văzut, apoi restul amestecat; compoziția pe grupe e
   aceeași (abateri sub 0,03 puncte). Pornește din modelul nopții 1. Copia e la centru (`pentru-centru\S230_A2_v1_t304`),

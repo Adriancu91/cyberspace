@@ -97,3 +97,64 @@ granițele Kronos 2 — notări — și 5 — unealtă nouă în `unelte/`.)
 - Rezultatul negativ se scrie la fel de limpede ca unul pozitiv.
 - Legarea în Kronos / OS, dacă trece, e hotărâre separată a lui Adrian.
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nimic în datele de învățare; nu se scrie în hub.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-24 09:18, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Nu e antrenare; cifrele probei, din `lucru/a2/s229.json`, rularea `lucru/cascada/S229.log`, 09:09:20 – 09:16:27, cod 0.)
+
+- **Ora pre-înregistrării:** antetul zice 09:10, dar ea a fost urcată la **09:07:45** (commit 8a92a46), înainte de
+  pornirea probei (09:09:20). Ora din antet era o estimare greșită cu ~2 minute; nicio cifră nu exista atunci.
+- **Suma modelului:** `model.kgr` `98c154eb…08a7` ✓; `model.pt` `b10f71f0…b901`, aceeași înainte și după.
+- **Numărarea T1:** 2.807.136 ferestre × 516, tot șirul (1.350.104.629 poziții), 1.448.482.176 de „vederi” de simbol;
+  143.390 de poziții notate (proba + reglaj + N1); contexte cerute 8.090 / 71.086 / 109.564 / 123.196 (ordinele 1–4).
+  **T2:** în plus 20.270.178 de simboluri scrise de oameni (wiki / web / cărți) neatinse de nicio fereastră văzută.
+- **Alegerea pe reglaj:** T1 **α = 1, λ = 0,07** (reglaj 1,252090 → 1,233497); T2 α = 1, λ = 0,07 (→ 1,233086).
+  *De știut:* α = 1 e **marginea de jos a grilei** (cea mai mică valoare încercată); grila nu se lărgește după cifre.
+
+| | fără tabel | T1 | T2 |
+|---|---|---|---|
+| româna (3 texte) | **1,144049** | **1,109182** (−3,048 %) | 1,107549 (−3,190 %) |
+| — wikipedia | 0,940105 | 0,889088 | 0,887781 |
+| — web | 1,241846 | 1,231710 | 1,231482 |
+| — cărți | 1,287157 | 1,242799 | 1,239019 |
+| câștig pe jumătăți (pare / impare) | | 3,089 / 3,006 % → zgomot **0,083** | 3,197 / 3,185 % → 0,012 |
+| N1 (EC-1) | **0,2408** (0,240776) | **0,2174** (−0,0234) | 0,2172 (−0,0236) |
+| văzut (12 înainte în învățare; 3.767 simb.) | | −13,79 % | −13,78 % |
+| nevăzut (80.498 simb.) | | **−2,74 %** | −2,89 % |
+| continuare de cuvânt (26.735) | | −8,33 % | −8,51 % |
+| început de cuvânt (36.273) | | −1,92 % | −2,08 % |
+| nume (4.124) | | −4,46 % | −4,54 % |
+| cifre (2.562) | | **+0,18 % (mai rău)** | +0,19 % |
+| semne / altele (14.604) | | −0,41 % | −0,48 % |
+
+- **λ = 0:** româna 1,1440494116 (S228: 1,1440494510; diferența 4·10⁻⁸) și N1 0,2407764 (S228: 0,2407763) — identice la
+  ultima cifră scrisă (1,144049 și 0,2408).
+- **Costul:** tabelul ținut (doar contextele textelor notate) 0,018 GB; numărarea 5,5 min pe 6 procese (+ 1,5 min
+  modelul); căutarea simbol cu simbol 0,061 ms / simbol (4 ordine, în Python). Un tabel întreg, pentru generare liberă,
+  NU l-am făcut: e mărginit de ~1,35 mld. de poziții × 4 ordine; la ~12 octeți pe intrare, între ~15 și ~65 GB
+  (estimare, nemăsurată).
+- **Verificare informativă, după rezultat (nu schimbă nimic din praguri):** la N1, 55 % din simbolurile notate au
+  contextul de 12 simboluri prezent undeva în bucata de conversație din învățare (`chat_dialog` 98 %, `chat_social`
+  89 %, `text` 49 %, `chat_calcul` 43 %, `chat_fapt` 25 %); 860 din 1.500 de răspunsuri (cu ultimele 4 simboluri ale
+  promptului) apar întocmai acolo — răspunsuri scurte și tipice („Cu plăcere!” etc.), nu copii ale înregistrărilor
+  (acelea au fost scoase la S217). Deci câștigul la N1 vine mai ales din formulele repetate ale conversației.
+  (`lucru/cascada/S229_proba/scurgere_n1.py` → `scurgere_n1.json`.)
+
+## Verdictul
+
+*Strict după pragurile de mai sus, pe T1.*
+
+- **A2-2 (merge și fără): TRECE** — cu λ = 0 notele sunt ale modelului (1,144049; 0,2408).
+- **A2-1 (ajută): „MERITĂ LEGAT”** — câștig la română **3,048 % ≥ 2 %** și **> 2 × zgomotul** (2 × 0,083 = 0,166).
+- **A2-3 (nu strică conversația): TRECE** — N1 cu tabel 0,2174, cu 0,0234 **mai bun** (pragul: cel mult 0,002 mai slab).
+- **Predicțiile:** a mea (≈ 1,2 %, „mic, se reține”) a fost **greșită** — câștigul e de ~2,5 ori mai mare; a centrului
+  la română (−1 … −3 %) e la marginea de sus (3,05 %), iar „pe nevăzut < 1 %” e **infirmată**: pe nevăzut −2,74 %.
+- **Ce NU spune proba:** α ales e la marginea grilei; tabelul e numărat doar pentru textele notate (generarea liberă
+  ar cere tabelul întreg, ~15–65 GB, nemăsurat); la cifre tabelul strică puțin (+0,18 %). Legarea în Kronos / OS e
+  hotărârea separată a lui Adrian.

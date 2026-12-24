@@ -207,7 +207,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2026-12-24_0835_S230_pachet_A2.md` + pre-înregistrarea `docs/preinregistrari/2026-12-24_bratA_noaptea2.md`
 
 ### S229 — A-2 „memoria numărată la ieșire” pe modelul nopții 1 a brațului A (doar procesor)
-- stare: in_lucru (executant, 24 dec 2026 09:00; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 24 dec 2026 09:32; doar procesor, placa neatinsă): proba 09:09–09:16, cod 0; suma `model.kgr` ✓. **A2-2 TRECE** (λ = 0: română 1,144049, N1 0,2408). **A2-1 „MERITĂ LEGAT”**: T1 (α = 1, λ = 0,07, alese pe reglaj; α = marginea grilei) română **1,144049 → 1,109182 (−3,048 %)**, zgomotul din jumătăți 0,083. **A2-3 TRECE**: N1 0,2408 → **0,2174** (mai bun). Văzut −13,8 % / **nevăzut −2,74 %**; continuare −8,3 %, nume −4,5 %, început −1,9 %, cifre +0,18 % (mai rău). T2 (+20,3 M simboluri neatinse din wiki/web/cărți): 1,107549 (−3,19 %). Cost: tabel ținut 0,018 GB, numărare 5,5 min / 6 procese, 0,061 ms / simbol; tabel întreg ~15–65 GB (estimare). Informativ: 860 / 1.500 răspunsuri EC-1 scurte apar întocmai în conversația din învățare (formule) → câștigul la N1 vine mai ales de acolo. Pre-înreg. închisă (urcată 09:07:45; antetul zice 09:10 — greșit). Unealta `unelte/a2_memoria_numarata.py` + 9 teste; pytest **1796 trec / 1 sărit**. `laborator-ocupat.txt` = LIBER. Legarea = hotărârea lui Adrian.
+- (anterior) stare: in_lucru (executant, 24 dec 2026 09:00; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 08:25) — după S230; **doar dacă se termină sigur până la 13:45**; altfel după revenirea în Windows (~17:00), doar dacă se termină până la 19:45; altfel mâine, după raportul de dimineață
 - tip: **procesor** (construirea tabelului + notări; RAM: rămâi sub ~100 GB din 128), placa neatinsă · durată maximă: 4 h
 - aprobat de: **Adrian (hub `DECIZII.md` 24 dec 07:08: „Da LA amândouă”, punctul 1 — proba se pune în coada Kronos, doar pe procesor)**; cererea întreagă: hub `idei/2026-12-23-adrian-memoria-numarata/PASUL-3-KRONOS.md` (copiată mai jos, cu tot ce trebuie); `COMENZI.md` C-210, nota centrului 07:08. Granițele Kronos: 2 (notări) și 5 (unealtă nouă în `unelte/`).
@@ -220,7 +221,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   6. **Costul:** GB în RAM, timpul de construire, ms pe simbol la căutarea simbol cu simbol (ca la generare).
   7. Unealta `unelte/a2_memoria_numarata.py` + teste (λ = 0 = modelul la bit; un text mic cu numărări cunoscute). `python -m pytest` trece; `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu verdictele; un rând în `plan/de_la_executant.md`; commit + push. Rezultatul negativ se scrie la fel de limpede.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nimic în datele de învățare; fără alt AI; nu scrii în hub. Legarea în Kronos / OS, dacă trece, e hotărâre separată a lui Adrian.
-- raport: `docs/rapoarte/2026-12-24_HHMM_S229_A2_memoria_numarata.md`
+- raport: `docs/rapoarte/2026-12-24_0919_S229_A2_memoria_numarata.md` + pre-înregistrarea `docs/preinregistrari/2026-12-24_a2_memoria_numarata.md`
 
 ### S228 — Notele BRAȚULUI A (12 × 768, V1, 304 min în OS) în Windows: cele cinci note + EC-1, pe procesor
 - **verificat (supraveghetor, 24 dec 2026 08:25):** |1,144049 − 1,144051| = 0,0000015 ≤ 0,001 ✓; fără verdict până la B, corect după S222.
