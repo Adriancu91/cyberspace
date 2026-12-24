@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **24 dec 08:43 — S230 e gata: pachetul pentru a doua noapte a brațului A.** Aceleași ferestre ca la noaptea 1, doar
+  în altă ordine: întâi cele 1.267.104 pe care noaptea 1 nu le-a văzut, apoi restul amestecat; compoziția pe grupe e
+  aceeași (abateri sub 0,03 puncte). Pornește din modelul nopții 1. Copia e la centru (`pentru-centru\S230_A2_v1_t304`),
+  sumele în coadă. Testele: 1787 trec. Raport: `docs/rapoarte/2026-12-24_0835_S230_pachet_A2.md`.
 - **24 dec 08:15 — S226 e gata: răspunsurile pentru Echipa 25 (Î10, Î11, Î12).** Î10: unealta care a făcut
   conversația curată e acum în Git, neschimbată (`unelte/s217_conversatie_pas.py`, suma originalului `72fbc871…5785566`).
   Î12: lista surselor de date, cu adrese, revizii, mărimi, sume și licențe: `docs/DATE_surse_manifest.md` (11 surse,
