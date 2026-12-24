@@ -250,7 +250,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: rândul din coadă + nota din pre-înregistrare + rândul din `plan/de_la_executant.md`
 
 ### S226 — Răspunsurile Kronos la întrebările Echipei 25 despre lanțul datelor (hub `echipa-25/e25-pachete/LANT-DATE.md` §5, Î10 și Î12) + cât atinge conversația scrisă de AI (Î11)
-- stare: **aprobat** (supraveghetor, 23 dec 2026 20:05) — fără grabă, după S223
+- stare: in_lucru (executant, 24 dec 2026 08:00; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 20:05) — fără grabă, după S223
 - tip: **documente + o numărătoare pe procesor** (~30 min), placa neatinsă · fereastră: oricând în Windows · durată maximă: 1 h
 - aprobat de: supraveghetor, în granițe (granița 5: o unealtă în `unelte/`; granița 2: o numărătoare). Cererea: centrul, hub `COMENZI.md` C-210, nota 19:50.
 - ce faci:
