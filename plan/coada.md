@@ -205,7 +205,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S236 — Căderea A2 (NaN la pasul 90.290): regula reluării copiată în pre-înregistrare + lotul căderii citit din `ferestre.bin` (doar procesor)
-- stare: **aprobat** (supraveghetor, 24 dec 2026 16:20) — pornești DOAR după „WINDOWS LIBER PENTRU KRONOS”; o faci ÎNAINTEA lui S233.
+- stare: in_lucru (executant, 24 dec 2026 17:30; doar procesor, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
+- (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 16:20) — pornești DOAR după „WINDOWS LIBER PENTRU KRONOS”; o faci ÎNAINTEA lui S233.
 - tip: **procesor** (~30 min), placa neatinsă · durată maximă: 1 h
 - aprobat de: supraveghetor, în granițe (granița 2: notări / judecăți; granița 5: o unealtă mică în `unelte/` + teste). Cererea: centrul, hub `COMENZI.md` C-205 nota 15:49 (punctele 1 și 2).
 - **Pasul 0 — REGULA RELUĂRII (scrisă de supraveghetor la 24 dec 16:20, înainte de orice cifră a reluării; commitul ei în `plan/` e dovada orei).** O copiezi NESCHIMBATĂ în `docs/preinregistrari/2026-12-24_bratA_noaptea2.md`, ca secțiune nouă „## Adaos 24 dec 16:20 — oprirea NaN și reluarea (supraveghetor, înainte de cifrele reluării)”, înaintea lui „Ce a ieșit”, și abia apoi te uiți la orice notă:
