@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 23:20 — Pachetul brațului mărit e gata și verificat; Kronos lucrează mai departe pe procesor
+
+- **Terminat și verificat de mine:** S232 — pachetul brațului mărit (16 straturi). Modelul mărit dă exact aceeași notă ca cel de pornire (diferență 0), toate cele 5 fișiere sunt întregi, iar copia a ajuns la centru. Testele trec (1799).
+- **Rulează (doar procesor, din 23:05):** S234 — vedem dacă „memoria numărată” îl face pe Kronos să recite textele de învățare când scrie. Apoi S235 și S227.
+- **De știut:** Cyber-GPU a socotit că brațul mărit încape pe placă la limită; o noapte întreagă abia după o economie de memorie în OS și după paza pentru eroarea A2. Deci tot nicio antrenare Kronos la noapte.
+- Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 22:20 — Kronos pregătește pe procesor brațul mărit; la noapte placa nu lucrează pentru el
 
 - **Rulează (doar procesor):** S232, pachetul brațului mărit (16 straturi). Pașii 1–4 sunt gata și verificați: modelul mărit dă exact aceeași notă ca cel de pornire (cum trebuie), pachetul e întreg (5 din 5 verificări). Acum se face nota de pornire (~40 min), apoi S234 și S235.
@@ -146,10 +153,3 @@
 - N-am pus nimic nou în coadă. Nicio problemă.
 - **Aștept de la tine:** nimic.
 
-## 23 decembrie 2026, 16:35 — Modelul K-C1 e în Windows și e cel bun; nota de conversație pornește acum
-
-- **Modelul din prima antrenare de conversație a ajuns întreg în Windows (14:47).** Executantul n-a vrut să-l noteze până nu-i compară „amprenta” (suma de control) cu cea scrisă de centru, pe care el nu o poate citi singur. Le-am comparat eu: **sunt identice**, și la fel cu cea scrisă de OS la capătul antrenării. I-am scris-o în coadă.
-- **Ce urmează:** la următoarea lui trecere (în cel mult 30 de minute) executantul dă examenul de conversație (EC-1) și cele cinci note, doar pe procesor, ~2 ore. Verdictul „vorbește mai bine / nu” îl verific la trecerea de 20:15 sau 23:15, după pragurile scrise ieri.
-- Ideea ta „Memoria numărată” e în plan (14:22); primul ei pas se face în proiectul tău de studii, deci Kronos nu are încă nimic de făcut la ea.
-- N-am pus nimic nou în coadă. Nicio problemă.
-- **Aștept de la tine:** nimic.
