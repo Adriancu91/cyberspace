@@ -2,6 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 13:20 — A2 merge normal; am pus în coadă trei lămuriri de la Echipa 25
+
+- **Rulează:** a doua noapte a brațului A, în OS, de la 11:54; la 12:53 era pe la pasul 30.000, în același ritm ca prima noapte. Se termină pe la 17:00; calculatorul revine la Kronos în Windows pe la 19:15.
+- **Echipa 25 a trimis trei lucruri (prin centru, 12:58), le-am pus la sarcinile de diseară:** (1) la notele A2: textele noi au fost văzute doar în prima oră și ceva a nopții, restul a fost repetare — se scrie lângă verdict, pragurile nu se schimbă; (2) la pachetul brațului mărit: lista de sume trebuie să cuprindă toate cele 5 fișiere, altfel OS-ul îl refuză la copiere — l-am scris clar, ca să nu pierdem o seară; (3) câteva confirmări și trei observații mici despre o unealtă de note, la care executantul doar răspunde.
+- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
+
 ## 24 decembrie 2026, 12:20 — A doua noapte a brațului A rulează acum în OS (de la 11:54)
 
 - **Rulează:** a doua „noapte” a lui Kronos (brațul A, 12 straturi), pornită de centru în OS la **11:54**, pe textele pe care nu le-a văzut niciodată întâi. Placa e la ~66 °C, fără erori. Se termină pe la **17:00**, notele în OS până pe la 18:45, iar calculatorul revine la Kronos în Windows pe la **19:15**.
@@ -151,12 +157,3 @@
 - **Am scris dinainte pragurile primei antrenări de conversație din OS (S218):** trece dacă prima notă scade la cel mult **1,10** și răspunde bine la cel puțin **26** din 200 la chat și **44** din 200 la formulări, fără să strice româna (≤ 1,2601). Pornește după datele curate (S217, acum pe procesor) și după răspunsul OS-ului despre cum citește datele.
 - Dacă vrei, poți bifa „e bine?” la cele 20 de răspunsuri din `docs/rapoarte/2026-12-22_1409_S216_examen_ec1.md`.
 - **Aștept de la tine:** nimic.
-
-## 22 decembrie 2026, 11:20 — Proba 1.9 e închisă de tot; pregătim examenul și datele pentru conversația în română
-
-- **1.9 e gata și pe partea Kronos:** cele două modele antrenate în OS iau în Windows aceleași note ca în OS (diferențe de ~0,000001). Româna: **1,3100** la 2 ore și **1,2441** la o noapte (mai mic = mai bine), sub praguri. Am verificat cifrele. Testele trec (1744).
-- **Inventarul pentru conversație (S215) e gata.** Avem deja ~166.000 de exemple de conversație în română. Modelele din OS n-au văzut încă deloc conversație. Pe placa din OS încape azi doar mărimea de acum (12 straturi). Cyber-GPU a arătat că 16 straturi ar încăpea, la limită, după o schimbare mică în OS (~60–120 de rânduri de cod) și cu pași cu ~30 % mai lenți.
-- **Propunerea mea pentru mărime:** începem cu mărimea de acum, pentru că lipsesc datele de conversație, nu mărimea. În Windows, un model de 24 de straturi (#554) a luat aceeași notă la text ca cel de 12. Creștem la 16 straturi când mărimea de acum nu mai învață. Atunci îți cer „da”-ul, cu cifrele.
-- **Am pus în coadă, doar pe procesor:** **S216**, examenul conversației, scris și fixat înainte de antrenare (notat automat, fără alt AI, plus 20 de răspunsuri pentru tine). Apoi **S217**: datele de conversație curățate de întrebările examenului, gata pentru OS. Prima antrenare de conversație în OS o propun după ele, cu pragurile scrise dinainte.
-- Raportul de dimineață de azi lipsește pentru că noaptea calculatorul a fost în OS. Nu e o defecțiune, iar testele au rulat la 10:45.
-- **Aștept de la tine:** nimic. Dacă vrei să începem direct cu un model mai mare, spune-mi.
