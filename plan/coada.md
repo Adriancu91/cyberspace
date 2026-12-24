@@ -207,7 +207,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2026-12-24_0835_S230_pachet_A2.md` + pre-înregistrarea `docs/preinregistrari/2026-12-24_bratA_noaptea2.md`
 
 ### S229 — A-2 „memoria numărată la ieșire” pe modelul nopții 1 a brațului A (doar procesor)
-- stare: **aprobat** (supraveghetor, 24 dec 2026 08:25) — după S230; **doar dacă se termină sigur până la 13:45**; altfel după revenirea în Windows (~17:00), doar dacă se termină până la 19:45; altfel mâine, după raportul de dimineață
+- stare: in_lucru (executant, 24 dec 2026 09:00; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 08:25) — după S230; **doar dacă se termină sigur până la 13:45**; altfel după revenirea în Windows (~17:00), doar dacă se termină până la 19:45; altfel mâine, după raportul de dimineață
 - tip: **procesor** (construirea tabelului + notări; RAM: rămâi sub ~100 GB din 128), placa neatinsă · durată maximă: 4 h
 - aprobat de: **Adrian (hub `DECIZII.md` 24 dec 07:08: „Da LA amândouă”, punctul 1 — proba se pune în coada Kronos, doar pe procesor)**; cererea întreagă: hub `idei/2026-12-23-adrian-memoria-numarata/PASUL-3-KRONOS.md` (copiată mai jos, cu tot ce trebuie); `COMENZI.md` C-210, nota centrului 07:08. Granițele Kronos: 2 (notări) și 5 (unealtă nouă în `unelte/`).
 - ce faci (după cererea centrului, punctele 1–6):
