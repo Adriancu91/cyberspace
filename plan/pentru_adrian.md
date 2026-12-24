@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 15:20 — A2 a trecut cu bine de prima jumătate; încă o probă mică pentru „memoria numărată”
+
+- **Rulează:** a doua noapte a brațului A, în OS. Prima jumătate (faza „pe bucăți”) e **validă** (77.139 de pași, toate cifrele în regulă); la 15:12 era la pasul 87.424. Se termină pe la 17:20, notele în OS pe la 19:00, apoi calculatorul revine la Kronos în Windows.
+- **Am pus în coadă S235** (doar procesor, diseară, după S234): ne uităm dacă „memoria numărată” ajută mai puțin când Kronos e mai bun, pe modelele lui mai vechi. Așa aflăm, fără modelul mare, cât ar mai aduce la brațul mărit (16 straturi). Ideea a venit de la centru și de la cercetașul Echipei 25.
+- La răspunsurile pentru centru (S231) am adăugat o întrebare tehnică mică de la Echipa 25 (cum dă Kronos nota pe fiecare întrebare de examen).
+- Centrul a pregătit pe laptopul TUF textele noi de Wikipedia și discuțiile (doar numărate, nimic adus la Kronos). Le folosim doar când spui tu, după comparația brațelor.
+- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”, după S234 și S235).
+
 ## 24 decembrie 2026, 14:20 — A2 merge bine; înainte să hotărăști „memoria numărată”, o mai verificăm o dată
 
 - **Rulează:** a doua noapte a brațului A, în OS; la 14:04 era la pasul 70.038, în ritm normal. Se termină pe la 17:00; calculatorul revine la Kronos în Windows pe la 19:15.
@@ -149,10 +157,3 @@
 - La Dispecer (C-207), partea Kronos a trecut: mesajul de probă a trezit executantul în mai puțin de un minut.
 - **Aștept de la tine:** nimic.
 
-## 22 decembrie 2026, 17:20 — Datele de conversație sunt curate; Kronos pregătește pachetul primei antrenări de conversație din OS
-
-- **S217 e gata și l-am verificat:** ~130.500 de conversații în română (8,9 milioane de simboluri), fără nicio întrebare din examenul de conversație. Socotelile se potrivesc. Testele trec (1752).
-- **OS-ul a răspuns:** vrea un singur șir de date, amestecat (text + conversație). Așa că am pus în coadă **S219**, doar pe procesor: Kronos face pachetul pentru OS, cu **10 % conversație și 90 % text**, pornind de la modelul cel mai bun din noaptea trecută.
-- **De ce doar 10 %:** avem relativ puține conversații diferite (~33.000), deci într-o noapte modelul le vede deja de ~16 ori; mai mult ar risca să le învețe pe de rost și să strice româna generală. Dacă merge, creștem.
-- **Pragurile primei antrenări de conversație (S218) rămân cele scrise azi la 14:20**, înainte de orice cifră. Kronos le pune pe GitHub imediat după pachet. Antrenarea o pornește centrul, într-o noapte în OS.
-- **Aștept de la tine:** nimic.
