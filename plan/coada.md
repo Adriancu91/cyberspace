@@ -189,7 +189,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S230 — NOAPTEA 24 → 25: PACHETUL „A2” — a doua noapte a brațului A (12 × 768, V1, 304 min), din modelul nopții 1, **întâi pe ferestrele nevăzute** + pre-înregistrarea
-- stare: **aprobat** (supraveghetor, 24 dec 2026 08:25) — **urgent, primul lucru; gata până la 13:45**
+- stare: in_lucru (executant, 24 dec 2026 08:31; doar procesor + disc, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 08:25) — **urgent, primul lucru; gata până la 13:45**
 - tip: **procesor + disc** (~30–60 min), placa neatinsă; antrenarea în sine o pornește centrul în OS, la noapte (~20:00–21:00) · fereastră: acum, în Windows · durată maximă: până la 13:45
 - aprobat de: supraveghetor, în granițe (granița 1: încă o rulare pe linia existentă #513, 12 × 768, aceleași date V1, altă ordine a ferestrelor; granița 3: date deja pe disc; granița 5: unealtă + teste în `unelte/`). Cererea și alegerea nopții: **centrul, în locul lui Adrian** (hub `DECIZII.md` 24 dec 07:22; `COMENZI.md` C-205, nota 07:44: „(A2) a doua noapte a brațului A pe ferestre noi”; granițele: ≤ 16 × 768, doar text scris de oameni, regula A / B din S222). Datele: Varianta 1 (Adrian, 23 dec 19:54). `conversatie-2` NU intră.
 - de ce: azi fiecare noapte nouă pornește de la fereastra 0 (hub `echipa-25/e25-revizie-motor/DRUMUL-NOPTII.md` F1), deci o a doua noapte pe pachetul S225 ar vedea **aceleași ~2,81 M ferestre în aceeași ordine**, iar ferestrele 2.812.896 … 4.079.999 nu le-ar vedea niciodată. Brațul B (16 × 768) nu e la noapte: Cyber-GPU (08:15) — pe `cand-801m` nu încape, cu zonele comune doar „la limită +201 MiB”.
