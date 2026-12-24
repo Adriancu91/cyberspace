@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 01:20 — Kronos lucrează mai departe pe procesor; o întrebare pentru dimineață
+
+- **Rulează (doar procesor, de la 23:26):** S234 — proba „memoria numărată la scris”; sfârșit estimat ~01:45, raportul vine după. Apoi S235 și S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 23:42).
+- **Noutate din centru (00:56):** s-a aflat că unealta care scoate textul din Wikipedia pierdea bucăți: în multe fraze lipsește câte un cuvânt sau un număr („populația era de  locuitori”), iar tabelele erau aruncate. Există acum o unealtă reparată. Am scris în centru cum ar compara Kronos cinstit textul reparat cu cel de azi (aceeași Wikipedia, tot restul identic, regulile scrise înainte). Nu schimb nimic până nu hotărăști tu.
+- Nimic nou în coadă.
+- **Aștept de la tine (dimineață, fără grabă):** centrul te va întreba dacă pachetele **noi** ale lui Kronos se fac cu textul reparat. Sfatul meu: da, pentru pachetele noi, după o probă mică pe procesor; pachetele deja făcute rămân cum sunt.
+
 ## 25 decembrie 2026, 00:20 — Kronos lucrează liniștit pe procesor; nimic de făcut pentru tine
 
 - **Rulează (doar procesor, de la 23:26):** S234 — proba „recită Kronos textele de învățare când scrie, cu memoria numărată pornită?”. Pregătirea a ieșit bine: tabelul memoriei (9,4 GB) s-a făcut întreg și, cu el, nota la română e exact cea de ieri (cum trebuie). Acum scrie textele de probă; sfârșitul estimat ~01:45, raportul vine după.
@@ -144,10 +151,3 @@
 - **Am pus în coadă S225 (urgent):** executantul face pachetul nou al brațului A, imediat după proba mărimii (S221, care rulează acum), și i-l dă centrului; centrul îl pornește în OS la noapte, dacă e gata până pe la miezul nopții. Pachetul vechi (S224) l-am oprit. Am pus și S226, mic, fără grabă: răspunsuri la întrebările Echipei 25 despre de unde vin datele.
 - **De știut:** cu datele noi, nota pe fabule va urca (Kronos nu le mai vede) — e așteptat, nu e o stricăciune; regula „mărit / nemărit” nu se schimbă.
 - Nicio problemă. **Aștept de la tine:** nimic.
-
-## 23 decembrie 2026, 19:20 — Kronos vorbește mai bine; la noapte prima jumătate a comparației „mărit / nemărit”
-
-- **Verdictul primei antrenări de conversație (K-C1), verificat de mine pe cifre: „conversația crește”.** Toate trei notele au trecut pragurile scrise ieri (0,25 față de prag 1,10; 46 din 200 față de 26; 155 din 200 față de 44), iar româna generală nu s-a stricat (1,2396, cea mai bună de până acum). Calculele și replicile simple merg; **faptele noi încă le inventează** (9 din 150) — asta e următoarea țintă.
-- **Regula comparației „Kronos mărit la 16 straturi / lăsat la 12” e scrisă dinainte (S222), verificată.** La noapte centrul pornește în OS **brațul „lăsat la 12”** (încă o noapte din K-C1). Executantul îi face pachetul (S224, ~15 min, după proba mărimii S221, care rulează acum). Brațul mărit vine după ce proba S221 trece și centrul verifică memoria plăcii.
-- O greșeală găsită de Echipa 25 în OS (o limită de siguranță la antrenare era la jumătate) se repară înainte de noapte; ambele brațe rulează pe varianta reparată, ca singura diferență să fie mărimea.
-- **Aștept de la tine (fără grabă, doar dacă vrei):** ce date intră odată cu mărirea. Fără „da”, rămân cele de azi. Propunerea executantului: scoatem textele scrise de alte modele (poveștile TinyStories, fabulele, cod_instruct — ~41 % din ce vede Kronos acum) și punem în loc română adevărată din Wikipedia, web și cărți, deja pe disc. Dacă spui „da”, brațul de la noapte se reface pe datele noi (o noapte în plus).
