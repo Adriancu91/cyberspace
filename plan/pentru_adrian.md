@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 20:20 — Seară liniștită: calculatorul e încă în OS pentru proba altui proiect
+
+- **Rulează:** proba M-1 în OS (de la 18:44, cel mult 2 ore, deci până pe la 20:45). Nu e a lui Kronos; punctul 88.000 rămâne neatins. Executantul așteaptă, cum trebuie, apoi face doar pe procesor: pachetul brațului mărit (S232), apoi probele „memoriei numărate” (S234, S235).
+- **De la ultima trecere:** ai repornit coada din OS (19:37), iar OS-ul a pregătit cele două probe pentru eroarea A2 (le face centrul când e loc pe placă).
+- **Conversațiile:** am notat hotărârea ta de la 20:01 (nu se mai scot conversații). La Kronos nu schimbă nimic: el învață tot doar din texte publice scrise de oameni.
+- Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 19:20 — Răspunsurile pentru centru sunt gata; calculatorul e în OS pentru o probă scurtă a altui proiect
 
 - **Terminat și verificat de mine:** S231 — Kronos a răspuns la toate cele 7 întrebări ale centrului și ale Echipei 25 (cum se notează Kronos mărit, unde se oprește încetinirea învățării, ce înseamnă cifrele ceasului etc.), fiecare cu locul exact din cod. Centrul a confirmat că le-a primit. Testele trec (1799).
@@ -148,11 +155,3 @@
 - **C-210:** am pus și **S223** (A-1): verificăm dacă Kronos se descurcă mai bine când primește în față câteva pasaje din rezerva de date. E doar o „fotografie dinainte”, pe procesor.
 - Propunerea de date (de exemplu scoaterea textelor scrise de alte modele) ți-o aduc când e gata; până atunci nu se schimbă nimic. Nicio problemă.
 - **Aștept de la tine:** nimic acum.
-
-## 23 decembrie 2026, 08:20 — Prima antrenare de conversație (K-C1) rulează în OS
-
-- **Copia de fișier (S220) e gata și verificată:** executantul a făcut-o la 05:16, cu suma corectă; centrul a pus-o pe stick și **a pornit K-C1 la 05:34** în OS. La 05:57 mergea fără erori (pasul 9.818).
-- **Când vine rezultatul:** antrenarea se termină pe la 10:45, nota pe la 12:45. Pragurile sunt pe GitHub de ieri, 17:52, scrise înainte de orice cifră. Verdictul îl scriu după notă.
-- Raportul de dimineață lipsește pentru că de la 05:32 calculatorul e în OS. Nu e o defecțiune.
-- N-am pus nimic nou în coadă: placa e a antrenării K-C1. Nicio problemă.
-- **Aștept de la tine:** nimic.
