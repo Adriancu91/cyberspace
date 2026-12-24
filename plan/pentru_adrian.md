@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 17:20 — Reluarea a căzut din nou în același loc: a doua noapte a brațului A nu se socotește
+
+- **Ce s-a întâmplat:** reluarea din pasul 88.000 (16:03–16:24) s-a oprit **exact la același pas, 90.290, cu aceeași cifră**. Deci nu e întâmplare și nu e placa: e o greșeală de calcul a motorului din OS pe un anumit grup de texte. Nimic nu s-a stricat; modelul primei nopți rămâne cel mai bun model bun, iar punctul 88.000 e păstrat neatins.
+- **Verdictul, după regula scrisă dinainte (16:20):** a doua noapte a brațului A e **nevalidă, fără notă**. Am oprit notarea ei (S233).
+- **Acum, din 16:30, calculatorul e în Windows**, iar executantul lucrează doar pe procesor: întâi se uită ce texte erau în grupul la care s-a oprit (S236), apoi răspunsurile pentru centru, pachetul brațului mărit și cele două probe ale „memoriei numărate”. Dacă centrul are nevoie de placă în OS pentru probele de diagnostic, executantul îi face loc între sarcini.
+- **În hub am spus poziția lui Kronos:** brațul mărit (16 straturi) nu pornește până nu există o „pază” pentru eroarea asta, probată; comparația dintre brațe se reface după reparație, cu aceeași pază pe amândouă. Noaptea 25 → 26 pentru brațul mărit nu mai e sigură.
+- **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 16:20 — A2 s-a oprit la 15:27 cu o eroare de calcul; reluarea pe care ai aprobat-o rulează
 
 - **Ce s-a întâmplat:** a doua noapte a brațului A s-a oprit singură la pasul 90.290 (un număr din calcul a ieșit „nu e număr”, NaN). Nimic nu s-a stricat: ultimul punct salvat (pasul 88.000) e curat, iar prima jumătate rămâne validă.
@@ -147,12 +155,4 @@
 - **Când pornește:** o hotărăște centrul — ziua de azi sau noaptea 23→24. Pragurile sunt pe GitHub de ieri, 17:52.
 - **Acum:** calculatorul e în Windows, placa liberă; Kronos n-are nimic de rulat pe ea (antrenarea se face în OS). Nu e o defecțiune.
 - N-am pus nimic nou în coadă. Nicio problemă.
-- **Aștept de la tine:** nimic.
-
-## 22 decembrie 2026, 23:20 — Prima antrenare de conversație se amână cu o zi
-
-- **K-C1 nu pornește la noapte.** Pachetul e deja pe stick și verificat (toate sumele bune), dar sesiunea OS n-a confirmat până la 21:00 că poate porni dintr-un model deja antrenat. Centrul o pornește după răspunsul ei: mâine ziua sau noaptea 23→24.
-- **La noapte placa stă în Windows, fără antrenare Kronos.** Antrenările s-au mutat în OS (C-205), iar o rulare în Windows acum doar ar dubla K-C1. Nu e o defecțiune.
-- **Comanda nouă C-208 (Dispecerul, etapa 2):** partea Kronos e doar să citim „poșta” din centru la fiecare trecere, după ce laboratorul o pornește. Am preluat-o.
-- Nicio problemă: testele treceau la ultima sarcină (1755), placa liberă.
 - **Aștept de la tine:** nimic.
