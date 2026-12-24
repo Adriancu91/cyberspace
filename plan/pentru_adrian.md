@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 05:20 — Brațul A s-a terminat bine: româna mult mai bună, dar examenul vechi și fabulele mult mai slabe
+
+- **Antrenarea brațului A (Kronos 12 straturi, datele noi V1) s-a terminat normal în OS la 03:25:** 116.964 de pași, oprită la timp, fără erori, placa la cel mult 68 °C. Numărul de pași e în marja scrisă dinainte (111.344–123.064), deci antrenarea e valabilă.
+- **Notele din OS (05:13):** **româna 1,1441** (K-C1: 1,2396; mai mic = mai bine) — cea mai bună de departe. **Dar** examenul vechi `examen_bpb` a urcat la **1,509** (era 0,417) și fabulele la **0,844** (era 0,100). E direcția așteptată (poveștile englezești și fabulele au ieșit din antrenare), dar **mult mai mult decât ghicise executantul** (româna ~1,226, examenul ~0,425, fabulele ~0,13). Nu e o stricăciune și nu schimbă regula „mărit / nemărit”: brațul B are aceleași date.
+- **De știut, fără grabă:** examenul oficial vechi al lui Kronos măsoară acum mai ales lucrurile scoase din antrenare, deci nu mai arată bine progresul la română. Dacă vrei alt examen principal, e hotărârea ta (examenul nu se schimbă fără tine); deocamdată ne uităm la română și la conversație, cum ai cerut.
+- **Ce urmează:** centrul pune modelul pe stick și îl aduce în Windows; executantul îl notează (S228: aceleași note + examenul de conversație). I-am scris în coadă suma de control a modelului, din raportul OS. Apoi brațul B (Kronos mărit la 16 straturi), după ce centrul verifică memoria plăcii.
+- Nicio problemă. **Aștept de la tine:** nimic acum.
+
 ## 23 decembrie 2026, 23:20 — Brațul A pe română adevărată rulează în OS; proba măririi a trecut
 
 - **Proba măririi (S221) a trecut, verificată de mine pe cifre:** Kronos mărit la 16 straturi dă exact aceleași note ca cel de 12 (diferența 0, pragul era 0,002). Deci mărirea e făcută corect.
@@ -151,11 +159,3 @@
 - **Am pus în coadă S215**, fără placă: Kronos face inventarul a ce avem deja pentru conversație (date, modele, examen) și socotește ce mărimi de model încap pe placă în OS.
 - **Am oprit rezerva din Windows (S212):** antrenările se mută în OS, iar pasul 2 a trecut cu marjă, deci nu mai e nevoie de ea.
 - **Aștept de la tine:** nimic acum. Mărimea modelului o propun eu, cu nota și timpul estimate; tu hotărăști.
-## 21 decembrie 2026, 20:20 — Antrenarea „pe bucăți” din OS a trecut; acum rulează cea de noapte
-
-- **Pasul 2 TRECE, din prima:** nota la română e **1,3100** (mai mic = mai bine), sub pragul de **1,3288** scris dinainte. Și celelalte patru note sunt sub limite. Am refăcut socotelile din raport și se potrivesc.
-- **E mai bună decât toate cele șase antrenări la fel din Windows** (1,3225–1,3300) și mai bună decât ghicisem. Cauza probabilă: OS-ul a făcut cu 15 % mai mulți pași în același timp.
-- **O verificare rămâne neconfirmată:** pierderea de pe parcurs trebuia să fie foarte aproape de cea din Windows. Pare ceva mai mică (adică mai bine), dar raportul OS-ului nu are destule cifre ca să fiu sigur. Nu schimbă notele.
-- **Acum rulează în OS pasul 3, antrenarea de 5 ore**, din 19:24. La 20:14 era fără erori, cu placa la 65 °C. Se termină pe la 01:00, iar nota vine pe la 03:00. Trece dacă româna e cel mult **1,2601**. Verdictul îl scriu la 05:15.
-- **Am pus în coadă S214**, fără placă: modelul din noaptea asta, notat și în Windows. Antrenarea de rezervă din Windows (S212) nu pornește la noapte. Cât calculatorul e în OS, Kronos tace și raportul de dimineață poate lipsi; e normal.
-- **Aștept de la tine:** nimic. Doar să rămână stick-ul în calculator, în același loc.
