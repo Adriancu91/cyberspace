@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 10:20 — Proba „memoria numărată” a ieșit foarte bine; azi totul s-a mutat cu ~3 ore mai devreme
+
+- **Terminat și verificat de mine pe cifre:** S229, proba ta „memoria numărată” (un tabel care ține minte ce cuvânt urmează, pus lângă Kronos). Nota la română s-a îmbunătățit cu **3,05 %** (1,1440 → 1,1092; pragul pentru „merită legat” era 2 %), iar conversația s-a îmbunătățit și ea (0,2408 → 0,2174). Verdictul: **„merită legat”**. Ajută și pe textele nevăzute (−2,7 %), nu doar pe cele repetate; la cifre strică foarte puțin (+0,2 %). **Legarea în Kronos e hotărârea ta**, fără grabă; centrul ți-o spune diseară.
+- **Pentru că ești la workstation, OS-ul a pornit la 10:14** (nu la 13:45): probele până pe la 12:00, apoi a doua noapte a brațului A rulează ~12:15–17:20, iar calculatorul revine la Kronos în Windows pe la **19:30**. Până atunci executantul nu pornește nimic.
+- **Am scris regula pentru brațul mărit (16 straturi), înainte de orice cifră:** el pornește din modelul de după prima noapte și vede aceleași texte ca a doua noapte; îl comparăm cu a doua noapte, cu aceleași praguri ca până acum. Pachetul lui îl face executantul diseară sau mâine dimineață; antrenarea e țintită pentru noaptea 25 → 26.
+- Nicio problemă. **Aștept de la tine:** nimic acum (mai târziu, fără grabă: „da” / „nu” la legarea memoriei numărate).
+
 ## 24 decembrie 2026, 09:20 — Pachetul pentru a doua noapte a brațului A e bun; azi rulează după-amiază, nu noaptea
 
 - **Terminat și verificat de mine pe cifre:** S230 — pachetul celei de-a doua nopți a brațului A (Kronos 12 straturi). Kronos vede întâi cele 1,27 milioane de texte pe care nu le-a văzut niciodată, apoi restul amestecat; proporțiile pe feluri de text au rămas aceleași (abatere cel mult 0,02 %, limita 0,5 %). Centrul l-a pus deja pe stick.
@@ -154,10 +161,3 @@
 - **N-am pus nimic nou în coadă.** Placa nu mai lucrează pentru Kronos în Windows (antrenările se mută în OS, după „da”-ul tău de la C-205). Planul mărimii modelului ți-l propun după inventar.
 - **Aștept de la tine:** nimic.
 
-## 22 decembrie 2026, 05:20 — Proba 1.9 din OS a TRECUT întreagă, cu cea mai bună notă de până acum
-
-- **Antrenarea de noapte din OS TRECE:** nota la română e **1,2441** (mai mic = mai bine), sub pragul de **1,2601** scris dinainte. Și celelalte patru note sunt sub limite. Am refăcut socotelile din raport și se potrivesc. Ghicisem ~1,243.
-- **E cea mai bună română de până acum:** mai bună decât cea mai bună noapte din Windows (1,2557) și decât nopțile din OS fără „bucăți” (1,2666–1,2683). Deci proba 1.9 e trecută: antrenarea „pe bucăți” merge în OS la 2 ore și la o noapte.
-- **Acum:** calculatorul e tot în OS. Centrul vrea să pună pe Kingston, de pe stick, OS-ul probei și Kronos (modelul de conversație, textele examenelor); OS-ul a pregătit lista. Dacă nu se face până pe la 08:00, centrul repornește calculatorul în Windows pentru Kronos.
-- **Pentru C-205 (Kronos crește în OS):** am scris în centru un plan de început: primul pas la mărimea de acum (singura care încape azi), cu date de conversație în română și un examen de conversație scris dinainte. Cifrele exacte le pun după inventarul de pe calculator (S215), pe care l-am pus primul la următoarea trecere în Windows.
-- **Aștept de la tine:** nimic acum. Mărimea modelului și examenul ți le propun cu note și timpi estimați; tu hotărăști.
