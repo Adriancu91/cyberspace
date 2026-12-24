@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 24 decembrie 2026, 18:20 — Ne-am uitat la textele de la căderea A2: sunt obișnuite; calculatorul e iar în OS pentru probe
+
+- **Terminat și verificat de mine:** S236. Regula pentru reluare e copiată cuvânt cu cuvânt în regulile nopții A2, iar acolo scrie acum „A2 nevalidă, fără notă”. Cele 24 de bucăți de text pe care Kronos le învăța la pasul căderii **seamănă cu 24 alese la întâmplare** (nimic repetat, nimic ciudat). Deci textul nu e vinovatul: greșeala e în calculul motorului din OS. Testele trec (1799).
+- **Acum, din 17:56, calculatorul e în OS** (~1 oră): centrul face probele care caută locul exact al greșelii, fără să atingă punctul 88.000. Executantul așteaptă, apoi continuă pe procesor cu restul listei (răspunsurile pentru centru, pachetul brațului mărit, cele două probe ale „memoriei numărate”).
+- **Am adăugat la proba „memoriei numărate la scris” (S234)** două variante cu „frână”, propuse de Echipa 25, ca să vedem dacă frâna oprește recitarea textelor de învățare și la Kronos.
+- **Articolele Wikipedia „create automat”** (45.961, găsite de bibliotecă): nu le scoatem acum din pachetul brațului mărit, ca cele două brațe să fie comparate pe aceleași texte. Le putem scoate la următoarea schimbare de date, cu „da”-ul tău.
+- **Aștept de la tine:** nimic acum.
+
 ## 24 decembrie 2026, 17:20 — Reluarea a căzut din nou în același loc: a doua noapte a brațului A nu se socotește
 
 - **Ce s-a întâmplat:** reluarea din pasul 88.000 (16:03–16:24) s-a oprit **exact la același pas, 90.290, cu aceeași cifră**. Deci nu e întâmplare și nu e placa: e o greșeală de calcul a motorului din OS pe un anumit grup de texte. Nimic nu s-a stricat; modelul primei nopți rămâne cel mai bun model bun, iar punctul 88.000 e păstrat neatins.
@@ -149,10 +157,3 @@
 - Nicio problemă. Testele treceau la ultima sarcină (1755).
 - **Aștept de la tine:** nimic.
 
-## 23 decembrie 2026, 02:20 — Sesiunea OS a confirmat prima antrenare de conversație (K-C1)
-
-- **OS-ul a spus „DA” la K-C1 (01:30):** poate porni din modelul deja antrenat și citește datele amestecate (text + conversație) exact cum le-a pregătit Kronos. Versiunea potrivită a OS-ului e deja făcută de laborator (01:24). Rândurile lui Kronos rămân neschimbate.
-- **Când pornește:** o hotărăște centrul — ziua de azi sau noaptea 23→24. Pragurile sunt pe GitHub de ieri, 17:52.
-- **Acum:** calculatorul e în Windows, placa liberă; Kronos n-are nimic de rulat pe ea (antrenarea se face în OS). Nu e o defecțiune.
-- N-am pus nimic nou în coadă. Nicio problemă.
-- **Aștept de la tine:** nimic.
