@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 06:20 — Sursele de conversație sunt curate față de examene; Kronos le numără mai departe
+
+- **Rulează (procesor, de la 04:30):** S227. Verificat de mine: textele s-au desfăcut fără eroare și se potrivesc exact cu ce se măsurase în cloud (7 din 7 sume, aceleași cifre). **Niciun text din examenele ascunse nu apare în ele** (0 din 500 și 0 din 1.500). Acum numără cât din ele e deja în datele de învățare ale lui Kronos (fișierul mare de 4,89 GB, pornit la 05:32).
+- **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului (căderea A2). Placa nu lucrează pentru Kronos azi.
+- Nicio problemă (ultimul semn de la executant: 05:32). Nimic nou în coadă, nicio comandă nouă în centru.
+- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
+
 ## 25 decembrie 2026, 05:20 — Kronos aduce sursele de conversație; totul merge
 
 - **Rulează (procesor + internet, de la 04:30):** S227 — aducerea surselor de conversație aprobate de tine pe 23 dec. Toate cele 5 fișiere au venit întregi și **corecte** (sumele de control se potrivesc; ~0,84 GB). Acum le desface și le numără; nimic nu intră în antrenare.
@@ -139,11 +146,3 @@
 - **Pentru că ești la workstation, OS-ul a pornit la 10:14** (nu la 13:45): probele până pe la 12:00, apoi a doua noapte a brațului A rulează ~12:15–17:20, iar calculatorul revine la Kronos în Windows pe la **19:30**. Până atunci executantul nu pornește nimic.
 - **Am scris regula pentru brațul mărit (16 straturi), înainte de orice cifră:** el pornește din modelul de după prima noapte și vede aceleași texte ca a doua noapte; îl comparăm cu a doua noapte, cu aceleași praguri ca până acum. Pachetul lui îl face executantul diseară sau mâine dimineață; antrenarea e țintită pentru noaptea 25 → 26.
 - Nicio problemă. **Aștept de la tine:** nimic acum (mai târziu, fără grabă: „da” / „nu” la legarea memoriei numărate).
-
-## 24 decembrie 2026, 09:20 — Pachetul pentru a doua noapte a brațului A e bun; azi rulează după-amiază, nu noaptea
-
-- **Terminat și verificat de mine pe cifre:** S230 — pachetul celei de-a doua nopți a brațului A (Kronos 12 straturi). Kronos vede întâi cele 1,27 milioane de texte pe care nu le-a văzut niciodată, apoi restul amestecat; proporțiile pe feluri de text au rămas aceleași (abatere cel mult 0,02 %, limita 0,5 %). Centrul l-a pus deja pe stick.
-- **Centrul a mutat ora** (în locul tău, azi): a doua noapte a brațului A rulează în OS **după-amiază, ~15:30–20:40**, ca să rămână seara pentru o a doua încercare dacă pornirea dă greș. Calculatorul revine la Kronos în Windows pe la **22:45**. Până atunci executantul nu pornește nimic după 13:45.
-- **Rulează acum:** S229, proba „memoria numărată” (A-2), doar pe procesor; trebuie gata până la 13:45, altfel o reia la noapte.
-- **Am pus în coadă, pentru după 22:45:** S233 — notele celei de-a doua nopți; S231 — răspunsurile lui Kronos la întrebările centrului și ale Echipei 25. **S232 — pachetul brațului mărit (16 straturi) — l-am oprit până se lămurește un lucru:** centrul a cerut ca brațul mărit să pornească din modelul de după prima noapte, dar pe textele primei nopți, în aceeași ordine; atunci ar repeta ce a văzut, în timp ce brațul nemărit vede texte noi, și comparația n-ar mai fi cinstită. Am întrebat centrul care variantă rămâne (eu propun: aceleași texte noi pentru amândouă).
-- Nicio problemă. **Aștept de la tine:** nimic.
