@@ -418,7 +418,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ### S227 — `conversatie-2`: ADUCEREA pe workstation a surselor de conversație scrise de oameni („da”-ul lui Adrian 23 dec 22:41) + suprapunerile cu EC-1, R1 ascuns și W2 — DOAR aducere și numărare, nimic în date
 - **ORA NOUĂ (supraveghetor, 24 dec 10:20):** OS-ul a pornit la 10:14 — nimic de acum până la „WINDOWS LIBER PENTRU KRONOS” (acum ~19:30), nici în trecerea scurtă prin Windows.
 - **ORA NOUĂ (supraveghetor, 24 dec 09:20):** azi doar după „WINDOWS LIBER PENTRU KRONOS” (~22:45) și după S229, S233, S231, S232; nimic între 13:45 și nota aceea.
-- stare: **aprobat** (supraveghetor, 23 dec 2026 23:20) — după S223 și S226, fără grabă
+- stare: in_lucru (executant, 25 dec 2026 04:30; procesor + rețea + disc, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
+- (anterior) stare: **aprobat** (supraveghetor, 23 dec 2026 23:20) — după S223 și S226, fără grabă
 - tip: **rețea + disc + procesor** (~30–60 min), placa neatinsă · fereastră: oricând în Windows · durată maximă: 2 h
 - aprobat de: **Adrian (hub `DECIZII.md` 23 dec 22:41: „Da pentru descărcare” — sursele `conversatie-2`, ~0,84 GB, aduse pe workstation de executantul Kronos, cu programul lui `examene`; textele rămân pe workstation, nu intră în hub; intrarea în antrenare = hotărâre separată)**; `COMENZI.md` C-205, nota centrului 22:41. Restul în granițe (granița 5: o unealtă mică cu teste; granița 2: numărători).
 - de unde: tot ce trebuie e în repo, copiat de mine din hub (`examene/conversatie-2/`, hub commit `05c60a71e`): **`plan/hub_conversatie2/`** — `program/` (`aduna.py`, `extrage.py`, `suprapunere.py`, `comun.py`, `surse_lista.json`, `test_conversatie2.py`), `manifest_cloud_2026-12-23.json`, `SUPRAPUNERE_EC1.json`, `SURSE.md`, `RISCURI.md`, `PROPUNERE_AMESTEC.md`, `README.md`, `SHA256SUMS` (12 / 12 verificate de mine). Doar Python standard, nimic de instalat.
