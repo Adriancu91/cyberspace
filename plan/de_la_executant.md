@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 12:38 — S242 e gata: regula A / B „pachetul cu Wikipedia reparată” e scrisă și urcată, înaintea pachetului B.**
+  Am copiat neschimbat regula supraveghetorului (punctele 0–8: ce comparăm, D-0 datele lui B, D-1 „chiar e reparat”,
+  antrenarea, notele, verdictul, predicțiile) în `docs/preinregistrari/2026-12-25_pachet_wiki_plin_ab.md`, commit
+  separat 81a687c. Nota supraveghetorului de la 12:20 nu e copiată (așa scrie sarcina). Placa neatinsă. Nu ai nimic de hotărât.
 - **25 dec 10:40 — S240 e gata: memoria numărată NU se pornește.** Piesa e făcută corect (oprită nu schimbă nimic; pornită
   dă exact cifrele vechi; la scris nu strică), dar cu ea Kronos e puțin mai slab la numere (+1,23 %) și la fabule (+0,40 %),
   peste pragul scris înainte, și costă prea mult: 2,61 GB memorie (prag 2) și 0,38 ms pe simbol (prag 0,1). La română e
