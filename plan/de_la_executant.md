@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 03:50 — S235 e gata: „prea puține puncte”, cum se știa dinainte.** Am pus tabelul T1 pe 7 modele vechi
+  ale aceleiași linii. Tabelul ajută la toate, și cu atât mai mult cu cât modelul e mai slab: −3,05 % la modelul
+  nopții 1 (cel mai bun), până la −6,05 % la cel mai slab. Dar doar 2 modele au citit textul din care e făcut tabelul,
+  iar regula cere 3, deci nu pot da o estimare de încredere pentru modelul mare (brațul B). Nu ai nimic de hotărât
+  acum. Testele: 1810 trec. Raport: `docs/rapoarte/2026-12-25_0350_S235_memoria_la_marime.md`.
 - **25 dec 02:00 — S234 e gata: memoria numărată nu-l face pe Kronos să recite când scrie.** Cu tabelul pornit
   (λ = 0,07), Kronos copiază din textul de învățare doar puțin mai mult decât fără (bucata cea mai lungă +10 %,
   răspunsuri cu bucăți lungi 50 → 53 din 200) și nu se repetă mai des; la temperatura 0,8, deloc. După pragurile

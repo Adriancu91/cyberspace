@@ -98,3 +98,30 @@ nu dă estimare”**. Dacă toate câștigurile sunt în ±2 × zgomot unul de a
 - Nicio extrapolare fără „extrapolare, nu măsură”. Legarea tabelului e hotărârea lui Adrian.
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nimic în datele de învățare; nicio descărcare; nu se
   scrie în hub; placa neatinsă. Dacă la 07:00 nu e gata: oprire curată, reluare după raportul de dimineață.
+
+## Ce a ieșit
+
+*Adăugat la închidere, 25 dec 2026 03:50 (proba 02:35–03:19, cod 0). Raportul întreg:
+`docs/rapoarte/2026-12-25_0350_S235_memoria_la_marime.md`.*
+
+Proba unealtei: S228 cu tabel = **1,1091821752** = S229 ✓.
+
+| model | văzut T1 | română fără | română cu | câștig % | zgomot | α, λ |
+|---|---|---|---|---|---|---|
+| S228 | 100 % | 1,144049 | 1,109182 | 3,048 | 0,083 | 1; 0,07 |
+| S218 | 59,5 % | 1,239635 | 1,184823 | 4,422 | 0,045 | 4; 0,10 |
+| S214 | 49,5 % | 1,244086 | 1,188279 | 4,486 | 0,095 | 4; 0,10 |
+| S213 | 24,6 % | 1,309994 | 1,232605 | 5,908 | 0,112 | 4; 0,15 |
+| S204 | 4,0 % | 1,266553 | 1,203543 | 4,975 | 0,017 | 4; 0,15 |
+| S209 | 2,0 % | 1,330876 | 1,250579 | 6,033 | 0,040 | 4; 0,15 |
+| S200 | 2,0 % | 1,331056 | 1,250584 | 6,046 | 0,131 | 4; 0,15 |
+
+Informativ: I-1 (7 puncte) panta +16,6 %/bpb, S218 iese (0,118 > 2 × 0,045) → „linia nu dă estimare”. I-2 (S214, S218,
+S228) panta +14,4 %/bpb, toate pe dreaptă → la 1,139049: 2,98 %, la 1,124049: 2,76 % (extrapolare, nu măsură; nu e
+verdict). Câștigurile nu sunt „neschimbate cu nota” (diferă cu 3,0 puncte).
+
+## Verdictul
+
+**„PREA PUȚINE PUNCTE”** (2 modele peste 50 % din T1, regula cere 3) — cunoscut dinainte, scris înainte de note. Dreapta
+de la pasul 4 nu se judecă; nicio estimare pentru brațul B din proba aceasta. Doar ca cifre: pe toate cele 7 modele
+tabelul ajută, iar câștigul e mai mare la modelele mai slabe (3,05 % → 6,05 %).
