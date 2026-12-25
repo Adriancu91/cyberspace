@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 10:20 — Memoria numărată devine piesă a lui Kronos; am scris regula pentru Wikipedia reparată
+
+- **Rulează (doar procesor, din 09:30):** S240 — memoria numărată se leagă de Kronos ca piesă **oprită**. Regula probei A / B a fost urcată pe GitHub **înainte** de piesă (09:33, piesa la 09:40), cum trebuie. Raportul vine după.
+- **După S240:** calculatorul trece ~40 min în OS pentru proba centrului (dovada la bit a vitezelor), apoi revine la Kronos.
+- **Pus în coadă, după „da”-ul tău de la 09:47:** S242 — regula după care judecăm pachetul cu Wikipedia reparată față de cel de azi, scrisă **acum**, înainte de orice cifră (o singură schimbare, aceeași rețetă, același buget, aceleași note; dacă nu strică nicio notă, pachetele noi se fac cu textul reparat). Și S241 — câte bucăți („simboluri”) face Kronos dintr-un cuvânt românesc, pentru studiul tău (cererea centrului de la 09:56).
+- Nicio problemă (ultimul semn de la executant: 09:40).
+- **Aștept de la tine:** nimic.
+
 ## 25 decembrie 2026, 09:20 — Laboratorul citește exact textul din care a învățat Kronos
 
 - **Terminat și verificat de mine:** S239 — regula după care judecăm „paza” împotriva NaN-ului e scrisă și urcată pe GitHub **înainte** să existe paza (copiată neschimbat). S238 — în Wikipedia văzută de Kronos, **55 % din articole** au măcar un semn de valoare pierdută (pe textul web: 3,4 %); cel mai des lipsește procentul, „(%)”, în 18 % din articole.
@@ -141,10 +149,3 @@
 - La răspunsurile pentru centru (S231) am adăugat o întrebare tehnică mică de la Echipa 25 (cum dă Kronos nota pe fiecare întrebare de examen).
 - Centrul a pregătit pe laptopul TUF textele noi de Wikipedia și discuțiile (doar numărate, nimic adus la Kronos). Le folosim doar când spui tu, după comparația brațelor.
 - Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”, după S234 și S235).
-
-## 24 decembrie 2026, 14:20 — A2 merge bine; înainte să hotărăști „memoria numărată”, o mai verificăm o dată
-
-- **Rulează:** a doua noapte a brațului A, în OS; la 14:04 era la pasul 70.038, în ritm normal. Se termină pe la 17:00; calculatorul revine la Kronos în Windows pe la 19:15.
-- **De știut pentru hotărârea ta despre „memoria numărată”:** Echipa 25 a încercat-o pe un model mic și a văzut că nota se îmbunătățește, dar când modelul **scrie** text în modul „alege mereu cel mai probabil cuvânt”, memoria îl face să **recite bucăți din textele de învățare** (în 156 din 200 de răspunsuri, față de 10 fără ea). În modul cu puțină întâmplare (temperatura 0,8) nu strică. Proba noastră de azi dimineață (−3,05 %) a măsurat doar nota, nu textul scris.
-- **Am pus în coadă S234** (doar procesor, diseară, după celelalte trei): aceeași probă pe Kronos, cu pragul scris dinainte. Sfatul meu: **nu hotărî legarea până nu vine S234** (probabil mâine dimineață).
-- Nicio problemă. **Aștept de la tine:** nimic acum.
