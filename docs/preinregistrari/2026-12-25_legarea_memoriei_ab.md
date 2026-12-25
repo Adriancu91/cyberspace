@@ -97,3 +97,28 @@ lui”.)
   **45 %** (patru căutări binare în fișiere mari + un vector de 16.384 pe pas).
 - „Gata de pornit” (toate): **~15 %**. Cifrele pe care le aștept: B română 1,10918; N1 0,2174; `examen_bpb` A 1,5091 →
   B ~1,49–1,52; cod A 0,8849 → B ~0,88–0,90; RAM ~1–4 GB; încărcarea ~40–90 s; ~0,05–0,3 ms / simbol.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-25 10:38, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+Cifrele probei (fără antrenare; `lucru/s240/s240.json`, rularea 09:41–10:14 prin cascadă, cod 0, 1.975 s, doar procesor):
+
+- Sumele: `model.kgr` `98c154eb…899208a7` ✓; `model.pt` `b10f71f0…27b901` înainte = după ✓; tabelul `11a274fe3f06…a9d3` ✓ (21 sume recalculate la încărcare).
+- **L-0:** model singur = piesa implicită = piesa cu λ = 0, la bit, la toate notele (română 1,144049450566975; `examen_bpb` 1,5091276807237952; cod 0,8848831714456424; numere 0,482243413178535; fabule 0,8441666276728579; europarl 0,7772668682040058; N1 0,2407763755022147). Scrisul cu λ = 0, argmax = `oprit_argmax` S234 simbol cu simbol. Față de S228 (alt proces): română diferă cu 3,9e-10, fabule cu 8,2e-10, europarl cu 4,3e-10; `examen_bpb`, cod, numere identice. **Trece** (pragul: la bit în aceeași rulare).
+- **L-1:** B română 1,1091821752 (S229 1,1091821752), N1 0,2174044 (S229 0,2174044). **Trece.**
+- **L-2:** Δ = 100·(B − A)/A, zgomot = |pare − impare|: `examen_bpb` +0,003 % (zgomot 0,175) trece; cod −2,699 % trece; europarl −2,754 % trece; **numere +1,231 % (zgomot 0,082; prag 0,163) PICĂ**; **fabule +0,401 % (zgomot 0,137; prag 0,275) PICĂ**; N2 A 50 / B 51 (zgomot 1) trece; N4 153 / 153 trece. **Pică (numere, fabule).**
+- **L-3:** cele trei brațe B (argmax, 0,8 s1, 0,8 s2) = `T1_007_*` din S234 simbol cu simbol → „memoria nu strică” la argmax și la 0,8, din nou. **Trece.**
+- **L-4:** (a) RAM: vârful memoriei de lucru +2,61 GB (> 2 GB) **pică**; (b) încărcarea 13,2 s (≤ 2 min) trece; (c) 0,382 ms / simbol la scris (0,404 și 0,397 la 0,8; prag 0,1) **pică** (de ~3,8 ori peste).
+
+## Verdictul
+
+*Scris la 2026-12-25 10:40, strict după pragurile de mai sus.*
+
+**„Nu se pornește” — au picat L-2 (numere +1,23 % față de pragul 0,16 %; fabule +0,40 % față de 0,27 %) și L-4 (RAM 2,61 GB față de 2 GB; 0,38 ms / simbol față de 0,1 ms).** L-0, L-1 și L-3 trec: piesa e aceeași matematică cu unealta S229 / S234 și oprită nu schimbă nimic. Câștigul la română (−3,05 %), cod (−2,70 %) și europarl (−2,75 %) rămâne, dar nu e suficient după regula scrisă înainte.
+
+Predicțiile mele: L-0 97 % ✓, L-1 90 % ✓, L-2 45 % ✗ (am greșit locul: am crezut că fabule ajută și că riscul e la cod / `examen_bpb`; a fost invers), L-3 90 % ✓, L-4 (a) 50 % ✗, (b) 85 % ✓, (c) 45 % ✗; „gata de pornit” ~15 % → nu.

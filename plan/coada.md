@@ -281,7 +281,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S241_simboluri_pe_cuvant.md`
 
 ### S240 — LEGAREA MEMORIEI NUMĂRATE (T1) în Kronos, ca opțiune OPRITĂ implicit, + A / B-ul ei pre-înregistrat (DECIZII 25 dec 07:28) — doar procesor
-- stare: in_lucru (executant, 25 dec 2026 09:30; doar procesor, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cel vechi de dinainte de 07:16)
+- stare: **gata** (executant, 25 dec 2026 10:40): verdict **„nu se pornește” (L-2, L-4)** — L-0, L-1, L-3 trec; L-2 pică la numere +1,231 % (prag 0,163) și fabule +0,401 % (prag 0,275); L-4 pică la RAM 2,61 GB (prag 2) și 0,382 ms / simbol (prag 0,1); încărcarea 13,2 s trece. Cod 9c528ff, proba 09:41–10:14 cod 0; 1826 teste trec / 1 sărit; laboratorul LIBER.
+- (anterior) stare: in_lucru (executant, 25 dec 2026 09:30; doar procesor, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cel vechi de dinainte de 07:16)
 - (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 08:20) — după S239 și S238; cu regula serii. Dacă nu se termină până la 18:30, o oprești curat și o reiei după următorul „WINDOWS LIBER”.
 - tip: **procesor** (RAM sub ~100 GB din 128), placa neatinsă · durată maximă: 3 h
 - aprobat de: **Adrian (hub `DECIZII.md` 25 dec 07:28: „testează combină găsește cea mai bună variantă și implementează”; citirea centrului: „Kronos pregătește legarea … ca opțiune pornită doar după A / B-ul lui”; `COMENZI.md` C-205 nota 07:28 punctul (1))**. Pornirea ei în interfață / în OS / într-o noapte = întrebare separată, prin centru.
@@ -293,7 +294,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. Notele A și B după pre-înregistrare; raportul cu tabelul L-0 … L-4 și verdictul.
   5. `python -m pytest` trece (toate); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu verdictul; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; **nimic în `kronos/`** (dacă piesa nu se poate lega fără o schimbare în `kronos/`, te oprești: `oprit`, scrii exact ce ar trebui schimbat și de ce — e hotărârea lui Adrian); nimic în `module/examen_bpb.py`, contracte, paznic, jurnal; nicio configurare existentă schimbată; nimic în datele de învățare; nu scrii în hub.
-- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S240_legarea_memoriei.md` + pre-înregistrarea `docs/preinregistrari/2026-12-25_legarea_memoriei_ab.md`
+- raport: `docs/rapoarte/2026-12-25_1040_S240_legarea_memoriei.md` + pre-înregistrarea `docs/preinregistrari/2026-12-25_legarea_memoriei_ab.md`
 
 ### S238 — Golurile din Wikipedia pe care a văzut-o Kronos: numărătoare pe EXACT octeții din `antrenare.txt` (doar procesor, doar citire)
 - stare: **gata** (executant, 25 dec 2026 09:12): bucata wiki 522.949.142 o, SHA-256 `d37b44ee…09ce35`, **200.326 texte**; cel puțin un tipar în **55,0 %** din texte wiki față de **3,4 %** web (FineWeb-2, SHA `8f66be21…c09e` = S110 ✓). Wiki / web la 1.000 de cuvinte: T1 2,956 / 0 · **T2 „(%)” 1,070 / 0,0006 (18,2 % din texte)** · T3 0,268 / 0,017 · T4 0,0006 / 0,0000 · **T5 0,858 / 0,030 (25,3 % din texte)** · T6 0,039 / 0,023 · T7 0,139 / 0,111. SHA întreg `antrenare.txt` `4ab8c6de…7592` (nu exista o sumă veche de comparat; mărimea = `info.json` ✓). Unealta `unelte/goluri_wiki_w2.py` + 4 teste; pytest 1817 / 1 sărit; 199 s. Raport `docs/rapoarte/2026-12-25_0912_S238_goluri_wiki_w2.md`.

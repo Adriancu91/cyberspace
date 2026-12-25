@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 10:40 — S240 e gata: memoria numărată NU se pornește.** Piesa e făcută corect (oprită nu schimbă nimic; pornită
+  dă exact cifrele vechi; la scris nu strică), dar cu ea Kronos e puțin mai slab la numere (+1,23 %) și la fabule (+0,40 %),
+  peste pragul scris înainte, și costă prea mult: 2,61 GB memorie (prag 2) și 0,38 ms pe simbol (prag 0,1). La română e
+  mai bun cu 3 %. Piesa rămâne în cod, oprită. Testele trec (1826 / 1 sărit), placa neatinsă. Ce facem mai departe
+  hotărăști tu, prin centru. Raport `docs/rapoarte/2026-12-25_1040_S240_legarea_memoriei.md`.
 - **25 dec 09:12 — S238 e gata: Wikipedia din care a învățat Kronos are multe valori pierdute.** În 55 % din cele
   200.326 de articole apare cel puțin un semn de gol, față de 3,4 % în textul web de aceeași mărime. Cele mai clare semne:
   „(%)” gol în 18 % din articole și o prepoziție urmată direct de semn („era de , ”, „(în )”) în 25 %. Lipsesc mai ales
