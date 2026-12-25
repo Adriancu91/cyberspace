@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 09:20 — Laboratorul citește exact textul din care a învățat Kronos
+
+- **Terminat și verificat de mine:** S239 — regula după care judecăm „paza” împotriva NaN-ului e scrisă și urcată pe GitHub **înainte** să existe paza (copiată neschimbat). S238 — în Wikipedia văzută de Kronos, **55 % din articole** au măcar un semn de valoare pierdută (pe textul web: 3,4 %); cel mai des lipsește procentul, „(%)”, în 18 % din articole.
+- **Potrivire bună:** „amprenta” bucății lui Kronos e identică cu a bucății refăcute de laborator din copia publică, iar numărătorile ies la fel. Deci laboratorul (care a citit 40 de felii și a găsit 48,5 % texte ciuntite) judecă chiar textul învățat.
+- **Urmează (doar procesor, placa neatinsă):** S240 — memoria numărată devine piesă a lui Kronos, **oprită**, cu proba A / B scrisă dinainte.
+- Nicio problemă (ultimul semn de la executant: 09:13). Pachetele cu textul reparat le hotărăști tu prin centru (centrul te-a întrebat la 08:55).
+- **Aștept de la tine:** nimic în plus față de întrebările centrului.
+
 ## 25 decembrie 2026, 08:20 — Calculatorul e iar al lui Kronos; am pus în lucru ce ai cerut la 07:26
 
 - **Proba de diagnostic din OS s-a terminat (07:18–07:38):** s-a găsit locul unde se strică numerele (NaN): în primele două straturi ale modelului, la o parte mică a atenției. Modelul salvat la pasul 88.000 e neatins. Calculatorul e în Windows din ~07:40.
@@ -140,9 +148,3 @@
 - **De știut pentru hotărârea ta despre „memoria numărată”:** Echipa 25 a încercat-o pe un model mic și a văzut că nota se îmbunătățește, dar când modelul **scrie** text în modul „alege mereu cel mai probabil cuvânt”, memoria îl face să **recite bucăți din textele de învățare** (în 156 din 200 de răspunsuri, față de 10 fără ea). În modul cu puțină întâmplare (temperatura 0,8) nu strică. Proba noastră de azi dimineață (−3,05 %) a măsurat doar nota, nu textul scris.
 - **Am pus în coadă S234** (doar procesor, diseară, după celelalte trei): aceeași probă pe Kronos, cu pragul scris dinainte. Sfatul meu: **nu hotărî legarea până nu vine S234** (probabil mâine dimineață).
 - Nicio problemă. **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 13:20 — A2 merge normal; am pus în coadă trei lămuriri de la Echipa 25
-
-- **Rulează:** a doua noapte a brațului A, în OS, de la 11:54; la 12:53 era pe la pasul 30.000, în același ritm ca prima noapte. Se termină pe la 17:00; calculatorul revine la Kronos în Windows pe la 19:15.
-- **Echipa 25 a trimis trei lucruri (prin centru, 12:58), le-am pus la sarcinile de diseară:** (1) la notele A2: textele noi au fost văzute doar în prima oră și ceva a nopții, restul a fost repetare — se scrie lângă verdict, pragurile nu se schimbă; (2) la pachetul brațului mărit: lista de sume trebuie să cuprindă toate cele 5 fișiere, altfel OS-ul îl refuză la copiere — l-am scris clar, ca să nu pierdem o seară; (3) câteva confirmări și trei observații mici despre o unealtă de note, la care executantul doar răspunde.
-- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
