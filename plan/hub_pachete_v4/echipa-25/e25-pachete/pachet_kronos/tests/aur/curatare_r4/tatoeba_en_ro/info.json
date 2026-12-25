@@ -1,0 +1,18 @@
+{
+ "sursa": "tatoeba_en_ro",
+ "fel": "perechi",
+ "curatat": "2026-12-23T20:23:46",
+ "citite": 272,
+ "prea_scurte": 0,
+ "stricate": 1,
+ "duplicate": 1,
+ "sedile_inlocuite": 273,
+ "texte_antrenare": 269,
+ "texte_validare": 1,
+ "octeti_antrenare": 33218,
+ "octeti_validare": 139,
+ "minim_caractere": 3,
+ "limita_gb": null,
+ "sha256_antrenare": "3e61c5f326db8404ec6e2bed7b2732186ff531f9141e6ec8575fd655919c6fad",
+ "sha256_validare": "dc502ee3d63fc249815418857e4d8a1507d45a1e29340a3f65c1cbc6ccfdaa98"
+}

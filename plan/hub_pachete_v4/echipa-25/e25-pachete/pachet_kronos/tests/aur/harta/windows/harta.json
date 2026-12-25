@@ -1,0 +1,335 @@
+{
+ "ce_este": "S155 (C-175 D0): harta surselor din W2 în simboluri (lucru/bucati/w2_amestec_be12)",
+ "regula": "(a) granițele în textul tradus: octeții sursei minus „\\r\\n”-urile ei (supraveghetor, 3 dec 23:15)",
+ "simboluri_total": 65015,
+ "octeti_total": 171000,
+ "crlf_total": 1856,
+ "bucati": {
+  "director": "lucru/bucati/w2_amestec_be12",
+  "sha256_tot": "39df9c1c4cb08a3fcf2bb81be1fe11b7daaf0ae5b40a95c70b8b7dd8aca647b1"
+ },
+ "amestec": {
+  "fisier": "date/ws/amestec/antrenare.txt",
+  "info": "date/ws/amestec/info.json"
+ },
+ "tokenizer": "date/ws/bpe_16384.json",
+ "ordinea_surselor": [
+  "date/tinystories_tot/antrenare.txt",
+  "wikipedia_ro",
+  "fineweb2_ro",
+  "fabule_ro",
+  "wikisource_ro",
+  "europarl_en_ro",
+  "tatoeba_en_ro",
+  "cod_stack",
+  "cod_instruct",
+  "numere"
+ ],
+ "surse": [
+  {
+   "sursa": "date/tinystories_tot/antrenare.txt",
+   "categorie": "engleza_simpla",
+   "octet_inceput": 0,
+   "octet_sfarsit": 80807,
+   "crlf": 1718,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 0,
+   "octet_tradus_sfarsit": 79089,
+   "simbol_inceput": 0,
+   "simbol_sfarsit": 29193,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "antren 0.0: lună casa 😀 123\n<|endoftext|>\nantren 1.0: lună țară 123\nantren 1.1: ",
+   "simboluri": 29193,
+   "parte_reala": 0.4490194570483734,
+   "parte_octeti": 0.46748160318415327
+  },
+  {
+   "sursa": "wikipedia_ro",
+   "categorie": "romana",
+   "octet_inceput": 80807,
+   "octet_sfarsit": 99548,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 79089,
+   "octet_tradus_sfarsit": 97830,
+   "simbol_inceput": 29193,
+   "simbol_sfarsit": 36505,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "wikipe 0.0: vânt măr lună apă 4567\n<|endoftext|>\nwikipe 1.0: vânt pădure țară\nwi",
+   "simboluri": 7312,
+   "parte_reala": 0.11246635391832654,
+   "parte_octeti": 0.10841972508909149
+  },
+  {
+   "sursa": "fineweb2_ro",
+   "categorie": "romana",
+   "octet_inceput": 99548,
+   "octet_sfarsit": 118391,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 97830,
+   "octet_tradus_sfarsit": 116673,
+   "simbol_inceput": 36505,
+   "simbol_sfarsit": 43538,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "finewe 0.0: 123 日本 123 x = 1\nfinewe 0.1: def f(): măr carte vânt\n<|endoftext|>\nf",
+   "simboluri": 7033,
+   "parte_reala": 0.10817503653003153,
+   "parte_octeti": 0.10900981163511825
+  },
+  {
+   "sursa": "fabule_ro",
+   "categorie": "romana",
+   "octet_inceput": 118391,
+   "octet_sfarsit": 130869,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 116673,
+   "octet_tradus_sfarsit": 129151,
+   "simbol_inceput": 43538,
+   "simbol_sfarsit": 48251,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "fabule 0.0: țară vânt 123 măr def f(): vânt lună\n<|endoftext|>\nfabule 1.0: carte",
+   "simboluri": 4713,
+   "parte_reala": 0.07249096362377913,
+   "parte_octeti": 0.07218725413060582
+  },
+  {
+   "sursa": "wikisource_ro",
+   "categorie": "romana",
+   "octet_inceput": 130869,
+   "octet_sfarsit": 137157,
+   "crlf": 138,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 129151,
+   "octet_tradus_sfarsit": 135301,
+   "simbol_inceput": 48251,
+   "simbol_sfarsit": 50732,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "wikiso 0.0: țară țară drum 123 pădure def f(): drum măr\nwikiso 0.1: drum măr 456",
+   "simboluri": 2481,
+   "parte_reala": 0.03816042451741906,
+   "parte_octeti": 0.03637710001388439
+  },
+  {
+   "sursa": "europarl_en_ro",
+   "categorie": "romana",
+   "octet_inceput": 137157,
+   "octet_sfarsit": 141911,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 135301,
+   "octet_tradus_sfarsit": 140055,
+   "simbol_inceput": 50732,
+   "simbol_sfarsit": 52658,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "europa 0.0: stea carte x = 1 râu școală 4567 apă apă vânt măr\neuropa 0.1: 4567 😀",
+   "simboluri": 1926,
+   "parte_reala": 0.02962393293855264,
+   "parte_octeti": 0.027502661174619338
+  },
+  {
+   "sursa": "tatoeba_en_ro",
+   "categorie": "romana",
+   "octet_inceput": 141911,
+   "octet_sfarsit": 143135,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 140055,
+   "octet_tradus_sfarsit": 141279,
+   "simbol_inceput": 52658,
+   "simbol_sfarsit": 53159,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "tatoeb 0.0: x = 1 stea școală stea\ntatoeb 0.1: 123 123 x = 1 casa lună casa stea",
+   "simboluri": 501,
+   "parte_reala": 0.007705914019841575,
+   "parte_octeti": 0.007081038552321007
+  },
+  {
+   "sursa": "cod_stack",
+   "categorie": "cod",
+   "octet_inceput": 143135,
+   "octet_sfarsit": 161415,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 141279,
+   "octet_tradus_sfarsit": 159559,
+   "simbol_inceput": 53159,
+   "simbol_sfarsit": 60258,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "cod_st 0.0: 😀 stea stea pădure măr casa lună râu\ncod_st 0.1: 123 apă 123 4567 mu",
+   "simboluri": 7099,
+   "parte_reala": 0.10919018687995079,
+   "parte_octeti": 0.10575276530753923
+  },
+  {
+   "sursa": "cod_instruct",
+   "categorie": "cod",
+   "octet_inceput": 161415,
+   "octet_sfarsit": 163962,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 159559,
+   "octet_tradus_sfarsit": 162106,
+   "simbol_inceput": 60258,
+   "simbol_sfarsit": 61236,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "cod_in 0.0: munte stea pădure școală 4567 4567 😀 日本 drum\n<|endoftext|>\ncod_in 1.",
+   "simboluri": 978,
+   "parte_reala": 0.015042682457894332,
+   "parte_octeti": 0.014734808164020919
+  },
+  {
+   "sursa": "numere",
+   "categorie": "numere",
+   "octet_inceput": 163962,
+   "octet_sfarsit": 172856,
+   "crlf": 0,
+   "cr_singur": 0,
+   "octet_tradus_inceput": 162106,
+   "octet_tradus_sfarsit": 171000,
+   "simbol_inceput": 61236,
+   "simbol_sfarsit": 65015,
+   "octeti_minus_crlf_ok": true,
+   "inceput_ok": true,
+   "inceput_decodat": "104th, 105th, 106th; the 104th comes before the 105th\n85 de cutii se împart la 5",
+   "simboluri": 3779,
+   "parte_reala": 0.058125048065830964,
+   "parte_octeti": 0.05145323274864627
+  }
+ ],
+ "grupe": {
+  "en": {
+   "surse": [
+    "date/tinystories_tot/antrenare.txt"
+   ],
+   "intervale": [
+    [
+     0,
+     29193
+    ]
+   ],
+   "simboluri": 29193,
+   "parte_reala": 0.4490194570483734
+  },
+  "wiki": {
+   "surse": [
+    "wikipedia_ro"
+   ],
+   "intervale": [
+    [
+     29193,
+     36505
+    ]
+   ],
+   "simboluri": 7312,
+   "parte_reala": 0.11246635391832654
+  },
+  "web": {
+   "surse": [
+    "fineweb2_ro"
+   ],
+   "intervale": [
+    [
+     36505,
+     43538
+    ]
+   ],
+   "simboluri": 7033,
+   "parte_reala": 0.10817503653003153
+  },
+  "carti": {
+   "surse": [
+    "wikisource_ro"
+   ],
+   "intervale": [
+    [
+     48251,
+     50732
+    ]
+   ],
+   "simboluri": 2481,
+   "parte_reala": 0.03816042451741906
+  },
+  "ro_alt": {
+   "surse": [
+    "fabule_ro",
+    "europarl_en_ro",
+    "tatoeba_en_ro"
+   ],
+   "intervale": [
+    [
+     43538,
+     48251
+    ],
+    [
+     50732,
+     52658
+    ],
+    [
+     52658,
+     53159
+    ]
+   ],
+   "simboluri": 7140,
+   "parte_reala": 0.10982081058217334
+  },
+  "cod": {
+   "surse": [
+    "cod_stack",
+    "cod_instruct"
+   ],
+   "intervale": [
+    [
+     53159,
+     60258
+    ],
+    [
+     60258,
+     61236
+    ]
+   ],
+   "simboluri": 8077,
+   "parte_reala": 0.12423286933784511
+  },
+  "numere": {
+   "surse": [
+    "numere"
+   ],
+   "intervale": [
+    [
+     61236,
+     65015
+    ]
+   ],
+   "simboluri": 3779,
+   "parte_reala": 0.058125048065830964
+  }
+ },
+ "verificari": {
+  "total_octeti_simboluri": 171000,
+  "marime_antrenare_txt": 172856,
+  "crlf_total": 1856,
+  "marime_minus_crlf": 171000,
+  "octeti_info_json": 172856,
+  "total_octeti_ok": true,
+  "fara_cr_singur": true,
+  "ordinea_ca_in_AMESTEC": true,
+  "granite_exacte": true,
+  "octeti_pe_surse_ok": true,
+  "inceputuri_ok": true,
+  "suma_partilor": 1.0,
+  "suma_partilor_ok": true,
+  "toate_sursele_in_grupe": true,
+  "toate_ok": true
+ }
+}

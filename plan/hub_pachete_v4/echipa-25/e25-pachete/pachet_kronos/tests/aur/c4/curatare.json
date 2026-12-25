@@ -1,0 +1,62 @@
+{
+ "sursa": {
+  "fisier": "lucru/conversatie_chat6/antrenare.jsonl",
+  "sha256": "3c3ad900046a920598814fadee43b8e62b26a7c2a6087b837ce8b6e11a894947",
+  "inregistrari": 20621
+ },
+ "tinut_deoparte": {
+  "fisier": "docs/conversatie/ec1/conv_tinut_deoparte.jsonl",
+  "sha256": "c796f3a6fdc68b0fb66553a692a8d0e99481af032577299b33ef4bfec71aa04f"
+ },
+ "scoase_pe_motiv": {
+  "aceeasi_intrebare_si_raspuns_ca_una_din_cele_1500": 727,
+  "copie_identica_din_cele_1500": 5850,
+  "bucata_de_6_din_examen_formulari": 1443,
+  "sursa_exclusa_traduceri": 310,
+  "bucata_de_6_din_examen_chat": 254,
+  "bucata_de_6_din_intrebarile_R1": 96,
+  "contine_una_din_cele_1500_ca_bucata_de_text": 221,
+  "bucata_de_6_din_examen_calcule": 140,
+  "generat_de_qwen": 1
+ },
+ "scoase_total": 9042,
+ "pastrate": 11579,
+ "pastrate_unice": 2634,
+ "pastrate_pe_fel": {
+  "chat_calcul": 8920,
+  "chat_social": 2215,
+  "chat_fapt": 350,
+  "din_text": 84,
+  "chat_dialog": 10
+ },
+ "informativ_bucata_de_6_cu_textele_R1_ramase": 330,
+ "cautare_pe_text_inainte_de_codificare": {
+  "rand_json_identic": 0,
+  "cheie_identica": 0,
+  "prompt_si_raspuns_ca_subsir": 0,
+  "exemple_subsir": []
+ },
+ "simboluri": 371168,
+ "endoftext": 11579,
+ "id_endoftext": 16383,
+ "inregistrari_texte_unice": 2634,
+ "cache": {
+  "fisier": "lucru/cache/simboluri_conv_ec1_s217.pt",
+  "sha256": "3fa8dc96a1fe27ccf2638ae917434ef639590e26ffb5fd290755432ac32b1bfa",
+  "octeti": 744089
+ },
+ "sha256_sir_int16_le": "4447dbcbc51bf303c153010c29495fb263dcad9f1417ac301fd5938d27ec90e8",
+ "tokenizer": {
+  "fisier": "date/ws/bpe_16384.json",
+  "sha256": "99ed5a5f3253f4c3bc0c0cca005ff9afff46be347b7d02de57e63bac257a16df"
+ },
+ "examene_sha256": {
+  "docs/conversatie/examen_chat.json": "04436c56877b04a3d0d3e17e00171e4ac0f24b247e05478e702c267426e00f09",
+  "docs/conversatie/examen_calcule.json": "cbd26cbfafd13e529cdc1a9c0ea5f3abde9ed0305badcf32466b167c0fd7548a",
+  "docs/conversatie/examen_formulari.json": "f5956a98f99539acd17ed6aec04d0d4ddfaa5f74c446f96374f137298bce1359",
+  "lucru/romana_raspunsuri/ascuns.jsonl": "7290eed98917ae741252a792e2d3a6f2a3ec6ee713ea93e15b0bb8f699fcf88b"
+ },
+ "regula_bucati": "unelte/genereaza_conversatie.bucati(text, 6): litere mici, fără diacritice și semne; o înregistrare iese dacă are în intrebare/raspuns/text o bucată de 6 cuvinte la rând comună cu orice text din perechile examen_chat/examen_calcule/examen_formulari sau cu întrebările R1",
+ "forma": "câmpul prompt + module.model_conversatie.raspunsul(raspuns) = prompt + ' ' + raspuns.strip() + '\\n<|endoftext|>\\n', codificat cu date/ws/bpe_16384.json, înregistrările în ordinea din fișier, cu repetările lui",
+ "secunde": 2
+}

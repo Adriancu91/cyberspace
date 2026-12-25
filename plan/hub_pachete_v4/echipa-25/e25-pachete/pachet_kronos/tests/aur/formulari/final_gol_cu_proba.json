@@ -1,0 +1,17 @@
+{
+ "bucati_de_6": 110,
+ "bucati_de_8": 63,
+ "examen_chat_si_calcule": {
+  "bucata_de_8_din_examen_chat": 21,
+  "bucata_de_8_din_examen_calcule": 0,
+  "intrebare_identica_cu_examenul": 16,
+  "pereche_de_numere_din_examen_calcule": 8
+ },
+ "examen_formulari": {
+  "bucata_de_8": 30,
+  "bucata_de_6": 58,
+  "intrebare_identica": 24,
+  "pereche_de_numere": 4
+ },
+ "nu_scrie_in_text_in_chat": 0
+}

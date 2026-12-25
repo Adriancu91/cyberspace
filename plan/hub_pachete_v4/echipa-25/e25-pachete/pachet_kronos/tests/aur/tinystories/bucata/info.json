@@ -1,0 +1,14 @@
+{
+  "versiune": 1,
+  "megaocteti": 0.03,
+  "procent_validare": 0.1,
+  "url_antrenare": "file:///tmp/claude-0/lucru5/tren.txt",
+  "url_validare": "file:///tmp/claude-0/lucru5/valid.txt",
+  "sursa": "roneneldan/TinyStories (Hugging Face), licență CDLA-Sharing-1.0",
+  "povesti_antrenare": 173,
+  "povesti_validare": 19,
+  "scoase_din_antrenare": 0,
+  "scoase_din_validare": 0,
+  "octeti_antrenare": 26059,
+  "octeti_validare": 2622
+}

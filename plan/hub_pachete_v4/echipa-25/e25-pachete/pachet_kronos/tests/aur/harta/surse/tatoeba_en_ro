@@ -1,0 +1,408 @@
+tatoeb 0.0: x = 1 stea școală stea
+tatoeb 0.1: 123 123 x = 1 casa lună casa stea
+tatoeb 0.2: casa drum drum măr vânt
+<|endoftext|>
+tatoeb 1.0: pădure apă vânt 日本 x = 1 123 carte
+<|endoftext|>
+tatoeb 2.0: drum def f(): școală def f(): stea casa stea drum
+tatoeb 2.1: def f(): apă munte
+tatoeb 2.2: pădure 日本 😀 123 pădure carte
+<|endoftext|>
+tatoeb 3.0: carte 4567 日本 x = 1 râu lună 😀 vânt măr
+tatoeb 3.1: munte def f(): drum
+tatoeb 3.2: stea 123 123 日本 😀 școală lună x = 1 apă măr
+<|endoftext|>
+tatoeb 4.0: școală stea 4567 țară
+tatoeb 4.1: casa def f(): lună 123 4567 x = 1 drum 4567 😀
+tatoeb 4.2: 日本 țară vânt râu drum lună 4567 lună țară x = 1
+<|endoftext|>
+tatoeb 5.0: vânt carte casa drum 日本 casa drum țară școală stea vânt școală
+tatoeb 5.1: def f(): 4567 pădure x = 1 carte 4567 123 123 drum
+<|endoftext|>
+tatoeb 6.0: def f(): 日本 țară vânt 123 apă drum
+tatoeb 6.1: def f(): lună 4567 măr munte lună 😀
+<|endoftext|>
+tatoeb 7.0: casa def f(): vânt carte măr carte stea x = 1 x = 1
+tatoeb 7.1: 4567 apă vânt casa 日本 pădure casa casa
+tatoeb 7.2: vânt apă râu x = 1 măr x = 1 apă 😀 stea munte casa
+<|endoftext|>
+tatoeb 8.0: 😀 x = 1 😀 măr drum
+tatoeb 8.1: școală lună pădure vânt vânt carte măr școală drum
+<|endoftext|>
+tatoeb 9.0: drum vânt vânt drum 😀 țară drum râu x = 1 日本 munte
+<|endoftext|>
+tatoeb 10.0: țară pădure apă 123 日本 😀 apă
+<|endoftext|>
+tatoeb 11.0: școală școală lună
+tatoeb 11.1: 日本 日本 123 munte lună munte stea țară stea
+<|endoftext|>
+tatoeb 12.0: râu x = 1 4567 lună 😀 x = 1 măr 4567 stea vânt x = 1 casa
+tatoeb 12.1: râu apă carte casa
+tatoeb 12.2: munte pădure apă munte școală def f(): lună stea școală carte
+<|endoftext|>
+tatoeb 13.0: țară 日本 vânt 日本
+tatoeb 13.1: țară lună 😀 casa stea apă x = 1
+<|endoftext|>
+tatoeb 14.0: măr pădure lună stea
+tatoeb 14.1: țară 4567 apă țară pădure casa drum 😀 drum
+tatoeb 14.2: 4567 munte vânt 😀 râu râu 😀 4567 4567 măr def f(): 123
+<|endoftext|>
+tatoeb 15.0: carte lună 123 râu măr
+tatoeb 15.1: vânt 123 pădure casa carte 123 râu casa
+tatoeb 15.2: stea lună țară carte carte
+<|endoftext|>
+tatoeb 16.0: munte școală măr
+<|endoftext|>
+tatoeb 17.0: măr apă apă casa carte casa 日本 日本 123 😀 lună
+<|endoftext|>
+tatoeb 18.0: x = 1 casa stea def f(): 日本 vânt casa drum școală 4567
+tatoeb 18.1: drum vânt 😀 carte 日本 râu carte 日本 carte râu
+<|endoftext|>
+tatoeb 19.0: râu def f(): casa pădure 4567 stea vânt pădure x = 1 def f():
+<|endoftext|>
+tatoeb 20.0: drum drum măr 😀 日本 drum
+tatoeb 20.1: 123 123 vânt
+<|endoftext|>
+tatoeb 21.0: școală 123 123 munte drum casa carte
+<|endoftext|>
+tatoeb 22.0: 123 apă x = 1 vânt 123 școală țară x = 1 drum drum carte
+tatoeb 22.1: x = 1 casa casa def f(): munte școală casa carte 😀 apă 4567 4567
+<|endoftext|>
+tatoeb 23.0: 😀 x = 1 pădure
+<|endoftext|>
+tatoeb 24.0: casa 日本 123
+tatoeb 24.1: carte 日本 țară def f():
+<|endoftext|>
+tatoeb 25.0: măr 4567 carte lună râu
+tatoeb 25.1: măr x = 1 țară
+<|endoftext|>
+tatoeb 26.0: def f(): lună lună drum carte
+tatoeb 26.1: pădure x = 1 日本 carte carte stea casa școală
+tatoeb 26.2: 123 casa râu munte def f(): munte
+tatoeb 26.3: stea x = 1 4567 munte
+<|endoftext|>
+tatoeb 27.0: munte vânt stea țară râu vânt casa apă x = 1 școală țară carte
+tatoeb 27.1: vânt pădure 😀 măr casa x = 1 123
+<|endoftext|>
+tatoeb 28.0: țară 日本 x = 1 123
+tatoeb 28.1: x = 1 apă def f():
+tatoeb 28.2: carte munte stea lună lună 😀
+<|endoftext|>
+tatoeb 29.0: def f(): stea stea carte țară x = 1 carte 日本 apă carte pădure
+tatoeb 29.1: 123 日本 x = 1 țară lună râu
+tatoeb 29.2: drum râu munte râu
+<|endoftext|>
+tatoeb 30.0: drum 😀 vânt munte școală x = 1 vânt def f(): def f():
+<|endoftext|>
+tatoeb 31.0: def f(): 4567 4567 carte 😀 日本 stea măr drum măr
+tatoeb 31.1: def f(): 😀 日本 😀 râu
+tatoeb 31.2: 😀 râu 😀 pădure
+tatoeb 31.3: 4567 măr măr 日本 pădure 😀 măr carte măr
+<|endoftext|>
+tatoeb 32.0: casa casa x = 1 123
+tatoeb 32.1: 123 râu 日本 școală pădure casa carte pădure casa
+<|endoftext|>
+tatoeb 33.0: pădure apă x = 1 4567 râu stea 😀 măr râu munte țară drum
+tatoeb 33.1: pădure munte x = 1 școală lună
+tatoeb 33.2: țară 123 carte
+tatoeb 33.3: stea 4567 țară def f(): 123 râu școală lună țară lună 日本
+<|endoftext|>
+tatoeb 34.0: țară 123 munte
+tatoeb 34.1: 123 munte carte apă
+<|endoftext|>
+tatoeb 35.0: 😀 munte apă
+tatoeb 35.1: țară țară 😀 def f(): 😀 lună măr 日本 pădure lună vânt măr
+<|endoftext|>
+tatoeb 36.0: carte râu x = 1 drum casa 4567 munte școală casa râu 日本
+tatoeb 36.1: carte lună casa 4567 4567 casa 123
+tatoeb 36.2: școală 😀 def f(): 😀 def f(): râu
+tatoeb 36.3: x = 1 pădure x = 1 123 x = 1 stea
+<|endoftext|>
+tatoeb 37.0: stea munte școală 4567 râu apă măr pădure 4567 munte țară 4567
+tatoeb 37.1: lună lună stea 😀 carte vânt 123 casa carte apă
+tatoeb 37.2: casa apă apă apă
+tatoeb 37.3: măr râu drum 4567 stea apă
+<|endoftext|>
+tatoeb 38.0: apă râu țară măr școală casa școală
+tatoeb 38.1: apă drum 4567 123 apă 日本 def f(): măr 4567 măr
+tatoeb 38.2: 日本 țară munte def f(): 日本 carte râu
+<|endoftext|>
+tatoeb 39.0: munte țară drum drum măr râu școală munte 😀 școală 123
+tatoeb 39.1: apă țară apă lună def f(): 😀 școală 日本 drum
+tatoeb 39.2: 4567 pădure râu 4567 def f(): def f(): casa țară
+<|endoftext|>
+tatoeb 40.0: școală casa 日本 😀 😀 casa școală vânt casa carte
+tatoeb 40.1: munte pădure lună 4567 vânt râu școală 123 lună lună def f():
+tatoeb 40.2: x = 1 pădure carte școală stea lună
+tatoeb 40.3: 123 x = 1 apă pădure școală 😀 日本 😀
+<|endoftext|>
+tatoeb 41.0: stea 123 munte lună carte pădure def f(): casa def f(): lună măr țară
+tatoeb 41.1: munte lună stea pădure
+tatoeb 41.2: 123 munte munte stea pădure școală
+tatoeb 41.3: drum 123 def f(): 日本 stea măr x = 1
+<|endoftext|>
+tatoeb 42.0: lună râu 123 stea măr pădure lună
+<|endoftext|>
+tatoeb 43.0: apă vânt țară pădure carte lună 日本
+tatoeb 43.1: lună vânt 日本 lună def f():
+tatoeb 43.2: 123 lună școală țară lună râu apă x = 1 4567 4567
+tatoeb 43.3: 日本 pădure pădure pădure stea vânt 4567 lună vânt școală lună
+<|endoftext|>
+tatoeb 44.0: 😀 日本 123 râu vânt măr 4567 stea casa
+tatoeb 44.1: munte pădure pădure școală măr
+tatoeb 44.2: râu pădure lună casa drum casa 日本 școală
+<|endoftext|>
+tatoeb 45.0: carte lună apă 4567 日本 pădure stea munte 4567 carte țară
+<|endoftext|>
+tatoeb 46.0: munte măr 123 def f(): pădure râu școală vânt
+tatoeb 46.1: munte măr def f(): vânt
+<|endoftext|>
+tatoeb 47.0: apă 123 123
+tatoeb 47.1: munte munte 4567 apă carte
+<|endoftext|>
+tatoeb 48.0: 123 x = 1 râu 😀 def f(): carte carte măr drum casa măr
+tatoeb 48.1: râu pădure carte râu măr def f(): 4567 țară lună
+<|endoftext|>
+tatoeb 49.0: apă măr apă 😀 apă 😀
+tatoeb 49.1: 123 stea 123 școală 4567 stea școală lună râu 😀
+tatoeb 49.2: 日本 carte lună 😀 măr 123
+tatoeb 49.3: pădure măr lună
+<|endoftext|>
+tatoeb 50.0: vânt râu x = 1 măr râu vânt apă
+tatoeb 50.1: casa râu munte vânt x = 1
+tatoeb 50.2: x = 1 drum casa munte drum 4567 casa măr
+tatoeb 50.3: stea pădure școală vânt munte 日本 țară vânt
+<|endoftext|>
+tatoeb 51.0: 123 pădure lună țară carte 😀
+tatoeb 51.1: lună 日本 școală casa
+<|endoftext|>
+tatoeb 52.0: 4567 drum lună lună carte râu stea
+tatoeb 52.1: casa munte măr 😀
+tatoeb 52.2: pădure x = 1 drum
+tatoeb 52.3: vânt casa 4567 țară pădure măr apă munte lună măr 日本
+<|endoftext|>
+tatoeb 53.0: casa x = 1 4567
+tatoeb 53.1: lună stea apă carte vânt munte țară munte școală țară x = 1
+tatoeb 53.2: x = 1 stea 4567 日本 casa stea 4567
+tatoeb 53.3: 4567 pădure munte vânt râu 😀 日本
+<|endoftext|>
+tatoeb 54.0: apă apă munte x = 1 vânt munte lună stea pădure
+tatoeb 54.1: 123 carte țară
+tatoeb 54.2: casa pădure 4567 școală def f():
+tatoeb 54.3: x = 1 stea munte 123 școală stea 日本 日本 def f():
+<|endoftext|>
+tatoeb 55.0: vânt 4567 123 😀 râu 123
+tatoeb 55.1: măr 123 4567 școală stea țară munte
+tatoeb 55.2: pădure 4567 apă def f(): stea școală def f(): școală 😀 râu
+<|endoftext|>
+tatoeb 56.0: stea munte măr apă măr drum țară carte stea
+tatoeb 56.1: drum lună x = 1 țară carte
+<|endoftext|>
+tatoeb 57.0: casa 4567 casa casa lună măr carte măr
+tatoeb 57.1: râu carte râu
+tatoeb 57.2: vânt lună măr lună x = 1 măr casa casa apă def f(): 123 țară
+tatoeb 57.3: drum lună școală stea carte pădure
+<|endoftext|>
+tatoeb 58.0: munte măr lună
+tatoeb 58.1: vânt x = 1 123 lună 4567 日本 lună
+tatoeb 58.2: școală 😀 😀 pădure pădure pădure râu
+<|endoftext|>
+tatoeb 59.0: 日本 apă lună stea 4567 😀 x = 1 școală școală
+tatoeb 59.1: munte munte vânt munte
+<|endoftext|>
+tatoeb 60.0: def f(): drum pădure carte școală râu 123
+tatoeb 60.1: vânt casa drum râu def f(): școală stea vânt 日本 日本 4567
+<|endoftext|>
+tatoeb 61.0: 123 munte stea
+tatoeb 61.1: apă lună măr munte măr munte școală x = 1 😀 lună măr
+<|endoftext|>
+tatoeb 62.0: școală def f(): munte 4567 日本 日本 măr casa
+<|endoftext|>
+tatoeb 63.0: x = 1 vânt 123 școală drum 😀
+tatoeb 63.1: drum vânt carte 😀 drum 😀 def f():
+tatoeb 63.2: 4567 😀 măr def f(): drum
+<|endoftext|>
+tatoeb 64.0: def f(): apă râu 😀 😀 x = 1 123 țară carte
+<|endoftext|>
+tatoeb 65.0: vânt 4567 lună 日本 școală apă
+<|endoftext|>
+tatoeb 66.0: 日本 日本 😀 măr stea 日本
+tatoeb 66.1: 123 lună țară râu pădure 日本 drum 4567 pădure 日本 carte vânt
+tatoeb 66.2: stea 123 x = 1 carte școală drum x = 1 carte stea drum râu
+<|endoftext|>
+tatoeb 67.0: pădure 123 râu țară 日本 x = 1 lună 日本 munte def f(): casa
+<|endoftext|>
+tatoeb 68.0: 4567 日本 râu 日本 casa măr 4567 apă
+<|endoftext|>
+tatoeb 69.0: școală 😀 123 apă 123
+tatoeb 69.1: 日本 lună țară casa 4567 123 munte 😀 lună pădure lună apă
+<|endoftext|>
+tatoeb 70.0: școală 123 râu 123 apă vânt 日本
+<|endoftext|>
+tatoeb 71.0: drum 4567 măr stea apă 日本 casa apă
+<|endoftext|>
+tatoeb 72.0: școală 4567 def f(): x = 1 măr
+tatoeb 72.1: apă x = 1 pădure munte apă def f():
+<|endoftext|>
+tatoeb 73.0: casa 日本 stea carte
+tatoeb 73.1: carte def f(): țară pădure
+tatoeb 73.2: carte drum 日本 școală stea 😀 lună lună casa x = 1 carte
+<|endoftext|>
+tatoeb 74.0: x = 1 măr 😀 casa 123 lună țară
+tatoeb 74.1: școală râu stea școală casa 4567 râu apă 😀 casa x = 1 4567
+<|endoftext|>
+tatoeb 75.0: 日本 def f(): casa casa x = 1 școală pădure 123 munte 123 casa
+tatoeb 75.1: lună def f(): casa pădure 日本 lună școală x = 1 școală 日本
+<|endoftext|>
+tatoeb 76.0: apă munte școală x = 1 x = 1 țară măr
+tatoeb 76.1: vânt 日本 4567 carte casa 123
+<|endoftext|>
+tatoeb 77.0: țară vânt pădure apă carte stea carte 😀 apă 4567
+tatoeb 77.1: def f(): râu 日本 casa 😀 școală casa
+tatoeb 77.2: 4567 123 munte 😀 râu țară
+tatoeb 77.3: măr munte casa
+<|endoftext|>
+tatoeb 78.0: carte carte lună 日本 pădure râu 日本 munte râu drum
+<|endoftext|>
+tatoeb 79.0: def f(): râu casa râu
+tatoeb 79.1: apă 日本 123 școală 123 stea 123 munte 4567
+tatoeb 79.2: casa 123 日本 munte
+<|endoftext|>
+tatoeb 80.0: munte pădure munte râu 日本 munte munte
+tatoeb 80.1: munte apă țară carte x = 1 😀 carte pădure def f(): carte școală casa
+tatoeb 80.2: munte țară apă stea râu 日本 vânt x = 1 carte
+<|endoftext|>
+tatoeb 81.0: x = 1 x = 1 pădure drum 😀
+tatoeb 81.1: școală carte munte 123 vânt munte
+<|endoftext|>
+tatoeb 82.0: lună stea 😀 😀 măr
+tatoeb 82.1: 123 școală apă vânt munte munte casa școală
+tatoeb 82.2: 4567 def f(): drum apă casa x = 1 școală
+<|endoftext|>
+tatoeb 83.0: 😀 munte 😀 日本 munte
+tatoeb 83.1: țară 123 pădure casa
+tatoeb 83.2: stea râu măr lună vânt țară apă lună lună pădure x = 1
+tatoeb 83.3: x = 1 4567 apă stea drum drum 4567 def f(): 😀 casa 123 măr
+<|endoftext|>
+tatoeb 84.0: școală 123 apă 4567
+tatoeb 84.1: carte 日本 日本 apă
+<|endoftext|>
+tatoeb 85.0: măr x = 1 apă def f(): 123 4567 casa măr râu drum 日本 munte
+<|endoftext|>
+tatoeb 86.0: țară pădure 日本 apă țară drum școală drum 😀 vânt def f():
+tatoeb 86.1: școală drum casa casa 4567 măr stea
+<|endoftext|>
+tatoeb 87.0: casa stea școală casa def f(): lună 日本 râu 123 123 râu casa
+tatoeb 87.1: stea drum pădure casa școală
+tatoeb 87.2: măr 4567 lună râu măr x = 1 munte def f(): școală x = 1
+tatoeb 87.3: carte def f(): 😀 4567 munte țară 123 lună drum
+<|endoftext|>
+tatoeb 88.0: 123 4567 vânt x = 1
+tatoeb 88.1: stea râu stea munte vânt drum
+<|endoftext|>
+tatoeb 89.0: râu x = 1 def f(): stea măr def f(): 123 def f(): râu 日本 drum râu
+<|endoftext|>
+tatoeb 90.0: pădure 😀 def f():
+tatoeb 90.1: râu 4567 123 4567 țară lună stea
+<|endoftext|>
+tatoeb 91.0: 4567 123 apă casa munte drum x = 1 țară 4567 vânt râu vânt
+<|endoftext|>
+tatoeb 92.0: lună vânt 4567 lună x = 1 def f(): 4567 vânt drum carte 4567
+tatoeb 92.1: măr râu vânt x = 1
+tatoeb 92.2: pădure munte carte carte măr 123 123 apă vânt 4567
+<|endoftext|>
+tatoeb 93.0: munte carte 123 lună apă drum drum def f(): 4567 munte
+tatoeb 93.1: măr munte lună apă drum 😀 măr
+<|endoftext|>
+tatoeb 94.0: 4567 măr stea def f(): munte 日本 școală drum carte școală lună vânt
+<|endoftext|>
+tatoeb 95.0: lună măr 😀 țară școală def f():
+<|endoftext|>
+tatoeb 96.0: x = 1 vânt casa 😀 drum
+<|endoftext|>
+tatoeb 97.0: munte lună 4567 casa
+tatoeb 97.1: pădure x = 1 vânt apă măr
+tatoeb 97.2: 4567 lună măr def f(): munte munte
+<|endoftext|>
+tatoeb 98.0: 😀 măr casa carte 😀 stea măr
+<|endoftext|>
+tatoeb 99.0: casa râu x = 1 stea apă țară casa țară stea 4567 pădure
+tatoeb 99.1: școală 4567 apă măr școală lună drum lună x = 1 4567 țară munte
+<|endoftext|>
+tatoeb 100.0: x = 1 drum pădure 4567 4567 pădure
+tatoeb 100.1: 4567 râu 4567 lună școală 123 munte 日本
+<|endoftext|>
+tatoeb 101.0: 123 școală râu carte casa măr carte stea măr munte
+tatoeb 101.1: țară lună 日本 casa 123 4567
+tatoeb 101.2: țară apă lună
+<|endoftext|>
+tatoeb 102.0: râu 4567 pădure lună pădure
+tatoeb 102.1: drum râu x = 1
+<|endoftext|>
+tatoeb 103.0: 😀 pădure țară 123 stea stea școală munte def f(): casa def f():
+tatoeb 103.1: pădure vânt 😀
+tatoeb 103.2: munte def f(): măr școală carte pădure țară măr stea pădure
+<|endoftext|>
+tatoeb 104.0: munte pădure vânt 4567 123 x = 1 x = 1 drum x = 1 vânt
+tatoeb 104.1: carte 日本 pădure casa munte țară 4567 țară
+tatoeb 104.2: drum lună munte stea apă 4567 râu 123 lună carte vânt
+tatoeb 104.3: x = 1 stea def f(): def f(): casa 😀 măr țară 日本 râu vânt
+<|endoftext|>
+tatoeb 105.0: lună casa stea casa stea țară munte
+<|endoftext|>
+tatoeb 106.0: munte def f(): def f(): def f(): def f():
+<|endoftext|>
+tatoeb 107.0: vânt școală munte
+tatoeb 107.1: râu apă x = 1 munte școală
+tatoeb 107.2: 4567 carte râu 123 drum râu apă x = 1 x = 1
+<|endoftext|>
+tatoeb 108.0: drum râu x = 1 măr casa școală vânt
+tatoeb 108.1: drum carte țară carte 日本 vânt def f(): vânt stea 😀
+tatoeb 108.2: râu școală țară carte 😀 drum munte apă carte def f(): școală
+tatoeb 108.3: 日本 casa școală 123
+<|endoftext|>
+tatoeb 109.0: apă stea 4567 țară carte stea măr
+tatoeb 109.1: vânt drum x = 1 țară x = 1 apă 😀 pădure
+tatoeb 109.2: măr casa 4567 măr x = 1 x = 1 pădure carte drum țară
+tatoeb 109.3: munte drum stea
+<|endoftext|>
+tatoeb 110.0: măr 日本 apă
+tatoeb 110.1: școală x = 1 def f(): carte țară școală
+tatoeb 110.2: munte țară drum x = 1 vânt munte
+<|endoftext|>
+tatoeb 111.0: lună carte vânt lună râu pădure
+tatoeb 111.1: munte x = 1 pădure x = 1 x = 1 apă x = 1 123 râu apă
+tatoeb 111.2: 😀 apă 日本 stea
+tatoeb 111.3: școală vânt def f(): măr 日本 def f(): casa țară 123 x = 1
+<|endoftext|>
+tatoeb 112.0: drum stea măr 日本 carte def f(): x = 1 râu
+tatoeb 112.1: școală def f(): carte drum
+tatoeb 112.2: râu munte def f(): 日本 vânt carte def f(): apă râu casa
+tatoeb 112.3: carte măr x = 1 4567
+<|endoftext|>
+tatoeb 113.0: râu drum măr 123
+tatoeb 113.1: drum x = 1 școală 4567 vânt munte def f(): lună
+tatoeb 113.2: drum 😀 pădure râu 😀 😀 4567 munte școală țară
+tatoeb 113.3: casa carte țară râu 日本
+<|endoftext|>
+tatoeb 114.0: 123 123 😀 def f(): măr carte 日本 carte casa def f(): lună
+tatoeb 114.1: def f(): stea râu pădure def f(): x = 1 lună carte drum măr stea x = 1
+<|endoftext|>
+tatoeb 115.0: drum lună școală x = 1 x = 1 carte pădure vânt lună
+tatoeb 115.1: 123 stea drum 日本 😀 def f(): carte măr stea lună carte
+tatoeb 115.2: 123 4567 școală râu țară stea
+tatoeb 115.3: măr 😀 școală stea def f(): x = 1
+<|endoftext|>
+tatoeb 116.0: școală 😀 stea vânt râu râu măr drum drum casa carte
+tatoeb 116.1: 4567 pădure pădure 😀 casa 日本 țară 日本 4567 stea apă
+<|endoftext|>
+tatoeb 117.0: măr apă țară
+tatoeb 117.1: vânt munte apă x = 1 drum 😀 123 apă munte râu
+tatoeb 117.2: casa def f(): drum 😀 日本
+<|endoftext|>
+tatoeb 118.0: școală vânt vânt munte țară casa 😀 măr munte lună râu
+<|endoftext|>
+tatoeb 119.0: 4567 casa lună
+tatoeb 119.1: școală apă 日本 munte școală casa def f(): lună școală țară lună
+tatoeb 119.2: casa munte 😀 stea pădure carte munte măr
+<|endoftext|>

@@ -1,0 +1,114 @@
+{
+ "perechi": [
+  {
+   "intrebare": "la întrebări scurte în română, mai ales",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Nu pot să știu asta, îmi pare",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Sunt un model mic de limbă",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "de fotbal fondat de Andrei Marin în 1921.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "scurte în română și să găsesc răspunsul într-un",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "program, dar merg bine. Ce vrei să",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "pot să știu asta, îmi pare rău.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Kronos, un program care scrie în română.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "răspunsul într-un text pe care mi-l",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Sunt bine, mulțumesc! Cu ce te pot ajuta?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "total, dacă am 2 lei în buzunar",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  }
+ ]
+}

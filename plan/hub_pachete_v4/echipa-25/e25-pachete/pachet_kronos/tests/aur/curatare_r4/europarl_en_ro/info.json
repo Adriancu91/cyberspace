@@ -1,0 +1,18 @@
+{
+ "sursa": "europarl_en_ro",
+ "fel": "perechi",
+ "curatat": "2026-12-23T20:23:46",
+ "citite": 488,
+ "prea_scurte": 0,
+ "stricate": 2,
+ "duplicate": 8,
+ "sedile_inlocuite": 480,
+ "texte_antrenare": 473,
+ "texte_validare": 5,
+ "octeti_antrenare": 59552,
+ "octeti_validare": 640,
+ "minim_caractere": 15,
+ "limita_gb": null,
+ "sha256_antrenare": "8658c72d52261d0eee7c5e6e506827f56d2c3413f0b0102534b443eaebb38dfd",
+ "sha256_validare": "f715f85fca57fde929550fdabb5571ff36c4d5a562c69a84bceb1d782ac13d7b"
+}

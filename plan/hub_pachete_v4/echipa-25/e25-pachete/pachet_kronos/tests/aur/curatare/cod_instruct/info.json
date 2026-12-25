@@ -1,0 +1,18 @@
+{
+ "sursa": "cod_instruct",
+ "fel": "cod",
+ "curatat": "2026-12-23T19:16:52",
+ "citite": 7,
+ "prea_scurte": 1,
+ "stricate": 1,
+ "duplicate": 1,
+ "sedile_inlocuite": 1,
+ "texte_antrenare": 4,
+ "texte_validare": 0,
+ "octeti_antrenare": 587,
+ "octeti_validare": 0,
+ "minim_caractere": 80,
+ "limita_gb": null,
+ "sha256_antrenare": "69d2b1e1ab28c87f2479634129262480c31f4a5eaceb73184c7988d77b9e2f17",
+ "sha256_validare": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

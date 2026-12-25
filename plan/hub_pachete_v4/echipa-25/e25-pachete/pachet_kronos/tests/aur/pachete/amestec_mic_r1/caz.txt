@@ -1,0 +1,22 @@
+nume amestec_mic_r1
+samanta 1163
+pasi 65
+adunare 8
+lot 3
+context 16
+k 4
+simboluri_total 5000
+amestec en=0.25, wiki=0.05,carti=0.2,cod=0.3,numere=0.2
+naturale 0x1.3333333333333p-2,0x1.999999999999ap-3,0x0.0p+0,0x1.999999999999ap-4,0x0.0p+0,0x1.3333333333333p-2,0x1.999999999999ap-4
+grupa en 0:1500
+grupa wiki 1500:2500
+grupa web 2500:2510
+grupa carti 2510:2530 2530:2900
+grupa ro_alt 
+grupa cod 2900:2905 2905:4000
+grupa numere 4000:5000
+sha256 FORMAT.md 911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa
+sha256 SHA256SUMS b7fa66f6555732effe86ae811c6a52dc88cb394f37bbcabf390b2f0d39ab6f9b
+sha256 ferestre.bin c932c610215f518452d6d48335b8b500f13989a1f531ba1830407586d4b070df
+sha256 reteta.json 720eee912a6f41359c815ad999296854e43472a80bcaa335f66e910587e2247f
+intreg 1

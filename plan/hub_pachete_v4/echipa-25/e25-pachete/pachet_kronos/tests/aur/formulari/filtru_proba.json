@@ -1,0 +1,96 @@
+{
+ "ex_form_tot": {
+  "sabloane_calcule": {
+   "adunare": [
+    "Cât face {a} + {b}?",
+    "{a} + {b} face cât?",
+    "Adună {a} și {b}."
+   ],
+   "impartire": [
+    "{a} : {b} = ?"
+   ]
+  },
+  "perechi": [
+   {
+    "parte": "social",
+    "intrebare": "Hei!"
+   },
+   {
+    "parte": "calcul",
+    "intrebare": "Te rog, ce număr e cu 18 mai mare decât 61?",
+    "a": 61,
+    "b": 18,
+    "operatie": "adunare"
+   },
+   {
+    "parte": "chat",
+    "intrebare": "Ce este Muzeul Apelor?\nRăspuns: Muzeul Apelor este un muzeu din orașul Brăila.\nÎntrebare: Îți mulțumesc!"
+   }
+  ]
+ },
+ "ex_calc": [
+  {
+   "intrebare": "Ce rezultat are 74 plus 5?",
+   "a": 74,
+   "b": 5,
+   "operatie": "adunare"
+  },
+  {
+   "intrebare": "Vreau să știu cât face 174 : 3.",
+   "a": 174,
+   "b": 3,
+   "operatie": "impartire"
+  }
+ ],
+ "ex_chat": [
+  {
+   "parte": "a",
+   "intrebare": "Ce știi despre Seara la țară?",
+   "raspuns_asteptat": "Seara la țară este un serial de televiziune românesc.",
+   "text_sursa": "Cetatea Albă Nouă are 3.400 locuitori. Cetatea Albă Nouă are un text de probă."
+  },
+  {
+   "parte": "c",
+   "intrebare": "Salut!",
+   "raspuns_asteptat": "",
+   "text_sursa": ""
+  }
+ ],
+ "formulari_noi": {
+  "scadere": [
+   "Cât este {a} - {b}?"
+  ]
+ },
+ "examen_social": {
+  "ce_faci": [
+   "Cum ești?"
+  ]
+ },
+ "interzise": [
+  [
+   3,
+   7,
+   "adunare"
+  ],
+  [
+   5,
+   6,
+   "inmultire"
+  ],
+  [
+   12,
+   4,
+   "scadere"
+  ],
+  [
+   74,
+   5,
+   "adunare"
+  ],
+  [
+   174,
+   3,
+   "impartire"
+  ]
+ ]
+}

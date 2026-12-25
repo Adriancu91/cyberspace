@@ -1,0 +1,120 @@
+ts 0.0: râu Ștefan munte stea vânt țară apă casa noapte ușă noapte vânt zi
+ts 0.1: carte Țibleș casa
+ts 0.2: apă școală apă ușă apă casa apă Ștefan drum Ștefan Țibleș stea
+ts 0.3: lună lună țară fereastră casa
+<|endoftext|>
+ts 1.0: casa lună Ștefan vânt casa Ștefan râu noapte pâine râu pâine casa
+ts 1.1: ușă lună munte carte țară ușă școală măr Țibleș
+ts 1.2: munte stea fereastră vânt noapte Ștefan
+ts 1.3: țară drum lună lună pădure pădure noapte fereastră zi Țibleș casa Țibleș
+<|endoftext|>
+ts 2.0: zi munte pâine zi apă carte drum
+ts 2.1: stea zi ușă vânt carte Ștefan munte apă Ștefan
+ts 2.2: carte pâine fereastră pădure Țibleș noapte stea pădure apă apă
+ts 2.3: zi apă pâine apă fereastră Ștefan zi Ștefan
+ts 2.4: Ștefan Ștefan lună
+<|endoftext|>
+ts 3.0: pădure râu lună stea Țibleș zi
+ts 3.1: țară pâine Ștefan ușă țară munte pădure Țibleș zi pădure noapte Țibleș pâine ușă
+<|endoftext|>
+ts 4.0: munte noapte lună țară măr casa carte măr carte școală
+ts 4.1: măr școală râu pădure noapte stea carte apă lună
+<|endoftext|>
+ts 5.0: Țibleș râu fereastră vânt pâine lună lună
+<|endoftext|>
+ts 6.0: apă măr Țibleș casa fereastră carte Țibleș lună râu
+<|endoftext|>
+ts 7.0: zi pâine drum măr
+ts 7.1: fereastră țară fereastră
+ts 7.2: țară râu pădure apă lună ușă Țibleș zi noapte carte vânt Ștefan țară
+<|endoftext|>
+ts 8.0: carte casa stea măr apă lună zi pâine fereastră casa măr casa
+ts 8.1: drum țară noapte fereastră munte munte lună munte noapte măr noapte Țibleș
+ts 8.2: stea fereastră drum țară carte casa drum Ștefan râu măr țară
+<|endoftext|>
+ts 9.0: râu țară carte apă munte Ștefan pădure Ștefan Ștefan vânt drum
+ts 9.1: fereastră pâine fereastră râu ușă drum școală
+ts 9.2: fereastră țară vânt drum fereastră
+<|endoftext|>
+ts 10.0: pâine râu stea
+ts 10.1: vânt drum zi
+<|endoftext|>
+ts 11.0: carte noapte Țibleș vânt munte carte carte munte casa fereastră
+ts 11.1: pădure țară ușă pâine noapte munte munte noapte munte noapte râu zi carte râu
+ts 11.2: râu zi munte ușă
+ts 11.3: ușă carte casa
+ts 11.4: carte țară zi Țibleș școală Țibleș pădure casa pădure lună pădure
+<|endoftext|>
+ts 12.0: Ștefan pădure țară
+ts 12.1: drum stea Țibleș pâine fereastră zi fereastră stea zi apă munte stea râu drum
+ts 12.2: măr școală noapte fereastră școală casa lună lună pădure drum școală
+<|endoftext|>
+ts 13.0: casa casa fereastră
+ts 13.1: pâine fereastră pâine
+ts 13.2: drum râu zi Ștefan stea pădure casa noapte țară Țibleș Ștefan școală școală
+<|endoftext|>
+ts 14.0: stea drum școală noapte noapte pâine zi casa pădure noapte școală școală apă
+ts 14.1: Ștefan pâine școală noapte Ștefan râu carte râu Ștefan
+ts 14.2: Ștefan munte școală carte vânt măr fereastră Ștefan pădure
+ts 14.3: pădure Ștefan carte pâine noapte fereastră noapte apă vânt
+<|endoftext|>
+ts 15.0: apă școală munte măr țară
+ts 15.1: apă carte drum vânt râu țară pădure școală carte pâine pâine
+ts 15.2: zi Țibleș ușă drum vânt măr Ștefan râu școală lună vânt stea pâine pâine
+<|endoftext|>
+ts 16.0: drum noapte Țibleș pădure zi vânt noapte școală ușă
+ts 16.1: școală pâine măr
+ts 16.2: pădure școală pădure noapte Ștefan
+ts 16.3: casa apă zi munte noapte școală
+ts 16.4: școală stea noapte ușă apă Țibleș drum pădure țară casa măr ușă casa
+<|endoftext|>
+ts 17.0: apă Ștefan râu vânt
+ts 17.1: Ștefan casa zi
+ts 17.2: drum apă lună zi școală drum râu țară Ștefan munte lună lună
+ts 17.3: casa Ștefan râu noapte vânt fereastră apă măr lună
+<|endoftext|>
+ts 18.0: țară pâine țară măr munte vânt pâine râu
+ts 18.1: râu zi Țibleș munte drum măr vânt fereastră vânt Ștefan apă Ștefan fereastră
+ts 18.2: Ștefan Ștefan pâine țară școală drum
+<|endoftext|>
+ts 19.0: ușă vânt drum stea carte carte
+<|endoftext|>
+ts 20.0: stea vânt țară Ștefan pădure
+ts 20.1: Ștefan pădure pâine pâine pâine râu drum
+<|endoftext|>
+ts 21.0: râu Ștefan lună ușă noapte școală școală școală
+ts 21.1: școală stea Țibleș pâine Ștefan
+ts 21.2: pădure casa ușă ușă zi carte ușă fereastră apă
+ts 21.3: Țibleș stea vânt pădure pădure stea stea carte Ștefan munte vânt râu vânt
+ts 21.4: fereastră țară munte Ștefan pâine lună Ștefan stea fereastră pâine zi țară Țibleș casa
+<|endoftext|>
+ts 22.0: măr stea pâine vânt stea
+ts 22.1: măr Țibleș țară stea zi ușă vânt noapte școală râu măr
+<|endoftext|>
+ts 23.0: vânt drum școală
+ts 23.1: zi carte carte munte drum râu noapte
+ts 23.2: munte vânt stea stea drum noapte Ștefan fereastră
+ts 23.3: noapte fereastră ușă pădure fereastră zi casa
+ts 23.4: vânt pădure zi măr râu pâine pădure drum școală pădure fereastră
+<|endoftext|>
+ts 24.0: pădure lună școală țară carte vânt școală lună măr pâine munte fereastră ușă
+ts 24.1: pădure Țibleș țară drum apă pâine apă fereastră lună stea
+<|endoftext|>
+ts 25.0: vânt vânt carte noapte casa munte casa
+ts 25.1: fereastră drum vânt Țibleș țară țară casa pădure ușă țară Țibleș
+ts 25.2: apă carte râu fereastră măr pâine fereastră zi
+<|endoftext|>
+ts 26.0: apă pădure pâine Ștefan stea apă
+<|endoftext|>
+ts 27.0: școală pâine noapte ușă școală fereastră măr casa zi ușă drum
+ts 27.1: Ștefan casa fereastră țară vânt
+<|endoftext|>
+ts 28.0: drum țară casa
+ts 28.1: lună zi școală pâine carte apă pădure fereastră stea Țibleș
+ts 28.2: măr zi vânt râu pâine Ștefan noapte noapte râu
+<|endoftext|>
+ts 29.0: noapte ușă școală munte fereastră Țibleș fereastră pădure ușă ușă măr țară apă țară
+ts 29.1: munte măr fereastră Ștefan apă pădure
+ts 29.2: zi Țibleș stea drum zi noapte fereastră
+ts 29.3: măr lună ușă școală vânt carte pâine măr apă Ștefan ușă munte noapte zi
+<|endoftext|> coada fara sfarsit

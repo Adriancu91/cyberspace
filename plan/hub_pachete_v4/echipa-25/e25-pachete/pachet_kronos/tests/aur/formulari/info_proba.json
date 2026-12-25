@@ -1,0 +1,405 @@
+{
+ "nota": "S131: ca S129 (formulari3: aceleași șabloane, sociale, interdicții, înmulțirea 800), cu DOAR perechile „din text” ale lui #651 (r2, fără scurgeri) puse de 3 ori: chat × 5 + calcule × 4 + r2 × 3; random.Random(1131) pentru tot (generare și amestec).",
+ "sabloane_pe_operatie": {
+  "adunare": 336,
+  "scadere": 330,
+  "inmultire": 125,
+  "impartire": 280
+ },
+ "sabloane_scoase_fiindca_sunt_in_examene": [
+  "Cât face {a} + {b}?",
+  "Cât este {a} + {b}?",
+  "{a} + {b} = ?",
+  "{a} + {b} face cât?",
+  "Adună {a} și {b}.",
+  "Cât face {a} - {b}?",
+  "Cât este {a} - {b}?",
+  "{a} - {b} = ?",
+  "{a} - {b} face cât?",
+  "Cât este {a} × {b}?",
+  "{a} * {b} = ?",
+  "Cât face {a} × {b}?",
+  "{a} × {b} face cât?",
+  "Cât face {a} : {b}?",
+  "Cât este {a} / {b}?",
+  "{a} : {b} = ?",
+  "{a} : {b} face cât?"
+ ],
+ "perechi_chat": 1520,
+ "din_care_sociale": 1400,
+ "ori_chat": 5,
+ "perechi_calcule": 3197,
+ "pe_operatie": {
+  "adunare": 798,
+  "scadere": 799,
+  "inmultire": 800,
+  "impartire": 800
+ },
+ "fractie_adunare_scadere_impartire": 0.7498,
+ "ori_calcule": 4,
+ "perechi_din_text": 50,
+ "ori_din_text": 3,
+ "perechi_total": 20538,
+ "simboluri": {
+  "chat_o_data": 47861,
+  "calcule_o_data": 106797,
+  "din_text_o_data": 2854,
+  "chat_total": 666493,
+  "din_text_total": 8562
+ },
+ "fractie_calcule_din_chat": 0.6409,
+ "fractie_chat_din_tot": 0.9873,
+ "scoase_pentru_scurgeri": {
+  "chat": 8,
+  "calcule": 3,
+  "r2": 10
+ },
+ "verificare_finala_pe_tot_fisierul": {
+  "bucati_de_6": 0,
+  "bucati_de_8": 0,
+  "examen_chat_si_calcule": {
+   "bucata_de_8_din_examen_chat": 0,
+   "bucata_de_8_din_examen_calcule": 0,
+   "intrebare_identica_cu_examenul": 0,
+   "pereche_de_numere_din_examen_calcule": 0
+  },
+  "examen_formulari": {
+   "bucata_de_8": 0,
+   "bucata_de_6": 0,
+   "intrebare_identica": 0,
+   "pereche_de_numere": 0
+  },
+  "nu_scrie_in_text_in_chat": 0
+ },
+ "exemple_random_1311": [
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Te rog, câte mere am, dacă aveam 26 și am mai primit 17?\nRăspuns:",
+   "intrebare": "Te rog, câte mere am, dacă aveam 26 și am mai primit 17?",
+   "raspuns": "43.",
+   "cheie": [
+    "43"
+   ],
+   "subiect": "",
+   "numere": [
+    26,
+    17
+   ],
+   "id": "calc6_000595"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: 809 scăzut cu 609 face cât?\nRăspuns:",
+   "intrebare": "809 scăzut cu 609 face cât?",
+   "raspuns": "809 - 609 = 200.",
+   "cheie": [
+    "200"
+   ],
+   "subiect": "",
+   "numere": [
+    809,
+    609
+   ],
+   "id": "calc6_001320"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Într-un autobuz sunt 555 oameni. La stație coboară 168. Câți rămân?\nRăspuns:",
+   "intrebare": "Într-un autobuz sunt 555 oameni. La stație coboară 168. Câți rămân?",
+   "raspuns": "555 - 168 = 387.",
+   "cheie": [
+    "387"
+   ],
+   "subiect": "",
+   "numere": [
+    555,
+    168
+   ],
+   "id": "calc6_001329"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Te rog, cât face 33 + 66?\nRăspuns:",
+   "intrebare": "Te rog, cât face 33 + 66?",
+   "raspuns": "99.",
+   "cheie": [
+    "99"
+   ],
+   "subiect": "",
+   "numere": [
+    33,
+    66
+   ],
+   "id": "calc6_000382"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Socotește 300 supra 10.\nRăspuns:",
+   "intrebare": "Socotește 300 supra 10.",
+   "raspuns": "300 : 10 = 30.",
+   "cheie": [
+    "30"
+   ],
+   "subiect": "",
+   "numere": [
+    300,
+    10
+   ],
+   "id": "calc6_003145"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Rezolvă 5 ori 9.\nRăspuns:",
+   "intrebare": "Rezolvă 5 ori 9.",
+   "raspuns": "5 × 9 = 45.",
+   "cheie": [
+    "45"
+   ],
+   "subiect": "",
+   "numere": [
+    5,
+    9
+   ],
+   "id": "calc6_001912"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Te rog, într-o parcare sunt 653 mașini și mai intră 77. Câte mașini sunt?\nRăspuns:",
+   "intrebare": "Te rog, într-o parcare sunt 653 mașini și mai intră 77. Câte mașini sunt?",
+   "raspuns": "653 + 77 = 730.",
+   "cheie": [
+    "730"
+   ],
+   "subiect": "",
+   "numere": [
+    653,
+    77
+   ],
+   "id": "calc6_000329"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Hai, ce rămâne din 4 dacă iau 1?\nRăspuns:",
+   "intrebare": "Hai, ce rămâne din 4 dacă iau 1?",
+   "raspuns": "Rezultatul este 3.",
+   "cheie": [
+    "3"
+   ],
+   "subiect": "",
+   "numere": [
+    4,
+    1
+   ],
+   "id": "calc6_000809"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Nu-mi iese: 49 plus 46. Cât face?\nRăspuns:",
+   "intrebare": "Nu-mi iese: 49 plus 46. Cât face?",
+   "raspuns": "95.",
+   "cheie": [
+    "95"
+   ],
+   "subiect": "",
+   "numere": [
+    49,
+    46
+   ],
+   "id": "calc6_000119"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Cât rest primesc, dacă dau 19 lei pentru ceva care costă 2 lei?\nRăspuns:",
+   "intrebare": "Cât rest primesc, dacă dau 19 lei pentru ceva care costă 2 lei?",
+   "raspuns": "17.",
+   "cheie": [
+    "17"
+   ],
+   "subiect": "",
+   "numere": [
+    19,
+    2
+   ],
+   "id": "calc6_001174"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Cât iese 1188 împărțit la 12?\nRăspuns:",
+   "intrebare": "Cât iese 1188 împărțit la 12?",
+   "raspuns": "99.",
+   "cheie": [
+    "99"
+   ],
+   "subiect": "",
+   "numere": [
+    1188,
+    12
+   ],
+   "id": "calc6_003077"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Spune-mi cât face 106 împărțit la 2.\nRăspuns:",
+   "intrebare": "Spune-mi cât face 106 împărțit la 2.",
+   "raspuns": "106 : 2 = 53.",
+   "cheie": [
+    "53"
+   ],
+   "subiect": "",
+   "numere": [
+    106,
+    2
+   ],
+   "id": "calc6_003001"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Hai, am 176 mere în coș și mai pun 789. Câte mere am în total?\nRăspuns:",
+   "intrebare": "Hai, am 176 mere în coș și mai pun 789. Câte mere am în total?",
+   "raspuns": "Rezultatul este 965.",
+   "cheie": [
+    "965"
+   ],
+   "subiect": "",
+   "numere": [
+    176,
+    789
+   ],
+   "id": "calc6_000536"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Hai, o pungă cu 528 nuci se împarte la 8 prieteni. Câte nuci ia fiecare?\nRăspuns:",
+   "intrebare": "Hai, o pungă cu 528 nuci se împarte la 8 prieteni. Câte nuci ia fiecare?",
+   "raspuns": "528 : 8 = 66.",
+   "cheie": [
+    "66"
+   ],
+   "subiect": "",
+   "numere": [
+    528,
+    8
+   ],
+   "id": "calc6_002788"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Te rog, cât face 6 scăzut cu 4?\nRăspuns:",
+   "intrebare": "Te rog, cât face 6 scăzut cu 4?",
+   "raspuns": "6 - 4 = 2.",
+   "cheie": [
+    "2"
+   ],
+   "subiect": "",
+   "numere": [
+    6,
+    4
+   ],
+   "id": "calc6_001551"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Care e răspunsul la 8 ori 1?\nRăspuns:",
+   "intrebare": "Care e răspunsul la 8 ori 1?",
+   "raspuns": "8 × 1 = 8.",
+   "cheie": [
+    "8"
+   ],
+   "subiect": "",
+   "numere": [
+    8,
+    1
+   ],
+   "id": "calc6_001780"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Întrebare de matematică: cât face 344 plus 171?\nRăspuns:",
+   "intrebare": "Întrebare de matematică: cât face 344 plus 171?",
+   "raspuns": "515.",
+   "cheie": [
+    "515"
+   ],
+   "subiect": "",
+   "numere": [
+    344,
+    171
+   ],
+   "id": "calc6_000449"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Poți să-mi spui cât face 2 ori 12?\nRăspuns:",
+   "intrebare": "Poți să-mi spui cât face 2 ori 12?",
+   "raspuns": "2 × 12 = 24.",
+   "cheie": [
+    "24"
+   ],
+   "subiect": "",
+   "numere": [
+    2,
+    12
+   ],
+   "id": "calc6_001790"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Cât rezultă din 60 și cu 9?\nRăspuns:",
+   "intrebare": "Cât rezultă din 60 și cu 9?",
+   "raspuns": "69.",
+   "cheie": [
+    "69"
+   ],
+   "subiect": "",
+   "numere": [
+    60,
+    9
+   ],
+   "id": "calc6_000172"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: cât e 11 înmulțit cu 7\nRăspuns:",
+   "intrebare": "cât e 11 înmulțit cu 7",
+   "raspuns": "11 × 7 = 77.",
+   "cheie": [
+    "77"
+   ],
+   "subiect": "",
+   "numere": [
+    11,
+    7
+   ],
+   "id": "calc6_002340"
+  }
+ ],
+ "sha256": {
+  "antrenare": "d84539389fdf4d2f3fbd82df54572704b9a600b7f49586b0659b33aa0d595141",
+  "perechi_chat_s116": "4dcd62be859db275c77fd160dd74b0f0eab590e1ccd05558bfb72e71c77f6a15",
+  "r2": "92bf4ebf1d4e94dc42882b038192d634f04eeb0c540d3f0d2857e769e3e2a270",
+  "examen_chat": "573c3192b9a667aadbdd579642b269b25c9248ddb61e5c81e999cac44dcdf6fc",
+  "examen_calcule": "9f2670321c5f010b0c0efc0d15d067018e82327f69a16c58eba95947aa0d29f0",
+  "examen_formulari": "c55e77e4b755e6b1c0285b551d2959679a93b9442e9345d65b928e8896d2cf45"
+ },
+ "secunde": 2
+}

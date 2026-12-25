@@ -1,0 +1,20 @@
+t 0.0: lună drum apă fereastră pădure
+t 0.1: Ștefan drum ușă munte drum apă zi zi
+t 0.2: râu apă fereastră zi
+<|endoftext|>
+t 1.0: pădure râu Ștefan drum Ștefan Ștefan lună drum râu drum fereastră școală
+<|endoftext|>
+t 2.0: școală fereastră pădure Ștefan măr fereastră țară pădure Ștefan
+t 2.1: munte vânt pădure fereastră apă Ștefan drum Țibleș munte pâine fereastră zi
+t 2.2: noapte Ștefan noapte vânt măr râu țară râu
+<|endoftext|>
+t 3.0: măr ușă pâine stea noapte măr Țibleș apă pădure ușă zi țară
+<|endoftext|>
+t 4.0: pâine zi drum apă fereastră
+t 4.1: stea stea vânt Țibleș pâine Ștefan noapte apă apă carte pâine apă
+t 4.2: măr Ștefan noapte
+<|endoftext|>
+t 5.0: lună vânt casa noapte vânt țară Țibleș pădure pâine drum munte măr școală râu
+t 5.1: lună pâine apă țară noapte lună fereastră carte școală
+t 5.2: fereastră carte zi vânt lună râu școală apă țară
+<|endoftext|>

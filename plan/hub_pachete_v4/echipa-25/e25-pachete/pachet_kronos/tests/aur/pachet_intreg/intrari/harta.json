@@ -1,0 +1,74 @@
+{
+ "verificari": {
+  "toate_ok": true
+ },
+ "simboluri_total": 2714,
+ "grupe": {
+  "en": {
+   "intervale": [
+    [
+     0,
+     542
+    ]
+   ],
+   "parte_reala": 0.3
+  },
+  "wiki": {
+   "intervale": [
+    [
+     542,
+     549
+    ],
+    [
+     549,
+     904
+    ]
+   ],
+   "parte_reala": 0.1
+  },
+  "web": {
+   "intervale": [
+    [
+     904,
+     1357
+    ]
+   ],
+   "parte_reala": 0.15
+  },
+  "carti": {
+   "intervale": [
+    [
+     1357,
+     1809
+    ]
+   ],
+   "parte_reala": 0.1
+  },
+  "ro_alt": {
+   "intervale": [],
+   "parte_reala": 0
+  },
+  "cod": {
+   "intervale": [
+    [
+     1809,
+     2035
+    ],
+    [
+     2035,
+     2374
+    ]
+   ],
+   "parte_reala": 0.25
+  },
+  "numere": {
+   "intervale": [
+    [
+     2374,
+     2714
+    ]
+   ],
+   "parte_reala": 0.1
+  }
+ }
+}

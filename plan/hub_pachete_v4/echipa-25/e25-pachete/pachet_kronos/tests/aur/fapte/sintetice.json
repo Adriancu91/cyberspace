@@ -1,0 +1,200 @@
+[
+ {
+  "x": "Valea Mică",
+  "tip": "loc",
+  "verb": "este",
+  "prima": "Valea Mică este un sat în comuna Dealu Mare, județul Vâlcea, România.",
+  "definitie": "Ce este Valea Mică?",
+  "text": "Valea Mică este un sat în comuna Dealu Mare, județul Vâlcea, România. Are 1.204 locuitori și se află la 12 km nord de Râmnicu Vâlcea.",
+  "folosit_text": true
+ },
+ {
+  "x": "Lunca Nouă",
+  "tip": "loc",
+  "verb": "este",
+  "prima": "Lunca Nouă este o localitate în regiunea Sud-Est, cu o suprafață de 45,3 km².",
+  "definitie": "Ce este Lunca Nouă?",
+  "text": "Lunca Nouă este o localitate în regiunea Sud-Est, cu o suprafață de 45,3 km². Populația era de 2 350 de locuitori.",
+  "folosit_text": false
+ },
+ {
+  "x": "Ținutul Verde",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Ținutul Verde este o provincie din Franța, cu capitala la Belmont.",
+  "definitie": "Ce este Ținutul Verde?",
+  "text": "Ținutul Verde este o provincie din Franța, cu capitala la Belmont. Are o suprafață totală de aproximativ 1.200 ha.",
+  "folosit_text": false
+ },
+ {
+  "x": "Ion Popescu",
+  "tip": "om",
+  "verb": "a fost",
+  "prima": "Ion Popescu (n. 3 martie 1901, d. 1975) a fost un actor român.",
+  "definitie": "Ce este Ion Popescu?",
+  "text": "Ion Popescu (n. 3 martie 1901 – d. 4 mai 1975) a fost un actor și regizor român. S-a căsătorit cu Maria Ionescu.",
+  "folosit_text": true
+ },
+ {
+  "x": "Ana Dobre",
+  "tip": "om",
+  "verb": "este",
+  "prima": "Ana Dobre (n. 1988) este o jucătoare de handbal din România.",
+  "definitie": "Ce este Ana Dobre?",
+  "text": "Ana Dobre (n. 1988) este o jucătoare de handbal din România. Ea joacă pe postul de extremă stânga la clubul local. A câștigat medalia de aur la campionatul european.",
+  "folosit_text": false
+ },
+ {
+  "x": "Mihai Stan",
+  "tip": "om",
+  "verb": "a fost",
+  "prima": "Mihai Stan a fost un politician român.",
+  "definitie": "Ce este Mihai Stan?",
+  "text": "Mihai Stan a fost un politician român. Mihai Stan a fost primarul orașului Pitești în perioada 1990–1996. A primit Premiul Academiei Române pentru istorie.",
+  "folosit_text": false
+ },
+ {
+  "x": "Drumul spre casă",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Drumul spre casă este un film românesc din 1978, regizat de Sergiu Vlad.",
+  "definitie": "Ce este Drumul spre casă?",
+  "text": "Drumul spre casă este un film românesc din 1978, regizat de Sergiu Vlad. În rolurile principale joacă Dan Pop, Ion Barbu și Elena Rusu. Filmul a fost produs de studioul Casa Filmului Unu.",
+  "folosit_text": true
+ },
+ {
+  "x": "Cartea munților",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Cartea munților este un roman scris de Petru Albu.",
+  "definitie": "Ce este Cartea munților?",
+  "text": "Cartea munților este un roman scris de Petru Albu, apărut în 1932.",
+  "folosit_text": false
+ },
+ {
+  "x": "Clubul Sportiv Delta",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Clubul Sportiv Delta este un club de fotbal fondat de Andrei Marin în 1921.",
+  "definitie": "Ce este Clubul Sportiv Delta?",
+  "text": "Clubul Sportiv Delta este un club de fotbal fondat de Andrei Marin în 1921, cu sediul în orașul Tulcea.",
+  "folosit_text": false
+ },
+ {
+  "x": "Fabrica Nord",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Fabrica Nord este o companie din Germania.",
+  "definitie": "Ce este Fabrica Nord?",
+  "text": "Fabrica Nord este o companie din Germania. Sediul central se află în Hamburg. Produsul ei principal a fost dezvoltat de Karl Weiss.",
+  "folosit_text": true
+ },
+ {
+  "x": "Portretul doamnei",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Portretul doamnei este un tablou pictat de pictorul Nicolae Grigore.",
+  "definitie": "Ce este Portretul doamnei?",
+  "text": "Portretul doamnei este un tablou pictat de pictorul Nicolae Grigore în 1880.",
+  "folosit_text": false
+ },
+ {
+  "x": "Seara la țară",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Seara la țară este un serial de televiziune românesc.",
+  "definitie": "Ce este Seara la țară?",
+  "text": "Seara la țară este un serial de televiziune românesc, difuzat în premieră pe canalul Pro Unu.",
+  "folosit_text": false
+ },
+ {
+  "x": "Cupa Câmpiei 1999",
+  "tip": "ce",
+  "verb": "a fost",
+  "prima": "Cupa Câmpiei 1999 a fost a treia ediție a competiției.",
+  "definitie": "Ce este Cupa Câmpiei 1999?",
+  "text": "Cupa Câmpiei 1999 a fost a treia ediție a competiției. Turneul a fost câștigat de echipa Steaua Roșie.",
+  "folosit_text": true
+ },
+ {
+  "x": "Elena Vodă",
+  "tip": "om",
+  "verb": "a fost",
+  "prima": "Elena Vodă a fost o prințesă română.",
+  "definitie": "Ce este Elena Vodă?",
+  "text": "Elena Vodă a fost o prințesă română. Elena Vodă a fost soția lui Carol Ștefan al II-lea.",
+  "folosit_text": false
+ },
+ {
+  "x": "Satul de Jos",
+  "tip": "loc",
+  "verb": "este",
+  "prima": "Satul de Jos este un sat din Republica Moldova.",
+  "definitie": "Ce este Satul de Jos?",
+  "text": "Satul de Jos este un sat din Republica Moldova, situat în raionul Orhei.",
+  "folosit_text": false
+ },
+ {
+  "x": "Muzeul Apelor",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Muzeul Apelor este un muzeu din orașul Brăila, România.",
+  "definitie": "Ce este Muzeul Apelor?",
+  "text": "Muzeul Apelor este un muzeu din orașul Brăila, România.",
+  "folosit_text": true
+ },
+ {
+  "x": "Radu Toma",
+  "tip": "om",
+  "verb": "este",
+  "prima": "Radu Toma (n. 12 mai 1970) este un fost fotbalist român.",
+  "definitie": "Ce este Radu Toma?",
+  "text": "Radu Toma (n. 12 mai 1970) este un fost fotbalist român, care a evoluat pe postul de fundaș central.",
+  "folosit_text": false
+ },
+ {
+  "x": "George Matei",
+  "tip": "om",
+  "verb": "este",
+  "prima": "George Matei este un medic și scriitor român.",
+  "definitie": "Ce este George Matei?",
+  "text": "George Matei este un medic și scriitor român. Este ministrul sănătății din 2020.",
+  "folosit_text": false
+ },
+ {
+  "x": "Ziua cea mare",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Ziua cea mare este un album din 2001.",
+  "definitie": "Ce este Ziua cea mare?",
+  "text": "Ziua cea mare este un album din 2001 al formației Lumina.",
+  "folosit_text": true
+ },
+ {
+  "x": "Cetatea Albă Nouă",
+  "tip": "loc",
+  "verb": "este",
+  "prima": "Cetatea Albă Nouă este o comună în județul Cetatea Albă Nouă.",
+  "definitie": "Ce este Cetatea Albă Nouă?",
+  "text": "Cetatea Albă Nouă este o comună în județul Cetatea Albă Nouă, cu 3.400 de locuitori.",
+  "folosit_text": false
+ },
+ {
+  "x": "Ștefan Ilie",
+  "tip": "om",
+  "verb": "a fost",
+  "prima": "Ștefan Ilie (n. 1850) a fost un preot român.",
+  "definitie": "Ce este Ștefan Ilie?",
+  "text": "Ștefan Ilie (n. 1850) a fost un preot român. În 1920 s-a retras. Ștefan Ilie a fost ambasadorul României la Roma.",
+  "folosit_text": false
+ },
+ {
+  "x": "Ⅷ Test",
+  "tip": "ce",
+  "verb": "este",
+  "prima": "Ⅷ Test este un program ﬁnal din 1999, cu ½ din ١٢٣ locuitori.",
+  "definitie": "Ce este Ⅷ Test?",
+  "text": "Ⅷ Test este un program ﬁnal din 1999, cu ½ din ١٢٣ locuitori și 1 234 567 de vizitatori, 2,5 km², ÆØ ß.",
+  "folosit_text": true
+ }
+]

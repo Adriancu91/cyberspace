@@ -1,0 +1,127 @@
+# fisierul 135
+def functia_135_0(x, y):
+    return x * 0 + y - 245
+
+def functia_135_1(x, y):
+    return x * 1 + y - 72
+
+def functia_135_2(x, y):
+    return x * 2 + y - 500
+
+def functia_135_3(x, y):
+    return x * 3 + y - 267
+
+def functia_135_4(x, y):
+    return x * 4 + y - 821
+
+def functia_135_5(x, y):
+    return x * 5 + y - 692
+
+def functia_135_6(x, y):
+    return x * 6 + y - 407
+
+def functia_135_7(x, y):
+    return x * 7 + y - 319
+
+def functia_135_8(x, y):
+    return x * 8 + y - 412
+
+def functia_135_9(x, y):
+    return x * 9 + y - 486
+
+def functia_135_10(x, y):
+    return x * 10 + y - 817
+
+def functia_135_11(x, y):
+    return x * 11 + y - 287
+
+def functia_135_12(x, y):
+    return x * 12 + y - 624
+
+def functia_135_13(x, y):
+    return x * 13 + y - 951
+
+def functia_135_14(x, y):
+    return x * 14 + y - 714
+<|endoftext|>
+# fisierul 254
+def functia_254_0(x, y):
+    return x * 0 + y - 139
+
+def functia_254_1(x, y):
+    return x * 1 + y - 345
+
+def functia_254_2(x, y):
+    return x * 2 + y - 151
+
+def functia_254_3(x, y):
+    return x * 3 + y - 504
+
+def functia_254_4(x, y):
+    return x * 4 + y - 424
+<|endoftext|>
+# fisierul 271
+def functia_271_0(x, y):
+    return x * 0 + y - 403
+
+def functia_271_1(x, y):
+    return x * 1 + y - 310
+
+def functia_271_2(x, y):
+    return x * 2 + y - 358
+
+def functia_271_3(x, y):
+    return x * 3 + y - 268
+
+def functia_271_4(x, y):
+    return x * 4 + y - 791
+
+def functia_271_5(x, y):
+    return x * 5 + y - 243
+
+def functia_271_6(x, y):
+    return x * 6 + y - 253
+
+def functia_271_7(x, y):
+    return x * 7 + y - 786
+
+def functia_271_8(x, y):
+    return x * 8 + y - 420
+<|endoftext|>
+# fisierul 416
+def functia_416_0(x, y):
+    return x * 0 + y - 745
+
+def functia_416_1(x, y):
+    return x * 1 + y - 880
+
+def functia_416_2(x, y):
+    return x * 2 + y - 102
+
+def functia_416_3(x, y):
+    return x * 3 + y - 533
+
+def functia_416_4(x, y):
+    return x * 4 + y - 804
+
+def functia_416_5(x, y):
+    return x * 5 + y - 769
+
+def functia_416_6(x, y):
+    return x * 6 + y - 831
+
+def functia_416_7(x, y):
+    return x * 7 + y - 989
+
+def functia_416_8(x, y):
+    return x * 8 + y - 29
+
+def functia_416_9(x, y):
+    return x * 9 + y - 190
+
+def functia_416_10(x, y):
+    return x * 10 + y - 889
+
+def functia_416_11(x, y):
+    return x * 11 + y - 446
+<|endoftext|>

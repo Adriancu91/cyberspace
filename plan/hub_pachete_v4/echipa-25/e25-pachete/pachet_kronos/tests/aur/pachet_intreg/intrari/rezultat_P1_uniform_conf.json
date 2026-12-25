@@ -1,0 +1,48 @@
+{
+ "argumente": {
+  "straturi": 12,
+  "secunde_intre_randuri": 60.0,
+  "samanta": 7,
+  "reteta": 0,
+  "rata": 0.0006,
+  "racire_minute": 15.0,
+  "qk_norm": false,
+  "n_emb": 768,
+  "minute_bucati": 40.0,
+  "minute": 60.0,
+  "minut_schimb": null,
+  "memorie_max_gb": 5.9,
+  "martori": false,
+  "lot": 3,
+  "k": 4,
+  "incalzire_minute": 3.0,
+  "iesire": "lucru/laborator/P1_uniform_conf",
+  "harta": "lucru/laborator/harta_surse_w2.json",
+  "ferestre_trepte": null,
+  "fara_r1": false,
+  "fara_examene": false,
+  "dispozitiv": "cpu",
+  "context": 16,
+  "capete": 12,
+  "amestec_2": null,
+  "amestec": null,
+  "adunare": 2,
+  "cheie_veche_necunoscuta": 1
+ },
+ "versiuni": {
+  "torch": "2.14.1+cpu",
+  "python": "3.12.3"
+ },
+ "bucla": {
+  "pasi": 23,
+  "secunde_bucla": 64.25,
+  "pe_faza": {
+   "bucati": {
+    "pasi": 0
+   },
+   "simboluri": {
+    "pasi": 23
+   }
+  }
+ }
+}

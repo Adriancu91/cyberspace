@@ -1,0 +1,25 @@
+{
+ "sursa": "cod_stack",
+ "fel": "cod_fisiere",
+ "curatat": "2026-12-23T20:23:46",
+ "citite": 429,
+ "prea_scurte": 0,
+ "stricate": 2,
+ "duplicate": 1,
+ "sedile_inlocuite": 0,
+ "texte_antrenare": 347,
+ "texte_validare": 4,
+ "octeti_antrenare": 175994,
+ "octeti_validare": 2297,
+ "aruncate_cod": {
+  "fara_licenta_permisiva": 3,
+  "marime_nepotrivita": 61,
+  "randuri_prea_lungi": 3,
+  "generat_automat": 4,
+  "prea_putine_litere": 2
+ },
+ "minim_caractere": 200,
+ "limita_gb": 0.68,
+ "sha256_antrenare": "23a2aa2bc9cb4a3398a275b403a791c501319334d1cb92d3ac44ae36ab653004",
+ "sha256_validare": "11927290ed3f94c73557000759f1ca3613cbdf8a6c44d33b1a3f379a11224fa6"
+}

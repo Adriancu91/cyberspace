@@ -1,0 +1,490 @@
+{
+ "reordoneaza": [
+  {
+   "nume": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "start": null,
+   "n": 360,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_10",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_10/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_jumatate",
+    "ferestre": 360,
+    "prag": 180,
+    "nevazute_intai": 180,
+    "samanta": 2230,
+    "start": null,
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "fa25cb72aa37c502b76e63d66be0489dee2cdf1f462baeae47382dfa0b935673",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "a41cfe9a4454bf537a8152add059c31154c87e24e8b26290b77bfbdc8e3b2d52"
+    }
+   }
+  },
+  {
+   "nume": "prag_1",
+   "din": "s219_12_5",
+   "prag": 1,
+   "samanta": 7,
+   "start": null,
+   "n": 312,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_12_5",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_12_5/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_prag_1",
+    "ferestre": 312,
+    "prag": 1,
+    "nevazute_intai": 311,
+    "samanta": 7,
+    "start": null,
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "750954b7f9e61c879e61e8dbe66dfe1b788d925d442748b88645077dc10fdb19",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "522d0358ae7dbd3f5be407fb4f13dc2d7a8129e82a9f739b2165b6b469be893a"
+    }
+   }
+  },
+  {
+   "nume": "prag_n_1",
+   "din": "s219_50",
+   "prag": 179,
+   "samanta": 2230,
+   "start": "start_bun.kgr",
+   "n": 180,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_50",
+   "start_din": "lucru/start/start_bun.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_50/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_prag_n_1",
+    "ferestre": 180,
+    "prag": 179,
+    "nevazute_intai": 1,
+    "samanta": 2230,
+    "start": {
+     "fisier": "start_f32.kgr",
+     "din": "lucru/start/start_bun.kgr",
+     "sha256_sursa": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721",
+     "copiat_neschimbat": true,
+     "tensori": 4,
+     "toti_f32": true,
+     "toti_finiti": true,
+     "marime": "1 × 32",
+     "forma_ca_la": "lucru/pachet_os/s219_50/start_f32.kgr",
+     "egal_cu_startul_din_windows": false,
+     "nota": "modelul nopții 1 a brațului A (doar greutățile: AdamW și rata pornesc de la zero)"
+    },
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "54a6f95c37489d38efa41af883bba9c842c18844ebeef519dc1265ef8ce76f4d",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "9a88263eafdbd70dbd94425f06f32006b6fd8f3e2ddfaf1a1f05d6dd1ae31c58",
+     "start_f32.kgr": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721"
+    }
+   }
+  },
+  {
+   "nume": "cu_start_vechi",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_bun.kgr",
+   "n": 360,
+   "start_vechi": true,
+   "din_rel": "lucru/pachet_os/s219_10_cu_start",
+   "start_din": "lucru/start/start_bun.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_cu_start_vechi",
+    "ferestre": 360,
+    "prag": 300,
+    "nevazute_intai": 60,
+    "samanta": 2230,
+    "start": {
+     "fisier": "start_f32.kgr",
+     "din": "lucru/start/start_bun.kgr",
+     "sha256_sursa": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721",
+     "copiat_neschimbat": true,
+     "tensori": 4,
+     "toti_f32": true,
+     "toti_finiti": true,
+     "marime": "1 × 32",
+     "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+     "egal_cu_startul_din_windows": false,
+     "nota": "modelul nopții 1 a brațului A (doar greutățile: AdamW și rata pornesc de la zero)"
+    },
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "7ac3b72affa2002a9a8e9e5bcc8ed2a468303699f9fe5e9308a15889bdda5bbc",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "8042e0ec3fe9ca47ff77c5277c335875164691b2348edba6a056428734079ce7",
+     "start_f32.kgr": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721"
+    }
+   }
+  },
+  {
+   "nume": "pastreaza_start",
+   "din": "s219_10_cu_start",
+   "prag": 123,
+   "samanta": 99,
+   "start": null,
+   "n": 360,
+   "start_vechi": true,
+   "din_rel": "lucru/pachet_os/s219_10_cu_start",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_pastreaza_start",
+    "ferestre": 360,
+    "prag": 123,
+    "nevazute_intai": 237,
+    "samanta": 99,
+    "start": null,
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "b17edf6cf26caae8c988a8ddb8d30e12dd1d865ebe3fb808133cdebbe5d6e9ab",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "c615eb2d2df60d03f4f2a18fb51f9751930719e6b0100542346f0a33be223223",
+     "start_f32.kgr": "3c367aa5b252b539a3b742fa17c16f559b3af7433c2c0b13c140ba0ec47ec7df"
+    }
+   }
+  },
+  {
+   "nume": "samanta_mare",
+   "din": "s219_50",
+   "prag": 60,
+   "samanta": 1099511627793,
+   "start": null,
+   "n": 180,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_50",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_50/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_samanta_mare",
+    "ferestre": 180,
+    "prag": 60,
+    "nevazute_intai": 120,
+    "samanta": 1099511627793,
+    "start": null,
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "80e5661b26fc1c23d0e9af5e7adc19ebd75c753c42998248cc46f8398439465e",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "a417af4c4d04a195af82f9c717299ed8f1b043cf8bd97e0be73141b1ab4a3510"
+    }
+   }
+  },
+  {
+   "nume": "samanta_negativa",
+   "din": "s219_50",
+   "prag": 60,
+   "samanta": -2230,
+   "start": null,
+   "n": 180,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_50",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_50/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "lucru/pachet_os/iesire_samanta_negativa",
+    "ferestre": 180,
+    "prag": 60,
+    "nevazute_intai": 120,
+    "samanta": -2230,
+    "start": null,
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "bb1db6f6e8e1a4d64c83c5171a0687853e60a873219fc2c79a2589b063f75dc6",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "f7b9c69c7966cb6a324eae777a06c478255ca2bfd0127d4205a4b9ac5e524eb6"
+    }
+   }
+  },
+  {
+   "nume": "afara",
+   "din": "s219_12_5",
+   "prag": 305,
+   "samanta": 2230,
+   "start": "start_bun.kgr",
+   "n": 312,
+   "start_vechi": false,
+   "din_rel": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/afara/s219_12_5",
+   "start_din": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/clona/lucru/start/start_bun.kgr",
+   "forma_ca_la": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/afara/s219_12_5/start_f32.kgr",
+   "cod": 0,
+   "raport": {
+    "iesire": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/afara/iesire_afara",
+    "ferestre": 312,
+    "prag": 305,
+    "nevazute_intai": 7,
+    "samanta": 2230,
+    "start": {
+     "fisier": "start_f32.kgr",
+     "din": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/clona/lucru/start/start_bun.kgr",
+     "sha256_sursa": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721",
+     "copiat_neschimbat": true,
+     "tensori": 4,
+     "toti_f32": true,
+     "toti_finiti": true,
+     "marime": "1 × 32",
+     "forma_ca_la": "/tmp/claude-0/-home-claude/efe2f5a4-d007-5313-b858-325bd143ee65/scratchpad/a2/afara/s219_12_5/start_f32.kgr",
+     "egal_cu_startul_din_windows": false,
+     "nota": "modelul nopții 1 a brațului A (doar greutățile: AdamW și rata pornesc de la zero)"
+    },
+    "sha256": {
+     "FORMAT.md": "1064dd03b48046b626fc6d224033bb718896635f93e0c2e0e1d2fb9b443f2792",
+     "ferestre.bin": "65751879f6aec3f97de12daa195c2167d611d0ee80a018aa80a83de1db0acdd6",
+     "index.json": "f2983fa8951d94737ca302bf79edf9489800198034bbd1873a6adc6713847ae1",
+     "reteta.json": "77bd564e7cb71426ef3df8573c862911a90e2612887d64749667626ddb41fd75",
+     "start_f32.kgr": "5fdbd720c85849823e21d76d53a93f9196c776cc1590e571c3a1c1ddc0488721"
+    }
+   }
+  },
+  {
+   "nume": "refuz_prag_0",
+   "din": "s219_10",
+   "prag": 0,
+   "samanta": 2230,
+   "start": null,
+   "n": 360,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_10",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_10/start_f32.kgr",
+   "cod": 1,
+   "eroare": "ValueError: pragul 0 trebuie să fie între 1 și 359"
+  },
+  {
+   "nume": "refuz_prag_n",
+   "din": "s219_10",
+   "prag": 360,
+   "samanta": 2230,
+   "start": null,
+   "n": 360,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_10",
+   "start_din": null,
+   "forma_ca_la": "lucru/pachet_os/s219_10/start_f32.kgr",
+   "cod": 1,
+   "eroare": "ValueError: pragul 360 trebuie să fie între 1 și 359"
+  },
+  {
+   "nume": "refuz_alta_forma",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_alta_forma.kgr",
+   "n": 360,
+   "start_vechi": true,
+   "din_rel": "lucru/pachet_os/s219_10_cu_start",
+   "start_din": "lucru/start/start_alta_forma.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+   "cod": 1,
+   "eroare": "startul nu are forma pachetului vechi: cheia n_emb: 64 ≠ 32; straturi.0.ln.weight: [64] ≠ [32]; straturi.0.atentie.weight: [64, 32] ≠ [32, 32]; emb_token.weight: [32, 64] ≠ [32, 32]; ln_f.bias: [64] ≠ [32]"
+  },
+  {
+   "nume": "refuz_fara_cheie",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_fara_cheie.kgr",
+   "n": 360,
+   "start_vechi": true,
+   "din_rel": "lucru/pachet_os/s219_10_cu_start",
+   "start_din": "lucru/start/start_fara_cheie.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+   "cod": 1,
+   "eroare": "startul nu are forma pachetului vechi: lipsesc cheile ['kronos.setari']"
+  },
+  {
+   "nume": "refuz_alta_ordine",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_alta_ordine.kgr",
+   "n": 360,
+   "start_vechi": true,
+   "din_rel": "lucru/pachet_os/s219_10_cu_start",
+   "start_din": "lucru/start/start_alta_ordine.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10_cu_start/start_f32.kgr",
+   "cod": 1,
+   "eroare": "startul nu are forma pachetului vechi: ordinea tensorilor diferă"
+  },
+  {
+   "nume": "refuz_nan",
+   "din": "s219_10",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_nan.kgr",
+   "n": 360,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_10",
+   "start_din": "lucru/start/start_nan.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10/start_f32.kgr",
+   "cod": 1,
+   "eroare": "startul nu e bun: {'tensori': 4, 'toti_f32': True, 'nefiniti': ['straturi.0.ln.weight'], 'parametri': 2112, 'ok': False}"
+  },
+  {
+   "nume": "refuz_q8",
+   "din": "s219_10",
+   "prag": 300,
+   "samanta": 2230,
+   "start": "start_q8.kgr",
+   "n": 360,
+   "start_vechi": false,
+   "din_rel": "lucru/pachet_os/s219_10",
+   "start_din": "lucru/start/start_q8.kgr",
+   "forma_ca_la": "lucru/pachet_os/s219_10/start_f32.kgr",
+   "cod": 1,
+   "eroare": "startul nu e bun: {'tensori': 4, 'toti_f32': False, 'nefiniti': [], 'parametri': 1088, 'ok': False}"
+  }
+ ],
+ "verifica": [
+  {
+   "nume": "bun",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "bun_vazute",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": 120,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "bun_vazute_peste",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": 720,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "bun_prag_1",
+   "baza": "prag_1",
+   "din": "s219_12_5",
+   "prag": 1,
+   "samanta": 7,
+   "vazute": 1,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "bun_start",
+   "baza": "cu_start_vechi",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "vazute": 200,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "samanta_gresita",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2231,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "prag_gresit",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 181,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "fereastra",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "schimb",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "grupa_redenumita",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "index",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "cheie",
+   "baza": "jumatate",
+   "din": "s219_10",
+   "prag": 180,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  },
+  {
+   "nume": "start_stricat",
+   "baza": "cu_start_vechi",
+   "din": "s219_10_cu_start",
+   "prag": 300,
+   "samanta": 2230,
+   "vazute": null,
+   "cod": 1,
+   "eroare": null
+  }
+ ]
+}

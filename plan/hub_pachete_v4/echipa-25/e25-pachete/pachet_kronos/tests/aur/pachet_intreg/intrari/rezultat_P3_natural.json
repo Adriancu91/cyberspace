@@ -1,0 +1,44 @@
+{
+ "argumente": {
+  "straturi": 12,
+  "secunde_intre_randuri": 60.0,
+  "samanta": 1163,
+  "reteta": 1,
+  "rata": 0.0006,
+  "racire_minute": 15.0,
+  "qk_norm": false,
+  "n_emb": 768,
+  "minute_bucati": 1,
+  "minute": 60.0,
+  "minut_schimb": null,
+  "memorie_max_gb": 7,
+  "martori": false,
+  "lot": 4,
+  "k": 2,
+  "incalzire_minute": 3.0,
+  "iesire": "lucru/laborator/P3_natural",
+  "harta": "lucru/laborator/harta_surse_w2.json",
+  "ferestre_trepte": null,
+  "fara_r1": false,
+  "fara_examene": true,
+  "dispozitiv": "cuda",
+  "context": 20,
+  "capete": 12,
+  "amestec_2": null,
+  "amestec": "natural",
+  "adunare": 3,
+  "cheie_veche_necunoscuta": 1
+ },
+ "bucla": {
+  "pasi": 11,
+  "secunde_bucla": 100.0,
+  "pe_faza": {
+   "bucati": {
+    "pasi": 3
+   },
+   "simboluri": {
+    "pasi": 8
+   }
+  }
+ }
+}

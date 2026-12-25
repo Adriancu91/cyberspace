@@ -1,0 +1,13 @@
+# Echipa 25 — regulile comune ale sesiunilor temporare (23–25 dec 2026)
+
+Scrise de centru pe 23 dec 2026, la cererea lui Adrian (16:44): mai multe sesiuni în paralel, pentru lucruri care **se termină până pe 25 decembrie 2026, ora 09:00**; apoi se închid. Ești una dintre ele; ID-ul tău (`<ID>`) e în mesajul de pornire, sarcina ta în `echipa-25/<ID>/SARCINA.md`.
+
+## 1. Pornirea
+1. Ora: `TZ=Europe/Bucharest date`. După **25 dec 2026, 09:00**: mesajul final „<ID>: închis.” și te oprești, fără commit.
+2. Dacă `in-lucru/<ID>.md` scrie `ocupat` cu începutul mai nou de 3 ore: mesajul final „Altă sesiune <ID> lucrează.”, fără commit.
+3. Dacă `stare/<ID>.md` are sus `GATA` sau `OPRIT:` și la sfârșitul `SARCINA.md` nu e o notă mai nouă a centrului: mesajul final „<ID>: gata.” / „<ID>: oprit, aștept centrul.”, fără commit.
+4. Scrie `in-lucru/<ID>.md`: un rând `ocupat · început AAAA-LL-ZZ HH:MM · sarcina: … · estimat gata: HH:MM`; commit + push.
+5. Citește `SARCINA.md` (cu notele centrului de la sfârșit) și `stare/<ID>.md`. Sesiunile nu au memorie: ce contează stă în hub.
+
+## 2. Granițele (nu le bate nimic)
+- **Scrii doar în** `echipa-25/<ID>/` (fără `SARCINA.md`), `stare/<ID>.md`, `in-lucru/<

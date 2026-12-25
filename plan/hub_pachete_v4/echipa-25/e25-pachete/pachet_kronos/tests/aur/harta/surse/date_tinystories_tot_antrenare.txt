@@ -1,0 +1,1718 @@
+antren 0.0: lună casa 😀 123
+<|endoftext|>
+antren 1.0: lună țară 123
+antren 1.1: 😀 munte lună 4567 casa pădure măr
+antren 1.2: 4567 x = 1 apă def f(): măr casa munte 123 x = 1 vânt 😀 apă
+antren 1.3: drum 4567 râu apă def f():
+<|endoftext|>
+antren 2.0: 123 râu munte casa munte stea casa drum 123 carte
+antren 2.1: pădure def f(): x = 1 casa vânt 123
+antren 2.2: pădure vânt casa 日本
+antren 2.3: 😀 apă 😀 😀 😀 munte 123 țară
+<|endoftext|>
+antren 3.0: lună carte țară pădure țară vânt 😀 țară
+<|endoftext|>
+antren 4.0: 123 munte stea 123 日本 def f(): carte def f():
+antren 4.1: pădure 4567 țară 123
+antren 4.2: munte stea 123 123 casa 😀 vânt carte casa 😀
+<|endoftext|>
+antren 5.0: măr școală vânt râu
+<|endoftext|>
+antren 6.0: 日本 munte 4567 măr râu măr vânt
+antren 6.1: carte 123 pădure carte stea lună munte
+antren 6.2: 4567 😀 x = 1 drum pădure munte lună râu pădure 123 4567 lună
+antren 6.3: măr măr lună 日本 123 4567
+<|endoftext|>
+antren 7.0: pădure munte 日本 lună râu
+antren 7.1: carte def f(): stea casa carte x = 1 râu stea 4567
+<|endoftext|>
+antren 8.0: lună râu școală țară 123
+antren 8.1: școală țară râu 😀 măr
+antren 8.2: râu pădure țară râu 4567 x = 1 carte
+<|endoftext|>
+antren 9.0: drum carte 😀 日本
+antren 9.1: țară drum măr drum apă stea
+antren 9.2: carte râu carte carte lună drum râu pădure 😀 lună vânt munte
+antren 9.3: drum lună stea apă munte 😀 x = 1
+<|endoftext|>
+antren 10.0: 日本 4567 carte școală țară 😀 țară 日本 lună
+<|endoftext|>
+antren 11.0: x = 1 日本 măr casa vânt casa 😀 lună
+antren 11.1: carte pădure stea pădure lună pădure țară pădure drum 😀
+<|endoftext|>
+antren 12.0: x = 1 x = 1 școală drum 4567 vânt
+antren 12.1: școală vânt munte stea 日本 munte școală carte 4567 drum munte
+antren 12.2: casa 4567 stea vânt stea lună pădure def f(): drum lună școală măr
+<|endoftext|>
+antren 13.0: 日本 măr 123 carte
+antren 13.1: pădure munte școală apă 4567 țară 123 😀 munte x = 1 apă 😀
+antren 13.2: râu râu apă 日本 lună stea 日本 😀
+antren 13.3: stea stea munte pădure pădure
+<|endoftext|>
+antren 14.0: carte 123 carte x = 1
+<|endoftext|>
+antren 15.0: drum vânt 日本 x = 1 râu 123 apă apă 😀 casa
+antren 15.1: drum pădure 日本 x = 1 😀 țară măr lună carte
+antren 15.2: def f(): lună drum casa casa drum
+antren 15.3: 4567 drum 123 țară casa casa râu
+<|endoftext|>
+antren 16.0: 日本 4567 😀 4567 x = 1
+<|endoftext|>
+antren 17.0: apă carte vânt casa x = 1 râu râu măr
+antren 17.1: def f(): 123 munte 😀 casa râu
+antren 17.2: stea apă carte def f(): drum 4567
+<|endoftext|>
+antren 18.0: 4567 stea pădure vânt def f(): lună vânt măr pădure carte școală
+antren 18.1: 123 râu 日本 apă casa 日本
+antren 18.2: școală 123 drum def f(): lună 123
+antren 18.3: 日本 def f(): x = 1 țară
+<|endoftext|>
+antren 19.0: apă 😀 x = 1 4567 școală 123 măr școală x = 1 pădure 😀 apă
+<|endoftext|>
+antren 20.0: def f(): x = 1 vânt carte 😀 日本 pădure 😀 măr x = 1
+antren 20.1: 😀 măr apă 4567 casa 4567 4567 măr x = 1
+antren 20.2: pădure 😀 stea x = 1 vânt țară vânt
+<|endoftext|>
+antren 21.0: 日本 țară def f(): apă stea def f(): casa 日本 carte
+antren 21.1: râu râu casa def f(): lună stea pădure râu lună
+antren 21.2: munte 4567 pădure munte
+antren 21.3: carte drum def f(): drum drum școală 4567 carte vânt
+<|endoftext|>
+antren 22.0: casa 4567 apă drum carte pădure stea măr def f(): țară vânt 😀
+antren 22.1: 4567 vânt stea stea drum țară carte râu 日本 drum 😀 măr
+antren 22.2: vânt apă vânt 😀 vânt 日本 123 😀 4567 apă
+<|endoftext|>
+antren 23.0: lună x = 1 123 def f(): vânt râu 日本 școală munte def f(): 4567
+antren 23.1: țară x = 1 stea pădure munte 日本 râu pădure
+antren 23.2: școală apă def f(): apă măr lună râu pădure măr vânt x = 1
+<|endoftext|>
+antren 24.0: pădure stea stea școală lună
+antren 24.1: apă lună apă
+antren 24.2: pădure carte munte 😀 pădure 😀 râu lună
+antren 24.3: 4567 def f(): 123 lună 123 def f(): casa 😀
+<|endoftext|>
+antren 25.0: vânt școală def f(): lună râu
+antren 25.1: pădure munte munte
+<|endoftext|>
+antren 26.0: 4567 carte drum 123 apă lună drum măr
+antren 26.1: vânt carte 4567 casa 4567 vânt drum
+<|endoftext|>
+antren 27.0: vânt drum vânt
+antren 27.1: carte țară 日本 😀 drum def f(): munte vânt pădure stea stea stea
+antren 27.2: pădure stea munte țară râu vânt x = 1 apă lună râu 日本
+antren 27.3: apă măr lună def f(): 123
+<|endoftext|>
+antren 28.0: casa 4567 stea carte def f(): munte 123 pădure def f(): lună
+antren 28.1: stea stea stea casa școală carte măr apă
+antren 28.2: școală munte vânt vânt pădure școală x = 1 carte școală 日本 drum
+antren 28.3: râu drum def f(): 4567 stea 日本 munte
+<|endoftext|>
+antren 29.0: 日本 carte lună
+antren 29.1: măr lună 日本 casa apă def f(): țară stea x = 1 apă munte
+<|endoftext|>
+antren 30.0: casa stea pădure x = 1 😀 😀 drum apă drum 😀 râu
+antren 30.1: 4567 日本 casa
+<|endoftext|>
+antren 31.0: stea 4567 țară
+<|endoftext|>
+antren 32.0: def f(): pădure x = 1 123 stea școală lună pădure măr măr lună drum
+<|endoftext|>
+antren 33.0: munte școală pădure stea școală
+antren 33.1: drum 😀 4567 pădure munte 123 drum țară lună
+antren 33.2: casa casa 123 pădure x = 1 râu munte
+<|endoftext|>
+antren 34.0: pădure măr stea 123 vânt munte carte lună măr 😀 munte măr
+antren 34.1: râu casa lună râu
+antren 34.2: munte vânt carte x = 1 casa def f(): stea casa casa lună
+<|endoftext|>
+antren 35.0: țară def f(): casa țară munte țară apă
+antren 35.1: casa carte vânt carte pădure 4567 țară stea def f():
+antren 35.2: pădure def f(): stea casa 4567 lună școală
+<|endoftext|>
+antren 36.0: munte țară țară râu țară măr munte stea
+<|endoftext|>
+antren 37.0: carte școală 😀 日本 apă
+antren 37.1: stea 日本 casa carte 123 drum def f(): vânt râu
+<|endoftext|>
+antren 38.0: țară 😀 stea carte apă
+antren 38.1: lună stea munte 123 123 x = 1 măr stea 😀 casa def f():
+antren 38.2: țară 日本 drum apă drum 日本 țară
+antren 38.3: carte drum x = 1 carte
+<|endoftext|>
+antren 39.0: 日本 casa apă carte x = 1 lună def f(): carte 😀 țară
+antren 39.1: 4567 munte 日本 stea
+antren 39.2: def f(): carte apă 日本 măr
+<|endoftext|>
+antren 40.0: 123 casa casa țară
+antren 40.1: țară carte pădure
+antren 40.2: munte 4567 😀 drum munte vânt
+antren 40.3: lună stea 123 școală școală 😀 日本 x = 1 4567 x = 1
+<|endoftext|>
+antren 41.0: școală apă pădure drum casa stea 4567 pădure pădure def f():
+antren 41.1: 4567 pădure stea def f():
+antren 41.2: stea 123 日本 lună def f(): x = 1 stea
+<|endoftext|>
+antren 42.0: vânt 😀 日本
+antren 42.1: 😀 def f(): 日本 日本 carte măr 123 lună
+antren 42.2: x = 1 4567 drum 日本 pădure măr pădure vânt munte lună 😀 munte
+antren 42.3: munte carte stea lună x = 1 stea pădure vânt x = 1 casa
+<|endoftext|>
+antren 43.0: vânt munte munte drum casa munte
+antren 43.1: pădure școală școală
+antren 43.2: apă școală x = 1 casa drum 123 vânt x = 1 școală
+antren 43.3: 4567 vânt școală vânt drum vânt drum 😀 123 😀 țară
+<|endoftext|>
+antren 44.0: râu def f(): lună casa 😀 日本 4567 123 123 casa apă apă
+<|endoftext|>
+antren 45.0: vânt lună 123 123 măr 😀 apă drum 4567 casa măr
+antren 45.1: x = 1 apă școală 4567 vânt pădure def f(): râu măr vânt casa drum
+<|endoftext|>
+antren 46.0: 123 日本 apă drum
+antren 46.1: stea țară pădure 4567
+antren 46.2: 日本 vânt casa apă 123 drum măr măr carte stea
+<|endoftext|>
+antren 47.0: țară măr 😀 4567 școală 123 vânt x = 1 râu casa țară
+<|endoftext|>
+antren 48.0: 123 râu casa stea vânt 😀 casa carte def f():
+<|endoftext|>
+antren 49.0: apă școală țară lună țară casa
+antren 49.1: stea 123 😀 măr apă râu 123 carte x = 1
+antren 49.2: carte vânt x = 1 râu def f(): munte școală def f():
+antren 49.3: lună stea școală drum apă 4567
+<|endoftext|>
+antren 50.0: lună apă stea
+<|endoftext|>
+antren 51.0: râu lună pădure x = 1 123 😀 lună
+antren 51.1: def f(): def f(): pădure școală pădure 4567 日本 lună școală vânt munte
+antren 51.2: casa măr 123 carte vânt x = 1
+<|endoftext|>
+antren 52.0: măr țară vânt râu țară râu x = 1 casa țară țară vânt
+antren 52.1: vânt 😀 apă 123 x = 1 casa def f():
+antren 52.2: pădure x = 1 lună 123 casa x = 1 pădure măr țară casa
+antren 52.3: stea apă munte
+<|endoftext|>
+antren 53.0: școală școală 4567 123 x = 1 apă apă
+antren 53.1: stea lună apă vânt
+antren 53.2: def f(): stea munte lună țară x = 1
+antren 53.3: lună măr casa vânt țară drum 123 def f(): x = 1 vânt drum
+<|endoftext|>
+antren 54.0: apă def f(): râu măr x = 1 râu vânt x = 1 școală pădure munte
+antren 54.1: 123 munte 😀 pădure
+antren 54.2: carte măr râu râu casa pădure școală stea x = 1 stea
+<|endoftext|>
+antren 55.0: def f(): lună țară școală măr pădure măr pădure def f(): țară carte
+<|endoftext|>
+antren 56.0: munte măr drum lună 4567 măr stea drum 日本 123 123
+antren 56.1: munte drum râu râu
+antren 56.2: școală x = 1 râu
+antren 56.3: 123 apă 😀 munte
+<|endoftext|>
+antren 57.0: apă apă carte măr
+antren 57.1: pădure râu def f(): def f(): râu 4567 țară stea x = 1 măr
+antren 57.2: 4567 casa apă drum măr apă 123 x = 1 casa țară țară stea
+antren 57.3: 123 munte vânt 😀 123 casa
+<|endoftext|>
+antren 58.0: munte 😀 pădure școală vânt apă țară casa casa 日本 țară vânt
+<|endoftext|>
+antren 59.0: drum vânt apă x = 1 stea 4567 apă vânt râu def f():
+antren 59.1: stea școală stea
+<|endoftext|>
+antren 60.0: lună def f(): drum stea vânt lună 😀 munte școală măr
+<|endoftext|>
+antren 61.0: pădure apă măr măr casa
+antren 61.1: râu drum țară casa munte pădure drum 😀 carte drum 日本
+antren 61.2: 日本 vânt 4567 stea 日本 carte 123 școală vânt apă lună
+antren 61.3: școală 4567 😀 apă def f(): 日本
+<|endoftext|>
+antren 62.0: 日本 școală țară râu stea vânt carte munte
+antren 62.1: x = 1 munte 123 țară munte 123 carte 123 😀 123
+antren 62.2: 4567 țară def f(): carte munte apă 😀 😀
+<|endoftext|>
+antren 63.0: x = 1 stea școală lună școală munte x = 1 pădure x = 1
+<|endoftext|>
+antren 64.0: școală măr râu 4567 日本 apă stea casa stea x = 1 casa
+<|endoftext|>
+antren 65.0: 😀 carte drum râu țară lună
+antren 65.1: pădure 😀 râu
+antren 65.2: râu vânt vânt pădure def f(): def f(): stea școală casa măr carte
+antren 65.3: 123 drum stea măr 😀 def f(): carte stea
+<|endoftext|>
+antren 66.0: școală vânt râu stea râu stea țară vânt școală 日本 x = 1 casa
+<|endoftext|>
+antren 67.0: lună măr vânt apă școală măr
+antren 67.1: școală x = 1 x = 1 日本 râu pădure școală pădure lună lună 123
+antren 67.2: apă 😀 măr munte def f(): 123 pădure carte
+antren 67.3: carte stea râu casa apă 😀 😀 vânt
+<|endoftext|>
+antren 68.0: drum stea lună vânt
+<|endoftext|>
+antren 69.0: vânt măr vânt
+<|endoftext|>
+antren 70.0: x = 1 măr râu 日本 drum 4567 😀 munte
+<|endoftext|>
+antren 71.0: munte măr țară munte țară carte 😀 vânt carte apă def f():
+antren 71.1: 4567 apă măr def f(): stea def f(): râu 😀 stea casa
+antren 71.2: stea țară țară stea casa lună pădure 😀 țară pădure râu râu
+<|endoftext|>
+antren 72.0: vânt stea râu 😀 日本 munte 日本 vânt lună
+antren 72.1: 123 stea 123 4567 apă def f(): 😀 x = 1 123 x = 1 pădure drum
+antren 72.2: pădure râu școală lună 4567 😀 123 țară def f(): țară def f(): stea
+<|endoftext|>
+antren 73.0: def f(): apă vânt munte x = 1 😀 4567 munte vânt
+antren 73.1: apă x = 1 😀 vânt
+antren 73.2: casa carte 123 123 munte școală x = 1 pădure 😀 drum
+<|endoftext|>
+antren 74.0: pădure 😀 lună 123 școală 123 măr școală x = 1 x = 1 apă drum
+antren 74.1: carte carte carte
+antren 74.2: munte def f(): măr drum pădure stea apă lună râu vânt
+<|endoftext|>
+antren 75.0: carte țară lună școală
+<|endoftext|>
+antren 76.0: x = 1 munte def f():
+antren 76.1: carte 4567 x = 1
+<|endoftext|>
+antren 77.0: vânt școală 😀 4567
+<|endoftext|>
+antren 78.0: școală x = 1 apă 123 munte râu stea 日本 măr munte lună
+<|endoftext|>
+antren 79.0: 4567 def f(): 123 casa 123 日本 😀 școală apă școală 😀
+antren 79.1: x = 1 carte casa 日本 apă lună x = 1 日本 pădure
+antren 79.2: 123 def f(): 日本
+<|endoftext|>
+antren 80.0: apă pădure 日本 apă țară stea drum casa
+antren 80.1: 日本 😀 munte x = 1 munte 😀 lună
+antren 80.2: munte țară def f(): școală munte carte
+antren 80.3: stea def f(): casa vânt apă pădure țară def f(): 日本 x = 1
+<|endoftext|>
+antren 81.0: țară apă carte def f(): râu pădure școală carte
+antren 81.1: școală 😀 pădure carte
+antren 81.2: țară 4567 😀 carte 123 123 măr pădure casa def f(): măr
+<|endoftext|>
+antren 82.0: carte carte țară munte 123
+antren 82.1: stea pădure carte 4567 țară casa măr def f(): 日本 4567
+<|endoftext|>
+antren 83.0: x = 1 școală lună def f(): pădure lună măr casa stea școală școală țară
+<|endoftext|>
+antren 84.0: pădure râu x = 1 def f(): casa școală casa def f(): măr
+antren 84.1: drum țară râu 日本 drum apă x = 1
+antren 84.2: 😀 măr 😀 😀
+antren 84.3: 4567 măr drum lună carte școală lună râu casa munte vânt
+<|endoftext|>
+antren 85.0: carte râu def f(): școală școală pădure măr
+antren 85.1: țară casa carte carte școală 😀 casa def f(): 😀
+<|endoftext|>
+antren 86.0: 😀 4567 munte apă munte vânt 123 😀 lună carte
+antren 86.1: vânt 😀 😀 pădure apă munte casa drum vânt 123
+antren 86.2: vânt carte drum carte pădure x = 1 lună lună 4567 drum
+<|endoftext|>
+antren 87.0: 日本 măr carte casa măr munte pădure 4567 lună
+antren 87.1: țară carte drum râu școală 日本 carte 123 școală
+antren 87.2: vânt 😀 casa râu def f(): măr stea 日本 123 casa
+antren 87.3: școală x = 1 apă 日本 4567 def f(): 日本 carte drum stea lună
+<|endoftext|>
+antren 88.0: 😀 vânt drum 4567 apă apă apă lună pădure drum casa def f():
+<|endoftext|>
+antren 89.0: școală x = 1 123 def f(): râu 日本
+antren 89.1: stea școală vânt lună lună măr râu munte 123 munte
+antren 89.2: râu def f(): școală vânt casa apă def f(): 日本
+antren 89.3: apă drum pădure 4567
+<|endoftext|>
+antren 90.0: apă țară râu
+<|endoftext|>
+antren 91.0: x = 1 stea țară drum carte 123
+antren 91.1: apă țară pădure măr carte școală țară țară
+<|endoftext|>
+antren 92.0: 😀 stea apă râu drum școală măr țară stea drum apă munte
+antren 92.1: x = 1 x = 1 munte vânt lună 4567 def f(): apă casa carte
+antren 92.2: 日本 日本 țară măr vânt școală lună 😀
+antren 92.3: x = 1 def f(): apă drum 4567
+<|endoftext|>
+antren 93.0: x = 1 casa 日本 râu 日本 vânt școală țară drum 123 stea
+<|endoftext|>
+antren 94.0: drum def f(): țară școală def f(): x = 1 carte munte țară
+antren 94.1: x = 1 carte carte munte școală măr măr
+<|endoftext|>
+antren 95.0: carte def f(): carte țară casa
+antren 95.1: 😀 😀 4567 râu râu
+<|endoftext|>
+antren 96.0: def f(): râu drum pădure stea 4567 carte carte școală 😀 x = 1
+antren 96.1: stea casa def f(): 日本 stea râu 😀 țară
+antren 96.2: x = 1 123 vânt 4567 4567 măr lună 4567 râu
+antren 96.3: măr x = 1 râu 123 x = 1 măr munte apă 4567
+<|endoftext|>
+antren 97.0: râu 日本 râu munte 4567
+antren 97.1: măr carte măr munte 123
+<|endoftext|>
+antren 98.0: drum lună drum țară
+<|endoftext|>
+antren 99.0: apă carte drum râu
+antren 99.1: apă stea x = 1 vânt pădure carte stea
+antren 99.2: stea măr pădure 4567 日本 pădure lună lună stea țară x = 1 日本
+antren 99.3: munte țară stea apă apă apă râu
+<|endoftext|>
+antren 100.0: lună vânt lună 123 😀
+<|endoftext|>
+antren 101.0: țară lună x = 1 stea 4567 lună munte pădure vânt râu 😀
+<|endoftext|>
+antren 102.0: apă vânt vânt râu 123 școală
+antren 102.1: măr casa 123 x = 1
+antren 102.2: drum vânt def f(): 123 școală stea măr casa pădure def f(): stea
+antren 102.3: carte râu măr drum drum 😀 stea carte țară
+<|endoftext|>
+antren 103.0: casa pădure țară 😀 x = 1 😀 123 măr stea stea vânt
+antren 103.1: carte măr munte măr 😀 日本 măr stea
+antren 103.2: pădure măr râu țară măr
+<|endoftext|>
+antren 104.0: școală munte x = 1 4567 日本 日本
+antren 104.1: măr râu casa țară 😀
+antren 104.2: 4567 pădure 日本 măr drum 4567
+antren 104.3: 4567 măr 123 carte 😀 pădure carte
+<|endoftext|>
+antren 105.0: casa stea casa munte școală drum râu x = 1 școală def f(): pădure țară
+<|endoftext|>
+antren 106.0: măr măr râu râu
+antren 106.1: pădure 日本 4567 😀 def f(): râu măr măr
+antren 106.2: casa drum apă def f(): școală apă apă 😀
+antren 106.3: râu drum 日本 râu drum pădure pădure munte lună
+<|endoftext|>
+antren 107.0: 日本 munte 日本 123 drum
+antren 107.1: def f(): țară țară casa țară
+antren 107.2: 😀 123 măr
+<|endoftext|>
+antren 108.0: casa casa carte 123 pădure râu carte 4567 școală drum
+antren 108.1: 😀 4567 stea pădure vânt 😀 日本 măr
+<|endoftext|>
+antren 109.0: drum școală 4567 pădure vânt măr lună 123
+antren 109.1: râu x = 1 vânt lună stea 😀 😀
+<|endoftext|>
+antren 110.0: lună țară pădure casa
+<|endoftext|>
+antren 111.0: stea măr țară 123 râu
+antren 111.1: lună măr școală 日本
+antren 111.2: țară 日本 carte 😀 drum
+<|endoftext|>
+antren 112.0: țară țară stea carte drum 123 munte 日本 123 apă pădure
+antren 112.1: 4567 pădure vânt măr x = 1 munte apă stea stea lună 4567
+<|endoftext|>
+antren 113.0: școală măr râu munte
+antren 113.1: stea vânt 123 stea 日本 def f():
+antren 113.2: măr lună apă 4567
+<|endoftext|>
+antren 114.0: x = 1 😀 râu 123 123 stea casa
+antren 114.1: carte drum casa stea vânt
+antren 114.2: lună 日本 țară 日本 râu 123 vânt
+<|endoftext|>
+antren 115.0: lună școală x = 1 123 măr drum vânt 123 日本 stea
+antren 115.1: măr țară 日本 carte stea def f(): 😀 def f(): vânt
+antren 115.2: măr munte munte apă țară 日本
+antren 115.3: apă x = 1 def f(): drum
+<|endoftext|>
+antren 116.0: lună casa râu 😀 x = 1 4567 def f(): apă casa casa carte carte
+antren 116.1: apă drum drum 😀 x = 1
+antren 116.2: pădure școală lună 😀 x = 1 def f(): vânt 123 vânt 😀 vânt munte
+<|endoftext|>
+antren 117.0: măr stea munte
+antren 117.1: lună lună apă 😀 pădure x = 1 pădure munte apă școală lună țară
+antren 117.2: casa casa râu apă vânt drum lună țară măr lună
+<|endoftext|>
+antren 118.0: def f(): țară casa școală 😀 vânt apă
+antren 118.1: stea 😀 școală țară țară casa pădure stea pădure pădure 😀 țară
+antren 118.2: apă râu 😀 carte casa x = 1 vânt casa stea măr
+<|endoftext|>
+antren 119.0: 😀 râu școală drum 日本
+antren 119.1: casa vânt casa casa def f(): pădure pădure pădure
+<|endoftext|>
+antren 120.0: 😀 măr școală 😀
+antren 120.1: munte lună 4567 țară carte râu drum școală lună def f(): 4567
+<|endoftext|>
+antren 121.0: 😀 școală 😀 日本 def f(): stea pădure râu măr def f():
+antren 121.1: școală pădure 4567
+antren 121.2: def f(): 4567 lună școală carte măr 日本
+antren 121.3: 日本 carte țară
+<|endoftext|>
+antren 122.0: apă lună apă țară țară 123
+antren 122.1: munte carte casa râu apă râu râu def f(): drum
+<|endoftext|>
+antren 123.0: stea apă vânt
+antren 123.1: 4567 vânt x = 1 def f(): munte carte lună pădure
+antren 123.2: munte apă râu def f(): munte școală stea școală pădure râu
+<|endoftext|>
+antren 124.0: drum măr x = 1 😀 pădure vânt 😀 def f(): carte
+antren 124.1: x = 1 vânt 4567 日本 123 carte vânt apă pădure lună
+antren 124.2: țară drum 4567 școală munte apă casa măr măr x = 1 def f():
+antren 124.3: 4567 123 pădure pădure vânt
+<|endoftext|>
+antren 125.0: def f(): 日本 lună
+antren 125.1: 日本 apă 😀 școală școală
+<|endoftext|>
+antren 126.0: 日本 țară carte def f():
+antren 126.1: 😀 😀 vânt lună 4567 școală 日本 carte casa lună
+antren 126.2: 123 vânt x = 1
+antren 126.3: drum def f(): măr măr def f(): casa
+<|endoftext|>
+antren 127.0: casa 日本 stea carte stea măr râu vânt def f():
+antren 127.1: lună munte drum munte vânt drum munte școală casa drum casa x = 1
+antren 127.2: râu munte 😀 măr casa măr stea carte țară 4567
+<|endoftext|>
+antren 128.0: x = 1 x = 1 școală pădure măr 123 vânt vânt x = 1
+antren 128.1: casa lună carte drum
+<|endoftext|>
+antren 129.0: carte carte 😀 apă x = 1 4567 pădure școală def f(): râu școală 日本
+antren 129.1: def f(): 4567 def f(): x = 1 日本 carte stea
+antren 129.2: casa școală pădure munte
+<|endoftext|>
+antren 130.0: 123 munte x = 1
+<|endoftext|>
+antren 131.0: 日本 vânt râu 日本 日本 școală râu 123 țară def f(): casa 123
+antren 131.1: 😀 carte munte 😀
+antren 131.2: 4567 măr stea carte apă drum munte stea pădure râu vânt măr
+antren 131.3: stea țară 123 stea țară 4567 pădure stea casa măr țară râu
+<|endoftext|>
+antren 132.0: munte def f(): stea râu 日本 casa apă vânt
+antren 132.1: munte 日本 x = 1 casa țară 4567 123 țară 😀 stea măr pădure
+antren 132.2: casa carte apă lună măr râu școală
+<|endoftext|>
+antren 133.0: țară x = 1 123 lună 4567 x = 1
+antren 133.1: casa râu stea țară carte 123 日本
+antren 133.2: lună măr lună
+antren 133.3: stea pădure vânt carte x = 1 măr pădure 😀 școală 😀 casa vânt
+<|endoftext|>
+antren 134.0: vânt drum stea râu munte 123 școală 123
+antren 134.1: 4567 stea lună școală lună stea școală casa def f(): școală
+antren 134.2: carte 😀 râu pădure drum 123 stea 日本 carte
+antren 134.3: stea 123 日本 4567 măr apă carte lună
+<|endoftext|>
+antren 135.0: munte școală școală 123 munte lună țară școală
+antren 135.1: 123 vânt 4567 日本 😀 casa țară pădure 4567 stea școală țară
+antren 135.2: măr lună 123 țară apă drum 123 stea 日本 carte
+antren 135.3: vânt munte 4567 4567 măr
+<|endoftext|>
+antren 136.0: drum carte măr carte x = 1 x = 1 stea apă munte școală țară școală
+<|endoftext|>
+antren 137.0: casa drum pădure țară casa lună vânt 123 😀 vânt
+antren 137.1: lună pădure țară stea stea drum stea munte apă 4567
+antren 137.2: drum carte 日本 123 casa
+<|endoftext|>
+antren 138.0: vânt țară școală stea măr vânt lună pădure
+antren 138.1: carte 😀 țară pădure lună casa țară carte 😀
+antren 138.2: stea x = 1 casa țară lună carte vânt drum carte apă
+<|endoftext|>
+antren 139.0: x = 1 munte 4567
+<|endoftext|>
+antren 140.0: vânt pădure apă def f(): carte 123 țară
+antren 140.1: 日本 😀 apă stea
+antren 140.2: lună apă 123
+antren 140.3: lună școală carte munte școală 日本 x = 1 țară 4567 drum
+<|endoftext|>
+antren 141.0: 😀 4567 vânt 4567 țară 日本 apă școală țară măr
+antren 141.1: măr pădure casa
+antren 141.2: munte casa casa lună 4567 școală 4567 apă drum casa
+antren 141.3: munte 123 stea vânt 😀 vânt munte def f(): școală munte țară carte
+<|endoftext|>
+antren 142.0: def f(): drum râu vânt
+antren 142.1: def f(): țară râu țară țară
+antren 142.2: 4567 carte apă școală măr școală munte
+antren 142.3: carte munte școală lună stea
+<|endoftext|>
+antren 143.0: măr lună casa țară 😀 def f():
+antren 143.1: țară x = 1 def f():
+<|endoftext|>
+antren 144.0: drum casa lună 123 😀
+antren 144.1: carte pădure munte râu casa x = 1 râu lună 4567
+antren 144.2: 4567 日本 drum
+<|endoftext|>
+antren 145.0: 日本 școală 123 def f(): casa măr pădure carte drum apă
+<|endoftext|>
+antren 146.0: carte 😀 drum pădure def f(): vânt
+antren 146.1: țară casa munte măr vânt drum stea țară 日本 munte x = 1 măr
+antren 146.2: x = 1 țară stea drum drum țară
+<|endoftext|>
+antren 147.0: casa vânt țară lună
+antren 147.1: 123 123 lună def f(): 4567
+<|endoftext|>
+antren 148.0: def f(): 😀 școală
+antren 148.1: 4567 munte lună lună stea
+antren 148.2: 4567 def f(): țară 日本 școală munte măr
+<|endoftext|>
+antren 149.0: râu vânt țară x = 1 def f(): apă def f(): stea casa 123 munte 4567
+<|endoftext|>
+antren 150.0: munte x = 1 123 carte râu
+<|endoftext|>
+antren 151.0: 123 def f(): țară 123 123 măr stea munte carte lună
+<|endoftext|>
+antren 152.0: țară drum x = 1 râu
+antren 152.1: țară țară pădure râu munte munte x = 1 apă apă x = 1 日本 4567
+antren 152.2: drum măr 123
+<|endoftext|>
+antren 153.0: țară 😀 țară 日本 4567 lună carte munte
+antren 153.1: 4567 măr țară stea 4567 apă
+antren 153.2: def f(): 123 x = 1 carte lună
+<|endoftext|>
+antren 154.0: casa carte vânt pădure râu lună carte școală apă școală
+antren 154.1: lună 😀 stea casa țară munte stea
+<|endoftext|>
+antren 155.0: țară școală 4567 carte 😀
+antren 155.1: x = 1 râu x = 1 râu def f():
+antren 155.2: def f(): x = 1 stea def f(): pădure casa măr apă def f(): școală pădure def f():
+antren 155.3: râu pădure munte 123
+<|endoftext|>
+antren 156.0: țară măr munte 4567 stea carte carte vânt 123 măr
+<|endoftext|>
+antren 157.0: 日本 școală măr carte munte def f(): țară 日本 def f(): stea măr 日本
+<|endoftext|>
+antren 158.0: 123 carte drum țară apă apă 日本 apă def f(): def f(): 4567
+<|endoftext|>
+antren 159.0: apă 😀 munte 123 vânt x = 1 日本 4567 râu 4567 😀 apă
+<|endoftext|>
+antren 160.0: școală râu apă lună vânt carte școală măr carte x = 1 carte pădure
+antren 160.1: vânt 日本 casa râu munte vânt pădure apă stea munte stea casa
+antren 160.2: casa stea apă pădure stea drum 日本 munte munte
+<|endoftext|>
+antren 161.0: pădure stea def f(): țară școală 4567
+antren 161.1: lună 日本 4567 日本 lună vânt lună carte lună def f():
+<|endoftext|>
+antren 162.0: apă x = 1 123 râu
+antren 162.1: lună stea stea 123 casa carte def f(): apă măr 😀 școală
+antren 162.2: stea apă țară x = 1 def f(): 4567
+antren 162.3: x = 1 😀 lună 123 drum munte
+<|endoftext|>
+antren 163.0: vânt casa x = 1 123 vânt 日本 pădure carte 4567
+antren 163.1: 4567 123 casa râu
+<|endoftext|>
+antren 164.0: măr stea drum drum lună
+antren 164.1: 日本 casa carte 123
+antren 164.2: măr x = 1 măr școală def f(): casa lună vânt
+<|endoftext|>
+antren 165.0: def f(): apă 日本 școală carte
+antren 165.1: munte stea țară 日本
+antren 165.2: vânt stea 日本
+antren 165.3: x = 1 lună școală pădure carte 日本
+<|endoftext|>
+antren 166.0: măr def f(): 4567
+<|endoftext|>
+antren 167.0: 4567 țară 4567 pădure vânt 123 def f(): stea
+antren 167.1: pădure drum drum apă carte 123 țară casa
+<|endoftext|>
+antren 168.0: casa pădure x = 1 😀 școală drum 😀 drum carte apă
+antren 168.1: stea 日本 țară 123 x = 1 țară drum pădure 日本 日本 țară 4567
+<|endoftext|>
+antren 169.0: țară munte pădure râu râu râu x = 1 munte x = 1 4567
+antren 169.1: 日本 râu școală vânt măr lună școală def f(): apă
+antren 169.2: drum lună def f(): școală 123
+antren 169.3: x = 1 vânt stea lună țară drum pădure pădure vânt 😀 123 școală
+<|endoftext|>
+antren 170.0: stea țară munte 😀 lună 日本 carte
+<|endoftext|>
+antren 171.0: def f(): munte stea pădure munte râu 4567 râu 123 țară
+antren 171.1: țară râu stea munte pădure carte x = 1 măr țară țară
+antren 171.2: țară lună munte 123 casa munte
+<|endoftext|>
+antren 172.0: 4567 def f(): casa casa
+antren 172.1: 4567 casa pădure casa țară munte lună 4567 def f(): pădure
+antren 172.2: râu vânt lună stea școală stea țară apă
+<|endoftext|>
+antren 173.0: 4567 școală apă 123 def f():
+<|endoftext|>
+antren 174.0: școală 😀 casa 😀 vânt 123 casa munte 😀
+antren 174.1: 123 școală 4567 x = 1 lună vânt munte
+antren 174.2: pădure 4567 123 școală
+<|endoftext|>
+antren 175.0: lună apă x = 1 țară măr 😀 măr munte def f(): 😀
+antren 175.1: 123 4567 x = 1 vânt măr râu 日本 măr măr 日本 😀
+<|endoftext|>
+antren 176.0: def f(): drum munte casa stea
+antren 176.1: școală def f(): drum țară pădure 😀 4567 apă țară 日本 lună x = 1
+antren 176.2: lună x = 1 râu vânt casa țară x = 1 def f(): lună def f(): țară carte
+<|endoftext|>
+antren 177.0: râu râu stea def f():
+antren 177.1: apă apă casa lună școală râu 4567 pădure carte
+<|endoftext|>
+antren 178.0: munte stea râu def f():
+<|endoftext|>
+antren 179.0: lună carte 日本 apă carte 😀 4567 munte 123 școală
+<|endoftext|>
+antren 180.0: carte pădure măr
+<|endoftext|>
+antren 181.0: lună carte drum măr lună
+antren 181.1: lună 日本 4567 râu def f(): lună 日本 școală școală 123 carte vânt
+<|endoftext|>
+antren 182.0: râu țară 4567
+antren 182.1: țară râu 日本 apă vânt carte pădure măr pădure
+<|endoftext|>
+antren 183.0: x = 1 apă munte vânt drum casa
+<|endoftext|>
+antren 184.0: pădure casa țară casa x = 1 pădure școală
+antren 184.1: carte casa apă țară casa def f():
+<|endoftext|>
+antren 185.0: drum țară lună lună măr def f(): pădure lună 日本
+antren 185.1: carte carte casa carte apă stea stea 日本
+<|endoftext|>
+antren 186.0: 4567 lună pădure stea 日本 râu apă casa
+antren 186.1: 日本 stea carte 123 lună școală vânt țară
+antren 186.2: măr 日本 măr pădure pădure carte râu 123
+<|endoftext|>
+antren 187.0: școală școală casa
+antren 187.1: stea carte 😀 😀
+<|endoftext|>
+antren 188.0: stea școală râu vânt 😀 lună
+antren 188.1: vânt 4567 vânt țară carte
+<|endoftext|>
+antren 189.0: 😀 pădure școală 😀 apă casa
+antren 189.1: x = 1 râu 日本
+antren 189.2: apă măr carte drum drum 日本 drum 日本 vânt 日本 日本 țară
+<|endoftext|>
+antren 190.0: țară drum pădure stea 4567 日本 drum x = 1 def f(): 日本 pădure vânt
+antren 190.1: 123 țară def f(): țară casa pădure 😀 măr măr țară stea
+<|endoftext|>
+antren 191.0: def f(): apă x = 1 x = 1 casa 日本 def f(): 😀 4567 lună
+antren 191.1: râu lună lună 4567
+antren 191.2: munte drum 123
+antren 191.3: munte măr 😀 😀 munte munte apă țară x = 1 4567 vânt
+<|endoftext|>
+antren 192.0: țară drum 4567 măr 4567 def f(): stea apă casa munte
+antren 192.1: măr vânt carte
+antren 192.2: x = 1 😀 lună casa carte pădure
+antren 192.3: 😀 lună 4567 😀 lună 日本 țară drum drum 日本 123 carte
+<|endoftext|>
+antren 193.0: def f(): stea școală pădure țară școală măr munte vânt drum 😀
+antren 193.1: munte munte vânt
+antren 193.2: def f(): măr 日本 râu def f(): țară măr apă 日本
+<|endoftext|>
+antren 194.0: stea școală apă apă casa
+antren 194.1: munte apă școală
+antren 194.2: drum 日本 stea def f(): 123 vânt
+<|endoftext|>
+antren 195.0: 123 carte casa carte
+antren 195.1: x = 1 râu def f(): școală țară țară vânt munte stea școală țară
+antren 195.2: apă stea lună 4567 vânt 123 munte 日本 drum
+<|endoftext|>
+antren 196.0: râu școală 123 x = 1 4567 123
+antren 196.1: 日本 日本 țară 4567 vânt țară pădure 日本 râu pădure x = 1 carte
+antren 196.2: casa munte stea țară 日本 țară
+antren 196.3: țară 123 drum râu
+<|endoftext|>
+antren 197.0: râu râu 123 drum munte 😀 x = 1 lună
+<|endoftext|>
+antren 198.0: țară x = 1 casa casa casa casa munte pădure x = 1
+antren 198.1: lună 4567 x = 1 munte casa
+<|endoftext|>
+antren 199.0: 日本 carte măr apă stea țară
+antren 199.1: stea măr lună râu lună def f(): 😀
+<|endoftext|>
+antren 200.0: 😀 x = 1 măr pădure școală 123 😀 școală râu 日本 vânt 日本
+antren 200.1: stea 日本 râu 4567 măr lună
+antren 200.2: apă țară def f(): def f(): apă școală apă 123 日本
+<|endoftext|>
+antren 201.0: def f(): lună apă
+antren 201.1: munte drum pădure drum 日本
+<|endoftext|>
+antren 202.0: vânt vânt pădure apă lună 4567 apă țară
+<|endoftext|>
+antren 203.0: țară râu drum 😀 carte apă casa lună lună 123 vânt drum
+<|endoftext|>
+antren 204.0: 😀 😀 123 apă x = 1 123 munte munte școală drum pădure x = 1
+antren 204.1: măr pădure măr pădure def f(): țară 😀 123 munte lună 123 4567
+<|endoftext|>
+antren 205.0: școală vânt carte lună stea def f(): pădure
+antren 205.1: țară apă x = 1 123
+<|endoftext|>
+antren 206.0: apă 123 def f(): lună x = 1 😀
+antren 206.1: 4567 stea x = 1 țară
+antren 206.2: apă 4567 😀 măr vânt râu școală casa x = 1 vânt
+antren 206.3: lună vânt râu pădure 123 lună 😀
+<|endoftext|>
+antren 207.0: râu 123 stea carte râu 123 școală drum
+antren 207.1: lună țară x = 1 măr def f(): râu măr stea carte lună
+<|endoftext|>
+antren 208.0: 😀 123 țară x = 1
+antren 208.1: măr lună casa pădure def f(): măr 123
+antren 208.2: măr def f(): măr drum 4567 pădure
+<|endoftext|>
+antren 209.0: x = 1 def f(): x = 1 stea 4567 pădure vânt școală stea 日本
+antren 209.1: apă lună def f(): pădure munte lună țară stea
+antren 209.2: râu țară școală 4567 munte 123 lună lună
+antren 209.3: apă 日本 日本 școală țară 4567 pădure 日本
+<|endoftext|>
+antren 210.0: 123 def f(): apă 123 râu țară țară școală stea pădure
+<|endoftext|>
+antren 211.0: 4567 123 râu
+antren 211.1: lună casa lună lună casa 4567 😀 123
+antren 211.2: casa 123 def f(): def f(): drum 123 școală vânt vânt 😀 casa apă
+<|endoftext|>
+antren 212.0: măr def f(): 日本
+antren 212.1: 123 drum stea râu carte măr 日本
+antren 212.2: 😀 123 x = 1 lună măr apă 日本
+<|endoftext|>
+antren 213.0: pădure pădure munte x = 1 123 stea 日本 munte drum stea 4567
+<|endoftext|>
+antren 214.0: x = 1 drum râu stea drum lună def f(): stea carte carte
+antren 214.1: 😀 pădure râu școală def f(): țară școală def f(): stea măr râu drum
+<|endoftext|>
+antren 215.0: 日本 râu râu 123
+antren 215.1: drum drum 123 apă
+antren 215.2: lună carte munte 😀 carte x = 1 x = 1 râu drum 日本
+<|endoftext|>
+antren 216.0: munte lună munte 4567 carte x = 1 日本 măr 😀 școală
+antren 216.1: munte vânt școală râu 123
+antren 216.2: țară munte def f(): carte măr
+<|endoftext|>
+antren 217.0: școală lună def f(): râu școală def f(): râu drum râu țară
+antren 217.1: 日本 pădure apă carte pădure
+<|endoftext|>
+antren 218.0: apă 😀 stea 日本 munte
+antren 218.1: 日本 123 apă carte 4567 123 😀
+<|endoftext|>
+antren 219.0: stea 4567 4567 școală carte școală 4567
+antren 219.1: țară măr 123 def f(): drum școală apă măr măr țară casa țară
+<|endoftext|>
+antren 220.0: drum școală lună pădure apă școală râu drum țară
+antren 220.1: vânt def f(): def f(): drum
+antren 220.2: carte stea pădure țară vânt stea 😀 casa apă țară
+<|endoftext|>
+antren 221.0: stea școală 4567 măr munte munte școală pădure
+antren 221.1: 4567 apă școală școală stea 日本 munte stea lună 4567 școală
+antren 221.2: pădure școală școală casa drum 4567
+<|endoftext|>
+antren 222.0: munte școală vânt def f(): pădure munte
+antren 222.1: 日本 123 vânt apă munte 4567
+antren 222.2: x = 1 vânt casa măr
+<|endoftext|>
+antren 223.0: drum 123 😀 123 râu casa
+<|endoftext|>
+antren 224.0: x = 1 munte școală 😀 stea x = 1
+<|endoftext|>
+antren 225.0: 😀 râu râu casa țară drum stea def f():
+antren 225.1: 4567 4567 pădure munte lună vânt 😀
+antren 225.2: 😀 def f(): 123 școală lună
+antren 225.3: vânt carte stea țară vânt țară drum țară școală vânt
+<|endoftext|>
+antren 226.0: școală drum def f(): măr 4567 vânt stea munte râu
+antren 226.1: vânt 123 4567 carte vânt 日本 日本 日本 școală
+antren 226.2: x = 1 4567 măr apă
+<|endoftext|>
+antren 227.0: pădure stea drum 4567 lună casa lună
+antren 227.1: școală stea vânt 123 日本 4567 țară 123 123 x = 1
+<|endoftext|>
+antren 228.0: 😀 școală școală x = 1 țară pădure pădure munte râu 日本
+antren 228.1: școală lună 日本 vânt
+<|endoftext|>
+antren 229.0: școală 4567 pădure 123
+antren 229.1: drum carte măr 😀 munte 4567 stea x = 1 日本
+<|endoftext|>
+antren 230.0: apă x = 1 drum 😀 x = 1 def f():
+antren 230.1: 😀 4567 pădure râu 123 drum lună pădure 4567
+<|endoftext|>
+antren 231.0: stea 日本 vânt pădure casa lună carte 123
+<|endoftext|>
+antren 232.0: pădure 日本 x = 1 x = 1 măr
+<|endoftext|>
+antren 233.0: școală școală carte def f(): 4567 日本 casa 😀
+<|endoftext|>
+antren 234.0: casa x = 1 lună 4567
+antren 234.1: carte casa drum x = 1 lună 😀 apă râu râu
+antren 234.2: munte țară drum carte apă
+<|endoftext|>
+antren 235.0: vânt 123 pădure drum măr măr carte țară râu lună 4567 def f():
+antren 235.1: casa carte țară stea munte 😀 școală
+<|endoftext|>
+antren 236.0: drum drum pădure râu
+antren 236.1: 😀 def f(): 😀 țară râu 日本 123
+antren 236.2: țară apă lună lună școală drum 123 râu
+<|endoftext|>
+antren 237.0: x = 1 țară măr def f(): def f(): drum
+antren 237.1: țară apă casa țară pădure lună măr vânt 123 x = 1
+<|endoftext|>
+antren 238.0: stea munte lună
+<|endoftext|>
+antren 239.0: apă munte def f(): carte munte
+antren 239.1: 日本 apă casa țară măr lună carte
+antren 239.2: lună 4567 carte
+antren 239.3: pădure 😀 pădure
+<|endoftext|>
+antren 240.0: 4567 4567 lună carte râu apă măr x = 1 lună țară carte drum
+antren 240.1: școală școală măr 123 vânt 😀 țară vânt drum carte
+<|endoftext|>
+antren 241.0: școală școală 😀 x = 1 țară vânt 日本 vânt râu
+<|endoftext|>
+antren 242.0: școală casa 4567 apă drum stea pădure țară
+antren 242.1: măr școală casa x = 1 carte 123 def f():
+antren 242.2: vânt x = 1 vânt apă 123 carte 4567 x = 1 drum școală
+<|endoftext|>
+antren 243.0: x = 1 țară pădure
+antren 243.1: 😀 munte 123 123 apă școală
+antren 243.2: 😀 drum vânt 123 școală școală 123 😀 def f(): munte vânt
+<|endoftext|>
+antren 244.0: măr drum școală def f(): def f(): drum apă țară
+<|endoftext|>
+antren 245.0: apă 😀 123 4567 stea râu vânt vânt def f(): 123 școală stea
+antren 245.1: drum 123 școală 4567 stea școală 123 pădure vânt
+<|endoftext|>
+antren 246.0: x = 1 def f(): țară casa
+antren 246.1: 😀 stea x = 1 munte stea țară pădure carte lună
+<|endoftext|>
+antren 247.0: 日本 măr râu
+antren 247.1: lună lună vânt măr drum pădure x = 1 x = 1 munte
+<|endoftext|>
+antren 248.0: apă 😀 măr măr
+<|endoftext|>
+antren 249.0: 😀 apă vânt școală
+antren 249.1: măr apă școală stea stea apă 日本 vânt def f():
+antren 249.2: apă apă 123
+antren 249.3: 123 măr def f(): țară 4567 lună 123 casa
+<|endoftext|>
+antren 250.0: carte 日本 123
+antren 250.1: carte pădure def f(): râu
+antren 250.2: 4567 apă măr casa țară x = 1 def f(): 123 carte râu 😀 apă
+antren 250.3: stea țară lună
+<|endoftext|>
+antren 251.0: măr 4567 apă drum munte pădure vânt apă 123 casa
+<|endoftext|>
+antren 252.0: casa stea def f(): x = 1 def f(): x = 1
+<|endoftext|>
+antren 253.0: carte def f(): drum
+antren 253.1: x = 1 drum măr x = 1 țară 日本 școală
+antren 253.2: carte 😀 123 munte munte 4567 lună vânt stea măr carte munte
+antren 253.3: apă def f(): țară
+<|endoftext|>
+antren 254.0: lună casa râu măr x = 1 măr școală vânt carte râu munte
+<|endoftext|>
+antren 255.0: 4567 țară carte 日本 drum râu râu x = 1
+antren 255.1: stea drum râu 😀 日本 123 123 drum apă
+<|endoftext|>
+antren 256.0: râu vânt lună vânt râu drum drum 😀 râu munte 123
+<|endoftext|>
+antren 257.0: țară 123 țară râu 日本 carte școală școală carte carte def f(): râu
+antren 257.1: pădure x = 1 def f(): vânt școală
+antren 257.2: apă școală x = 1 stea râu
+antren 257.3: vânt 日本 vânt țară def f(): apă
+<|endoftext|>
+antren 258.0: 4567 x = 1 pădure carte școală stea lună stea 日本 def f():
+antren 258.1: drum stea carte munte def f(): 4567 lună lună râu casa
+<|endoftext|>
+antren 259.0: apă apă 123 pădure apă 日本 râu stea țară
+antren 259.1: lună 4567 măr casa casa țară apă
+antren 259.2: măr carte drum 日本 stea apă carte vânt munte lună
+<|endoftext|>
+antren 260.0: apă drum 123 def f(): casa pădure stea pădure vânt 😀 4567
+antren 260.1: țară drum carte
+<|endoftext|>
+antren 261.0: munte stea apă drum
+<|endoftext|>
+antren 262.0: stea măr 😀 carte școală 日本 pădure x = 1 țară casa
+antren 262.1: stea apă măr
+antren 262.2: vânt 4567 vânt
+antren 262.3: apă apă carte def f(): carte drum x = 1 4567 😀 123 drum
+<|endoftext|>
+antren 263.0: 日本 drum lună carte carte
+antren 263.1: carte măr munte școală casa casa măr măr țară țară 😀 😀
+antren 263.2: stea școală pădure def f(): x = 1 munte vânt carte țară pădure 日本 casa
+<|endoftext|>
+antren 264.0: pădure 日本 carte carte 4567 pădure pădure x = 1
+<|endoftext|>
+antren 265.0: 日本 școală carte stea școală stea măr apă
+antren 265.1: def f(): pădure def f(): lună școală școală carte pădure def f(): lună casa
+antren 265.2: țară școală râu pădure râu lună munte
+<|endoftext|>
+antren 266.0: lună 日本 4567 123 stea
+<|endoftext|>
+antren 267.0: pădure lună 4567 def f(): 😀 123 pădure carte casa apă 4567 😀
+antren 267.1: 4567 drum stea def f(): 123 😀 pădure lună măr 4567 stea
+antren 267.2: 123 def f(): vânt 😀 țară apă casa lună 日本 carte
+<|endoftext|>
+antren 268.0: lună școală 123 țară
+antren 268.1: def f(): măr 😀 日本
+antren 268.2: 123 lună 😀 țară casa carte 4567
+antren 268.3: munte drum casa țară drum 日本 munte 😀 vânt apă
+<|endoftext|>
+antren 269.0: 😀 pădure măr țară carte drum munte râu 😀 apă 😀 drum
+antren 269.1: râu râu carte școală carte casa x = 1 pădure
+<|endoftext|>
+antren 270.0: lună râu școală măr carte vânt vânt 123 stea
+antren 270.1: 4567 x = 1 vânt râu vânt carte apă vânt carte munte drum vânt
+antren 270.2: 😀 râu def f(): școală școală
+antren 270.3: vânt stea pădure munte munte școală 123 munte x = 1
+<|endoftext|>
+antren 271.0: 日本 drum râu
+antren 271.1: pădure stea 4567 lună măr 4567 țară def f(): stea lună
+antren 271.2: 日本 vânt munte țară apă
+<|endoftext|>
+antren 272.0: școală stea 日本 def f(): def f(): lună 123 drum casa casa x = 1
+antren 272.1: școală carte carte def f(): casa apă 4567 casa măr carte râu
+antren 272.2: râu munte drum munte râu lună def f(): munte 4567 drum râu
+antren 272.3: râu casa școală lună 4567 măr vânt țară măr pădure pădure
+<|endoftext|>
+antren 273.0: 日本 stea râu x = 1 lună râu vânt apă x = 1 școală munte râu
+antren 273.1: râu munte casa munte 日本 casa apă
+<|endoftext|>
+antren 274.0: 日本 râu 123 râu munte 4567 pădure casa x = 1 4567 munte pădure
+<|endoftext|>
+antren 275.0: școală pădure drum măr def f(): carte râu
+<|endoftext|>
+antren 276.0: școală lună munte 4567
+antren 276.1: 123 pădure școală apă
+antren 276.2: def f(): țară stea apă vânt râu
+<|endoftext|>
+antren 277.0: def f(): apă râu
+antren 277.1: râu 日本 țară școală 4567 râu
+antren 277.2: carte stea 123 x = 1 drum lună
+antren 277.3: stea școală drum vânt școală 😀 x = 1 4567 stea munte
+<|endoftext|>
+antren 278.0: măr țară drum 😀 vânt stea drum vânt
+antren 278.1: 日本 țară măr drum râu țară
+antren 278.2: pădure 😀 vânt râu stea pădure carte
+<|endoftext|>
+antren 279.0: măr x = 1 drum 😀 țară
+<|endoftext|>
+antren 280.0: apă 😀 def f(): pădure râu
+antren 280.1: școală 4567 lună țară vânt carte x = 1 日本 😀
+antren 280.2: râu țară 123 râu munte țară
+<|endoftext|>
+antren 281.0: carte râu lună carte 123
+antren 281.1: școală vânt 😀 casa 😀 stea munte munte râu apă pădure munte
+<|endoftext|>
+antren 282.0: 4567 123 munte școală 😀 munte școală 123 munte
+antren 282.1: x = 1 日本 lună apă
+antren 282.2: stea școală casa x = 1 4567 lună râu stea casa râu
+antren 282.3: vânt școală 4567 munte apă carte vânt 日本 carte vânt
+<|endoftext|>
+antren 283.0: școală vânt 123 日本
+antren 283.1: țară 😀 4567 școală 日本 școală
+antren 283.2: drum carte x = 1 x = 1 x = 1 apă apă râu
+antren 283.3: vânt 😀 casa școală x = 1 pădure lună vânt stea
+<|endoftext|>
+antren 284.0: vânt apă 4567 123 stea măr vânt 4567 4567
+antren 284.1: drum școală măr apă lună drum 123 școală 4567 măr
+<|endoftext|>
+antren 285.0: țară def f(): apă
+antren 285.1: casa 😀 lună lună munte 日本 def f():
+antren 285.2: stea 4567 pădure apă
+antren 285.3: def f(): def f(): 4567 țară def f(): 4567 def f(): carte pădure munte 4567
+<|endoftext|>
+antren 286.0: școală râu lună școală vânt 😀 munte drum def f(): 4567
+antren 286.1: 日本 x = 1 123 măr râu munte def f(): munte 😀
+antren 286.2: drum casa lună vânt vânt
+<|endoftext|>
+antren 287.0: casa x = 1 drum râu măr casa pădure 日本
+<|endoftext|>
+antren 288.0: țară 😀 țară x = 1 lună
+antren 288.1: def f(): munte drum x = 1 râu def f(): drum x = 1 😀 日本 râu casa
+antren 288.2: stea 日本 râu stea
+<|endoftext|>
+antren 289.0: stea stea 123 123 carte
+antren 289.1: munte def f(): vânt țară drum
+<|endoftext|>
+antren 290.0: 123 măr stea țară drum măr
+antren 290.1: carte x = 1 日本 carte 4567 x = 1
+antren 290.2: drum 日本 日本 lună apă 4567 lună apă
+antren 290.3: vânt carte x = 1 123
+<|endoftext|>
+antren 291.0: școală x = 1 râu vânt lună măr drum măr pădure def f(): 123 4567
+antren 291.1: 😀 râu școală pădure
+<|endoftext|>
+antren 292.0: țară țară 日本 carte casa drum măr 123 școală râu
+antren 292.1: lună stea x = 1 123 123 stea
+<|endoftext|>
+antren 293.0: râu râu 4567 drum 😀
+<|endoftext|>
+antren 294.0: carte vânt stea
+<|endoftext|>
+antren 295.0: 123 munte 4567 x = 1 4567 x = 1
+<|endoftext|>
+antren 296.0: țară carte casa râu x = 1 măr 日本 drum apă vânt apă
+antren 296.1: x = 1 😀 4567 drum 123 😀 😀 def f(): 123 vânt râu
+antren 296.2: râu carte 😀 stea 123
+antren 296.3: 日本 def f(): def f(): școală râu vânt
+<|endoftext|>
+antren 297.0: vânt vânt carte x = 1 pădure râu
+antren 297.1: munte 123 123 școală măr școală drum măr casa
+antren 297.2: 😀 x = 1 def f(): țară școală 4567 4567 munte vânt măr
+<|endoftext|>
+antren 298.0: 日本 pădure 日本
+antren 298.1: munte vânt drum 😀 școală lună drum 123 4567
+antren 298.2: casa râu 4567 x = 1 pădure apă 123 țară x = 1 apă
+antren 298.3: drum x = 1 casa lună pădure apă 123
+<|endoftext|>
+antren 299.0: țară 4567 apă vânt apă 日本 日本
+<|endoftext|>
+antren 300.0: drum vânt 4567 carte
+<|endoftext|>
+antren 301.0: 4567 x = 1 def f():
+<|endoftext|>
+antren 302.0: drum pădure carte 123 vânt
+<|endoftext|>
+antren 303.0: vânt x = 1 casa 4567 casa munte carte def f(): 123 carte def f(): lună
+antren 303.1: râu casa carte
+<|endoftext|>
+antren 304.0: x = 1 țară casa măr măr 😀 apă def f():
+antren 304.1: casa măr 日本 123 drum apă 123 4567
+antren 304.2: vânt râu lună casa lună
+<|endoftext|>
+antren 305.0: carte pădure x = 1
+antren 305.1: casa 日本 carte 4567 apă def f(): pădure
+antren 305.2: def f(): râu școală lună drum măr măr țară râu
+<|endoftext|>
+antren 306.0: 😀 drum 日本 munte
+antren 306.1: 😀 pădure 4567 123 drum 😀 casa lună
+antren 306.2: râu școală 😀 apă râu
+antren 306.3: râu drum carte 😀 pădure țară râu
+<|endoftext|>
+antren 307.0: x = 1 4567 lună lună lună
+<|endoftext|>
+antren 308.0: 4567 pădure 4567 vânt 日本 stea
+antren 308.1: x = 1 drum măr pădure țară vânt vânt
+<|endoftext|>
+antren 309.0: def f(): carte 日本 lună 123 apă 4567 râu vânt munte țară 4567
+antren 309.1: râu munte apă țară țară țară
+antren 309.2: apă carte 123 carte râu lună 123 日本
+<|endoftext|>
+antren 310.0: lună carte apă stea 123 casa def f(): 4567 lună râu
+<|endoftext|>
+antren 311.0: x = 1 țară 日本 stea
+antren 311.1: 😀 vânt lună pădure 4567 pădure munte carte pădure 日本 def f(): 4567
+<|endoftext|>
+antren 312.0: școală def f(): vânt def f():
+<|endoftext|>
+antren 313.0: râu def f(): măr țară apă pădure 😀 drum râu
+<|endoftext|>
+antren 314.0: 😀 casa râu pădure
+<|endoftext|>
+antren 315.0: țară măr vânt apă 4567 carte
+antren 315.1: drum 日本 日本 def f(): 😀 apă munte școală def f(): 4567
+<|endoftext|>
+antren 316.0: carte def f(): def f(): țară pădure școală drum x = 1 x = 1 râu stea
+antren 316.1: def f(): 😀 școală 4567 lună 日本 😀 4567 țară stea pădure munte
+antren 316.2: carte țară 123 măr 😀 munte
+<|endoftext|>
+antren 317.0: munte lună def f(): vânt
+antren 317.1: lună lună munte vânt casa
+antren 317.2: țară def f(): 4567 123 x = 1 lună munte drum
+<|endoftext|>
+antren 318.0: 123 日本 lună drum țară lună măr
+antren 318.1: școală x = 1 😀 școală stea
+antren 318.2: râu măr pădure apă x = 1 râu 😀
+antren 318.3: râu râu lună def f(): lună râu x = 1 apă țară școală stea 123
+<|endoftext|>
+antren 319.0: 123 carte școală 123 4567 măr țară 4567 123 țară vânt
+<|endoftext|>
+antren 320.0: drum pădure țară lună munte lună lună 4567 日本 apă
+antren 320.1: drum lună carte măr
+antren 320.2: 123 日本 măr pădure țară carte 4567 😀 4567
+antren 320.3: 😀 casa râu măr def f(): școală lună
+<|endoftext|>
+antren 321.0: carte munte drum munte lună casa munte def f(): măr 123
+antren 321.1: casa școală x = 1 日本 țară
+antren 321.2: munte casa def f(): munte munte lună 123 drum
+antren 321.3: vânt munte 日本 lună 😀 4567 x = 1 stea vânt școală
+<|endoftext|>
+antren 322.0: casa 日本 😀 lună măr 123 școală
+antren 322.1: carte școală vânt țară 4567 carte
+antren 322.2: pădure râu x = 1 țară drum 😀 pădure 日本
+antren 322.3: carte def f(): pădure școală drum 日本 vânt stea țară pădure apă 日本
+<|endoftext|>
+antren 323.0: țară 😀 vânt casa 123 def f(): carte
+antren 323.1: 😀 vânt def f(): 4567
+antren 323.2: pădure pădure 123 😀 123 apă munte măr școală măr pădure x = 1
+<|endoftext|>
+antren 324.0: x = 1 stea 日本 țară def f(): def f():
+<|endoftext|>
+antren 325.0: apă casa lună 4567 carte
+<|endoftext|>
+antren 326.0: 123 4567 stea țară măr școală vânt vânt țară țară pădure
+antren 326.1: 日本 munte carte apă def f(): școală râu carte vânt drum drum
+antren 326.2: def f(): carte 😀 def f(): munte școală măr pădure 4567 pădure
+<|endoftext|>
+antren 327.0: 4567 def f(): țară stea râu carte școală x = 1 râu drum casa
+<|endoftext|>
+antren 328.0: drum măr 😀
+<|endoftext|>
+antren 329.0: școală țară def f(): pădure pădure x = 1 școală munte
+antren 329.1: vânt măr măr țară
+antren 329.2: 4567 😀 lună măr x = 1 munte stea munte 日本 munte casa
+antren 329.3: 123 pădure țară drum râu
+<|endoftext|>
+antren 330.0: carte def f(): 123 stea munte țară x = 1 4567 casa def f(): carte 😀
+antren 330.1: drum stea țară lună casa țară stea drum
+antren 330.2: stea măr 4567 țară vânt 日本 râu drum
+antren 330.3: 4567 4567 日本 casa apă def f(): drum pădure casa vânt
+<|endoftext|>
+antren 331.0: școală țară munte munte vânt carte def f(): 日本 carte
+antren 331.1: def f(): 123 123 carte țară măr măr carte pădure casa
+antren 331.2: def f(): 😀 vânt drum școală
+<|endoftext|>
+antren 332.0: casa lună școală pădure școală munte țară apă
+antren 332.1: 4567 râu 4567
+<|endoftext|>
+antren 333.0: munte lună def f(): vânt x = 1
+antren 333.1: x = 1 măr 😀 stea măr munte măr țară casa apă măr apă
+antren 333.2: 😀 măr carte drum 4567 pădure măr x = 1 4567 pădure
+antren 333.3: pădure 😀 munte
+<|endoftext|>
+antren 334.0: carte lună 日本 drum vânt țară 123
+<|endoftext|>
+antren 335.0: def f(): școală drum drum 😀 😀 carte
+antren 335.1: lună apă stea pădure râu măr 日本 123 pădure
+antren 335.2: munte drum casa casa carte râu școală stea 123
+<|endoftext|>
+antren 336.0: 123 râu 123 râu drum lună x = 1
+<|endoftext|>
+antren 337.0: țară x = 1 4567 x = 1 țară x = 1 4567 măr lună
+antren 337.1: pădure râu țară lună vânt
+<|endoftext|>
+antren 338.0: lună apă 😀 drum măr munte 123 apă drum
+antren 338.1: școală drum școală munte casa
+<|endoftext|>
+antren 339.0: țară măr x = 1 munte țară școală 4567 apă
+<|endoftext|>
+antren 340.0: pădure 123 râu apă 123 日本 stea drum vânt
+antren 340.1: vânt casa stea măr x = 1 😀
+<|endoftext|>
+antren 341.0: drum pădure vânt stea casa 😀 x = 1 râu stea
+antren 341.1: x = 1 123 țară țară carte 日本 vânt 日本 123 drum
+<|endoftext|>
+antren 342.0: def f(): apă vânt apă
+<|endoftext|>
+antren 343.0: 123 4567 drum țară țară țară țară casa lună
+antren 343.1: stea râu măr carte
+antren 343.2: casa vânt apă 123 carte carte
+<|endoftext|>
+antren 344.0: drum casa drum pădure pădure stea x = 1 carte casa x = 1 țară 😀
+antren 344.1: apă def f(): stea măr măr lună drum 123
+<|endoftext|>
+antren 345.0: râu drum țară carte def f():
+<|endoftext|>
+antren 346.0: stea munte x = 1 def f(): carte munte x = 1 școală stea 4567 vânt munte
+antren 346.1: pădure țară râu stea x = 1 carte 日本 casa 123
+<|endoftext|>
+antren 347.0: lună 123 123 țară țară 123 日本 4567 casa 4567 def f():
+antren 347.1: 123 apă apă 4567 munte def f():
+antren 347.2: 😀 țară lună țară țară
+<|endoftext|>
+antren 348.0: țară 😀 drum stea râu lună țară școală
+antren 348.1: 123 drum x = 1 casa lună lună munte lună x = 1 x = 1 țară
+antren 348.2: carte 123 munte stea 4567 x = 1 x = 1 munte carte x = 1
+antren 348.3: carte râu 😀 apă x = 1
+<|endoftext|>
+antren 349.0: def f(): apă pădure pădure pădure 4567 😀 😀 râu carte apă def f():
+antren 349.1: măr x = 1 def f(): măr carte munte 日本 școală def f(): pădure 日本 x = 1
+antren 349.2: 日本 stea râu țară
+antren 349.3: 123 școală stea 123 drum lună râu râu măr carte apă
+<|endoftext|>
+antren 350.0: apă munte 123 munte
+antren 350.1: măr def f(): x = 1 măr carte 4567 😀 123 4567 x = 1
+antren 350.2: școală 😀 râu râu drum lună apă casa casa stea
+antren 350.3: 😀 4567 def f(): 4567 123
+<|endoftext|>
+antren 351.0: apă 123 râu munte def f(): casa 日本
+antren 351.1: lună x = 1 măr pădure măr școală 日本 日本 drum 123
+antren 351.2: pădure drum munte râu
+antren 351.3: școală țară drum 123 x = 1 țară drum 😀
+<|endoftext|>
+antren 352.0: 😀 carte 😀 țară
+antren 352.1: școală râu 😀 carte 123 drum 日本 școală școală
+antren 352.2: 😀 măr școală pădure def f(): munte măr def f(): apă măr apă
+antren 352.3: pădure carte lună măr x = 1 x = 1 lună drum def f(): def f():
+<|endoftext|>
+antren 353.0: 😀 日本 x = 1
+antren 353.1: stea carte țară x = 1 x = 1 apă apă 日本 casa apă 123
+<|endoftext|>
+antren 354.0: drum stea râu 😀
+<|endoftext|>
+antren 355.0: casa 123 vânt casa râu școală def f(): carte munte țară
+antren 355.1: 😀 def f(): 4567 casa 123 râu 日本
+antren 355.2: măr 123 apă 日本 carte țară lună drum
+<|endoftext|>
+antren 356.0: școală munte casa x = 1 casa
+<|endoftext|>
+antren 357.0: 😀 măr râu
+antren 357.1: țară lună apă 123 apă 😀 vânt x = 1 casa pădure casa
+antren 357.2: măr casa x = 1 vânt
+antren 357.3: carte pădure carte
+<|endoftext|>
+antren 358.0: stea apă munte apă 4567 măr
+antren 358.1: vânt 😀 pădure 😀 4567 x = 1 drum apă măr 😀 școală
+<|endoftext|>
+antren 359.0: carte râu apă stea 😀 apă lună 日本 apă
+antren 359.1: 4567 lună râu apă drum def f(): școală drum râu pădure
+antren 359.2: vânt măr apă 123
+antren 359.3: pădure 😀 stea vânt
+<|endoftext|>
+antren 360.0: apă munte școală munte carte 123 lună def f():
+antren 360.1: pădure 日本 măr vânt 4567 măr stea măr apă pădure școală
+antren 360.2: drum casa 日本
+antren 360.3: pădure măr pădure casa 😀 😀 casa stea 😀 日本 123 vânt
+<|endoftext|>
+antren 361.0: stea apă lună 日本 x = 1 școală stea apă 123 măr
+antren 361.1: apă x = 1 munte școală carte def f(): lună vânt măr munte râu
+antren 361.2: 😀 😀 pădure x = 1 日本 😀
+<|endoftext|>
+antren 362.0: munte 日本 măr pădure 4567 apă def f(): carte carte
+antren 362.1: 4567 casa apă carte 日本 carte
+antren 362.2: 日本 pădure 😀 măr pădure apă carte 123 vânt carte 日本
+<|endoftext|>
+antren 363.0: școală vânt școală vânt munte def f(): 123 carte carte
+antren 363.1: țară 123 râu lună râu măr munte x = 1 stea țară
+<|endoftext|>
+antren 364.0: casa lună școală lună măr 123 drum apă
+antren 364.1: casa munte școală lună 日本 😀 x = 1 4567 școală casa
+antren 364.2: țară 4567 vânt apă lună
+<|endoftext|>
+antren 365.0: munte munte def f():
+<|endoftext|>
+antren 366.0: școală drum pădure 😀 măr țară drum
+antren 366.1: 4567 râu lună munte vânt apă lună 123
+<|endoftext|>
+antren 367.0: drum def f(): țară casa
+<|endoftext|>
+antren 368.0: carte 4567 măr munte lună apă carte munte 😀
+antren 368.1: drum lună râu lună drum vânt casa 日本 4567
+<|endoftext|>
+antren 369.0: stea 4567 drum vânt munte casa drum 123 măr x = 1 123 lună
+antren 369.1: casa măr 4567 日本 măr drum măr 😀 def f():
+antren 369.2: lună 日本 drum apă def f():
+<|endoftext|>
+antren 370.0: măr munte râu
+<|endoftext|>
+antren 371.0: vânt x = 1 x = 1 pădure def f():
+antren 371.1: pădure 4567 123 日本 drum apă drum casa
+<|endoftext|>
+antren 372.0: țară def f(): 4567 lună apă 4567 carte carte
+<|endoftext|>
+antren 373.0: vânt vânt def f(): def f():
+antren 373.1: pădure munte vânt 日本 4567 pădure apă măr def f(): 4567 țară vânt
+antren 373.2: lună țară drum
+<|endoftext|>
+antren 374.0: carte 日本 def f(): def f(): școală stea lună
+antren 374.1: x = 1 munte carte 😀 4567 stea 😀
+antren 374.2: școală munte carte 123 țară
+<|endoftext|>
+antren 375.0: def f(): țară măr 😀 lună 日本 apă 😀 râu
+antren 375.1: munte țară carte x = 1 școală x = 1 x = 1 pădure 日本 râu țară 4567
+antren 375.2: măr munte casa drum
+antren 375.3: vânt măr școală stea 4567 😀 apă 日本 apă apă
+<|endoftext|>
+antren 376.0: 😀 școală apă râu carte școală casa drum x = 1 😀 școală măr
+antren 376.1: școală munte țară 123 drum
+antren 376.2: 123 casa def f(): 4567 drum râu râu măr apă școală casa 123
+<|endoftext|>
+antren 377.0: râu școală țară râu școală lună apă
+antren 377.1: vânt casa 😀 stea pădure 123 4567 lună pădure vânt drum x = 1
+antren 377.2: casa munte pădure 4567 munte def f(): x = 1 日本 râu 日本
+<|endoftext|>
+antren 378.0: stea stea vânt vânt 4567 stea apă
+<|endoftext|>
+antren 379.0: măr munte școală țară stea 😀 日本 4567 școală
+antren 379.1: lună 😀 日本
+antren 379.2: 日本 lună def f(): țară școală carte măr râu stea
+<|endoftext|>
+antren 380.0: râu x = 1 casa țară 日本 apă casa apă școală 123 râu
+<|endoftext|>
+antren 381.0: măr 123 drum def f(): apă 😀 日本 drum
+antren 381.1: 4567 drum x = 1
+<|endoftext|>
+antren 382.0: carte țară 😀 4567 vânt def f():
+<|endoftext|>
+antren 383.0: râu munte vânt apă țară 😀 apă țară def f(): vânt
+antren 383.1: casa carte 123 țară carte x = 1 4567 4567
+antren 383.2: stea măr casa 123 apă drum casa școală
+antren 383.3: casa 123 123 4567
+<|endoftext|>
+antren 384.0: râu 4567 carte drum carte
+antren 384.1: 123 școală țară lună 😀 casa carte râu măr pădure
+antren 384.2: lună munte def f(): 123
+<|endoftext|>
+antren 385.0: drum lună 😀 râu școală vânt apă x = 1 munte școală stea munte
+antren 385.1: țară țară vânt def f(): 😀 4567 pădure 😀 stea apă carte munte
+antren 385.2: pădure țară pădure def f(): râu țară
+antren 385.3: drum def f(): apă țară 日本 munte 日本 țară def f():
+<|endoftext|>
+antren 386.0: școală 4567 apă casa drum lună vânt școală casa stea
+antren 386.1: stea 123 măr munte 日本
+antren 386.2: 😀 drum țară
+antren 386.3: stea pădure vânt casa 123
+<|endoftext|>
+antren 387.0: carte casa râu râu x = 1 drum 日本 vânt
+antren 387.1: măr lună 日本 😀 munte def f(): 😀 școală 日本
+antren 387.2: munte râu munte carte 日本 日本 școală
+antren 387.3: 😀 日本 x = 1 pădure pădure 123
+<|endoftext|>
+antren 388.0: măr apă 4567 carte def f(): lună
+antren 388.1: 日本 日本 apă pădure pădure
+antren 388.2: carte râu def f(): stea școală munte 😀 apă
+antren 388.3: pădure 123 măr drum măr pădure lună
+<|endoftext|>
+antren 389.0: 日本 vânt țară 日本 日本 pădure 4567 4567 râu 123 râu vânt
+<|endoftext|>
+antren 390.0: 😀 carte lună
+antren 390.1: casa 日本 țară pădure 123
+<|endoftext|>
+antren 391.0: def f(): lună munte
+antren 391.1: măr 4567 123
+<|endoftext|>
+antren 392.0: carte 😀 lună x = 1 4567 școală x = 1 drum 123 munte stea carte
+<|endoftext|>
+antren 393.0: țară x = 1 pădure x = 1 școală carte 4567
+antren 393.1: școală x = 1 casa x = 1 stea casa măr drum 123 drum
+<|endoftext|>
+antren 394.0: 😀 stea pădure munte casa 日本 râu def f():
+<|endoftext|>
+antren 395.0: def f(): x = 1 lună x = 1 apă carte 4567 4567 țară casa carte
+antren 395.1: def f(): țară apă
+<|endoftext|>
+antren 396.0: 4567 măr măr
+<|endoftext|>
+antren 397.0: drum râu vânt munte 日本 stea
+antren 397.1: țară stea carte 123 lună râu casa def f(): drum
+<|endoftext|>
+antren 398.0: casa țară lună lună 日本 casa casa școală
+<|endoftext|>
+antren 399.0: 日本 munte stea țară drum casa 123 vânt pădure x = 1 4567
+antren 399.1: vânt pădure 😀 școală lună vânt
+<|endoftext|>
+antren 400.0: stea x = 1 măr râu 4567 pădure vânt 日本 pădure carte munte 123
+antren 400.1: stea stea vânt x = 1 x = 1
+<|endoftext|>
+antren 401.0: carte x = 1 carte munte casa 😀 țară măr carte munte carte vânt
+antren 401.1: carte 4567 日本 😀
+antren 401.2: 日本 4567 😀 apă
+antren 401.3: vânt măr școală vânt vânt lună pădure școală râu carte
+<|endoftext|>
+antren 402.0: drum drum def f(): măr carte apă 日本
+antren 402.1: drum măr vânt stea casa 😀 drum țară carte 123 munte
+antren 402.2: lună 123 vânt
+<|endoftext|>
+antren 403.0: 4567 carte stea x = 1 😀 râu carte 日本 casa țară țară
+antren 403.1: 日本 munte pădure 4567 vânt lună
+<|endoftext|>
+antren 404.0: apă lună def f(): lună
+antren 404.1: vânt x = 1 școală țară x = 1 apă 123 stea râu 日本
+antren 404.2: def f(): râu stea def f(): vânt 4567 😀 x = 1 școală 123 țară vânt
+<|endoftext|>
+antren 405.0: 日本 școală 123 😀 pădure vânt 4567 râu 😀
+antren 405.1: 4567 școală munte drum 123 munte țară munte drum
+antren 405.2: țară 日本 4567 drum carte pădure pădure școală școală
+antren 405.3: x = 1 lună pădure pădure munte vânt
+<|endoftext|>
+antren 406.0: 日本 4567 școală 😀 4567 vânt x = 1 😀 日本 def f():
+antren 406.1: stea vânt măr munte carte stea casa drum munte râu x = 1 râu
+antren 406.2: 😀 carte stea râu 4567 4567 vânt
+<|endoftext|>
+antren 407.0: lună x = 1 stea școală
+antren 407.1: școală râu țară 😀 x = 1 râu măr 😀 drum lună
+antren 407.2: pădure pădure x = 1 școală apă apă def f(): lună apă
+antren 407.3: stea țară carte carte apă
+<|endoftext|>
+antren 408.0: 123 vânt 123 4567 stea lună 日本 4567
+antren 408.1: stea măr apă 4567 日本 日本 carte apă casa 4567 râu râu
+antren 408.2: drum def f(): carte
+antren 408.3: 123 日本 casa lună 😀
+<|endoftext|>
+antren 409.0: carte 日本 😀 apă x = 1 日本 apă lună apă
+<|endoftext|>
+antren 410.0: stea râu 日本 râu carte lună 123 日本 123
+antren 410.1: x = 1 drum vânt 日本 123 lună 日本
+antren 410.2: lună pădure pădure munte def f(): drum 123 lună 日本
+antren 410.3: țară carte carte 日本 def f(): vânt stea pădure vânt
+<|endoftext|>
+antren 411.0: 日本 4567 日本 x = 1 pădure def f(): munte def f(): râu stea 123
+antren 411.1: def f(): măr 😀 vânt x = 1 def f(): școală casa 日本 munte
+<|endoftext|>
+antren 412.0: țară măr munte țară 4567 țară vânt def f(): 4567
+antren 412.1: pădure țară x = 1 def f(): țară munte 123 x = 1 pădure
+antren 412.2: stea drum def f(): vânt def f(): carte x = 1
+antren 412.3: munte pădure 4567 stea
+<|endoftext|>
+antren 413.0: țară casa 4567 4567 casa x = 1 carte x = 1 lună 4567 vânt
+antren 413.1: def f(): stea măr 123 carte
+antren 413.2: 😀 școală 😀 școală 😀 școală pădure râu 123 măr țară 😀
+antren 413.3: 😀 măr 123 măr lună
+<|endoftext|>
+antren 414.0: măr drum 😀
+<|endoftext|>
+antren 415.0: x = 1 apă 123 munte lună 😀 stea lună
+antren 415.1: 日本 școală 4567 pădure casa drum munte școală 4567 școală lună vânt
+antren 415.2: măr 4567 def f(): drum
+<|endoftext|>
+antren 416.0: casa 😀 măr măr 123 123 casa carte drum 123 日本
+antren 416.1: 😀 carte def f(): carte țară 😀 școală măr măr
+<|endoftext|>
+antren 417.0: 123 drum 123 apă lună munte casa drum vânt râu drum
+antren 417.1: 4567 pădure 4567 123 râu drum lună
+antren 417.2: x = 1 vânt apă 日本 lună 😀 lună lună munte
+<|endoftext|>
+antren 418.0: casa râu țară 4567 def f(): vânt x = 1
+antren 418.1: x = 1 😀 stea pădure școală măr măr
+antren 418.2: x = 1 școală def f(): școală drum școală
+<|endoftext|>
+antren 419.0: drum vânt pădure 123 munte drum 4567
+antren 419.1: def f(): pădure țară școală apă apă casa râu munte casa
+antren 419.2: apă casa măr def f():
+<|endoftext|>
+antren 420.0: țară școală apă stea țară lună munte vânt drum carte
+antren 420.1: casa țară def f(): stea
+antren 420.2: casa pădure măr stea râu pădure drum
+<|endoftext|>
+antren 421.0: casa 😀 😀 vânt vânt munte lună măr carte def f(): 日本
+antren 421.1: râu 123 vânt drum școală stea
+<|endoftext|>
+antren 422.0: 日本 4567 x = 1 pădure școală 123 123 def f(): carte 123 drum munte
+<|endoftext|>
+antren 423.0: țară munte țară pădure carte 日本 😀 x = 1
+<|endoftext|>
+antren 424.0: țară vânt 123 def f(): 日本 țară 123 stea drum carte
+antren 424.1: munte munte vânt carte x = 1 4567
+<|endoftext|>
+antren 425.0: pădure țară def f(): vânt apă 4567 pădure 😀 stea
+antren 425.1: carte 4567 def f(): țară măr 123 munte 123 lună 日本 stea 😀
+antren 425.2: drum stea x = 1
+<|endoftext|>
+antren 426.0: apă 日本 apă vânt râu casa 123
+antren 426.1: carte țară munte
+antren 426.2: drum x = 1 țară def f(): 日本 😀 munte lună râu 日本 munte
+antren 426.3: munte munte x = 1 lună vânt țară
+<|endoftext|>
+antren 427.0: 日本 日本 râu x = 1 123 râu stea râu lună 123
+antren 427.1: def f(): def f(): 日本 munte 4567
+antren 427.2: 日本 drum stea munte lună 123 măr carte pădure def f():
+antren 427.3: casa carte munte 😀 drum pădure
+<|endoftext|>
+antren 428.0: vânt 😀 😀 def f():
+antren 428.1: 4567 apă 123 măr pădure apă carte 4567 casa 4567 râu vânt
+antren 428.2: apă carte casa 4567 x = 1 😀 casa apă vânt 😀 4567 țară
+antren 428.3: lună măr casa 😀 pădure țară 4567 țară 日本 carte x = 1
+<|endoftext|>
+antren 429.0: vânt 😀 stea vânt râu școală pădure x = 1 râu măr
+<|endoftext|>
+antren 430.0: 4567 școală casa
+antren 430.1: stea măr casa def f(): pădure lună munte def f():
+<|endoftext|>
+antren 431.0: 日本 țară măr 123 munte casa stea x = 1 țară vânt pădure
+antren 431.1: stea 日本 4567 stea carte țară școală munte x = 1 日本 vânt
+<|endoftext|>
+antren 432.0: 日本 😀 😀 râu țară 123 lună carte râu stea x = 1 carte
+antren 432.1: lună munte 日本 țară apă 4567 lună drum 😀 def f(): 123 carte
+<|endoftext|>
+antren 433.0: def f(): școală carte 😀 munte
+antren 433.1: vânt vânt școală râu apă stea stea râu
+antren 433.2: 4567 4567 râu râu țară 123 drum apă casa 日本 școală
+<|endoftext|>
+antren 434.0: carte apă râu 123 casa carte casa munte 😀 x = 1
+<|endoftext|>
+antren 435.0: casa țară 日本
+antren 435.1: carte 4567 lună drum carte casa 😀 123 lună casa munte carte
+antren 435.2: apă 123 râu lună
+antren 435.3: lună munte 4567 def f(): drum apă munte def f(): def f():
+<|endoftext|>
+antren 436.0: 123 măr vânt 😀 stea măr 日本 țară lună vânt
+antren 436.1: stea 😀 munte x = 1 stea munte râu vânt
+<|endoftext|>
+antren 437.0: lună munte stea râu munte 123 măr țară pădure râu drum def f():
+antren 437.1: carte 日本 123 râu 日本 😀 4567 lună vânt
+<|endoftext|>
+antren 438.0: 日本 123 țară drum școală țară x = 1
+antren 438.1: școală 123 stea carte pădure pădure 4567 munte
+<|endoftext|>
+antren 439.0: râu apă stea pădure carte casa carte
+<|endoftext|>
+antren 440.0: râu stea apă vânt
+antren 440.1: măr 4567 lună pădure pădure școală râu măr carte
+antren 440.2: lună 😀 drum carte țară pădure râu 4567 munte lună 日本
+<|endoftext|>
+antren 441.0: școală 😀 drum 123 stea țară 4567 x = 1
+antren 441.1: x = 1 drum carte țară def f(): țară munte stea
+antren 441.2: carte carte casa munte munte
+<|endoftext|>
+antren 442.0: 4567 carte 日本 vânt școală casa 4567 drum vânt școală apă
+<|endoftext|>
+antren 443.0: 4567 carte stea casa 123
+antren 443.1: țară casa măr stea
+antren 443.2: pădure def f(): țară munte 4567 def f():
+<|endoftext|>
+antren 444.0: 123 munte def f(): munte lună 123 123 munte stea măr x = 1
+antren 444.1: drum 日本 123 munte
+<|endoftext|>
+antren 445.0: 4567 def f(): 😀 stea râu
+antren 445.1: vânt lună 4567 stea 😀 4567 123 drum stea apă
+antren 445.2: școală școală 😀 măr pădure def f(): măr 😀 lună carte măr lună
+antren 445.3: țară lună stea apă drum 😀 apă pădure școală școală def f(): vânt
+<|endoftext|>
+antren 446.0: țară carte 4567 4567 😀 țară drum x = 1 măr def f():
+<|endoftext|>
+antren 447.0: școală școală vânt țară munte 日本 stea 😀 x = 1 😀 casa 😀
+<|endoftext|>
+antren 448.0: x = 1 râu școală casa x = 1 stea casa măr măr 日本
+antren 448.1: munte def f(): școală casa râu stea 日本 carte râu x = 1
+antren 448.2: pădure casa carte drum
+antren 448.3: stea apă vânt pădure casa țară lună
+<|endoftext|>
+antren 449.0: școală râu pădure def f(): def f(): pădure 😀 def f(): drum x = 1
+antren 449.1: def f(): def f(): munte x = 1
+<|endoftext|>
+antren 450.0: 😀 123 stea școală lună 日本 casa
+antren 450.1: def f(): școală 123 țară
+<|endoftext|>
+antren 451.0: 123 școală drum def f(): casa casa stea pădure
+<|endoftext|>
+antren 452.0: vânt râu stea
+antren 452.1: munte carte munte 日本
+antren 452.2: munte carte școală apă 😀 def f(): măr drum apă 日本 casa vânt
+<|endoftext|>
+antren 453.0: lună carte vânt casa 4567 pădure stea x = 1 stea munte apă apă
+<|endoftext|>
+antren 454.0: lună pădure 日本 def f(): drum 4567 pădure carte țară munte măr
+antren 454.1: măr vânt casa
+<|endoftext|>
+antren 455.0: 4567 țară apă școală carte măr vânt măr 😀
+antren 455.1: stea școală munte școală râu 123 râu munte munte țară def f(): 日本
+antren 455.2: școală școală râu apă 日本 123 pădure 😀 4567 123
+<|endoftext|>
+antren 456.0: pădure 4567 lună
+antren 456.1: vânt stea carte 😀 casa
+antren 456.2: 123 x = 1 123 lună
+antren 456.3: pădure 日本 日本 țară lună 123 😀 pădure 😀 casa munte casa
+<|endoftext|>
+antren 457.0: carte școală vânt drum
+antren 457.1: râu def f(): măr 😀 stea
+<|endoftext|>
+antren 458.0: 😀 apă vânt țară
+<|endoftext|>
+antren 459.0: lună râu lună 4567 日本 țară
+antren 459.1: 4567 carte vânt x = 1 țară stea pădure lună
+antren 459.2: 😀 def f(): râu apă munte munte țară 日本 123 lună
+<|endoftext|>
+antren 460.0: apă țară măr
+<|endoftext|>
+antren 461.0: pădure stea 4567 pădure 4567 日本 😀 😀 4567
+antren 461.1: casa casa vânt 日本 munte munte 123 lună 日本 x = 1 stea
+<|endoftext|>
+antren 462.0: râu x = 1 123 123 școală țară carte
+antren 462.1: apă lună 日本 munte munte țară
+<|endoftext|>
+antren 463.0: def f(): stea apă x = 1 😀 lună vânt pădure 日本 casa pădure
+antren 463.1: apă școală x = 1 pădure
+antren 463.2: lună vânt 日本 lună vânt 123 măr lună
+<|endoftext|>
+antren 464.0: măr vânt râu x = 1 lună pădure țară x = 1 def f(): școală
+antren 464.1: măr munte x = 1 😀 pădure carte carte școală drum măr țară
+<|endoftext|>
+antren 465.0: carte x = 1 def f(): casa vânt def f(): carte țară casa apă râu munte
+<|endoftext|>
+antren 466.0: 123 123 măr măr stea carte stea 4567 drum
+antren 466.1: măr țară măr apă x = 1 măr vânt vânt
+<|endoftext|>
+antren 467.0: drum def f(): casa școală apă
+<|endoftext|>
+antren 468.0: țară 4567 4567
+antren 468.1: pădure x = 1 pădure 123
+<|endoftext|>
+antren 469.0: def f(): 日本 munte 123 😀 munte
+antren 469.1: apă x = 1 vânt râu apă școală
+<|endoftext|>
+antren 470.0: apă apă stea stea 123 țară râu țară
+<|endoftext|>
+antren 471.0: lună măr stea 日本 123 lună școală munte
+antren 471.1: casa stea țară țară x = 1 x = 1
+antren 471.2: râu râu apă drum stea vânt
+antren 471.3: drum munte 123
+<|endoftext|>
+antren 472.0: 日本 măr 123 apă carte casa lună carte casa 😀
+antren 472.1: 日本 lună 日本 apă
+<|endoftext|>
+antren 473.0: râu stea vânt carte lună stea țară x = 1 stea 123
+antren 473.1: pădure 😀 4567 def f(): 4567 munte vânt pădure 😀
+antren 473.2: râu vânt 日本 râu 4567 日本 stea 😀 4567
+antren 473.3: carte stea școală
+<|endoftext|>
+antren 474.0: 😀 日本 țară
+antren 474.1: x = 1 lună munte țară 😀 pădure lună vânt râu vânt casa carte
+antren 474.2: râu 日本 123 măr pădure țară pădure def f(): râu 😀 drum
+<|endoftext|>
+antren 475.0: 😀 vânt pădure x = 1 stea munte
+antren 475.1: carte țară carte 😀
+antren 475.2: carte casa 😀 carte stea 4567 drum școală vânt lună def f():
+<|endoftext|>
+antren 476.0: școală vânt pădure măr drum 😀 țară
+antren 476.1: măr măr țară 4567 casa
+<|endoftext|>
+antren 477.0: măr măr școală 😀 lună drum pădure 日本 123 lună școală
+antren 477.1: pădure casa 日本 măr școală x = 1 carte casa 123 măr
+antren 477.2: carte 4567 x = 1 carte țară 日本 râu râu 日本 stea lună măr
+antren 477.3: def f(): 4567 munte apă 日本
+<|endoftext|>
+antren 478.0: lună munte 日本 râu apă 日本
+<|endoftext|>
+antren 479.0: drum apă casa 123 râu 😀 munte țară 123 apă
+antren 479.1: vânt x = 1 vânt vânt vânt 日本 lună râu pădure x = 1 școală
+antren 479.2: carte casa măr țară școală măr
+<|endoftext|>
+antren 480.0: def f(): drum 😀
+<|endoftext|>
+antren 481.0: x = 1 123 stea pădure def f(): munte țară carte
+antren 481.1: carte 日本 măr 日本 def f(): vânt apă
+antren 481.2: 4567 def f(): carte lună 123 țară măr 😀 😀
+antren 481.3: carte x = 1 drum 日本 日本 apă râu
+<|endoftext|>
+antren 482.0: lună 日本 țară 4567 日本 munte x = 1 pădure
+antren 482.1: râu stea măr drum 4567 casa țară
+antren 482.2: 😀 râu vânt stea 4567
+<|endoftext|>
+antren 483.0: def f(): stea x = 1 școală
+antren 483.1: 日本 stea 😀 vânt pădure vânt stea
+antren 483.2: munte x = 1 carte carte
+<|endoftext|>
+antren 484.0: stea x = 1 carte 123 x = 1 😀 măr def f(): apă stea
+<|endoftext|>
+antren 485.0: apă pădure lună 日本 țară 日本 pădure 4567 vânt stea
+<|endoftext|>
+antren 486.0: def f(): stea râu 4567 carte stea 😀
+antren 486.1: munte 123 x = 1 casa măr def f(): drum def f(): măr
+antren 486.2: lună apă drum lună carte 123 lună
+antren 486.3: x = 1 x = 1 carte 日本 măr țară pădure drum 日本 stea carte
+<|endoftext|>
+antren 487.0: munte carte munte 4567 drum 日本 munte
+antren 487.1: apă 4567 măr râu vânt carte apă apă lună 123 stea
+antren 487.2: țară 😀 măr
+<|endoftext|>
+antren 488.0: măr apă stea pădure
+antren 488.1: școală țară 日本 日本 drum
+antren 488.2: carte râu lună def f(): țară țară măr x = 1 râu râu
+antren 488.3: școală drum măr 4567 munte x = 1 țară lună pădure
+<|endoftext|>
+antren 489.0: munte stea stea pădure casa drum râu țară 123
+antren 489.1: 123 apă munte
+antren 489.2: x = 1 măr casa stea 4567 日本 școală 日本 stea def f(): stea 😀
+antren 489.3: râu apă carte 123 țară drum def f():
+<|endoftext|>
+antren 490.0: 123 carte pădure școală râu
+antren 490.1: vânt școală școală 123 日本 apă 😀 😀 apă școală def f():
+antren 490.2: 日本 4567 x = 1 munte lună def f(): casa râu 😀
+<|endoftext|>
+antren 491.0: măr școală 4567 pădure vânt
+antren 491.1: 123 stea carte apă 日本 râu râu 4567 def f():
+antren 491.2: 123 drum 123 casa 4567 日本 😀 😀 x = 1 pădure 123 școală
+<|endoftext|>
+antren 492.0: pădure lună def f(): carte 😀 def f(): măr
+<|endoftext|>
+antren 493.0: 😀 drum casa
+antren 493.1: râu munte def f(): munte măr drum pădure def f(): 😀 lună
+antren 493.2: drum țară munte stea x = 1 😀 def f(): 4567 țară x = 1 pădure
+<|endoftext|>
+antren 494.0: munte def f(): 日本 日本
+antren 494.1: x = 1 munte țară 日本 drum apă lună drum drum
+antren 494.2: lună vânt pădure stea
+<|endoftext|>
+antren 495.0: 😀 drum def f(): 123 măr râu lună 😀
+antren 495.1: 4567 123 casa 日本 😀 😀 4567 școală 日本 apă
+antren 495.2: măr râu 日本 stea carte 日本 vânt stea măr 😀 def f():
+antren 495.3: 123 😀 măr munte x = 1 apă 123 munte stea 4567 țară
+<|endoftext|>
+antren 496.0: 4567 casa 日本 lună vânt școală
+antren 496.1: apă munte pădure carte
+<|endoftext|>
+antren 497.0: casa țară drum carte 😀 😀 😀 123
+antren 497.1: def f(): vânt 123 日本 școală 4567 școală școală carte
+<|endoftext|>
+antren 498.0: munte pădure 😀 4567
+<|endoftext|>
+antren 499.0: apă vânt 123 casa țară x = 1 carte
+antren 499.1: casa râu drum apă drum lună țară munte casa
+<|endoftext|>

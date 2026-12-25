@@ -1,0 +1,78 @@
+{
+ "format": "wiki_nou",
+ "versiune": 1,
+ "sursa": "rowiki-latest-pages-articles-multistream.xml.bz2 (trei fluxuri, 1 dec 2026)",
+ "sha256_sursa": "de-proba",
+ "desfacere": "extractorul simplu de probă din proba/bucata_wiki_nou.py",
+ "licenta": "CC BY-SA 4.0 + GFDL (textul contribuitorilor Wikipedia în română)",
+ "citite": 161,
+ "in_w2_dupa_id": 91,
+ "titlu_in_w2": 1,
+ "deoparte": 1,
+ "prea_scurte": 3,
+ "stricate": 1,
+ "la_fel_ca_in_w2": 1,
+ "duplicate": 1,
+ "atinge_textele_de_ferit": 2,
+ "sedile_inlocuite": 40,
+ "texte_antrenare": 59,
+ "texte_validare": 1,
+ "octeti_antrenare": 341847,
+ "octeti_validare": 564,
+ "simboluri_antrenare": 101569,
+ "simboluri_validare": 158,
+ "minim_caractere": 300,
+ "fereastra_de_ferit": 50,
+ "ferestre_de_ferit": 902,
+ "intrari": {
+  "articole": [
+   {
+    "nume": "articole.jsonl",
+    "sha256": "7bde4b898dd497e83d24be276f88c8c0dcb219d747e7d654a6c5d438c9cd2a13",
+    "articole": 161
+   }
+  ],
+  "w2_id_titlu": [
+   {
+    "nume": "w2_id_titlu.tsv",
+    "sha256": "28a6275ec01294b13f2933bd258ef79006ab739326beb448682a3c2bffc5af65",
+    "randuri": 91
+   }
+  ],
+  "w2_curat": [
+   {
+    "nume": "w2_curat.txt",
+    "sha256": "74fe80a4e3d9a8db5aefd1bd7e46213d695b43c81126f71de3fec55d02777a20",
+    "texte": 3
+   }
+  ],
+  "deoparte": [
+   {
+    "nume": "deoparte.txt",
+    "sha256": "389e839140515d18e3e6e905c671e78ca5b0bfb934ab4fd31330fb742e6d9aec",
+    "titluri": 2
+   }
+  ],
+  "ferit": [
+   {
+    "nume": "ferit.txt",
+    "sha256": "ad384e289beae9a79f37e21c9f803278685d9215fe6b9aa6252c714e9a523fe6",
+    "texte": 3
+   }
+  ]
+ },
+ "primele_titluri": [
+  "KolibriOS",
+  "Limbile Podișului Nigerian",
+  "Kojak: The Belarus File",
+  "Trofeul Kopa",
+  "Perris, California",
+  "Marele cubicuboctaedru",
+  "Șoseaua Mihai Bravu",
+  "Homo luzonensis",
+  "Muzeul Fotbalului din București",
+  "Trofeul Iașin"
+ ],
+ "sha256_antrenare": "040a4bb8271f7cf0246b09c33c2779c6b0aa4fa26fa14e1a70d88da532e88ebb",
+ "sha256_validare": "6e1240bf02b08d8c2f607bd756432f8faf5a4ac881fb49dec3924f03263b17bb"
+}

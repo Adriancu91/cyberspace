@@ -1,0 +1,8 @@
+["Scrie o funcție care adună două numere.", "def aduna(a, b):\r\n    return a + b  \r\n\r\n\r\n\r\n# ş în comentariu"]
+["Scrie o funcție.", null]
+["Prea scurt", "x = 1"]
+["Funcție cu tab-uri și caractere de control", "def f():\n\tif True:\n\t\treturn 1\u0000\u0007   \n\n\n\nprint(f())  # ok"]
+["Funcție cu semnul înlocuirii", "def g():\n    return '�'  # stricat, deși e cod destul de lung aici ca să treacă"]
+["123", "456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 "]
+["Scrie o funcție care adună două numere.", "def aduna(a, b):\n    return a + b\n\n# ş în comentariu"]
+["Scrie o clasă cu un nume.", "class Om:\n    def __init__(self, nume):\n        self.nume = nume\n"]

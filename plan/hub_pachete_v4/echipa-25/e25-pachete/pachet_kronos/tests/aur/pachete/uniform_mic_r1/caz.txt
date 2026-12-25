@@ -1,0 +1,22 @@
+nume uniform_mic_r1
+samanta 1163
+pasi 39
+adunare 8
+lot 3
+context 16
+k 4
+simboluri_total 5000
+amestec -
+naturale 0x1.3333333333333p-2,0x1.999999999999ap-3,0x0.0p+0,0x1.999999999999ap-4,0x0.0p+0,0x1.3333333333333p-2,0x1.999999999999ap-4
+grupa en 0:1500
+grupa wiki 1500:2500
+grupa web 2500:2510
+grupa carti 2510:2530 2530:2900
+grupa ro_alt 
+grupa cod 2900:2905 2905:4000
+grupa numere 4000:5000
+sha256 FORMAT.md 911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa
+sha256 SHA256SUMS bb633f27a9099fa2b51fe8b5d9a4e3e3646272c5b9d293ff605b11a32c209edd
+sha256 ferestre.bin 41fa5aadb1d4e2c463e77411560582b7291dc76b9aa997fc9c441ab204dba279
+sha256 reteta.json 0042707f909b075cd977f993062bb427a8d78a6c9bc19075c64e0c58ebd315a6
+intreg 1

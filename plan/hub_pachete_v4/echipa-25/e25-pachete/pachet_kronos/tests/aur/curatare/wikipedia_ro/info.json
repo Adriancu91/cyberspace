@@ -1,0 +1,18 @@
+{
+ "sursa": "wikipedia_ro",
+ "fel": "proza",
+ "curatat": "2026-12-23T19:16:52",
+ "citite": 155,
+ "prea_scurte": 17,
+ "stricate": 4,
+ "duplicate": 2,
+ "sedile_inlocuite": 13,
+ "texte_antrenare": 130,
+ "texte_validare": 2,
+ "octeti_antrenare": 307746,
+ "octeti_validare": 1993,
+ "minim_caractere": 300,
+ "limita_gb": null,
+ "sha256_antrenare": "e8d33b1b79c76673e4345d15e87b1ebadefb9338a69eaf58776ddbc9478564ce",
+ "sha256_validare": "07b1baccdfcefc24a57092cf0d38295386be61e7c6318888e246e740ad487157"
+}

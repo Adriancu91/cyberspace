@@ -1,0 +1,25 @@
+Scrie o funcție care adună două numere.
+
+def aduna(a, b):
+    return a + b
+
+# ș în comentariu
+<|endoftext|>
+Funcție cu tab-uri și caractere de control
+
+def f():
+	if True:
+		return 1
+
+print(f())  # ok
+<|endoftext|>
+123
+
+456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789 456 789
+<|endoftext|>
+Scrie o clasă cu un nume.
+
+class Om:
+    def __init__(self, nume):
+        self.nume = nume
+<|endoftext|>

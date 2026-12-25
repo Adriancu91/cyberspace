@@ -1,0 +1,218 @@
+cod 0.0: munte lună râu munte carte munte
+cod 0.1: lună zi casa zi pâine vânt zi Ștefan apă casa noapte pădure fereastră fereastră
+cod 0.2: zi stea Țibleș carte stea măr noapte țară
+<|endoftext|>
+cod 1.0: stea școală casa apă pădure noapte
+cod 1.1: lună drum stea școală Ștefan
+cod 1.2: noapte vânt țară stea carte carte stea carte munte zi noapte lună
+cod 1.3: munte munte ușă pâine pâine lună vânt
+cod 1.4: vânt râu casa școală pâine noapte
+<|endoftext|>
+cod 2.0: pădure ușă munte zi vânt zi apă zi
+cod 2.1: țară apă apă pâine lună Ștefan vânt noapte
+cod 2.2: ușă casa casa lună pădure munte fereastră pădure
+cod 2.3: țară apă lună munte carte carte pâine
+<|endoftext|>
+cod 3.0: apă noapte măr carte carte fereastră zi măr apă
+cod 3.1: pâine Ștefan apă munte zi pâine drum
+<|endoftext|>
+cod 4.0: casa Ștefan munte carte noapte munte munte lună stea școală
+cod 4.1: pădure pâine pădure ușă stea școală munte pâine râu fereastră pădure
+cod 4.2: carte țară pădure
+<|endoftext|>
+cod 5.0: școală râu fereastră vânt lună Ștefan zi stea măr râu Ștefan
+cod 5.1: noapte drum lună carte noapte lună lună Țibleș vânt fereastră pâine
+cod 5.2: lună Ștefan munte
+cod 5.3: fereastră vânt Ștefan țară drum vânt țară munte casa
+cod 5.4: noapte vânt vânt măr râu casa drum apă vânt măr fereastră stea
+<|endoftext|>
+cod 6.0: vânt Țibleș râu vânt carte Ștefan fereastră vânt Țibleș școală lună pâine
+cod 6.1: râu noapte vânt carte
+cod 6.2: apă casa drum Ștefan râu școală pâine râu Ștefan pâine noapte apă pâine vânt
+cod 6.3: carte Ștefan ușă apă casa țară
+cod 6.4: drum măr ușă Țibleș lună noapte Țibleș școală casa zi
+<|endoftext|>
+cod 7.0: casa lună lună pădure apă țară
+cod 7.1: munte ușă măr ușă școală
+<|endoftext|>
+cod 8.0: țară lună râu țară râu Țibleș casa casa munte munte școală școală
+cod 8.1: pâine școală ușă Țibleș
+cod 8.2: pâine zi casa stea școală vânt țară
+cod 8.3: măr măr lună măr măr pâine noapte Țibleș zi Ștefan măr pâine măr
+<|endoftext|>
+cod 9.0: râu pâine carte pâine drum
+cod 9.1: vânt râu școală carte vânt drum casa
+cod 9.2: noapte stea școală munte lună
+cod 9.3: pădure Ștefan fereastră râu râu
+cod 9.4: vânt pădure vânt munte carte drum carte munte zi
+<|endoftext|>
+cod 10.0: Ștefan zi apă măr măr Țibleș casa
+cod 10.1: lună măr vânt munte pădure carte apă școală școală măr casa ușă zi
+<|endoftext|>
+cod 11.0: stea drum noapte Ștefan Țibleș pădure
+cod 11.1: drum ușă țară țară apă țară râu ușă țară munte
+cod 11.2: apă lună lună vânt fereastră casa măr pâine zi fereastră măr Țibleș carte
+cod 11.3: drum măr școală pâine pădure țară pădure drum pădure țară școală măr
+cod 11.4: fereastră stea pădure țară
+<|endoftext|>
+cod 12.0: ușă Țibleș carte Ștefan fereastră munte lună vânt Ștefan pădure
+cod 12.1: casa munte munte drum apă drum ușă măr
+cod 12.2: vânt lună țară munte țară zi noapte
+cod 12.3: casa zi Ștefan pădure drum Țibleș ușă pâine vânt noapte apă Țibleș
+cod 12.4: carte școală zi ușă pădure zi râu carte apă
+<|endoftext|>
+cod 13.0: apă Ștefan măr lună noapte vânt
+cod 13.1: fereastră pâine vânt ușă zi ușă vânt râu pădure carte apă
+cod 13.2: stea măr casa râu
+cod 13.3: zi lună Țibleș noapte zi Ștefan vânt școală zi
+<|endoftext|>
+cod 14.0: Țibleș pădure noapte vânt pădure râu zi vânt apă
+cod 14.1: fereastră drum școală lună zi măr
+cod 14.2: râu carte zi
+<|endoftext|>
+cod 15.0: pădure pădure școală râu Țibleș casa carte carte noapte drum casa noapte pâine
+cod 15.1: vânt munte Țibleș drum pâine drum noapte
+cod 15.2: munte drum drum ușă drum
+<|endoftext|>
+cod 16.0: Ștefan pădure munte Țibleș Ștefan Țibleș Ștefan noapte lună râu pădure casa țară
+cod 16.1: Ștefan lună țară ușă Ștefan casa zi fereastră țară apă
+cod 16.2: râu măr pădure
+<|endoftext|>
+cod 17.0: ușă drum noapte râu fereastră drum
+cod 17.1: stea lună școală Ștefan vânt
+cod 17.2: noapte Țibleș Țibleș râu ușă munte lună stea casa râu apă ușă
+<|endoftext|>
+cod 18.0: vânt pădure fereastră Țibleș ușă casa fereastră măr carte lună ușă stea lună
+cod 18.1: râu Ștefan zi carte
+cod 18.2: noapte țară măr stea pădure carte școală ușă țară carte
+<|endoftext|>
+cod 19.0: Ștefan fereastră vânt lună școală casa ușă fereastră lună râu munte Țibleș
+cod 19.1: râu noapte stea ușă pădure apă drum munte drum noapte drum măr stea zi
+cod 19.2: școală pâine țară vânt școală fereastră ușă drum
+cod 19.3: vânt lună carte pâine fereastră noapte noapte pâine măr pădure
+cod 19.4: râu măr școală carte
+<|endoftext|>
+cod 20.0: apă apă drum ușă carte Țibleș școală
+cod 20.1: pâine lună râu Țibleș
+cod 20.2: țară munte țară lună
+cod 20.3: fereastră pâine școală Ștefan măr măr lună
+<|endoftext|>
+cod 21.0: apă pâine pădure casa
+cod 21.1: noapte școală lună ușă lună munte casa Ștefan ușă vânt apă apă
+cod 21.2: apă Țibleș pâine munte
+cod 21.3: apă școală lună pâine ușă lună drum Țibleș Țibleș zi Țibleș carte
+cod 21.4: lună Ștefan munte zi măr carte stea pâine școală
+<|endoftext|>
+cod 22.0: pâine Ștefan pâine
+cod 22.1: fereastră casa noapte stea carte pâine vânt casa Țibleș râu vânt râu
+cod 22.2: pădure noapte vânt țară lună școală vânt
+<|endoftext|>
+cod 23.0: zi țară zi drum pâine școală râu ușă școală ușă zi zi
+cod 23.1: Țibleș Țibleș stea râu apă pădure casa vânt lună casa râu fereastră
+<|endoftext|>
+cod 24.0: stea munte vânt noapte casa fereastră casa apă
+cod 24.1: râu Țibleș fereastră stea râu lună măr ușă râu pădure zi drum munte
+<|endoftext|>
+cod 25.0: fereastră ușă carte noapte Țibleș drum stea carte măr stea munte
+<|endoftext|>
+cod 26.0: râu Țibleș munte
+<|endoftext|>
+cod 27.0: munte lună fereastră
+<|endoftext|>
+cod 28.0: ușă țară drum munte carte carte
+cod 28.1: lună măr apă ușă râu râu Țibleș munte vânt noapte Țibleș țară munte ușă
+cod 28.2: măr noapte Țibleș Țibleș țară
+cod 28.3: apă Ștefan carte carte fereastră noapte pădure școală râu râu țară fereastră casa pâine
+cod 28.4: carte vânt măr stea drum vânt pâine măr noapte măr fereastră drum zi
+<|endoftext|>
+cod 29.0: măr râu lună stea stea Țibleș noapte drum Ștefan apă râu pădure lună drum
+cod 29.1: casa lună râu Țibleș școală
+cod 29.2: Țibleș stea vânt râu drum râu
+<|endoftext|>
+cod 30.0: lună fereastră râu râu râu stea școală măr apă ușă pădure fereastră
+cod 30.1: carte școală carte noapte
+cod 30.2: noapte măr fereastră lună apă lună noapte măr vânt lună
+cod 30.3: pădure munte carte casa apă râu Ștefan drum
+cod 30.4: drum lună ușă zi pădure carte zi râu lună pâine
+<|endoftext|>
+cod 31.0: râu zi țară vânt râu Ștefan școală zi carte școală râu Ștefan școală Ștefan
+cod 31.1: stea școală noapte Ștefan noapte casa
+cod 31.2: casa țară pădure fereastră vânt Țibleș pădure apă
+cod 31.3: munte casa Țibleș drum carte ușă vânt râu drum măr munte Țibleș munte
+cod 31.4: lună apă stea drum casa Țibleș pădure zi zi
+<|endoftext|>
+cod 32.0: drum munte noapte munte ușă școală
+cod 32.1: casa ușă Țibleș zi ușă pădure lună munte noapte pădure măr casa școală munte
+cod 32.2: vânt țară noapte
+<|endoftext|>
+cod 33.0: Ștefan drum școală ușă vânt Țibleș pădure munte drum vânt pâine apă
+cod 33.1: carte ușă școală Țibleș noapte școală școală zi pâine munte măr lună pădure Ștefan
+cod 33.2: măr măr ușă casa
+<|endoftext|>
+cod 34.0: pădure râu lună școală noapte apă zi râu țară pâine casa
+cod 34.1: drum măr munte
+cod 34.2: fereastră casa Țibleș zi Țibleș măr râu școală vânt Ștefan
+cod 34.3: munte fereastră casa zi
+<|endoftext|>
+cod 35.0: pădure Țibleș Țibleș
+cod 35.1: ușă pădure Țibleș munte casa stea ușă pâine apă munte
+cod 35.2: munte fereastră ușă zi râu casa casa Țibleș stea fereastră stea școală țară
+<|endoftext|>
+cod 36.0: ușă Ștefan pădure apă munte noapte zi munte râu Țibleș măr casa țară
+cod 36.1: carte Ștefan noapte măr râu fereastră zi școală pâine școală
+cod 36.2: noapte Ștefan vânt munte vânt casa stea stea lună
+<|endoftext|>
+cod 37.0: școală zi măr pădure Ștefan casa zi țară Țibleș măr măr apă casa
+<|endoftext|>
+cod 38.0: Țibleș lună Ștefan apă Ștefan stea pâine râu pâine școală
+cod 38.1: apă drum munte ușă noapte Țibleș
+<|endoftext|>
+cod 39.0: țară casa noapte noapte apă
+cod 39.1: Ștefan vânt râu pâine noapte noapte râu pădure munte Ștefan pâine
+cod 39.2: stea drum pădure
+cod 39.3: lună Ștefan stea zi
+<|endoftext|>
+cod 40.0: țară pâine ușă
+cod 40.1: noapte lună țară țară stea casa ușă
+cod 40.2: râu noapte drum apă drum lună pâine pâine drum pâine ușă munte
+cod 40.3: ușă Ștefan școală noapte lună apă Ștefan țară munte pădure
+cod 40.4: râu carte drum munte drum munte zi școală
+<|endoftext|>
+cod 41.0: Ștefan casa pădure ușă stea
+cod 41.1: noapte Țibleș stea drum pâine drum noapte Țibleș ușă noapte
+<|endoftext|>
+cod 42.0: noapte drum Ștefan Țibleș măr pădure ușă apă drum Țibleș
+cod 42.1: lună școală țară pâine carte noapte pâine pădure pădure lună stea zi Ștefan munte
+cod 42.2: apă drum școală
+cod 42.3: noapte râu țară lună vânt noapte Ștefan râu carte stea noapte stea
+cod 42.4: pădure drum Țibleș
+<|endoftext|>
+cod 43.0: munte fereastră pădure pădure măr munte lună stea Țibleș
+cod 43.1: drum apă lună apă apă țară râu țară pâine
+cod 43.2: fereastră măr fereastră drum pădure lună
+cod 43.3: râu carte Ștefan pădure munte măr pâine pădure munte râu casa Țibleș stea școală
+<|endoftext|>
+cod 44.0: pădure casa vânt carte apă Ștefan țară
+cod 44.1: măr fereastră lună munte stea fereastră măr apă ușă apă râu ușă Țibleș
+cod 44.2: măr munte zi râu stea noapte lună școală Ștefan pâine pădure
+<|endoftext|>
+cod 45.0: țară pădure zi
+cod 45.1: noapte fereastră fereastră Țibleș ușă vânt Țibleș noapte țară măr ușă casa apă
+cod 45.2: râu școală drum pădure zi vânt stea pâine
+cod 45.3: carte stea apă munte vânt Țibleș Țibleș munte pădure apă țară
+<|endoftext|>
+cod 46.0: carte drum țară zi lună Ștefan zi râu carte stea drum ușă pâine Ștefan
+cod 46.1: pădure zi noapte apă zi munte țară
+cod 46.2: vânt pădure râu școală măr fereastră Ștefan școală carte carte măr stea pădure
+<|endoftext|>
+cod 47.0: măr vânt carte munte vânt măr vânt lună apă măr râu râu ușă casa
+cod 47.1: carte măr ușă
+cod 47.2: casa stea vânt stea
+cod 47.3: școală școală Ștefan lună stea noapte
+<|endoftext|>
+cod 48.0: drum lună Țibleș casa carte pâine țară Ștefan Țibleș fereastră
+cod 48.1: zi munte râu Țibleș vânt pâine stea lună
+cod 48.2: vânt ușă stea măr Țibleș pâine fereastră pădure pâine
+<|endoftext|>
+cod 49.0: lună drum măr stea
+<|endoftext|>

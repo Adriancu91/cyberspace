@@ -1,0 +1,16 @@
+[package]
+name = "numarari_c"
+version = "0.1.0"
+edition = "2021"
+description = "Legătura C (pentru probele din Python, prin ctypes) peste crate-ul numarari. Doar unealtă de probă."
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+numarari = { path = ".." }
+
+[profile.release]
+debug = false

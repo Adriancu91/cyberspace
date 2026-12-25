@@ -1,0 +1,154 @@
+{
+ "perechi": [
+  {
+   "intrebare": "diferența dintre 916 și 31 cât este?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "la munte. Câți km sunt în total?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "grădinar plantează 294 pomi în 6 rânduri egale.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Vreau să știu cât face 10",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Hai să vedem, cât face 4 x 4?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "nevoie de rezultatul pentru 9 x 8.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Am mers deja 19 km. Câți km",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "bomboane primește fiecare din cei 9",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "nevoie de rezultatul pentru 10 ori",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "rog, cât face 2 înmulțit cu",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Hai, ce număr înmulțit cu 6 dă 282?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Hai, câte rânduri fac, dacă așez 30 scaune",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Te rog, cât trebuie să adaug la 1",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "882 scăzut cu 406. Cât iese?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "O problemă: câte mere rămân în coș, dacă",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  }
+ ]
+}

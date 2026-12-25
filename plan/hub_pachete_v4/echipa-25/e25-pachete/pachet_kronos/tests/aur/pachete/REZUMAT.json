@@ -1,0 +1,138 @@
+{
+ "torch": "2.14.1+cpu",
+ "cazuri": [
+  {
+   "caz": "uniform_mare_r0",
+   "ferestre": 1248,
+   "pe_grupe": {
+    "en": 0,
+    "wiki": 0,
+    "web": 0,
+    "carti": 0,
+    "ro_alt": 0,
+    "cod": 0,
+    "numere": 0
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "fd6955a4e5e92238c54c8084fffba924135cb3d0ce978f0221bbc8920399da9b",
+    "ferestre.bin": "f8ac8c2dc057f7cd89c4b9a7ec978bb1f62e368ad85d9ec2a67058f644d34ea9",
+    "reteta.json": "0ebf1f271443d29733222befa112906908e1c6773cc6419efe69bfbbbece7914"
+   }
+  },
+  {
+   "caz": "uniform_mic_r1",
+   "ferestre": 936,
+   "pe_grupe": {
+    "en": 0,
+    "wiki": 0,
+    "web": 0,
+    "carti": 0,
+    "ro_alt": 0,
+    "cod": 0,
+    "numere": 0
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "bb633f27a9099fa2b51fe8b5d9a4e3e3646272c5b9d293ff605b11a32c209edd",
+    "ferestre.bin": "41fa5aadb1d4e2c463e77411560582b7291dc76b9aa997fc9c441ab204dba279",
+    "reteta.json": "0042707f909b075cd977f993062bb427a8d78a6c9bc19075c64e0c58ebd315a6"
+   }
+  },
+  {
+   "caz": "amestec_mare_r1",
+   "ferestre": 1248,
+   "pe_grupe": {
+    "en": 478,
+    "wiki": 231,
+    "web": 0,
+    "carti": 0,
+    "ro_alt": 0,
+    "cod": 398,
+    "numere": 141
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "409c530a6911f2a74afc520d7d92b10df7b5e721229559b82dd5379e0962a876",
+    "ferestre.bin": "58b94df48aa9c48ac224134d07e70ddcfd15d9b1dededb615dfcdaba3f7627f6",
+    "reteta.json": "a4f70f24566848835eff51d31cdf47f4b521ad15093fdd4dc96ce5e89a37d9ff"
+   }
+  },
+  {
+   "caz": "amestec_natural_r0",
+   "ferestre": 1248,
+   "pe_grupe": {
+    "en": 351,
+    "wiki": 112,
+    "web": 332,
+    "carti": 111,
+    "ro_alt": 101,
+    "cod": 133,
+    "numere": 108
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "f9c55c3b3d7ac1ccdd7466c26724bb9d6297041e5d5248da862baef80d4454a6",
+    "ferestre.bin": "0bb23fea6b2b3ae0ce7418e21044f68dd7932e4ff496f6cc546733f4dd7ca0dc",
+    "reteta.json": "6ba5e662f372e17da64892d2fdb023d64a4dd67a381ad8d299c291ff9399c910"
+   }
+  },
+  {
+   "caz": "amestec_mic_r1",
+   "ferestre": 1560,
+   "pe_grupe": {
+    "en": 339,
+    "wiki": 99,
+    "web": 0,
+    "carti": 332,
+    "ro_alt": 0,
+    "cod": 481,
+    "numere": 309
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "b7fa66f6555732effe86ae811c6a52dc88cb394f37bbcabf390b2f0d39ab6f9b",
+    "ferestre.bin": "c932c610215f518452d6d48335b8b500f13989a1f531ba1830407586d4b070df",
+    "reteta.json": "720eee912a6f41359c815ad999296854e43472a80bcaa335f66e910587e2247f"
+   }
+  },
+  {
+   "caz": "amestec_lung_r1",
+   "ferestre": 93600,
+   "pe_grupe": {
+    "en": 46883,
+    "wiki": 0,
+    "web": 9355,
+    "carti": 9483,
+    "ro_alt": 4584,
+    "cod": 14085,
+    "numere": 9210
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "aa58d2d7157a29d03e1c8884fc46890d3ff77560648ac8f89b4a713eac65dbd5",
+    "ferestre.bin": "b1e7f9e5cafcf055df43611e532395bb4662635e20fc206128771d98715d38cb",
+    "reteta.json": "5c3e95dbf6ef509b355f1a188e879232da8e07a5a217fa93e075382c2b8967a1"
+   }
+  },
+  {
+   "caz": "uniform_lung_r0",
+   "ferestre": 93600,
+   "pe_grupe": {
+    "en": 0,
+    "wiki": 0,
+    "web": 0,
+    "carti": 0,
+    "ro_alt": 0,
+    "cod": 0,
+    "numere": 0
+   },
+   "sha256": {
+    "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+    "SHA256SUMS": "c37d0de399deb9bb25046ce742fc7b95193940c5945597cba74a3fb1a1536ab4",
+    "ferestre.bin": "18fa54bc82156730fa7e04e74d7730ab25f1d494cb9d10b1247e74b32502d098",
+    "reteta.json": "f986bbc3f015e6a404817a43b184d1d230bfc4116697c65d9015e8f6e3458bcb"
+   }
+  }
+ ]
+}

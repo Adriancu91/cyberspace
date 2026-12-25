@@ -1,0 +1,53 @@
+{
+ "versiune": 1,
+ "tip": "int16",
+ "ordine_octeti": "little",
+ "marime_bucata": 250,
+ "simboluri_total": 1007,
+ "simboluri_sursa": 1007,
+ "partial": false,
+ "sha256_tot": "0992ae44f89e004814ea5eed796da2148d5f2f4e9d8cd9ecab829267adbf73ec",
+ "sursa": {
+  "fisier": "lucru/cache/simboluri_conv.pt",
+  "octeti": 3610
+ },
+ "tokenizer": {
+  "fisier": "date/ws/bpe_16384.json",
+  "sha256": "99ed5a5f3253f4c3bc0c0cca005ff9afff46be347b7d02de57e63bac257a16df"
+ },
+ "bucati": [
+  {
+   "fisier": "bucata_00000.bin",
+   "inceput": 0,
+   "simboluri": 250,
+   "sha256": "d744a5cd7fcbf6eb52878524dacabfa96dd78dd3c1ebc37228e2d6c262c3efce"
+  },
+  {
+   "fisier": "bucata_00001.bin",
+   "inceput": 250,
+   "simboluri": 250,
+   "sha256": "173bfc5e6286dc5937b8a9d7130fa6c3add5640913e4475a4bd7fb488255686f"
+  },
+  {
+   "fisier": "bucata_00002.bin",
+   "inceput": 500,
+   "simboluri": 250,
+   "sha256": "28bfd430bcda84fd1e533995364fcfedd6991670325ac65568a260ba1cf5089d"
+  },
+  {
+   "fisier": "bucata_00003.bin",
+   "inceput": 750,
+   "simboluri": 250,
+   "sha256": "317d60989dc3776440a6e61e51b62de03d81dcace9475c4d323e4226843cbb67"
+  },
+  {
+   "fisier": "bucata_00004.bin",
+   "inceput": 1000,
+   "simboluri": 7,
+   "sha256": "13ca5bdd068bdf3a9a61779f211088cbbbd563249f4813283299355cadbeb679"
+  }
+ ],
+ "scris_la": "2026-12-23T18:09:25",
+ "secunde": 0.0,
+ "ram_varf_mb": null
+}

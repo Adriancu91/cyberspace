@@ -1,0 +1,96 @@
+{
+ "unealta": "unelte/a2_memoria_numarata.py (numara, neschimbată)",
+ "numpy": "2.5.3",
+ "cazuri": [
+  {
+   "pachet": "s219_10",
+   "sir": "w2conv",
+   "ferestre": 360,
+   "lungime": 20,
+   "vederi": 7178,
+   "unigrame": 727,
+   "perechi": {
+    "1": 1714,
+    "2": 2020,
+    "3": 2131,
+    "4": 2160
+   },
+   "sha256": "dd56e9ff7a8696fed9ab395986981554cac327987bacd55d9df5968b78cbc1f8"
+  },
+  {
+   "pachet": "s219_12_5",
+   "sir": "w2conv",
+   "ferestre": 312,
+   "lungime": 22,
+   "vederi": 6841,
+   "unigrame": 763,
+   "perechi": {
+    "1": 1818,
+    "2": 2161,
+    "3": 2287,
+    "4": 2323
+   },
+   "sha256": "764b2f73e6ece782c58216f0e06335a45c88f6e58346e2623d704955ee061d75"
+  },
+  {
+   "pachet": "s219_50",
+   "sir": "w2conv",
+   "ferestre": 180,
+   "lungime": 17,
+   "vederi": 3055,
+   "unigrame": 625,
+   "perechi": {
+    "1": 1362,
+    "2": 1543,
+    "3": 1574,
+    "4": 1542
+   },
+   "sha256": "86e95f0484eaac767d1844727c08f15ef13334712168555d79d8256adb6c5790"
+  },
+  {
+   "pachet": "amestec",
+   "sir": "w2_amestec_be12",
+   "ferestre": 360,
+   "lungime": 20,
+   "vederi": 7177,
+   "unigrame": 629,
+   "perechi": {
+    "1": 1447,
+    "2": 1700,
+    "3": 1804,
+    "4": 1847
+   },
+   "sha256": "869ef6bcf221efa02ebf5d5bb6f10e32be2fb04e698c871eb7e4965edc7c36f2"
+  },
+  {
+   "pachet": "natural",
+   "sir": "w2_amestec_be12",
+   "ferestre": 312,
+   "lungime": 22,
+   "vederi": 6841,
+   "unigrame": 643,
+   "perechi": {
+    "1": 1478,
+    "2": 1748,
+    "3": 1859,
+    "4": 1901
+   },
+   "sha256": "59bbd54ae6ce3dbbfc9f2bde02968a0af8a688149b754b8a677b182374223cca"
+  },
+  {
+   "pachet": "uniform",
+   "sir": "w2_amestec_be12",
+   "ferestre": 180,
+   "lungime": 17,
+   "vederi": 3055,
+   "unigrame": 538,
+   "perechi": {
+    "1": 1151,
+    "2": 1289,
+    "3": 1305,
+    "4": 1279
+   },
+   "sha256": "f8b8c06685259af891b49e5a7116693c779409d5ac871990790362cbd3150554"
+  }
+ ]
+}

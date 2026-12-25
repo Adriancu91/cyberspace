@@ -1,0 +1,12 @@
+[package]
+name = "numarari"
+version = "0.1.0"
+edition = "2021"
+description = "Tabelul de numărări „ce urmează” (memoria din RAM), no_std + alloc, fără dependențe"
+license = "MIT"
+publish = false
+
+[dependencies]
+
+[profile.release]
+debug = false

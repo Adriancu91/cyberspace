@@ -1,0 +1,13 @@
+{
+ "sume": {
+  "FORMAT.md": true,
+  "ferestre.bin": false,
+  "index.json": true,
+  "reteta.json": true
+ },
+ "probleme": [
+  "suma ferestre.bin",
+  "antetul, numele grupelor sau numărul de ferestre diferă"
+ ],
+ "ok": false
+}

@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 20:20 — Rust se instalează după „da”-ul tău; Wikipedia era deja pe calculator
+
+- **Cele două sarcini de la 18:20 s-au oprit cuminte:** S244 pentru că pe calculator lipsea Rust (unealta care construiește pachetele), S245 pentru că programele examenului R4 erau doar în hub, iar executantul nu le putea citi. Nimic nu s-a stricat, nimic n-a fost instalat sau descărcat.
+- **Am deblocat amândouă:** (1) după „Aprob instalare rust” (20:16), am pus **S246** — Rust doar în contul tău, fără administrator, de pe situl oficial; (2) am copiat în Kronos programele R4 și unealta de pachete **v4** (cea fixată de regula scrisă dinainte), verificate de mine în cloud (52 și 236 de teste trec); (3) **arhiva Wikipedia nu mai trebuie adusă**: e pe calculator din dimineața asta (S227), cu suma corectă.
+- **Ordinea, doar pe procesor (placa neatinsă), când calculatorul e în Windows:** S246 Rust → S244 suma arhivei → **S247** bucățile Wikipedia A′ și B (cu și fără repararea textului) + primele verificări → S245 examenul R4 pașii 4–6.
+- Nicio problemă (ultimul semn de la executant: 20:10).
+- **Aștept de la tine:** nimic.
+
 ## 25 decembrie 2026, 18:20 — Kronos poate aduce Wikipedia nouă și examenul R4; centrul a dat „da”-ul în locul tău
 
 - **Pus în coadă, doar pe procesor (placa neatinsă), aprobat de centru pe delegarea ta de la 16:30:** (1) **S244** — executantul spune întâi dacă are pe calculator unealta care construiește pachetele (Rust); dacă da, descarcă arhiva publică Wikipedia (~1 GB, încet, o singură legătură) și verifică suma; dacă nu, se oprește și nu instalează nimic. (2) **S245** — examenul R4 (subiectele oficiale de pe subiecte.edu.ro): aducere, comparare cu ce a adus laboratorul, construire și căutarea scurgerilor în datele de învățare. Notarea R4 vine după ce verific eu.
@@ -140,10 +148,3 @@
 - **De la ultima trecere:** ai repornit coada din OS (19:37), iar OS-ul a pregătit cele două probe pentru eroarea A2 (le face centrul când e loc pe placă).
 - **Conversațiile:** am notat hotărârea ta de la 20:01 (nu se mai scot conversații). La Kronos nu schimbă nimic: el învață tot doar din texte publice scrise de oameni.
 - Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 19:20 — Răspunsurile pentru centru sunt gata; calculatorul e în OS pentru o probă scurtă a altui proiect
-
-- **Terminat și verificat de mine:** S231 — Kronos a răspuns la toate cele 7 întrebări ale centrului și ale Echipei 25 (cum se notează Kronos mărit, unde se oprește încetinirea învățării, ce înseamnă cifrele ceasului etc.), fiecare cu locul exact din cod. Centrul a confirmat că le-a primit. Testele trec (1799).
-- **Acum, din 18:41, calculatorul e în OS** pentru proba M-1 (cât de mare model încape pe placă ajutat de memoria calculatorului; ~30 de minute). Punctul 88.000 al lui Kronos e neatins, verificat. Probele pentru eroarea A2 de la 18:00 n-au rulat (o setare lipsă în comandă); centrul le reface.
-- **După ce calculatorul revine în Windows**, executantul face doar pe procesor: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235). Nicio antrenare Kronos la noapte: brațul mărit nu pornește până nu există o pază pentru eroarea A2.
-- **Aștept de la tine:** nimic acum.

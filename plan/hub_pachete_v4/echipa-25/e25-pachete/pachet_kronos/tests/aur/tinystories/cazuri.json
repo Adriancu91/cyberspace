@@ -1,0 +1,25 @@
+{
+ "url_antrenare": "file:///tmp/claude-0/lucru5/tren.txt",
+ "url_validare": "file:///tmp/claude-0/lucru5/valid.txt",
+ "cazuri": {
+  "ca_configul": {
+   "megaocteti": 1.0,
+   "procent_validare": 0.011,
+   "validare_din": "/tmp/claude-0/lucru5/r2"
+  },
+  "bucata": {
+   "megaocteti": 0.03,
+   "procent_validare": 0.1
+  },
+  "decalaje": {
+   "megaocteti": 0.02,
+   "procent_validare": 0.2,
+   "decalaj_antrenare_mo": 0.025,
+   "decalaj_validare_mo": 0.004,
+   "fara_povestile_din": [
+    "/tmp/claude-0/lucru5/bucata",
+    "/tmp/claude-0/lucru5/nu_exista"
+   ]
+  }
+ }
+}

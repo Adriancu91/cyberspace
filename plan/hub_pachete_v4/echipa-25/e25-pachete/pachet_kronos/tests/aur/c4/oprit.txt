@@ -1,0 +1,3 @@
+cod 1
+cautare {"rand_json_identic": 0, "cheie_identica": 0, "prompt_si_raspuns_ca_subsir": 1, "exemple_subsir": ["tinut_peste"]}
+scoase {"aceeasi_intrebare_si_raspuns_ca_una_din_cele_1500": 727, "copie_identica_din_cele_1500": 5850, "bucata_de_6_din_examen_formulari": 1453, "sursa_exclusa_traduceri": 310, "bucata_de_6_din_examen_chat": 254, "bucata_de_6_din_intrebarile_R1": 96, "contine_una_din_cele_1500_ca_bucata_de_text": 211, "bucata_de_6_din_examen_calcule": 140, "generat_de_qwen": 1} pastrate 11579

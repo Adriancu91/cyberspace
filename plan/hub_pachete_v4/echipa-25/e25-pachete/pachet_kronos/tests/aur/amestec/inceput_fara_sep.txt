@@ -1,0 +1,12 @@
+t 0.0: râu casa pâine Ștefan țară carte
+t 0.1: casa școală zi fereastră vânt Țibleș Ștefan
+t 1.0: ușă Țibleș drum noapte fereastră
+t 1.1: lună lună lună pădure pâine lună drum munte apă
+t 1.2: noapte țară pădure stea Țibleș drum
+t 2.0: Ștefan școală fereastră
+t 3.0: Țibleș casa apă munte Țibleș lună școală carte
+t 4.0: vânt pâine pădure pădure pâine noapte pâine pâine măr apă școală pădure
+t 4.1: stea carte pâine țară ușă casa munte ușă vânt școală fereastră casa ușă măr
+t 4.2: apă carte ușă vânt țară vânt râu fereastră fereastră ușă stea râu Țibleș
+t 5.0: lună râu munte ușă pâine vânt
+t 5.1: casa casa carte pâine carte munte Țibleș vânt noapte vânt vânt apă râu pădure

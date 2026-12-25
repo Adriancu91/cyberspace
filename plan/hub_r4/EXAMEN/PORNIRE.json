@@ -1,0 +1,47 @@
+{
+ "scop": "paginile oficiale de la care pornește program/aduce.py (R4, doar examen)",
+ "gasite_la": "căutare pe web, 23 dec 2026 (rezultate pe subiecte.edu.ro); din cloud gazda nu se poate citi",
+ "pornire_program": [
+  "https://subiecte.edu.ro/2024/",
+  "https://subiecte.edu.ro/2025/",
+  "https://subiecte.edu.ro/2026/"
+ ],
+ "pagini_vazute_in_cautare": [
+  "http://subiecte.edu.ro/2024/evaluarenationala/Subiecte_si_bareme/",
+  "http://subiecte.edu.ro/2024/bacalaureat/Subiecte_si_bareme/",
+  "http://subiecte.edu.ro/2024/evaluarenationala/modeledesubiecte/",
+  "https://subiecte.edu.ro/2025/evaluarenationala/Subiecte_si_bareme/",
+  "https://subiecte.edu.ro/2025/evaluarenationala/index.html",
+  "https://www.subiecte.edu.ro/2025/evaluarenationala/modeledesubiecte/",
+  "https://subiecte.edu.ro/2025/bacalaureat/Subiecte_si_bareme/",
+  "https://subiecte.edu.ro/2025/bacalaureat/",
+  "https://subiecte.edu.ro/2026/evaluarenationala/index.html",
+  "https://subiecte.edu.ro/2026/bacalaureat/Subiecte_si_bareme/",
+  "https://subiecte.edu.ro/2026/bacalaureat/index.html",
+  "https://subiecte.edu.ro/2026/simulare/simulare_bac_XII/"
+ ],
+ "ani_fixati": [
+  2024,
+  2025,
+  2026
+ ],
+ "nota": "Un an nou intră doar printr-o pre-înregistrare nouă (PREINREGISTRARE.md §1).",
+ "harta_24_dec": {
+  "citita_din": "laborator-tuf/r4/HARTA_R4.json (Laboratorul, 24 dec 2026 00:51; aduce.py 1.4 --harta)",
+  "https_2024_2025_2026": "404, 404, 404",
+  "http_2024_2025_2026": "404, 404, 200",
+  "pornire_meta_refresh": "/2027/ (nu e în pre-înregistrare; nu se ia)",
+  "paginile_examenelor_2026": [
+   "http://subiecte.edu.ro/2026/evaluarenationala/index.html",
+   "http://subiecte.edu.ro/2026/bacalaureat/index.html",
+   "http://subiecte.edu.ro/2026/simulare/index.html"
+  ],
+  "dosare_legate_fara_bara": [
+   "Subiecte_si_bareme",
+   "modeledesubiecte",
+   "simulare_en_VIII",
+   "simulare_bac_XII"
+  ],
+  "alta_gazda_pentru_fisiere": "niciuna (36 / 36 de legături spre fișiere pe subiecte.edu.ro)"
+ }
+}

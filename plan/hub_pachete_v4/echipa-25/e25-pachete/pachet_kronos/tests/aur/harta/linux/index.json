@@ -1,0 +1,93 @@
+{
+ "scris_de": "proba_aur_7.py (index minim)",
+ "tip": "int16",
+ "ordine_octeti": "little",
+ "bucati": [
+  {
+   "fisier": "bucata_00000.bin",
+   "inceput": 0,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00001.bin",
+   "inceput": 4000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00002.bin",
+   "inceput": 8000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00003.bin",
+   "inceput": 12000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00004.bin",
+   "inceput": 16000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00005.bin",
+   "inceput": 20000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00006.bin",
+   "inceput": 24000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00007.bin",
+   "inceput": 28000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00008.bin",
+   "inceput": 32000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00009.bin",
+   "inceput": 36000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00010.bin",
+   "inceput": 40000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00011.bin",
+   "inceput": 44000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00012.bin",
+   "inceput": 48000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00013.bin",
+   "inceput": 52000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00014.bin",
+   "inceput": 56000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00015.bin",
+   "inceput": 60000,
+   "simboluri": 4000
+  },
+  {
+   "fisier": "bucata_00016.bin",
+   "inceput": 64000,
+   "simboluri": 200
+  }
+ ],
+ "sha256_tot": "2b9717a7bf5648e128e945e0b032bd3170af4a11d0a36ad1bf9fa70850d6b8b4"
+}

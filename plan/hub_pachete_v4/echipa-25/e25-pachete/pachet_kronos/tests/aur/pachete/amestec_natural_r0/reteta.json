@@ -1,0 +1,130 @@
+{
+ "ce_este": "S165 (C-183 A0): rețeta unei antrenări laborator_date, ca să pornească în OS exact ca în Windows",
+ "din_rulare": "/tmp/claude-0/sp/lucru/amestec_natural_r0/rulare",
+ "samanta": 1163,
+ "argumente": {
+  "reteta": 0,
+  "minute": 60.0,
+  "k": 4,
+  "minute_bucati": 40.0,
+  "samanta": 1163,
+  "dispozitiv": "cuda",
+  "iesire": "lucru/laborator/amestec_natural_r0",
+  "straturi": 12,
+  "capete": 12,
+  "n_emb": 768,
+  "context": 512,
+  "lot": 12,
+  "adunare": 2,
+  "rata": 0.0006,
+  "incalzire_minute": 3.0,
+  "racire_minute": 15.0,
+  "secunde_intre_randuri": 60.0,
+  "fara_r1": false,
+  "fara_examene": false,
+  "memorie_max_gb": 5.9,
+  "harta": "/tmp/claude-0/sp/lucru/amestec_natural_r0/harta.json",
+  "amestec": "natural",
+  "amestec_2": null,
+  "minut_schimb": null,
+  "martori": false,
+  "ferestre_trepte": null,
+  "qk_norm": false
+ },
+ "comanda_windows": "python -X utf8 unelte/laborator_date.py --reteta 0 --iesire lucru/laborator/amestec_natural_r0 --adunare 2 --harta /tmp/claude-0/sp/lucru/amestec_natural_r0/harta.json --amestec natural",
+ "setari_model": {
+  "n_straturi": 12,
+  "n_capete": 12,
+  "n_emb": 768,
+  "context": 512,
+  "lot": 12,
+  "rata_invatare": 0.0006,
+  "dropout": 0.0,
+  "tokenizer": "bpe",
+  "cale_tokenizer": "date/ws/bpe_16384.json",
+  "dispozitiv": "cuda",
+  "samanta": 1163,
+  "adunare_loturi": 2,
+  "abatere_incorporari": 0.02,
+  "incalzire_secunde": 180.0,
+  "racire_secunde": 900.0,
+  "k_bucata": 1,
+  "minute_bucati": 0.0
+ },
+ "optimizator": {
+  "fel": "AdamW",
+  "beta1": 0.9,
+  "beta2": 0.999,
+  "eps": 1e-08,
+  "scaderea_greutatilor": 0.1,
+  "taierea_gradientului": 1.0,
+  "rata_varf": 0.0006,
+  "rata_dupa_ceas": "încălzire liniară în incalzire_secunde, constantă, răcire liniară la 0 în ultimele racire_secunde ale bugetului (ModelTrepte.rata_dupa_ceas)",
+  "pierderea_pe_pas": "media celor `adunare` loturi (pierderea ÷ adunare, gradientele adunate)"
+ },
+ "precizie": "bf16 cu autocast pe placă (dacă torch.cuda.is_bf16_supported()), greutățile și AdamW în float32",
+ "faze": {
+  "buget_secunde": 3600.0,
+  "bucati_secunde": 0.0,
+  "k_bucata": 1,
+  "lungime_fereastra_bucati": 513,
+  "lungime_fereastra_simboluri": 513,
+  "nota": "faza după ceas; începuturile ferestrelor sunt aceleași în ambele faze"
+ },
+ "amestec": {
+  "text": "natural",
+  "ponderi": {
+   "en": 0.2962962962962963,
+   "wiki": 0.0888891111,
+   "web": 0.2814812,
+   "carti": 0.074074074,
+   "ro_alt": 0.0740741481,
+   "cod": 0.1111111111,
+   "numere": 0.0740740596
+  }
+ },
+ "la_sfarsit": {
+  "examene": true,
+  "r1": true,
+  "martori": false,
+  "ce": "laborator_trepte.examene (română curat, examen_bpb) + martori_date.masoara_model"
+ },
+ "ferestre": {
+  "fisier": "ferestre.bin",
+  "pasi": 52,
+  "ferestre": 1248,
+  "pe_grupe": {
+   "en": 351,
+   "wiki": 112,
+   "web": 332,
+   "carti": 111,
+   "ro_alt": 101,
+   "cod": 133,
+   "numere": 108
+  },
+  "rezerva_fata_de_cea_mai_lunga": 1.3
+ },
+ "referinta": {
+  "rulari": [
+   {
+    "dosar": "/tmp/claude-0/sp/lucru/amestec_natural_r0/rulare",
+    "samanta": 1163,
+    "pasi": 40,
+    "pasi_bucati": 0,
+    "pasi_simboluri": 40,
+    "secunde_bucla": 1.0,
+    "versiuni": {
+     "torch": "2.14.1+cpu"
+    }
+   }
+  ],
+  "pasi_max": 40,
+  "rezerva": 1.3,
+  "pasi_ceruti": 52
+ },
+ "start": null,
+ "sha256": {
+  "FORMAT.md": "911b897a1da75a5e3ca059c39de41d52a0d64b39fc8e6a47b28775a34374efaa",
+  "ferestre.bin": "0bb23fea6b2b3ae0ce7418e21044f68dd7932e4ff496f6cc546733f4dd7ca0dc"
+ }
+}

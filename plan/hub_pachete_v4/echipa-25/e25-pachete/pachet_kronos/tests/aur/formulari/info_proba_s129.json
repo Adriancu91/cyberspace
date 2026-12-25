@@ -1,0 +1,405 @@
+{
+ "nota": "S129: ca S127 (formulari2: aceleași șabloane, sociale, interdicții), cu înmulțirea 500 → 800 și perechile „din text” ale lui #651 (r2, fără scurgeri) puse de 2 ori: chat × 5 + calcule × 4 + r2 × 2; random.Random(1129) pentru tot (generare și amestec).",
+ "sabloane_pe_operatie": {
+  "adunare": 336,
+  "scadere": 330,
+  "inmultire": 125,
+  "impartire": 280
+ },
+ "sabloane_scoase_fiindca_sunt_in_examene": [
+  "Cât face {a} + {b}?",
+  "Cât este {a} + {b}?",
+  "{a} + {b} = ?",
+  "{a} + {b} face cât?",
+  "Adună {a} și {b}.",
+  "Cât face {a} - {b}?",
+  "Cât este {a} - {b}?",
+  "{a} - {b} = ?",
+  "{a} - {b} face cât?",
+  "Cât este {a} × {b}?",
+  "{a} * {b} = ?",
+  "Cât face {a} × {b}?",
+  "{a} × {b} face cât?",
+  "Cât face {a} : {b}?",
+  "Cât este {a} / {b}?",
+  "{a} : {b} = ?",
+  "{a} : {b} face cât?"
+ ],
+ "perechi_chat": 1520,
+ "din_care_sociale": 1400,
+ "ori_chat": 5,
+ "perechi_calcule": 3196,
+ "pe_operatie": {
+  "adunare": 797,
+  "scadere": 799,
+  "inmultire": 800,
+  "impartire": 800
+ },
+ "fractie_adunare_scadere_impartire": 0.7497,
+ "ori_calcule": 4,
+ "perechi_din_text": 50,
+ "ori_din_text": 2,
+ "perechi_total": 20484,
+ "simboluri": {
+  "chat_o_data": 47703,
+  "calcule_o_data": 106575,
+  "din_text_o_data": 2854,
+  "chat_total": 664815,
+  "din_text_total": 5708
+ },
+ "fractie_calcule_din_chat": 0.6412,
+ "fractie_chat_din_tot": 0.9915,
+ "scoase_pentru_scurgeri": {
+  "chat": 8,
+  "calcule": 4,
+  "r2": 10
+ },
+ "verificare_finala_pe_tot_fisierul": {
+  "bucati_de_6": 0,
+  "bucati_de_8": 0,
+  "examen_chat_si_calcule": {
+   "bucata_de_8_din_examen_chat": 0,
+   "bucata_de_8_din_examen_calcule": 0,
+   "intrebare_identica_cu_examenul": 0,
+   "pereche_de_numere_din_examen_calcule": 0
+  },
+  "examen_formulari": {
+   "bucata_de_8": 0,
+   "bucata_de_6": 0,
+   "intrebare_identica": 0,
+   "pereche_de_numere": 0
+  },
+  "nu_scrie_in_text_in_chat": 0
+ },
+ "exemple_random_1291": [
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Am de făcut 10 ori 1. Cât iese?\nRăspuns:",
+   "intrebare": "Am de făcut 10 ori 1. Cât iese?",
+   "raspuns": "10.",
+   "cheie": [
+    "10"
+   ],
+   "subiect": "",
+   "numere": [
+    10,
+    1
+   ],
+   "id": "calc5_002350"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Spune-mi rezultatul: 14 minus 1.\nRăspuns:",
+   "intrebare": "Spune-mi rezultatul: 14 minus 1.",
+   "raspuns": "14 - 1 = 13.",
+   "cheie": [
+    "13"
+   ],
+   "subiect": "",
+   "numere": [
+    14,
+    1
+   ],
+   "id": "calc5_001591"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Poți să-mi spui cât face 4 înmulțit cu 7?\nRăspuns:",
+   "intrebare": "Poți să-mi spui cât face 4 înmulțit cu 7?",
+   "raspuns": "4 × 7 = 28.",
+   "cheie": [
+    "28"
+   ],
+   "subiect": "",
+   "numere": [
+    4,
+    7
+   ],
+   "id": "calc5_002386"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Răspunde repede: 534 adunat cu 241 = ?\nRăspuns:",
+   "intrebare": "Răspunde repede: 534 adunat cu 241 = ?",
+   "raspuns": "534 + 241 = 775.",
+   "cheie": [
+    "775"
+   ],
+   "subiect": "",
+   "numere": [
+    534,
+    241
+   ],
+   "id": "calc5_000620"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Poți calcula 7 ori 3?\nRăspuns:",
+   "intrebare": "Poți calcula 7 ori 3?",
+   "raspuns": "7 × 3 = 21.",
+   "cheie": [
+    "21"
+   ],
+   "subiect": "",
+   "numere": [
+    7,
+    3
+   ],
+   "id": "calc5_001738"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Zi-mi cât face 699 adunat cu 4.\nRăspuns:",
+   "intrebare": "Zi-mi cât face 699 adunat cu 4.",
+   "raspuns": "Rezultatul este 703.",
+   "cheie": [
+    "703"
+   ],
+   "subiect": "",
+   "numere": [
+    699,
+    4
+   ],
+   "id": "calc5_000688"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Te rog, un drum are 9 km. Am mers deja 1 km. Câți km mai sunt?\nRăspuns:",
+   "intrebare": "Te rog, un drum are 9 km. Am mers deja 1 km. Câți km mai sunt?",
+   "raspuns": "Rezultatul este 8.",
+   "cheie": [
+    "8"
+   ],
+   "subiect": "",
+   "numere": [
+    9,
+    1
+   ],
+   "id": "calc5_001546"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Hai, câte rânduri fac, dacă așez 384 scaune câte 8 pe rând?\nRăspuns:",
+   "intrebare": "Hai, câte rânduri fac, dacă așez 384 scaune câte 8 pe rând?",
+   "raspuns": "384 : 8 = 48.",
+   "cheie": [
+    "48"
+   ],
+   "subiect": "",
+   "numere": [
+    384,
+    8
+   ],
+   "id": "calc5_003069"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: O problemă: profesorul împarte 72 caiete la 2 elevi, în mod egal. Câte caiete primește fiecare elev?\nRăspuns:",
+   "intrebare": "O problemă: profesorul împarte 72 caiete la 2 elevi, în mod egal. Câte caiete primește fiecare elev?",
+   "raspuns": "72 : 2 = 36.",
+   "cheie": [
+    "36"
+   ],
+   "subiect": "",
+   "numere": [
+    72,
+    2
+   ],
+   "id": "calc5_002425"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Hai să vedem, cât face 12 × 12?\nRăspuns:",
+   "intrebare": "Hai să vedem, cât face 12 × 12?",
+   "raspuns": "Rezultatul este 144.",
+   "cheie": [
+    "144"
+   ],
+   "subiect": "",
+   "numere": [
+    12,
+    12
+   ],
+   "id": "calc5_001891"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Am nevoie de rezultatul pentru 196 : 2.\nRăspuns:",
+   "intrebare": "Am nevoie de rezultatul pentru 196 : 2.",
+   "raspuns": "196 : 2 = 98.",
+   "cheie": [
+    "98"
+   ],
+   "subiect": "",
+   "numere": [
+    196,
+    2
+   ],
+   "id": "calc5_002919"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Câți lei am în total, dacă am 22 lei în buzunar și 28 lei în portofel?\nRăspuns:",
+   "intrebare": "Câți lei am în total, dacă am 22 lei în buzunar și 28 lei în portofel?",
+   "raspuns": "22 + 28 = 50.",
+   "cheie": [
+    "50"
+   ],
+   "subiect": "",
+   "numere": [
+    22,
+    28
+   ],
+   "id": "calc5_000229"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Kronos, un drum de 315 km se face în 9 zile, la fel în fiecare zi. Câți km pe zi?\nRăspuns:",
+   "intrebare": "Kronos, un drum de 315 km se face în 9 zile, la fel în fiecare zi. Câți km pe zi?",
+   "raspuns": "Rezultatul este 35.",
+   "cheie": [
+    "35"
+   ],
+   "subiect": "",
+   "numere": [
+    315,
+    9
+   ],
+   "id": "calc5_002413"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Te rog, de câte ori se cuprinde 3 în 27?\nRăspuns:",
+   "intrebare": "Te rog, de câte ori se cuprinde 3 în 27?",
+   "raspuns": "27 : 3 = 9.",
+   "cheie": [
+    "9"
+   ],
+   "subiect": "",
+   "numere": [
+    27,
+    3
+   ],
+   "id": "calc5_003181"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Cât îi lipsește lui 1 ca să ajungă la 5?\nRăspuns:",
+   "intrebare": "Cât îi lipsește lui 1 ca să ajungă la 5?",
+   "raspuns": "5 - 1 = 4.",
+   "cheie": [
+    "4"
+   ],
+   "subiect": "",
+   "numere": [
+    5,
+    1
+   ],
+   "id": "calc5_001597"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Calculează, te rog, 19 plus 1.\nRăspuns:",
+   "intrebare": "Calculează, te rog, 19 plus 1.",
+   "raspuns": "20.",
+   "cheie": [
+    "20"
+   ],
+   "subiect": "",
+   "numere": [
+    19,
+    1
+   ],
+   "id": "calc5_000111"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Câți elevi au lipsit, dacă sunt 63 în catalog și au venit 37?\nRăspuns:",
+   "intrebare": "Câți elevi au lipsit, dacă sunt 63 în catalog și au venit 37?",
+   "raspuns": "63 - 37 = 26.",
+   "cheie": [
+    "26"
+   ],
+   "subiect": "",
+   "numere": [
+    63,
+    37
+   ],
+   "id": "calc5_000855"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Calculează, te rog, 1 ori 5.\nRăspuns:",
+   "intrebare": "Calculează, te rog, 1 ori 5.",
+   "raspuns": "1 × 5 = 5.",
+   "cheie": [
+    "5"
+   ],
+   "subiect": "",
+   "numere": [
+    1,
+    5
+   ],
+   "id": "calc5_001993"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Ce rezultat are 19 + 1?\nRăspuns:",
+   "intrebare": "Ce rezultat are 19 + 1?",
+   "raspuns": "20.",
+   "cheie": [
+    "20"
+   ],
+   "subiect": "",
+   "numere": [
+    19,
+    1
+   ],
+   "id": "calc5_000630"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Spune-mi cât face 9 ori 2.\nRăspuns:",
+   "intrebare": "Spune-mi cât face 9 ori 2.",
+   "raspuns": "9 × 2 = 18.",
+   "cheie": [
+    "18"
+   ],
+   "subiect": "",
+   "numere": [
+    9,
+    2
+   ],
+   "id": "calc5_001724"
+  }
+ ],
+ "sha256": {
+  "antrenare": "b1447c8ddeb54f5f0393208350b8d38c1dd3c331683f83df099ec3cb7d1c6f7f",
+  "perechi_chat_s116": "4dcd62be859db275c77fd160dd74b0f0eab590e1ccd05558bfb72e71c77f6a15",
+  "r2": "92bf4ebf1d4e94dc42882b038192d634f04eeb0c540d3f0d2857e769e3e2a270",
+  "examen_chat": "573c3192b9a667aadbdd579642b269b25c9248ddb61e5c81e999cac44dcdf6fc",
+  "examen_calcule": "9f2670321c5f010b0c0efc0d15d067018e82327f69a16c58eba95947aa0d29f0",
+  "examen_formulari": "c55e77e4b755e6b1c0285b551d2959679a93b9442e9345d65b928e8896d2cf45"
+ },
+ "secunde": 2
+}

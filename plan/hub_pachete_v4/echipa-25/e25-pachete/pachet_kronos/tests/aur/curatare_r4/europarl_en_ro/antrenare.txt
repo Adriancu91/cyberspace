@@ -1,0 +1,1419 @@
+EN: eur0 0 house light window house the house
+RO: eur0 0 fereastra casa casa mică ușa cartea drumul
+<|endoftext|>
+EN: eur0 2 small bread green green road river window window road door
+RO: eur0 2 lumina râul mică verde cartea școală pâinea școală casa școala
+<|endoftext|>
+EN: eur0 3 school road road
+RO: eur0 3 mică mică casa pâinea drumul țară ușa fereastra
+<|endoftext|>
+EN: eur0 4 door bread book light light
+RO: eur0 4 mică țară râul râul râul verde mică
+<|endoftext|>
+EN: eur0 5 school green book road bread green the house river
+RO: eur0 5 drumul verde cartea mică mică fereastra verde fereastra cartea drumul casa
+<|endoftext|>
+EN: eur0 6 road school school
+RO: eur0 6 mică
+<|endoftext|>
+EN: eur0 8 window road green the house the school the school book small small
+RO: eur0 8 fereastra mică ușa școală pâinea școală școală
+<|endoftext|>
+EN: eur0 10 book
+RO: eur0 10 fereastra casa casa mică cartea
+<|endoftext|>
+EN: eur0 11 house green light the bread book bread house bread door
+RO: eur0 11 casa râul casa casa casa pâinea lumina țară
+<|endoftext|>
+EN: eur0 12 green light river house door
+RO: eur0 12 ușa pâinea verde fereastra
+<|endoftext|>
+EN: eur0 13 light the green light small light
+RO: eur0 13 verde verde verde pâinea școala ușa cartea casa fereastra drumul școala verde
+<|endoftext|>
+EN: eur0 14 book road road school small school window school bread
+RO: eur0 14 mică țară drumul țară pâinea casa verde lumina râul
+<|endoftext|>
+EN: eur0 15 window book house light the school road small
+RO: eur0 15 ușa școala pâinea școala școală cartea casa ușa
+<|endoftext|>
+EN: eur0 16 school small window green book green river road
+RO: eur0 16 țară mică casa școala fereastra verde mică
+<|endoftext|>
+EN: eur0 18 river green green green river door river light green river door
+RO: eur0 18 râul școala ușa
+<|endoftext|>
+EN: eur0 19 school house river book green house door
+RO: eur0 19 râul școala școală mică țară cartea cartea țară cartea
+<|endoftext|>
+EN: eur0 20 river book light light school bread bread door small the school window
+RO: eur0 20 râul cartea mică drumul
+<|endoftext|>
+EN: eur0 22 river house window school
+RO: eur0 22 ușa drumul ușa
+<|endoftext|>
+EN: eur0 23 window river the house the door house road river
+RO: eur0 23 cartea pâinea mică casa
+<|endoftext|>
+EN: eur0 24 window small light school book road
+RO: eur0 24 pâinea
+<|endoftext|>
+EN: eur0 25 school school door
+RO: eur0 25 fereastra verde pâinea
+<|endoftext|>
+EN: abcd
+RO: abcdefghij
+<|endoftext|>
+EN: eur0 28 green river house school the school river book
+RO: eur0 28 râul lumina cartea fereastra drumul școala lumina ușa cartea fereastra școala
+<|endoftext|>
+EN: eur0 29 school
+RO: eur0 29 școală
+<|endoftext|>
+EN: eur0 30 house house
+RO: eur0 30 fereastra școala școala
+<|endoftext|>
+EN: eur0 32 house small house door door small small school the
+RO: eur0 32 cartea casa fereastra pâinea verde fereastra ușa drumul drumul cartea casa
+<|endoftext|>
+EN: eur0 33 bread the house school window river book window house small
+RO: eur0 33 drumul școală cartea
+<|endoftext|>
+EN: eur0 34 green house river door
+RO: eur0 34 mică fereastra ușa ușa ușa drumul
+<|endoftext|>
+EN: eur0 36 book book school school
+RO: eur0 36 ușa
+<|endoftext|>
+EN: eur0 39 school
+RO: eur0 39 verde mică
+<|endoftext|>
+EN: eur0 42 small bread house the
+RO: eur0 42 lumina casa țară casa
+<|endoftext|>
+EN: eur0 44 door light house small book light door house the
+RO: eur0 44 râul verde
+<|endoftext|>
+EN: eur0 45 the river book river book light window
+RO: eur0 45 ușa școala lumina școală lumina fereastra râul lumina școala râul casa
+<|endoftext|>
+EN: eur0 46 book house school house road school
+RO: eur0 46 râul drumul școala
+<|endoftext|>
+EN: eur0 48 window bread house window house bread the bread road
+RO: eur0 48 fereastra verde fereastra pâinea fereastra râul mică mică școală casa fereastra pâinea
+<|endoftext|>
+EN: eur0 49 window window book school window river school river the door
+RO: eur0 49 ușa cartea mică fereastra drumul ușa mică pâinea
+<|endoftext|>
+EN: eur0 51 light small window
+RO: eur0 51 lumina
+<|endoftext|>
+EN: eur0 52 door river window river bread bread the
+RO: eur0 52 școala școală țară casa verde drumul
+<|endoftext|>
+EN: eur0 53 green green school window light road small
+RO: eur0 53 lumina ușa școala fereastra școala pâinea lumina mică lumina lumina verde
+<|endoftext|>
+EN: eur0 54 green book the
+RO: eur0 54 țară școală mică
+<|endoftext|>
+EN: eur0 55 door book road
+RO: eur0 55 școala lumina
+<|endoftext|>
+EN: eur0 57 house light light small window
+RO: eur0 57 râul cartea casa școala casa casa râul școală drumul verde lumina casa
+<|endoftext|>
+EN: eur0 58 light house school book book bread book road
+RO: eur0 58 casa casa râul ușa drumul verde cartea casa
+<|endoftext|>
+EN: eur0 59 bread book
+RO: eur0 59 mică pâinea drumul
+<|endoftext|>
+EN: eur0 60 house green school green house road green school light small small school
+RO: eur0 60 casa școala cartea lumina ușa fereastra școala școala țară drumul școală
+<|endoftext|>
+EN: eur0 62 green school window book school window
+RO: eur0 62 școala verde casa casa lumina
+<|endoftext|>
+EN: eur0 63 house small light small house green book green road river
+RO: eur0 63 drumul mică drumul fereastra fereastra ușa țară cartea
+<|endoftext|>
+EN: eur0 64 green window door green small bread light house river bread book
+RO: eur0 64 școala mică școală mică cartea râul casa râul pâinea ușa casa
+<|endoftext|>
+EN: eur0 66 light bread school light small green school
+RO: eur0 66 drumul casa casa mică verde mică pâinea drumul pâinea
+<|endoftext|>
+EN: eur0 67 small door house river door light house bread house river road school
+RO: eur0 67 casa fereastra cartea drumul cartea lumina ușa mică cartea școală fereastra
+<|endoftext|>
+EN: eur0 68 door book green the small light river house book window
+RO: eur0 68 școala școala râul pâinea cartea țară cartea ușa școală verde școală verde
+<|endoftext|>
+EN: eur0 69 light door green school light green small house green small green book
+RO: eur0 69 ușa verde mică râul
+<|endoftext|>
+EN: eur0 70 light light light book green small light house bread the door bread
+RO: eur0 70 țară mică fereastra pâinea cartea fereastra cartea verde casa mică lumina drumul
+<|endoftext|>
+EN: eur0 72 the river green school river school small light small house river
+RO: eur0 72 școala cartea țară mică cartea școală cartea drumul
+<|endoftext|>
+EN: eur0 73 river green window bread house book light
+RO: eur0 73 țară verde mică lumina râul pâinea fereastra ușa lumina cartea drumul drumul
+<|endoftext|>
+EN: eur0 74 bread book house school the window
+RO: eur0 74 casa școala râul mică
+<|endoftext|>
+EN: eur0 75 bread road house road
+RO: eur0 75 ușa ușa fereastra școala
+<|endoftext|>
+EN: eur0 76 light the window the
+RO: eur0 76 școala drumul țară școală lumina cartea
+<|endoftext|>
+EN: windows line
+RO: rand windows
+<|endoftext|>
+EN: eur0 77 door road
+RO: eur0 77 cartea școala cartea pâinea pâinea drumul ușa
+<|endoftext|>
+EN: eur0 78 book book window light bread school small river small window
+RO: eur0 78 verde țară școală școala râul cartea râul pâinea
+<|endoftext|>
+EN: eur0 79 green the river
+RO: eur0 79 râul pâinea mică țară
+<|endoftext|>
+EN: eur0 80 the bread bread school river
+RO: eur0 80 ușa fereastra
+<|endoftext|>
+EN: eur0 81 the the window school green river house river light river river bread
+RO: eur0 81 școala fereastra drumul pâinea fereastra pâinea drumul râul drumul cartea verde
+<|endoftext|>
+EN: eur0 82 bread light bread school the
+RO: eur0 82 ușa școala verde
+<|endoftext|>
+EN: eur0 83 school school window door the
+RO: eur0 83 pâinea râul râul ușa țară
+<|endoftext|>
+EN: eur0 84 road light school
+RO: eur0 84 țară ușa țară școala fereastra școală lumina casa
+<|endoftext|>
+EN: eur0 85 house green green bread
+RO: eur0 85 ușa casa fereastra cartea casa lumina
+<|endoftext|>
+EN: eur0 86 school the road book light school light light house road school
+RO: eur0 86 fereastra țară fereastra drumul
+<|endoftext|>
+EN: has  inside
+RO: are despartitor  in el
+<|endoftext|>
+EN: eur0 87 the window window light book
+RO: eur0 87 țară
+<|endoftext|>
+EN: eur0 88 river river
+RO: eur0 88 școala casa verde lumina râul râul pâinea
+<|endoftext|>
+EN: eur0 89 window school the house house
+RO: eur0 89 râul școala țară râul
+<|endoftext|>
+EN: eur0 90 green road house river
+RO: eur0 90 pâinea școală școala râul mică școala fereastra fereastra
+<|endoftext|>
+EN: eur0 91 bread school the bread light green the
+RO: eur0 91 țară ușa cartea drumul ușa verde școală
+<|endoftext|>
+EN: eur0 92 window river
+RO: eur0 92 mică
+<|endoftext|>
+EN: eur0 93 door book school door river
+RO: eur0 93 verde verde casa școală cartea ușa lumina pâinea mică mică școala pâinea
+<|endoftext|>
+EN: eur0 94 road door small book small river book bread school small green book
+RO: eur0 94 cartea școală țară școală școala lumina pâinea pâinea
+<|endoftext|>
+EN: eur0 95 road house window door bread road bread house book door bread
+RO: eur0 95 școală fereastra cartea
+<|endoftext|>
+EN: eur0 96 road school
+RO: eur0 96 școală țară verde mică
+<|endoftext|>
+EN: cedilla
+RO: sedile ș ț Ș Ț
+<|endoftext|>
+EN: eur0 97 book small river book green small the house light window
+RO: eur0 97 drumul ușa școala drumul drumul pâinea drumul râul țară verde pâinea lumina
+<|endoftext|>
+EN: eur0 98 green bread road house road green window window small
+RO: eur0 98 drumul școală drumul cartea țară țară fereastra mică pâinea râul
+<|endoftext|>
+EN: eur0 99 house light green school the window the the
+RO: eur0 99 râul verde școală casa mică școala râul râul casa drumul școala verde
+<|endoftext|>
+EN: eur0 101 green bread bread small road bread green river
+RO: eur0 101 cartea mică
+<|endoftext|>
+EN: eur0 103 river small bread small book house road
+RO: eur0 103 țară cartea ușa școală pâinea fereastra lumina casa râul ușa drumul școală
+<|endoftext|>
+EN: eur0 104 window road green school book road school green book
+RO: eur0 104 fereastra țară
+<|endoftext|>
+EN: eur0 105 road bread door small river road the light green door
+RO: eur0 105 verde școala mică verde cartea
+<|endoftext|>
+EN: eur0 106 door light small bread house road bread small road
+RO: eur0 106 cartea fereastra casa
+<|endoftext|>
+EN: tab	and  spaces
+RO: taburi si  spatii
+<|endoftext|>
+EN: eur0 107 house road road river book
+RO: eur0 107 țară fereastra fereastra
+<|endoftext|>
+EN: eur0 109 window book
+RO: eur0 109 mică râul râul râul râul țară râul școala
+<|endoftext|>
+EN: eur0 110 window school green
+RO: eur0 110 pâinea ușa școala mică țară fereastra fereastra râul râul cartea
+<|endoftext|>
+EN: eur0 111 small window the house house book river bread
+RO: eur0 111 țară pâinea drumul ușa școală drumul drumul cartea școala râul drumul ușa
+<|endoftext|>
+EN: eur0 112 small light bread light road school school school school school
+RO: eur0 112 cartea drumul drumul cartea râul mică
+<|endoftext|>
+EN: eur0 113 door light book light green road school light
+RO: eur0 113 școală țară casa țară ușa țară
+<|endoftext|>
+EN: eur0 114 house the door door bread green
+RO: eur0 114 verde casa cartea verde ușa școală drumul verde râul lumina
+<|endoftext|>
+EN: eur0 115 window the school window window
+RO: eur0 115 fereastra mică cartea mică
+<|endoftext|>
+EN: eur0 116 road bread window the window
+RO: eur0 116 mică țară școala cartea
+<|endoftext|>
+EN: duplicate pair
+RO: pereche dubla
+<|endoftext|>
+EN: eur0 118 house school river door small window
+RO: eur0 118 casa cartea ușa mică verde școală casa fereastra cartea casa
+<|endoftext|>
+EN: eur0 119 green school river small door the road door door river
+RO: eur0 119 școala cartea țară cartea școala lumina școala școala drumul cartea verde fereastra
+<|endoftext|>
+EN: eur0 120 bread road the river the
+RO: eur0 120 mică școală pâinea școala cartea mică mică drumul cartea drumul școala
+<|endoftext|>
+EN: eur0 121 road small bread window river
+RO: eur0 121 mică cartea
+<|endoftext|>
+EN: eur0 122 small school green school house
+RO: eur0 122 țară lumina lumina țară școala școală mică mică râul casa
+<|endoftext|>
+EN: eur0 123 light school green window house river house road
+RO: eur0 123 casa școala pâinea școală drumul verde cartea cartea
+<|endoftext|>
+EN: eur0 124 book window the
+RO: eur0 124 fereastra drumul lumina drumul școala
+<|endoftext|>
+EN: eur0 125 green bread small book school small green green light
+RO: eur0 125 drumul casa pâinea casa
+<|endoftext|>
+EN: eur0 126 green small road house school small green light the school green
+RO: eur0 126 casa drumul lumina drumul râul mică casa ușa cartea mică cartea
+<|endoftext|>
+EN: eur0 127 river book river light the house house window house book river
+RO: eur0 127 mică mică verde țară țară pâinea
+<|endoftext|>
+EN: eur0 128 light window green green river window river small light road house
+RO: eur0 128 lumina verde râul cartea cartea școala școala pâinea drumul școală ușa
+<|endoftext|>
+EN: eur0 129 door window light door school small bread the small
+RO: eur0 129 ușa lumina
+<|endoftext|>
+EN: eur0 130 green window bread river bread bread
+RO: eur0 130 râul drumul fereastra casa școală fereastra țară fereastra lumina
+<|endoftext|>
+EN: eur0 131 green road small road road river door green book house
+RO: eur0 131 mică mică cartea drumul drumul
+<|endoftext|>
+EN: eur0 132 bread small house small road bread small small light small bread river
+RO: eur0 132 școala drumul pâinea drumul școală drumul râul cartea drumul
+<|endoftext|>
+EN: eur0 133 small window window road
+RO: eur0 133 verde școală verde fereastra
+<|endoftext|>
+EN: eur0 135 window light window window the green bread
+RO: eur0 135 fereastra școala verde mică țară
+<|endoftext|>
+EN: eur0 136 bread green road small bread river the small
+RO: eur0 136 lumina casa lumina lumina ușa drumul drumul școală fereastra mică cartea
+<|endoftext|>
+EN: eur0 137 light school green school green door
+RO: eur0 137 cartea
+<|endoftext|>
+EN: eur0 139 light book book river window school
+RO: eur0 139 ușa casa școala lumina lumina ușa mică cartea
+<|endoftext|>
+EN: eur0 140 light green house house small door the the house bread
+RO: eur0 140 ușa lumina râul verde mică ușa țară țară verde școală
+<|endoftext|>
+EN: eur0 141 green bread green bread
+RO: eur0 141 mică mică fereastra râul cartea
+<|endoftext|>
+EN: eur0 143 window river door road green
+RO: eur0 143 lumina fereastra drumul cartea casa casa lumina școală verde școala
+<|endoftext|>
+EN: eur0 144 window light door door light river window bread house window road
+RO: eur0 144 fereastra casa școala școala
+<|endoftext|>
+EN: eur0 146 small
+RO: eur0 146 lumina
+<|endoftext|>
+EN: eur0 148 book school the the
+RO: eur0 148 școală școala fereastra
+<|endoftext|>
+EN: eur0 149 door
+RO: eur0 149 verde fereastra ușa școala
+<|endoftext|>
+EN: eur0 150 school the house river door bread light
+RO: eur0 150 școală țară râul ușa școală râul țară școala mică lumina
+<|endoftext|>
+EN: eur0 151 window bread bread
+RO: eur0 151 ușa
+<|endoftext|>
+EN: eur0 153 small window house window school river door river house bread
+RO: eur0 153 mică țară școala mică fereastra verde școala
+<|endoftext|>
+EN: eur0 154 school school window
+RO: eur0 154 fereastra fereastra țară râul lumina verde țară ușa ușa verde
+<|endoftext|>
+EN: eur0 156 river the book
+RO: eur0 156 ușa lumina verde
+<|endoftext|>
+EN: eur0 157 window road bread school door green house road light bread school book
+RO: eur0 157 fereastra mică drumul mică casa mică
+<|endoftext|>
+EN: eur0 158 window house green green door river green bread
+RO: eur0 158 râul râul
+<|endoftext|>
+EN: eur0 159 the small book house the
+RO: eur0 159 ușa școală verde fereastra casa țară râul râul râul verde țară
+<|endoftext|>
+EN: eur0 161 light light river light small small small light window river
+RO: eur0 161 fereastra țară verde verde școală fereastra pâinea drumul cartea
+<|endoftext|>
+EN: eur0 162 the house
+RO: eur0 162 școală verde țară mică casa verde
+<|endoftext|>
+EN: eur0 163 light window
+RO: eur0 163 cartea casa ușa verde ușa drumul țară pâinea pâinea școală
+<|endoftext|>
+EN: eur0 164 road small small
+RO: eur0 164 râul casa drumul verde țară râul
+<|endoftext|>
+EN: eur0 165 door river green bread school light window light book book the river
+RO: eur0 165 verde școala casa pâinea râul pâinea școala verde
+<|endoftext|>
+EN: eur0 166 school small bread small door light
+RO: eur0 166 școala
+<|endoftext|>
+EN: eur0 168 window the house light road light bread small green road house
+RO: eur0 168 fereastra școala râul școală ușa școala fereastra casa verde drumul râul școala
+<|endoftext|>
+EN: eur0 169 green book road bread house bread green bread window road house house
+RO: eur0 169 țară casa verde râul școala râul școala mică școală pâinea verde cartea
+<|endoftext|>
+EN: eur0 171 door road the road green house
+RO: eur0 171 țară pâinea cartea țară fereastra casa drumul mică lumina mică fereastra
+<|endoftext|>
+EN: eur0 172 green book river door bread book door light
+RO: eur0 172 casa pâinea ușa râul ușa cartea
+<|endoftext|>
+EN: eur0 173 river the book bread house door small light
+RO: eur0 173 verde școală pâinea râul casa fereastra țară pâinea pâinea râul ușa
+<|endoftext|>
+EN: eur0 174 school river book green door door door road house river the
+RO: eur0 174 lumina verde școală râul fereastra țară cartea ușa
+<|endoftext|>
+EN: eur0 175 house bread door green light river
+RO: eur0 175 școală cartea cartea lumina țară drumul țară
+<|endoftext|>
+EN: eur0 177 the river
+RO: eur0 177 lumina ușa verde
+<|endoftext|>
+EN: eur0 178 book window window book river road light light bread
+RO: eur0 178 verde fereastra lumina pâinea casa râul râul școală pâinea drumul verde ușa
+<|endoftext|>
+EN: eur0 179 road the small door book the
+RO: eur0 179 râul ușa lumina ușa râul fereastra râul casa casa casa
+<|endoftext|>
+EN: eur0 180 window light small window door book green river
+RO: eur0 180 țară cartea mică verde drumul fereastra râul râul cartea
+<|endoftext|>
+EN: eur0 181 book bread book river the river light book school light small green
+RO: eur0 181 școala școală verde cartea râul școală pâinea ușa
+<|endoftext|>
+EN: eur0 182 book window bread window light green
+RO: eur0 182 școala râul râul casa țară ușa
+<|endoftext|>
+EN: eur0 183 book school small the green door road
+RO: eur0 183 verde țară mică drumul școala școală pâinea
+<|endoftext|>
+EN: eur0 185 book light road door
+RO: eur0 185 casa pâinea drumul râul lumina pâinea verde școală drumul drumul fereastra cartea
+<|endoftext|>
+EN: eur0 186 bread door school door window green green
+RO: eur0 186 școala râul cartea fereastra școală ușa
+<|endoftext|>
+EN: eur0 187 river house
+RO: eur0 187 școala școală
+<|endoftext|>
+EN: eur0 188 school bread book green the book road house
+RO: eur0 188 școală lumina fereastra ușa ușa ușa țară verde casa pâinea școală ușa
+<|endoftext|>
+EN: eur0 189 road house bread window green bread window bread green light green
+RO: eur0 189 fereastra școala pâinea ușa
+<|endoftext|>
+EN: eur0 190 house bread bread book
+RO: eur0 190 verde
+<|endoftext|>
+EN: eur0 191 road school bread
+RO: eur0 191 cartea verde ușa țară mică
+<|endoftext|>
+EN: eur0 192 light light house river light house door road the green green
+RO: eur0 192 casa școala râul școală verde
+<|endoftext|>
+EN: eur0 193 door road book small green house door school
+RO: eur0 193 țară fereastra ușa lumina
+<|endoftext|>
+EN: eur0 194 bread school house bread
+RO: eur0 194 verde școala râul râul casa
+<|endoftext|>
+EN: eur0 195 door light green door the school house school house house river house
+RO: eur0 195 verde fereastra drumul școala
+<|endoftext|>
+EN: eur0 196 green road window road school light school
+RO: eur0 196 pâinea fereastra râul mică ușa mică casa ușa casa
+<|endoftext|>
+EN: eur0 199 school road road road river river book
+RO: eur0 199 râul mică cartea școală țară casa mică ușa fereastra
+<|endoftext|>
+EN: eur0 201 bread small house road bread river
+RO: eur0 201 fereastra fereastra țară cartea țară verde
+<|endoftext|>
+EN: eur0 202 school school the door green
+RO: eur0 202 râul drumul pâinea pâinea țară fereastra ușa
+<|endoftext|>
+EN: eur0 204 bread window green door bread school small small the
+RO: eur0 204 mică râul școală mică școala școala
+<|endoftext|>
+EN: eur0 205 house bread
+RO: eur0 205 casa râul verde
+<|endoftext|>
+EN: eur0 206 bread road school door bread the green
+RO: eur0 206 râul mică râul mică verde fereastra râul
+<|endoftext|>
+EN: eur0 208 small window green road green river
+RO: eur0 208 școală verde
+<|endoftext|>
+EN: eur0 209 bread road house the road bread light the school school green
+RO: eur0 209 fereastra școala râul mică drumul fereastra ușa drumul țară ușa
+<|endoftext|>
+EN: eur0 210 small book road
+RO: eur0 210 școală râul
+<|endoftext|>
+EN: eur0 211 window door river river small window green
+RO: eur0 211 râul școala fereastra școala școală drumul
+<|endoftext|>
+EN: eur0 212 bread window small road
+RO: eur0 212 fereastra pâinea școala școală
+<|endoftext|>
+EN: eur0 213 book green light
+RO: eur0 213 țară ușa mică școala ușa pâinea școala ușa
+<|endoftext|>
+EN: eur0 214 bread door light window river school bread road small book road
+RO: eur0 214 țară școala cartea țară mică verde pâinea ușa
+<|endoftext|>
+EN: eur0 216 door bread river bread
+RO: eur0 216 râul ușa casa școală fereastra țară
+<|endoftext|>
+EN: eur0 217 green window light road green school
+RO: eur0 217 ușa cartea mică pâinea școală lumina țară
+<|endoftext|>
+EN: eur0 218 light book bread river door school light bread door
+RO: eur0 218 râul casa verde râul pâinea drumul cartea
+<|endoftext|>
+EN: eur0 219 green book road small door window window road small river the
+RO: eur0 219 drumul pâinea școala pâinea pâinea țară mică drumul verde cartea ușa
+<|endoftext|>
+EN: eur0 220 river river light bread window
+RO: eur0 220 mică mică pâinea fereastra râul drumul lumina mică școală
+<|endoftext|>
+EN: eur0 221 light window
+RO: eur0 221 pâinea țară țară fereastra cartea ușa
+<|endoftext|>
+EN: eur0 223 house road the small bread window green green river school road
+RO: eur0 223 școala lumina
+<|endoftext|>
+EN: eur0 224 river door bread small river
+RO: eur0 224 verde pâinea țară râul ușa cartea drumul școala râul drumul pâinea cartea
+<|endoftext|>
+EN: eur0 225 school window door school the
+RO: eur0 225 școala verde mică lumina pâinea școala școala fereastra casa casa verde cartea
+<|endoftext|>
+EN: eur0 226 the road door the book road small house small house the light
+RO: eur0 226 verde țară casa
+<|endoftext|>
+EN: eur0 227 book light river green window river small door book book light
+RO: eur0 227 casa casa lumina
+<|endoftext|>
+EN: eur0 228 door book light door light
+RO: eur0 228 verde ușa casa drumul drumul casa casa râul
+<|endoftext|>
+EN: eur0 230 light book school green small light river school book river small
+RO: eur0 230 fereastra râul lumina
+<|endoftext|>
+EN: eur0 231 small school the house
+RO: eur0 231 verde fereastra lumina
+<|endoftext|>
+EN: eur0 232 book river door house house door road the road
+RO: eur0 232 țară râul cartea ușa școală râul
+<|endoftext|>
+EN: eur0 233 bread small door light the house house school window
+RO: eur0 233 pâinea școală cartea
+<|endoftext|>
+EN: eur0 234 small river window house river small river bread house light window
+RO: eur0 234 ușa cartea școală ușa
+<|endoftext|>
+EN: eur0 236 river green green light book light bread
+RO: eur0 236 ușa drumul verde mică pâinea drumul lumina școală cartea
+<|endoftext|>
+EN: eur0 237 school bread green river school house school house school
+RO: eur0 237 râul drumul școală țară râul drumul mică pâinea râul școală
+<|endoftext|>
+EN: eur0 240 road door
+RO: eur0 240 casa fereastra fereastra țară școală țară
+<|endoftext|>
+EN: eur0 241 door light the small window green road book light
+RO: eur0 241 țară ușa ușa ușa
+<|endoftext|>
+EN: eur0 242 book door bread school door river light the river green
+RO: eur0 242 fereastra drumul fereastra școala verde fereastra
+<|endoftext|>
+EN: eur0 243 small window
+RO: eur0 243 drumul pâinea drumul
+<|endoftext|>
+EN: eur0 245 window bread the green green book
+RO: eur0 245 fereastra cartea școală verde lumina casa țară fereastra casa ușa pâinea pâinea
+<|endoftext|>
+EN: eur0 247 light the river bread school river house bread green small
+RO: eur0 247 verde verde râul casa verde școală pâinea țară lumina școala
+<|endoftext|>
+EN: eur0 248 bread
+RO: eur0 248 școala verde cartea
+<|endoftext|>
+EN: eur0 249 green bread book door light book door river window
+RO: eur0 249 mică școala școala mică
+<|endoftext|>
+EN: eur0 250 light green book road bread house river small small light the school
+RO: eur0 250 cartea pâinea fereastra drumul școală fereastra fereastra fereastra casa
+<|endoftext|>
+EN: eur0 251 small the road window light road window school bread
+RO: eur0 251 verde pâinea verde mică
+<|endoftext|>
+EN: eur0 252 window window book river window
+RO: eur0 252 râul cartea țară ușa ușa casa țară fereastra țară mică casa
+<|endoftext|>
+EN: eur0 253 house river
+RO: eur0 253 verde verde școală țară ușa râul lumina casa țară
+<|endoftext|>
+EN: eur0 255 light school bread road
+RO: eur0 255 școala școală țară râul ușa țară ușa drumul pâinea țară verde râul
+<|endoftext|>
+EN: eur0 256 green door book school the light
+RO: eur0 256 școală pâinea verde fereastra școala țară râul
+<|endoftext|>
+EN: eur0 257 the road window the the
+RO: eur0 257 țară pâinea râul țară ușa
+<|endoftext|>
+EN: eur0 258 book window window the light
+RO: eur0 258 verde râul cartea drumul pâinea
+<|endoftext|>
+EN: eur0 259 light the small house light house book house
+RO: eur0 259 școala cartea școală verde ușa mică fereastra cartea școală lumina
+<|endoftext|>
+EN: eur0 260 small book the window light road book light
+RO: eur0 260 drumul cartea fereastra râul râul mică ușa țară
+<|endoftext|>
+EN: eur0 261 school window school road river bread window small
+RO: eur0 261 casa școala ușa mică casa
+<|endoftext|>
+EN: eur0 262 small road road book small the book
+RO: eur0 262 cartea pâinea școală țară mică țară școala școala lumina cartea mică
+<|endoftext|>
+EN: eur0 263 door the house window door small door
+RO: eur0 263 pâinea drumul țară
+<|endoftext|>
+EN: eur0 264 window school road light house book road green window school school
+RO: eur0 264 fereastra cartea verde fereastra
+<|endoftext|>
+EN: eur0 265 small house small river river door school
+RO: eur0 265 școală lumina râul fereastra fereastra țară cartea școală fereastra mică mică mică
+<|endoftext|>
+EN: eur0 266 road river window window school school door
+RO: eur0 266 țară verde lumina mică râul mică
+<|endoftext|>
+EN: eur0 267 door window the river bread
+RO: eur0 267 școala fereastra râul lumina drumul pâinea
+<|endoftext|>
+EN: eur0 268 house door
+RO: eur0 268 ușa pâinea țară lumina verde
+<|endoftext|>
+EN: eur0 269 bread green the river the book window small door book window
+RO: eur0 269 fereastra râul
+<|endoftext|>
+EN: eur0 270 bread house window road small
+RO: eur0 270 pâinea cartea școală țară casa râul ușa școală cartea lumina casa cartea
+<|endoftext|>
+EN: eur0 271 river house green door the window house road green green book window
+RO: eur0 271 fereastra pâinea râul școala școala școală școală râul drumul mică
+<|endoftext|>
+EN: eur0 272 road bread light school house road the window door school
+RO: eur0 272 școala râul verde școală râul mică școala pâinea verde pâinea drumul verde
+<|endoftext|>
+EN: eur0 273 house light light window window book book door the
+RO: eur0 273 drumul școala verde fereastra pâinea ușa mică ușa școala
+<|endoftext|>
+EN: eur0 274 light book small school river house light book the
+RO: eur0 274 pâinea școala fereastra ușa drumul mică pâinea pâinea
+<|endoftext|>
+EN: eur0 275 door door door the bread door house
+RO: eur0 275 verde casa ușa casa
+<|endoftext|>
+EN: eur0 276 book school door the light small bread river river
+RO: eur0 276 cartea pâinea
+<|endoftext|>
+EN: eur0 277 bread small road school small
+RO: eur0 277 ușa țară cartea ușa școală școală
+<|endoftext|>
+EN: eur0 278 road window book bread road river
+RO: eur0 278 școala mică lumina casa școala fereastra fereastra râul mică ușa țară verde
+<|endoftext|>
+EN: eur0 279 door light book door house window the house small book small
+RO: eur0 279 lumina mică școală ușa țară pâinea
+<|endoftext|>
+EN: eur0 281 the school house the the window book light river green window book
+RO: eur0 281 mică pâinea verde drumul casa cartea râul casa
+<|endoftext|>
+EN: eur0 282 road book river book door
+RO: eur0 282 pâinea verde pâinea ușa școala fereastra școala verde școala mică casa drumul
+<|endoftext|>
+EN: eur0 283 light road book small bread road book book door
+RO: eur0 283 mică mică casa casa pâinea cartea pâinea fereastra
+<|endoftext|>
+EN: eur0 284 river house house
+RO: eur0 284 râul drumul cartea lumina școala fereastra ușa râul
+<|endoftext|>
+EN: eur0 286 door house road light light bread
+RO: eur0 286 școala ușa drumul mică casa școala pâinea școala drumul școală verde drumul
+<|endoftext|>
+EN: eur0 287 bread green small book river
+RO: eur0 287 școală școala cartea verde verde lumina
+<|endoftext|>
+EN: eur0 288 green bread book house book bread river book school green house
+RO: eur0 288 mică drumul țară școala școala verde școală râul pâinea ușa
+<|endoftext|>
+EN: eur0 289 school green the book door window the road
+RO: eur0 289 școală verde
+<|endoftext|>
+EN: eur0 290 book road book school light door bread road
+RO: eur0 290 lumina râul drumul țară mică țară verde țară pâinea drumul drumul școală
+<|endoftext|>
+EN: eur0 292 road small small river the road bread road bread
+RO: eur0 292 pâinea mică drumul cartea verde ușa casa casa lumina
+<|endoftext|>
+EN: eur0 293 door small bread
+RO: eur0 293 râul pâinea pâinea drumul pâinea verde lumina mică ușa lumina țară
+<|endoftext|>
+EN: eur0 294 light small road book river green road road bread school house
+RO: eur0 294 ușa lumina lumina râul mică verde
+<|endoftext|>
+EN: eur0 296 door house light book bread green river green road
+RO: eur0 296 fereastra ușa mică lumina lumina lumina pâinea
+<|endoftext|>
+EN: eur0 298 green small small door house river river
+RO: eur0 298 mică fereastra școala lumina școală
+<|endoftext|>
+EN: eur0 299 book
+RO: eur0 299 școala drumul școală
+<|endoftext|>
+EN: eur0 301 bread bread book book book road light green window small small
+RO: eur0 301 lumina școala țară râul mică școala școală lumina casa mică
+<|endoftext|>
+EN: eur0 302 window road green the
+RO: eur0 302 fereastra școala fereastra școală verde drumul mică
+<|endoftext|>
+EN: eur0 303 book river the road light
+RO: eur0 303 verde casa țară pâinea școală
+<|endoftext|>
+EN: eur0 304 small house door the door window light the green small book
+RO: eur0 304 ușa lumina mică lumina
+<|endoftext|>
+EN: eur0 305 road river the small river house light river door
+RO: eur0 305 casa școală casa țară țară
+<|endoftext|>
+EN: eur0 307 window bread green house the light door road door
+RO: eur0 307 școala ușa fereastra lumina râul drumul râul pâinea
+<|endoftext|>
+EN: eur0 309 road house school
+RO: eur0 309 drumul drumul țară râul ușa pâinea verde râul școală râul râul
+<|endoftext|>
+EN: eur0 310 river road the small river book light bread
+RO: eur0 310 lumina cartea pâinea
+<|endoftext|>
+EN: eur0 311 window school the
+RO: eur0 311 pâinea drumul țară casa cartea lumina școală
+<|endoftext|>
+EN: eur0 312 school small the book school window the house window green small house
+RO: eur0 312 fereastra casa râul mică școală verde lumina casa școala lumina ușa
+<|endoftext|>
+EN: eur0 313 road the book
+RO: eur0 313 râul pâinea școala drumul mică cartea ușa țară școala verde
+<|endoftext|>
+EN: eur0 314 green window
+RO: eur0 314 școală drumul fereastra lumina mică
+<|endoftext|>
+EN: eur0 315 book book window the small book small small
+RO: eur0 315 ușa pâinea verde ușa școala ușa râul
+<|endoftext|>
+EN: eur0 316 house school green river river door light green bread small small the
+RO: eur0 316 țară cartea mică școala pâinea mică verde pâinea verde școala pâinea
+<|endoftext|>
+EN: eur0 318 green school the school window house school bread river small
+RO: eur0 318 țară lumina școala școala râul mică mică
+<|endoftext|>
+EN: eur0 319 door window school
+RO: eur0 319 școala fereastra ușa mică ușa mică mică
+<|endoftext|>
+EN: eur0 320 small door the small road bread the
+RO: eur0 320 râul verde cartea casa pâinea lumina fereastra școala râul râul școala drumul
+<|endoftext|>
+EN: eur0 321 school river window road green book the bread green
+RO: eur0 321 cartea fereastra țară ușa râul pâinea școală casa cartea țară
+<|endoftext|>
+EN: eur0 322 road door green river river the green road house window the small
+RO: eur0 322 râul casa cartea
+<|endoftext|>
+EN: eur0 324 bread house small book bread window house
+RO: eur0 324 drumul drumul drumul
+<|endoftext|>
+EN: eur0 325 river house school light light door light school
+RO: eur0 325 casa lumina ușa școala școala școală mică școala
+<|endoftext|>
+EN: eur0 326 river window window green the door
+RO: eur0 326 pâinea mică
+<|endoftext|>
+EN: eur0 327 green school bread road door the river small road river book
+RO: eur0 327 mică ușa școala țară cartea cartea lumina cartea țară țară casa școala
+<|endoftext|>
+EN: eur0 329 green house road house door
+RO: eur0 329 școală ușa casa ușa lumina școala ușa drumul drumul școala lumina mică
+<|endoftext|>
+EN: eur0 330 river
+RO: eur0 330 drumul școala pâinea drumul râul râul
+<|endoftext|>
+EN: eur0 331 school window
+RO: eur0 331 cartea drumul casa școală verde
+<|endoftext|>
+EN: eur0 332 small small small river green door green house school river book road
+RO: eur0 332 mică drumul lumina lumina pâinea școala drumul râul
+<|endoftext|>
+EN: eur0 333 window green bread small book river small small the river
+RO: eur0 333 ușa drumul casa pâinea râul mică drumul drumul școală
+<|endoftext|>
+EN: eur0 334 door small bread
+RO: eur0 334 pâinea țară țară casa cartea cartea
+<|endoftext|>
+EN: eur0 335 house small small bread school window the door light book road
+RO: eur0 335 casa drumul școală drumul
+<|endoftext|>
+EN: eur0 337 bread bread
+RO: eur0 337 drumul
+<|endoftext|>
+EN: eur0 338 school window
+RO: eur0 338 școala ușa pâinea verde mică
+<|endoftext|>
+EN: eur0 339 river river house small bread light book
+RO: eur0 339 lumina cartea țară pâinea lumina școala râul ușa
+<|endoftext|>
+EN: eur0 340 door light road school green road door door river green house school
+RO: eur0 340 ușa lumina țară pâinea râul mică mică drumul verde cartea școală
+<|endoftext|>
+EN: eur0 341 door the small door small
+RO: eur0 341 pâinea fereastra
+<|endoftext|>
+EN: eur0 342 small road
+RO: eur0 342 casa verde ușa
+<|endoftext|>
+EN: eur0 344 book bread house green bread book window book small road
+RO: eur0 344 țară țară ușa fereastra ușa cartea cartea fereastra fereastra școală
+<|endoftext|>
+EN: eur0 345 road small road small river house
+RO: eur0 345 lumina
+<|endoftext|>
+EN: eur0 346 bread book the the window small small school small book
+RO: eur0 346 fereastra școală mică cartea mică țară râul ușa casa
+<|endoftext|>
+EN: eur0 347 door small green small book school light the window door river bread
+RO: eur0 347 casa casa lumina
+<|endoftext|>
+EN: eur0 348 light river the river door window the bread door
+RO: eur0 348 mică casa
+<|endoftext|>
+EN: eur0 349 house river river green bread school green the school door
+RO: eur0 349 școală cartea casa râul casa cartea ușa ușa fereastra școala
+<|endoftext|>
+EN: eur0 350 small road bread light book river window light book door
+RO: eur0 350 școala mică mică
+<|endoftext|>
+EN: eur0 351 small road
+RO: eur0 351 râul casa țară verde mică pâinea ușa școala ușa
+<|endoftext|>
+EN: eur0 352 green door light school the
+RO: eur0 352 ușa țară școala țară mică ușa mică școala ușa drumul pâinea verde
+<|endoftext|>
+EN: eur0 353 green book house green bread school river book green school
+RO: eur0 353 lumina mică mică școala ușa lumina ușa școală școală mică ușa
+<|endoftext|>
+EN: eur0 354 bread school window window door house small bread
+RO: eur0 354 ușa fereastra țară cartea
+<|endoftext|>
+EN: eur0 355 book green green school
+RO: eur0 355 verde pâinea râul țară țară lumina
+<|endoftext|>
+EN: eur0 356 light road book the road the house school window the book
+RO: eur0 356 drumul lumina mică ușa cartea fereastra școala
+<|endoftext|>
+EN: eur0 357 river the
+RO: eur0 357 școală
+<|endoftext|>
+EN: eur0 358 small small window book the house
+RO: eur0 358 casa pâinea mică pâinea
+<|endoftext|>
+EN: eur0 360 the bread river door
+RO: eur0 360 drumul lumina
+<|endoftext|>
+EN: eur0 361 door bread window road light school bread small small bread river
+RO: eur0 361 țară verde lumina școală pâinea casa țară lumina drumul școală
+<|endoftext|>
+EN: eur0 362 door school window the door the the river window house light
+RO: eur0 362 mică râul pâinea ușa pâinea mică școală
+<|endoftext|>
+EN: eur0 363 the house river house light small bread house river window light school
+RO: eur0 363 verde casa țară școală lumina școală țară cartea lumina cartea cartea casa
+<|endoftext|>
+EN: eur0 364 book light light book door road door bread door school small
+RO: eur0 364 lumina râul fereastra țară cartea ușa țară mică
+<|endoftext|>
+EN: eur0 365 green house bread light river door house house the
+RO: eur0 365 cartea mică fereastra lumina casa fereastra casa școală fereastra pâinea cartea
+<|endoftext|>
+EN: eur0 366 door house window door road
+RO: eur0 366 casa școala
+<|endoftext|>
+EN: eur0 367 the house door book light light book window
+RO: eur0 367 țară râul cartea verde mică școală fereastra casa ușa școala râul râul
+<|endoftext|>
+EN: eur0 368 bread book window light window house window
+RO: eur0 368 școala verde fereastra lumina mică verde casa cartea cartea școală
+<|endoftext|>
+EN: eur0 369 green small green school door book light green house house
+RO: eur0 369 școală țară drumul mică cartea fereastra casa școala pâinea casa țară
+<|endoftext|>
+EN: eur0 370 green the green the school window house window river the
+RO: eur0 370 școala drumul cartea țară țară mică râul casa
+<|endoftext|>
+EN: eur0 371 green door green house window
+RO: eur0 371 țară mică drumul școala casa verde fereastra mică școala școală lumina
+<|endoftext|>
+EN: eur0 372 road small light small house bread river
+RO: eur0 372 drumul râul ușa verde
+<|endoftext|>
+EN: eur0 373 small bread door road road road the green door door road green
+RO: eur0 373 drumul pâinea fereastra casa fereastra verde cartea casa
+<|endoftext|>
+EN: eur0 374 light green light road window school book river light
+RO: eur0 374 casa mică drumul pâinea țară cartea verde mică râul
+<|endoftext|>
+EN: eur0 375 green school book
+RO: eur0 375 pâinea verde casa țară școala ușa școală lumina lumina țară
+<|endoftext|>
+EN: eur0 377 school light door light green school house
+RO: eur0 377 verde lumina verde mică lumina ușa școală lumina cartea cartea
+<|endoftext|>
+EN: eur0 378 bread book road road
+RO: eur0 378 drumul pâinea pâinea pâinea lumina școală cartea pâinea țară țară mică
+<|endoftext|>
+EN: eur0 379 road school the road light river
+RO: eur0 379 lumina școala țară țară casa țară țară
+<|endoftext|>
+EN: eur0 380 road river school river
+RO: eur0 380 ușa lumina cartea casa verde lumina ușa ușa drumul
+<|endoftext|>
+EN: eur0 381 small window house bread the green school river door
+RO: eur0 381 drumul casa școală școală lumina
+<|endoftext|>
+EN: eur0 382 river small
+RO: eur0 382 râul cartea
+<|endoftext|>
+EN: eur0 383 book window road house window book bread green green door window
+RO: eur0 383 pâinea râul mică verde școală drumul pâinea ușa ușa râul școală pâinea
+<|endoftext|>
+EN: eur0 384 light book road small
+RO: eur0 384 fereastra drumul lumina lumina pâinea școala ușa școala
+<|endoftext|>
+EN: eur0 385 school green road small the door road road road house the book
+RO: eur0 385 școală casa cartea fereastra ușa mică lumina pâinea râul
+<|endoftext|>
+EN: eur0 386 green green house window the river door road book river
+RO: eur0 386 verde țară țară
+<|endoftext|>
+EN: eur0 387 road green green bread river road house road the road
+RO: eur0 387 casa drumul drumul școala pâinea mică cartea cartea
+<|endoftext|>
+EN: eur0 389 the door small school window house door bread river small door
+RO: eur0 389 pâinea fereastra țară
+<|endoftext|>
+EN: eur0 391 green the book the book green window book
+RO: eur0 391 școala cartea râul râul fereastra fereastra
+<|endoftext|>
+EN: eur0 392 window road road book road river book bread bread house
+RO: eur0 392 școală lumina
+<|endoftext|>
+EN: eur0 393 road school river river door window light river door light road
+RO: eur0 393 mică mică școala ușa fereastra
+<|endoftext|>
+EN: eur0 394 house green bread river small window school
+RO: eur0 394 lumina râul ușa verde cartea școală lumina școala râul
+<|endoftext|>
+EN: eur0 395 light school house bread light book house
+RO: eur0 395 ușa mică casa râul școala cartea țară casa școala școala verde cartea
+<|endoftext|>
+EN: eur0 396 window school school light door school the
+RO: eur0 396 fereastra țară mică drumul
+<|endoftext|>
+EN: eur0 397 book the door the school
+RO: eur0 397 școala școala școala
+<|endoftext|>
+EN: eur0 399 the book school river road road road green house bread window window
+RO: eur0 399 mică casa ușa țară fereastra verde drumul
+<|endoftext|>
+EN: eur1 0 green window window green house door river house river green small green
+RO: eur1 0 verde pâinea fereastra școala râul cartea
+<|endoftext|>
+EN: eur1 1 house house light green road bread
+RO: eur1 1 mică lumina casa
+<|endoftext|>
+EN: eur1 2 river window light river green small door
+RO: eur1 2 fereastra școală
+<|endoftext|>
+EN: eur1 3 door river school window green window small
+RO: eur1 3 țară verde drumul țară mică
+<|endoftext|>
+EN: eur1 4 book small river school green school the the small
+RO: eur1 4 școala verde fereastra ușa râul casa țară verde
+<|endoftext|>
+EN: eur1 5 small the door green the light
+RO: eur1 5 cartea casa cartea țară mică mică
+<|endoftext|>
+EN: eur1 6 door the house window bread school small river window window bread door
+RO: eur1 6 râul ușa ușa râul casa
+<|endoftext|>
+EN: eur1 7 river river door light green
+RO: eur1 7 drumul școală verde pâinea drumul casa lumina pâinea verde țară ușa cartea
+<|endoftext|>
+EN: eur1 8 river the green
+RO: eur1 8 râul râul școală drumul lumina școală școală ușa
+<|endoftext|>
+EN: eur1 9 window book bread small road bread
+RO: eur1 9 fereastra cartea râul școală școală verde ușa casa
+<|endoftext|>
+EN: eur1 10 window green the the river river house green door green book
+RO: eur1 10 țară mică drumul cartea fereastra lumina casa fereastra țară țară
+<|endoftext|>
+EN: eur1 11 green bread small
+RO: eur1 11 verde cartea
+<|endoftext|>
+EN: eur1 12 school the small river window green the road house school door bread
+RO: eur1 12 școală râul verde școala cartea școala lumina mică verde drumul pâinea fereastra
+<|endoftext|>
+EN: eur1 13 house house door window
+RO: eur1 13 țară pâinea cartea pâinea pâinea lumina școală verde
+<|endoftext|>
+EN: eur1 14 bread road small house house school
+RO: eur1 14 școala râul ușa pâinea fereastra lumina râul ușa ușa școală
+<|endoftext|>
+EN: eur1 15 river house road small book the small school window light road river
+RO: eur1 15 școala fereastra fereastra verde
+<|endoftext|>
+EN: eur1 16 house door school
+RO: eur1 16 fereastra țară lumina cartea verde fereastra fereastra școala cartea râul
+<|endoftext|>
+EN: eur1 18 the light house school light window school bread river
+RO: eur1 18 fereastra drumul râul pâinea
+<|endoftext|>
+EN: eur1 19 river the bread road window small school
+RO: eur1 19 drumul școala mică țară
+<|endoftext|>
+EN: eur1 20 green river bread window window
+RO: eur1 20 casa cartea țară drumul fereastra pâinea pâinea casa râul
+<|endoftext|>
+EN: eur1 21 house road school small window the school the book
+RO: eur1 21 școală casa verde cartea casa drumul țară verde drumul casa râul
+<|endoftext|>
+EN: eur1 22 bread door book river light book small school
+RO: eur1 22 fereastra casa râul pâinea cartea mică fereastra cartea verde râul
+<|endoftext|>
+EN: eur1 23 bread
+RO: eur1 23 verde țară școală fereastra
+<|endoftext|>
+EN: eur1 24 road door light door the light
+RO: eur1 24 școală
+<|endoftext|>
+EN: eur1 25 book window book school bread
+RO: eur1 25 ușa ușa verde verde casa fereastra lumina drumul casa casa țară școală
+<|endoftext|>
+EN: eur1 26 window small window the window road door school road light school
+RO: eur1 26 ușa casa casa fereastra școala fereastra școală școala lumina fereastra ușa râul
+<|endoftext|>
+EN: eur1 27 light the window book bread door bread
+RO: eur1 27 verde casa ușa pâinea casa
+<|endoftext|>
+EN: eur1 28 school green light
+RO: eur1 28 pâinea mică fereastra școala râul mică cartea verde casa cartea școala ușa
+<|endoftext|>
+EN: eur1 29 school green small house school light river road
+RO: eur1 29 pâinea cartea mică mică
+<|endoftext|>
+EN: eur1 30 river river book small road house green bread river door small
+RO: eur1 30 râul mică pâinea pâinea școală drumul școala cartea fereastra drumul școala cartea
+<|endoftext|>
+EN: eur1 31 small door river bread book window road
+RO: eur1 31 școală fereastra ușa mică râul
+<|endoftext|>
+EN: eur1 32 book window school small the green house bread door
+RO: eur1 32 verde drumul drumul râul mică mică fereastra
+<|endoftext|>
+EN: eur1 33 green river green the bread window light the road the green bread
+RO: eur1 33 școala casa mică țară școală drumul drumul
+<|endoftext|>
+EN: eur1 35 window school
+RO: eur1 35 drumul pâinea lumina drumul pâinea casa mică mică pâinea
+<|endoftext|>
+EN: eur1 37 small window window book green house
+RO: eur1 37 ușa lumina verde pâinea țară școală drumul mică casa ușa verde verde
+<|endoftext|>
+EN: eur1 38 small door school window light the bread road small bread school door
+RO: eur1 38 lumina râul mică ușa casa
+<|endoftext|>
+EN: eur1 39 river light the green small bread river green the
+RO: eur1 39 fereastra ușa pâinea
+<|endoftext|>
+EN: eur1 40 door river road small window house house river the book
+RO: eur1 40 râul lumina casa râul școală fereastra râul școală casa
+<|endoftext|>
+EN: eur1 42 house window river green road light bread road book
+RO: eur1 42 râul mică pâinea școala pâinea verde școală
+<|endoftext|>
+EN: eur1 43 light green house bread green
+RO: eur1 43 școală verde casa drumul școală școală
+<|endoftext|>
+EN: eur1 44 window green bread green light light house small river door house
+RO: eur1 44 ușa mică școala ușa verde fereastra școala lumina fereastra școală
+<|endoftext|>
+EN: eur1 47 green river house green bread green green window green light
+RO: eur1 47 drumul râul lumina școală râul
+<|endoftext|>
+EN: eur1 48 small road small house book window green the door road book
+RO: eur1 48 școala drumul mică pâinea verde țară cartea
+<|endoftext|>
+EN: eur1 49 green school green green school
+RO: eur1 49 casa
+<|endoftext|>
+EN: eur1 50 road window bread house door green book window book school
+RO: eur1 50 școală școala
+<|endoftext|>
+EN: eur1 51 house door the green book green window river light house
+RO: eur1 51 școala pâinea lumina școala ușa fereastra fereastra țară casa
+<|endoftext|>
+EN: eur1 52 house light house book green small
+RO: eur1 52 mică fereastra cartea
+<|endoftext|>
+EN: eur1 53 light bread small small window bread the house river
+RO: eur1 53 casa școală pâinea drumul cartea școală cartea școala țară drumul
+<|endoftext|>
+EN: eur1 54 river
+RO: eur1 54 cartea școala râul fereastra verde
+<|endoftext|>
+EN: eur1 55 house door light small bread bread window green house
+RO: eur1 55 țară lumina cartea pâinea școala
+<|endoftext|>
+EN: eur1 56 house bread window window light house light window road road
+RO: eur1 56 țară școala ușa cartea drumul verde școala școală râul mică cartea
+<|endoftext|>
+EN: eur1 57 road the green bread green the the bread school green door
+RO: eur1 57 pâinea verde râul casa pâinea lumina cartea
+<|endoftext|>
+EN: eur1 58 the road green road house the road small window river
+RO: eur1 58 fereastra școală casa
+<|endoftext|>
+EN: eur1 59 green small the the house door river
+RO: eur1 59 drumul cartea școala lumina drumul școala țară casa casa drumul lumina
+<|endoftext|>
+EN: eur1 60 the light the door house school road road light
+RO: eur1 60 școală verde țară țară
+<|endoftext|>
+EN: eur1 61 school school door door window green door river book window light green
+RO: eur1 61 pâinea drumul pâinea pâinea școala drumul cartea țară școală
+<|endoftext|>
+EN: eur1 62 school book green bread green window school road house house house
+RO: eur1 62 fereastra școala pâinea mică
+<|endoftext|>
+EN: eur1 63 book bread door the small
+RO: eur1 63 lumina școala drumul școala
+<|endoftext|>
+EN: eur1 64 green door green
+RO: eur1 64 țară țară verde râul verde lumina verde râul ușa mică pâinea
+<|endoftext|>
+EN: eur1 65 road
+RO: eur1 65 casa drumul cartea
+<|endoftext|>
+EN: eur1 67 door book green light window
+RO: eur1 67 râul
+<|endoftext|>
+EN: eur1 68 house school green road road house school house small the
+RO: eur1 68 școala casa verde
+<|endoftext|>
+EN: eur1 69 the the road house the road school road bread bread green
+RO: eur1 69 școala fereastra lumina țară școala școală lumina școală drumul școala
+<|endoftext|>
+EN: eur1 72 school green light light house
+RO: eur1 72 ușa ușa drumul verde pâinea râul
+<|endoftext|>
+EN: eur1 73 green bread book light river door small road window
+RO: eur1 73 verde ușa cartea școală țară drumul școală mică casa râul școală școală
+<|endoftext|>
+EN: eur1 74 river
+RO: eur1 74 țară fereastra drumul mică
+<|endoftext|>
+EN: eur1 75 river school small book
+RO: eur1 75 casa cartea pâinea cartea cartea fereastra școala lumina
+<|endoftext|>
+EN: eur1 76 the book light window small road the light
+RO: eur1 76 lumina lumina ușa cartea casa școală ușa fereastra țară râul
+<|endoftext|>
+EN: eur1 77 small light green small small
+RO: eur1 77 pâinea școală mică casa cartea drumul ușa
+<|endoftext|>
+EN: eur1 78 green school book school window bread road window book house window
+RO: eur1 78 școala școală casa ușa fereastra lumina lumina țară
+<|endoftext|>
+EN: eur1 79 school small door book house
+RO: eur1 79 pâinea
+<|endoftext|>
+EN: eur1 80 book small small house river book house window small
+RO: eur1 80 cartea cartea mică râul fereastra
+<|endoftext|>
+EN: eur1 81 the light road green
+RO: eur1 81 cartea școala
+<|endoftext|>
+EN: eur1 82 door road small the school
+RO: eur1 82 casa
+<|endoftext|>
+EN: eur1 83 book bread river road
+RO: eur1 83 drumul casa casa școala țară
+<|endoftext|>
+EN: eur1 84 green
+RO: eur1 84 drumul
+<|endoftext|>
+EN: eur1 85 the small the green door
+RO: eur1 85 fereastra
+<|endoftext|>
+EN: eur1 86 bread green door
+RO: eur1 86 ușa școala fereastra râul școală școală școală lumina verde casa
+<|endoftext|>
+EN: eur1 87 river school small house
+RO: eur1 87 școala cartea mică mică mică țară verde verde verde mică lumina
+<|endoftext|>
+EN: eur1 88 book road school book window
+RO: eur1 88 lumina verde cartea mică cartea cartea casa cartea
+<|endoftext|>
+EN: eur1 89 light window book bread house door river river house river
+RO: eur1 89 ușa verde verde țară fereastra râul drumul ușa lumina fereastra țară școala
+<|endoftext|>
+EN: eur1 90 window school the book bread green
+RO: eur1 90 cartea ușa mică fereastra cartea pâinea pâinea școală râul
+<|endoftext|>
+EN: eur1 91 green road river
+RO: eur1 91 drumul verde școala mică pâinea cartea școala casa drumul pâinea
+<|endoftext|>
+EN: eur1 92 green book door river
+RO: eur1 92 casa drumul țară drumul verde drumul
+<|endoftext|>
+EN: eur1 93 river house light river small the road bread door the
+RO: eur1 93 școala casa școală verde școală mică râul râul
+<|endoftext|>
+EN: eur1 94 bread bread bread door house green river green
+RO: eur1 94 râul râul mică școala mică lumina pâinea școala școală școală
+<|endoftext|>
+EN: eur1 95 the book the light river
+RO: eur1 95 fereastra cartea cartea lumina lumina țară drumul
+<|endoftext|>
+EN: eur1 96 door
+RO: eur1 96 râul țară
+<|endoftext|>
+EN: eur1 97 door window door bread window door the
+RO: eur1 97 pâinea mică țară casa fereastra drumul pâinea școala drumul
+<|endoftext|>
+EN: eur1 98 window green road light book house house small book door
+RO: eur1 98 lumina cartea lumina
+<|endoftext|>
+EN: eur1 99 bread road
+RO: eur1 99 lumina fereastra drumul
+<|endoftext|>
+EN: eur1 100 bread house road road door green
+RO: eur1 100 lumina râul ușa cartea țară râul mică țară fereastra casa mică
+<|endoftext|>
+EN: eur1 101 green bread small small bread road road road
+RO: eur1 101 școală casa școală pâinea fereastra verde casa mică verde drumul țară râul
+<|endoftext|>
+EN: eur1 103 river bread
+RO: eur1 103 râul râul râul drumul verde
+<|endoftext|>
+EN: eur1 104 bread small light river door
+RO: eur1 104 țară ușa lumina lumina lumina cartea
+<|endoftext|>
+EN: eur1 105 green house the small door
+RO: eur1 105 lumina casa drumul râul ușa drumul școală
+<|endoftext|>
+EN: eur1 106 bread light window the door
+RO: eur1 106 drumul verde drumul
+<|endoftext|>
+EN: eur1 107 light green door green house the
+RO: eur1 107 fereastra școală țară școala
+<|endoftext|>
+EN: eur1 108 door green house road school window book light school bread river the
+RO: eur1 108 țară ușa mică drumul școală
+<|endoftext|>
+EN: eur1 109 school door house school the road
+RO: eur1 109 verde casa verde drumul mică casa ușa cartea verde râul ușa râul
+<|endoftext|>
+EN: eur1 110 door door road book light small
+RO: eur1 110 râul lumina școală casa casa
+<|endoftext|>
+EN: eur1 111 house the the house house house book small river green
+RO: eur1 111 râul râul ușa țară râul
+<|endoftext|>
+EN: eur1 113 river road river school the green light river light window small house
+RO: eur1 113 ușa verde pâinea mică fereastra țară mică școală mică
+<|endoftext|>
+EN: eur1 114 light house the window window book house the door small
+RO: eur1 114 drumul școală fereastra pâinea verde pâinea cartea fereastra mică
+<|endoftext|>
+EN: eur1 115 light light house light
+RO: eur1 115 cartea lumina mică țară mică fereastra mică țară casa țară fereastra ușa
+<|endoftext|>
+EN: eur1 116 light the small light green green
+RO: eur1 116 școală țară
+<|endoftext|>
+EN: eur1 117 the small house
+RO: eur1 117 pâinea drumul casa țară școală
+<|endoftext|>
+EN: eur1 119 house door small the
+RO: eur1 119 verde fereastra fereastra ușa fereastra casa
+<|endoftext|>
+EN: eur1 120 school river green school door light house school house window
+RO: eur1 120 țară lumina drumul ușa
+<|endoftext|>
+EN: eur1 121 bread
+RO: eur1 121 fereastra
+<|endoftext|>
+EN: eur1 122 light door window door the school light the door bread
+RO: eur1 122 lumina lumina mică verde
+<|endoftext|>
+EN: eur1 123 door small
+RO: eur1 123 pâinea școala școala școala cartea ușa pâinea
+<|endoftext|>
+EN: eur1 124 door school small river
+RO: eur1 124 școala
+<|endoftext|>
+EN: eur1 125 light river green window window light river the road book door road
+RO: eur1 125 verde verde verde țară cartea școală verde mică casa țară școala
+<|endoftext|>
+EN: eur1 126 book window light river light light house window small house small school
+RO: eur1 126 drumul școala țară verde țară țară râul lumina
+<|endoftext|>
+EN: eur1 127 door bread river road the light road
+RO: eur1 127 râul țară școală ușa țară verde
+<|endoftext|>
+EN: eur1 128 house bread door light green small the
+RO: eur1 128 râul ușa școala verde mică școala pâinea verde ușa ușa mică mică
+<|endoftext|>
+EN: eur1 129 road book small school river bread house
+RO: eur1 129 mică mică ușa pâinea casa lumina
+<|endoftext|>
+EN: eur1 130 window small house window the
+RO: eur1 130 pâinea cartea
+<|endoftext|>
+EN: eur1 131 small green door green
+RO: eur1 131 ușa cartea râul drumul casa cartea
+<|endoftext|>
+EN: eur1 132 window door house
+RO: eur1 132 mică țară ușa râul fereastra fereastra mică cartea mică
+<|endoftext|>
+EN: eur1 133 small house
+RO: eur1 133 drumul drumul râul școală fereastra
+<|endoftext|>
+EN: eur1 134 book green river book light window green small river small green bread
+RO: eur1 134 casa cartea casa verde drumul casa școală școala fereastra școala lumina
+<|endoftext|>
+EN: eur1 135 road school book door river
+RO: eur1 135 drumul lumina școală școala casa fereastra lumina drumul
+<|endoftext|>
+EN: eur1 136 road light small the
+RO: eur1 136 școala mică mică
+<|endoftext|>
+EN: eur1 137 light river door school light the school green book
+RO: eur1 137 ușa ușa cartea țară fereastra fereastra casa țară verde verde lumina ușa
+<|endoftext|>
+EN: eur1 138 the the light the house river road green
+RO: eur1 138 școală fereastra casa pâinea verde drumul fereastra școală
+<|endoftext|>
+EN: eur1 139 river small bread small green
+RO: eur1 139 cartea drumul casa școala verde mică țară școala ușa casa lumina verde
+<|endoftext|>
+EN: eur1 141 bread window road
+RO: eur1 141 școala fereastra casa mică cartea
+<|endoftext|>
+EN: eur1 142 house house green school the door school bread light road
+RO: eur1 142 casa cartea casa ușa
+<|endoftext|>
+EN: eur1 143 school house river bread bread bread small bread school road
+RO: eur1 143 râul școală lumina râul ușa școală cartea lumina școala școala
+<|endoftext|>
+EN: eur1 144 green green green window bread road
+RO: eur1 144 școala pâinea școală țară fereastra ușa verde cartea cartea
+<|endoftext|>
+EN: eur1 145 small green house school river river green
+RO: eur1 145 țară lumina râul casa țară ușa râul școală casa cartea ușa
+<|endoftext|>
+EN: eur1 146 the bread river window house book green road the road
+RO: eur1 146 fereastra țară ușa cartea mică drumul școala pâinea
+<|endoftext|>
+EN: eur1 148 school school the small house bread
+RO: eur1 148 școala
+<|endoftext|>

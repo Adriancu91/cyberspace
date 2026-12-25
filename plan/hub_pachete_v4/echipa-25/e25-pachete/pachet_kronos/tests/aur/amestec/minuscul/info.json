@@ -1,0 +1,74 @@
+{
+ "surse": {
+  "date/tinystories_tot/antrenare.txt": {
+   "categorie": "engleza_simpla",
+   "octeti": 24,
+   "octeti_doriti": 24,
+   "toata_sursa": true,
+   "parte_reala": 0.4444
+  },
+  "wikipedia_ro": {
+   "categorie": "romana",
+   "octeti": 15,
+   "octeti_doriti": 5,
+   "toata_sursa": false,
+   "parte_reala": 0.2778
+  },
+  "fineweb2_ro": {
+   "categorie": "romana",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "fabule_ro": {
+   "categorie": "romana",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "wikisource_ro": {
+   "categorie": "romana",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "europarl_en_ro": {
+   "categorie": "romana",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "tatoeba_en_ro": {
+   "categorie": "romana",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "cod_stack": {
+   "categorie": "cod",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "cod_instruct": {
+   "categorie": "cod",
+   "octeti": 0,
+   "lipseste": true,
+   "parte_reala": 0.0
+  },
+  "numere": {
+   "categorie": "numere",
+   "octeti": 15,
+   "octeti_doriti": 2,
+   "toata_sursa": false,
+   "parte_reala": 0.2778
+  }
+ },
+ "octeti": 54,
+ "parti_pe_categorii": {
+  "engleza_simpla": 0.4444,
+  "romana": 0.2778,
+  "cod": 0.0,
+  "numere": 0.2778
+ }
+}

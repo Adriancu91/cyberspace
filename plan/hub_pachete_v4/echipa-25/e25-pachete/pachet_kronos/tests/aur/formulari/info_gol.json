@@ -1,0 +1,387 @@
+{
+ "nota": "S131: ca S129 (formulari3: aceleași șabloane, sociale, interdicții, înmulțirea 800), cu DOAR perechile „din text” ale lui #651 (r2, fără scurgeri) puse de 3 ori: chat × 5 + calcule × 4 + r2 × 3; random.Random(1131) pentru tot (generare și amestec).",
+ "sabloane_pe_operatie": {
+  "adunare": 341,
+  "scadere": 334,
+  "inmultire": 129,
+  "impartire": 284
+ },
+ "sabloane_scoase_fiindca_sunt_in_examene": [],
+ "perechi_chat": 1528,
+ "din_care_sociale": 1400,
+ "ori_chat": 5,
+ "perechi_calcule": 3200,
+ "pe_operatie": {
+  "adunare": 800,
+  "scadere": 800,
+  "inmultire": 800,
+  "impartire": 800
+ },
+ "fractie_adunare_scadere_impartire": 0.75,
+ "ori_calcule": 4,
+ "perechi_din_text": 60,
+ "ori_din_text": 3,
+ "perechi_total": 20620,
+ "simboluri": {
+  "chat_o_data": 48113,
+  "calcule_o_data": 106364,
+  "din_text_o_data": 3506,
+  "chat_total": 666021,
+  "din_text_total": 10518
+ },
+ "fractie_calcule_din_chat": 0.6388,
+ "fractie_chat_din_tot": 0.9845,
+ "scoase_pentru_scurgeri": {
+  "chat": 0,
+  "calcule": 0,
+  "r2": 0
+ },
+ "verificare_finala_pe_tot_fisierul": {
+  "bucati_de_6": 0,
+  "bucati_de_8": 0,
+  "examen_chat_si_calcule": {
+   "bucata_de_8_din_examen_chat": 0,
+   "bucata_de_8_din_examen_calcule": 0,
+   "intrebare_identica_cu_examenul": 0,
+   "pereche_de_numere_din_examen_calcule": 0
+  },
+  "examen_formulari": {
+   "bucata_de_8": 0,
+   "bucata_de_6": 0,
+   "intrebare_identica": 0,
+   "pereche_de_numere": 0
+  },
+  "nu_scrie_in_text_in_chat": 0
+ },
+ "exemple_random_1311": [
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Mă ajuți? 355 + 400 = ?\nRăspuns:",
+   "intrebare": "Mă ajuți? 355 + 400 = ?",
+   "raspuns": "355 + 400 = 755.",
+   "cheie": [
+    "755"
+   ],
+   "subiect": "",
+   "numere": [
+    355,
+    400
+   ],
+   "id": "calc6_000593"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Care e răspunsul la 55 scăzut cu 52?\nRăspuns:",
+   "intrebare": "Care e răspunsul la 55 scăzut cu 52?",
+   "raspuns": "55 - 52 = 3.",
+   "cheie": [
+    "3"
+   ],
+   "subiect": "",
+   "numere": [
+    55,
+    52
+   ],
+   "id": "calc6_001317"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Te rog, diferența dintre 4 și 2 cât este?\nRăspuns:",
+   "intrebare": "Te rog, diferența dintre 4 și 2 cât este?",
+   "raspuns": "Rezultatul este 2.",
+   "cheie": [
+    "2"
+   ],
+   "subiect": "",
+   "numere": [
+    4,
+    2
+   ],
+   "id": "calc6_001326"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: 1 + 1 = ?\nRăspuns:",
+   "intrebare": "1 + 1 = ?",
+   "raspuns": "1 + 1 = 2.",
+   "cheie": [
+    "2"
+   ],
+   "subiect": "",
+   "numere": [
+    1,
+    1
+   ],
+   "id": "calc6_000381"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: De câte ori intră 5 în 325?\nRăspuns:",
+   "intrebare": "De câte ori intră 5 în 325?",
+   "raspuns": "Rezultatul este 65.",
+   "cheie": [
+    "65"
+   ],
+   "subiect": "",
+   "numere": [
+    325,
+    5
+   ],
+   "id": "calc6_003142"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Cât iese 4 x 6?\nRăspuns:",
+   "intrebare": "Cât iese 4 x 6?",
+   "raspuns": "Rezultatul este 24.",
+   "cheie": [
+    "24"
+   ],
+   "subiect": "",
+   "numere": [
+    4,
+    6
+   ],
+   "id": "calc6_001909"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: În clasă sunt 89 elevi și mai vin 9. Câți elevi sunt acum?\nRăspuns:",
+   "intrebare": "În clasă sunt 89 elevi și mai vin 9. Câți elevi sunt acum?",
+   "raspuns": "Rezultatul este 98.",
+   "cheie": [
+    "98"
+   ],
+   "subiect": "",
+   "numere": [
+    89,
+    9
+   ],
+   "id": "calc6_000328"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Kronos, o carte are 57 pagini. Am citit 15. Câte pagini mai am de citit?\nRăspuns:",
+   "intrebare": "Kronos, o carte are 57 pagini. Am citit 15. Câte pagini mai am de citit?",
+   "raspuns": "57 - 15 = 42.",
+   "cheie": [
+    "42"
+   ],
+   "subiect": "",
+   "numere": [
+    57,
+    15
+   ],
+   "id": "calc6_000807"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: O problemă: dacă pun 6 peste 54, cât iese?\nRăspuns:",
+   "intrebare": "O problemă: dacă pun 6 peste 54, cât iese?",
+   "raspuns": "Rezultatul este 60.",
+   "cheie": [
+    "60"
+   ],
+   "subiect": "",
+   "numere": [
+    54,
+    6
+   ],
+   "id": "calc6_000118"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: Kronos, cât rămâne dacă din 872 scot 65?\nRăspuns:",
+   "intrebare": "Kronos, cât rămâne dacă din 872 scot 65?",
+   "raspuns": "872 - 65 = 807.",
+   "cheie": [
+    "807"
+   ],
+   "subiect": "",
+   "numere": [
+    872,
+    65
+   ],
+   "id": "calc6_001171"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Te rog, cât face 28 împărțit la 2?\nRăspuns:",
+   "intrebare": "Te rog, cât face 28 împărțit la 2?",
+   "raspuns": "28 : 2 = 14.",
+   "cheie": [
+    "14"
+   ],
+   "subiect": "",
+   "numere": [
+    28,
+    2
+   ],
+   "id": "calc6_003074"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Te rog, la o masă sunt 245 prăjituri pentru 7 invitați, în părți egale. Câte prăjituri primește fiecare?\nRăspuns:",
+   "intrebare": "Te rog, la o masă sunt 245 prăjituri pentru 7 invitați, în părți egale. Câte prăjituri primește fiecare?",
+   "raspuns": "245 : 7 = 35.",
+   "cheie": [
+    "35"
+   ],
+   "subiect": "",
+   "numere": [
+    245,
+    7
+   ],
+   "id": "calc6_002998"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Te rog, în clasă sunt 69 elevi și mai vin 21. Câți elevi sunt acum?\nRăspuns:",
+   "intrebare": "Te rog, în clasă sunt 69 elevi și mai vin 21. Câți elevi sunt acum?",
+   "raspuns": "69 + 21 = 90.",
+   "cheie": [
+    "90"
+   ],
+   "subiect": "",
+   "numere": [
+    69,
+    21
+   ],
+   "id": "calc6_000535"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "impartire",
+   "prompt": "Întrebare: Hai să vedem, cât face 1100 împărțit la 11?\nRăspuns:",
+   "intrebare": "Hai să vedem, cât face 1100 împărțit la 11?",
+   "raspuns": "Rezultatul este 100.",
+   "cheie": [
+    "100"
+   ],
+   "subiect": "",
+   "numere": [
+    1100,
+    11
+   ],
+   "id": "calc6_002785"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "scadere",
+   "prompt": "Întrebare: 37 scăzut cu 13 = ?\nRăspuns:",
+   "intrebare": "37 scăzut cu 13 = ?",
+   "raspuns": "Rezultatul este 24.",
+   "cheie": [
+    "24"
+   ],
+   "subiect": "",
+   "numere": [
+    37,
+    13
+   ],
+   "id": "calc6_001548"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Ce rezultat are 11 x 1?\nRăspuns:",
+   "intrebare": "Ce rezultat are 11 x 1?",
+   "raspuns": "11 × 1 = 11.",
+   "cheie": [
+    "11"
+   ],
+   "subiect": "",
+   "numere": [
+    11,
+    1
+   ],
+   "id": "calc6_001777"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Cât e 20 și cu 49?\nRăspuns:",
+   "intrebare": "Cât e 20 și cu 49?",
+   "raspuns": "69.",
+   "cheie": [
+    "69"
+   ],
+   "subiect": "",
+   "numere": [
+    20,
+    49
+   ],
+   "id": "calc6_000448"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Întrebare de matematică: cât face 10 x 6?\nRăspuns:",
+   "intrebare": "Întrebare de matematică: cât face 10 x 6?",
+   "raspuns": "10 × 6 = 60.",
+   "cheie": [
+    "60"
+   ],
+   "subiect": "",
+   "numere": [
+    10,
+    6
+   ],
+   "id": "calc6_001787"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "adunare",
+   "prompt": "Întrebare: Un număr e 17. Îl mărim cu 1. Cât devine?\nRăspuns:",
+   "intrebare": "Un număr e 17. Îl mărim cu 1. Cât devine?",
+   "raspuns": "17 + 1 = 18.",
+   "cheie": [
+    "18"
+   ],
+   "subiect": "",
+   "numere": [
+    17,
+    1
+   ],
+   "id": "calc6_000171"
+  },
+  {
+   "fel": "chat_calcul",
+   "tip": "inmultire",
+   "prompt": "Întrebare: Care e răspunsul la 4 ori 1?\nRăspuns:",
+   "intrebare": "Care e răspunsul la 4 ori 1?",
+   "raspuns": "Rezultatul este 4.",
+   "cheie": [
+    "4"
+   ],
+   "subiect": "",
+   "numere": [
+    4,
+    1
+   ],
+   "id": "calc6_002337"
+  }
+ ],
+ "sha256": {
+  "antrenare": "c1573e2d826a84380e8361b1cc5f0641d15b468daa3863fecfdc4ca81d816bd2",
+  "perechi_chat_s116": "4dcd62be859db275c77fd160dd74b0f0eab590e1ccd05558bfb72e71c77f6a15",
+  "r2": "92bf4ebf1d4e94dc42882b038192d634f04eeb0c540d3f0d2857e769e3e2a270",
+  "examen_chat": "6ad5e19ed531f50608cdb04f4c3903c6cd9d2e98843522041ae1b749ec93ac01",
+  "examen_calcule": "6ad5e19ed531f50608cdb04f4c3903c6cd9d2e98843522041ae1b749ec93ac01",
+  "examen_formulari": "3b187ffddf46b902f61764e8b5ebe5793fd620acbc4beb165da7f95105d0e8be"
+ },
+ "secunde": 2
+}

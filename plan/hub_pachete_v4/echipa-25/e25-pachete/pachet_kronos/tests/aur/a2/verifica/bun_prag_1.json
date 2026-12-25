@@ -1,0 +1,87 @@
+{
+ "sume": {
+  "FORMAT.md": true,
+  "ferestre.bin": true,
+  "index.json": true,
+  "reteta.json": true
+ },
+ "ferestre": 312,
+ "prag": 1,
+ "antet_la_fel": true,
+ "aceeasi_multime": true,
+ "coada_intai": true,
+ "ordinea_calculata": true,
+ "chei_schimbate_reteta": [
+  "ordine",
+  "sha256"
+ ],
+ "start": null,
+ "parti_pe_grupe": {
+  "tot_vechi": {
+   "en": 23.0769,
+   "wiki": 10.8974,
+   "web": 11.2179,
+   "carti": 6.0897,
+   "ro_alt": 0.0,
+   "cod": 26.9231,
+   "numere": 9.2949,
+   "conversatie": 12.5
+  },
+  "primele_311": {
+   "en": 23.1511,
+   "wiki": 10.9325,
+   "web": 11.254,
+   "carti": 6.1093,
+   "ro_alt": 0.0,
+   "cod": 26.6881,
+   "numere": 9.3248,
+   "conversatie": 12.5402
+  },
+  "primele_1": {
+   "en": 0.0,
+   "wiki": 0.0,
+   "web": 0.0,
+   "carti": 0.0,
+   "ro_alt": 0.0,
+   "cod": 0.0,
+   "numere": 0.0,
+   "conversatie": 100.0
+  },
+  "vechi_primele_1": {
+   "en": 0.0,
+   "wiki": 0.0,
+   "web": 0.0,
+   "carti": 0.0,
+   "ro_alt": 0.0,
+   "cod": 100.0,
+   "numere": 0.0,
+   "conversatie": 0.0
+  }
+ },
+ "abateri_puncte": {
+  "primele_311": {
+   "en": 0.0742,
+   "wiki": 0.0351,
+   "web": 0.0361,
+   "carti": 0.0196,
+   "ro_alt": 0.0,
+   "cod": -0.235,
+   "numere": 0.0299,
+   "conversatie": 0.0402
+  },
+  "primele_1": {
+   "en": -23.0769,
+   "wiki": -10.8974,
+   "web": -11.2179,
+   "carti": -6.0897,
+   "ro_alt": 0.0,
+   "cod": -26.9231,
+   "numere": -9.2949,
+   "conversatie": 87.5
+  }
+ },
+ "probleme": [
+  "primele_1: grupe peste ±0.5 puncte: {'en': -23.0769, 'wiki': -10.8974, 'web': -11.2179, 'carti': -6.0897, 'cod': -26.9231, 'numere': -9.2949, 'conversatie': 87.5}"
+ ],
+ "ok": false
+}

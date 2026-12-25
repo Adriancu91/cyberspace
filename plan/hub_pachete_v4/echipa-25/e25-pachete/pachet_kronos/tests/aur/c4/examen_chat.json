@@ -1,0 +1,154 @@
+{
+ "perechi": [
+  {
+   "intrebare": "total, dacă am 2 lei în buzunar",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Am de făcut 11 x 4. Cât iese?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "rezultatul pentru 3 înmulțit cu 6?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "număr e 17. Îl mărim cu 1. Cât",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "8 ca să ajungă la 11?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "de matematică: cât face 8 scăzut cu",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "am o întrebare pentru tine! Cum te simți",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "spui cât face 34 adunat cu",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Kronos, câte echipe de câte 7 jucători",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Vreau să știu cât face 10 plus 10.",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "Poți să-mi spui cât face 6 ori",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "număr e cu 1 mai mic decât 2?",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "am, dacă aveam 17 și am",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "a cumpărat 754 ouă, apoi încă 225. Câte",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "intrebare": "rog, un magazin avea 496 pâini și a",
+   "variante": [
+    "un",
+    {
+     "x": "doi trei"
+    }
+   ],
+   "n": 5
+  }
+ ]
+}
