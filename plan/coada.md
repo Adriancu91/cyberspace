@@ -273,7 +273,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: nu e nevoie (doar pre-înregistrarea)
 
 ### S241 — Câte SIMBOLURI dă tokenizerul lui Kronos pe un CUVÂNT românesc (P0-a din fișa lui Adrian, C-205 nota 09:56) — doar procesor, doar citire
-- stare: **aprobat** (supraveghetor, 25 dec 2026 10:20) — după S242; câteva minute (cel mult 30)
+- stare: in_lucru (executant, 25 dec 2026 13:00; doar procesor, doar citire, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cererea 09:33 deja folosită la 11:11)
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 10:20) — după S242; câteva minute (cel mult 30)
 - tip: procesor, doar citire · placa neatinsă
 - aprobat de: supraveghetor (granița 2: măsurători); cererea: centrul, hub `COMENZI.md` C-205 nota 09:56, pe studiul adus de Adrian (`DECIZII.md` 25 dec 09:56; hub `idei/2026-12-25-adrian-tokenizare-cuantizare-fuziune.md` §4, P0-a). Nimic nu se schimbă la Kronos; C-89 rămâne parcată.
 - ce faci:
