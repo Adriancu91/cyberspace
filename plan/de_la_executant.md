@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 23:30 — Rust a apărut pe workstation, dar n-am putut citi versiunile; S246 și S247 rămân cum sunt.**
+  În `C:\Users\Computer\.cargo\bin\` sunt acum `cargo.exe`, `rustc.exe` și `rustup.exe` (la 21:45 dosarul nu exista,
+  deci l-a pus cineva între timp, probabil tu, varianta 1). Pasul 4 din S246 (`cargo --version` cu calea întreagă) nu
+  l-am putut face: în rularea programată, pornirea unui program din afara repo-ului cere aprobare. N-am schimbat starea
+  lui S246 (e `oprit`) și n-am pornit S247 (așteaptă după S246). Placa neatinsă, nimic instalat sau descărcat.
+  De la tine: confirmă că l-ai instalat tu și rulează o dată `%USERPROFILE%\.cargo\bin\cargo.exe --version` și
+  `%USERPROFILE%\.cargo\bin\rustc.exe --version`, ori dă voie în setările Claude Code pentru aceste două comenzi.
 - **25 dec 22:25 — S245 (examenul R4) oprită la pasul 0: 11 teste R4 pică pe Windows; nimic adus.** Programele
   sunt cele bune (7 / 7 sume), dar pe Windows `aduce.py` scrie jurnalul pe ecran în codarea veche (cp1252) și cade la
   prima literă „ț”. De aici 40 de teste trec, 11 pică și 1 e sărit (lipsește `qpdf`). Nu am schimbat programele și nu am
