@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 14:34 — S243 e gata: regula nouă „trei brațe W2 · A′ · B” pentru pachetul cu Wikipedia reparată e scrisă
+  și urcată, înaintea pachetelor A′ / B.** Am copiat neschimbat regula supraveghetorului (punctele 0–8; comparația care
+  hotărăște e A′ → B, „doar repararea”) într-un fișier nou, `docs/preinregistrari/2026-12-25_pachet_wiki_plin_ab_trei_brate.md`,
+  commit separat 913f757. Fișierul vechi S242 a rămas neatins. Placa neatinsă. Nu ai nimic de hotărât.
 - **25 dec 13:11 — S241 e gata: tokenizerul lui Kronos dă în medie 1,72 simboluri pe un cuvânt din Wikipedia și 1,69
   pe unul din conversație.** Mai mult de jumătate din cuvinte (58–59 %) ies dintr-un singur simbol; cele lungi sunt mai
   ales nume străine. Am numărat felii întregi, doar pe procesor, placa neatinsă. Pragul fișei (≥ 1,3) îl judecă

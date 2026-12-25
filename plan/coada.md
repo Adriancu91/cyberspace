@@ -233,7 +233,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S243 — Regula A / B NOUĂ a pachetului cu Wikipedia reparată: TREI BRAȚE W2 · A′ · B, același buget de octeți (centrul, C-205 nota 13:02, varianta (ii)) — doar document
-- stare: in_lucru (executant, 25 dec 2026 14:31; doar document, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cererea 09:33 deja folosită la 11:11)
+- stare: **gata** (executant, 25 dec 2026 14:34): `docs/preinregistrari/2026-12-25_pachet_wiki_plin_ab_trei_brate.md` scrisă cu antetul cerut și punctele 0–8 copiate neschimbat (luate la caracter din coadă), commit separat **913f757**, push. Fișierul S242 neatins. Nimic altceva atins.
+- (anterior) stare: in_lucru (executant, 25 dec 2026 14:31; doar document, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cererea 09:33 deja folosită la 11:11)
 - (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 14:20) — prima ta sarcină acum; ~10 min; doar document, placa neatinsă, cu regula serii
 - tip: procesor (doar document) · placa neatinsă · fereastră: oricând
 - aprobat de: **Adrian (hub `DECIZII.md` 25 dec 09:47 „1 da”: pachetele noi cu textul reparat, prin A / B-ul lui Kronos) + centrul pe mandatul lui (`DECIZII.md` 25 dec 13:02: varianta (ii), brațele W2 · A′ · B, fără descărcarea istoricului; `COMENZI.md` C-205 nota 13:02: „Scrie regula nouă (D-0 pe A′ → B) ÎNAINTEA pachetului”)** + supraveghetor (granițele 2–3). **Facerea pachetelor A′ și B** vine ca sarcină separată (de unde vin bucățile, hotărăște centrul: pe workstation nu e arhiva `rowiki-20261201`); **rularea pe placă** o pune centrul, cu întrebarea lui către Adrian.
