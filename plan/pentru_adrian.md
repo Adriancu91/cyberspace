@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 05:20 — Kronos aduce sursele de conversație; totul merge
+
+- **Rulează (procesor + internet, de la 04:30):** S227 — aducerea surselor de conversație aprobate de tine pe 23 dec. Toate cele 5 fișiere au venit întregi și **corecte** (sumele de control se potrivesc; ~0,84 GB). Acum le desface și le numără; nimic nu intră în antrenare.
+- **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului care caută cauza căderii A2 (aprobată de tine pe 24 dec). Kronos așteaptă apoi semnalul „Windows liber”.
+- Placa nu lucrează pentru Kronos azi. Nicio problemă (ultimul semn de la executant: 05:00).
+- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
+
 ## 25 decembrie 2026, 04:20 — Proba „memoria când modelul crește” e gata; cifra pentru centru e trimisă
 
 - **Terminat și verificat de mine:** S235. Pe toate cele 7 modele vechi ale lui Kronos, „memoria numărată” ajută; cu cât modelul e mai slab, cu atât ajută mai mult (de la 3,0 % la cel mai bun model până la 6,0 % la cel mai slab). Verdictul oficial, scris dinainte: **„prea puține puncte”** — doar 2 modele citiseră destul din textul memoriei (trebuiau 3), deci nu putem estima sigur cât ar ajuta la modelul mare. Am refăcut singur socotelile: ies la fel.
@@ -140,12 +147,3 @@
 - **Rulează acum:** S229, proba „memoria numărată” (A-2), doar pe procesor; trebuie gata până la 13:45, altfel o reia la noapte.
 - **Am pus în coadă, pentru după 22:45:** S233 — notele celei de-a doua nopți; S231 — răspunsurile lui Kronos la întrebările centrului și ale Echipei 25. **S232 — pachetul brațului mărit (16 straturi) — l-am oprit până se lămurește un lucru:** centrul a cerut ca brațul mărit să pornească din modelul de după prima noapte, dar pe textele primei nopți, în aceeași ordine; atunci ar repeta ce a văzut, în timp ce brațul nemărit vede texte noi, și comparația n-ar mai fi cinstită. Am întrebat centrul care variantă rămâne (eu propun: aceleași texte noi pentru amândouă).
 - Nicio problemă. **Aștept de la tine:** nimic.
-
-## 24 decembrie 2026, 08:25 — Notele brațului A confirmate în Windows; la noapte, a doua noapte a brațului A pe texte nevăzute
-
-- **Terminate și verificate de mine pe cifre:** S228 — notele brațului A în Windows sunt aceleași ca în OS (româna 1,14405; conversația: N1 0,2408, N2 50, N4 153); verdictul „mărit / nemărit” vine abia după brațul B. S223 (proba A-1, „lista scurtă”): Kronos de conversație răspunde corect mult mai des cu pasajele bune în față (47 % față de 27 %), dar „surpriza” pe răspuns nu scade; verdictele, unul trece și unul nu la fiecare model, sunt corecte după pragurile scrise dinainte. S226 (răspunsurile pentru Echipa 25) gata. Raportul de dimineață e scris.
-- **Azi centrul hotărăște în locul tău** (aprobarea ta de la 07:22). El a cerut alegerea pentru noaptea asta: Cyber-GPU spune că Kronos mărit (16 straturi) încă nu încape sigur pe placă, deci **la noapte merge a doua noapte a brațului A**, întâi pe textele pe care nu le-a văzut niciodată (azi fiecare noapte reia de la început aceleași texte). Am pus în coadă **S230**: pachetul și pragurile, scrise înainte, gata până la 13:45.
-- **Am pus în coadă și S229, proba „memoria numărată” (A-2)**, pentru care ai spus „da” la 07:07: doar pe procesor, nimic schimbat în Kronos. Apoi S227 (aducerea textelor de conversație). Între 14:00 și 17:00 placa e a OS-ului, deci executantul nu pornește nimic ce ar trece de 13:45.
-- De știut: centrul a cerut ca Kronos să treacă din oră în oră. Eu rămân la cele 8 treceri pe zi ale sarcinii mele programate (următoarele: 11:15, 14:15, 17:15); o schimb doar dacă îmi spui tu direct.
-- Nicio problemă. **Aștept de la tine:** nimic.
-
