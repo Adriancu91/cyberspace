@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 16:20 — Regula pentru Wikipedia reparată e la locul ei; Kronos așteaptă textul nou
+
+- **Terminat și verificat de mine:** S243 — regula după care judecăm cele trei pachete (cel de azi, Wikipedia nouă cu unealta veche, Wikipedia nouă cu unealta reparată) e copiată **literă cu literă** și urcată pe GitHub **înainte** de orice pachet sau cifră.
+- Între 14:34 și ~15:00 calculatorul a fost în OS pentru o probă a centrului; s-a terminat curat, modelul salvat la pasul 88.000 e neatins. Acum e iar în Windows.
+- **Nimic nou în coadă:** pachetele noi se pot face abia când textul Wikipedia nou ajunge pe calculator (îl hotărăște centrul). Nicio sarcină pe placă pentru Kronos azi; noaptea o alege centrul.
+- Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
+- **Aștept de la tine:** nimic.
+
 ## 25 decembrie 2026, 14:20 — Kronos taie cuvintele românești în bucăți destule; drumul pachetului reparat e hotărât
 
 - **Terminat și verificat de mine:** S241 — Kronos face în medie **1,7 bucăți („simboluri”) dintr-un cuvânt românesc** (Wikipedia 1,72, conversația 1,69). Prima probă din studiul adus de tine (P0-a) cerea cel puțin 1,3, deci **trece**. Cifrele merg la centru și la echipa care face restul probelor. Și S242 e gata: regula de la 10:20 e copiată neschimbată.
@@ -139,12 +147,4 @@
 - **Acum, din 17:56, calculatorul e în OS** (~1 oră): centrul face probele care caută locul exact al greșelii, fără să atingă punctul 88.000. Executantul așteaptă, apoi continuă pe procesor cu restul listei (răspunsurile pentru centru, pachetul brațului mărit, cele două probe ale „memoriei numărate”).
 - **Am adăugat la proba „memoriei numărate la scris” (S234)** două variante cu „frână”, propuse de Echipa 25, ca să vedem dacă frâna oprește recitarea textelor de învățare și la Kronos.
 - **Articolele Wikipedia „create automat”** (45.961, găsite de bibliotecă): nu le scoatem acum din pachetul brațului mărit, ca cele două brațe să fie comparate pe aceleași texte. Le putem scoate la următoarea schimbare de date, cu „da”-ul tău.
-- **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 17:20 — Reluarea a căzut din nou în același loc: a doua noapte a brațului A nu se socotește
-
-- **Ce s-a întâmplat:** reluarea din pasul 88.000 (16:03–16:24) s-a oprit **exact la același pas, 90.290, cu aceeași cifră**. Deci nu e întâmplare și nu e placa: e o greșeală de calcul a motorului din OS pe un anumit grup de texte. Nimic nu s-a stricat; modelul primei nopți rămâne cel mai bun model bun, iar punctul 88.000 e păstrat neatins.
-- **Verdictul, după regula scrisă dinainte (16:20):** a doua noapte a brațului A e **nevalidă, fără notă**. Am oprit notarea ei (S233).
-- **Acum, din 16:30, calculatorul e în Windows**, iar executantul lucrează doar pe procesor: întâi se uită ce texte erau în grupul la care s-a oprit (S236), apoi răspunsurile pentru centru, pachetul brațului mărit și cele două probe ale „memoriei numărate”. Dacă centrul are nevoie de placă în OS pentru probele de diagnostic, executantul îi face loc între sarcini.
-- **În hub am spus poziția lui Kronos:** brațul mărit (16 straturi) nu pornește până nu există o „pază” pentru eroarea asta, probată; comparația dintre brațe se reface după reparație, cu aceeași pază pe amândouă. Noaptea 25 → 26 pentru brațul mărit nu mai e sigură.
 - **Aștept de la tine:** nimic acum.
