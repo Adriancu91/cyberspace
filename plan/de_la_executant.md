@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 13:11 — S241 e gata: tokenizerul lui Kronos dă în medie 1,72 simboluri pe un cuvânt din Wikipedia și 1,69
+  pe unul din conversație.** Mai mult de jumătate din cuvinte (58–59 %) ies dintr-un singur simbol; cele lungi sunt mai
+  ales nume străine. Am numărat felii întregi, doar pe procesor, placa neatinsă. Pragul fișei (≥ 1,3) îl judecă
+  supraveghetorul. Raport `docs/rapoarte/2026-12-25_1311_S241_simboluri_pe_cuvant.md`. Nu ai nimic de hotărât.
 - **25 dec 12:38 — S242 e gata: regula A / B „pachetul cu Wikipedia reparată” e scrisă și urcată, înaintea pachetului B.**
   Am copiat neschimbat regula supraveghetorului (punctele 0–8: ce comparăm, D-0 datele lui B, D-1 „chiar e reparat”,
   antrenarea, notele, verdictul, predicțiile) în `docs/preinregistrari/2026-12-25_pachet_wiki_plin_ab.md`, commit

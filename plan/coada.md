@@ -273,7 +273,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: nu e nevoie (doar pre-înregistrarea)
 
 ### S241 — Câte SIMBOLURI dă tokenizerul lui Kronos pe un CUVÂNT românesc (P0-a din fișa lui Adrian, C-205 nota 09:56) — doar procesor, doar citire
-- stare: in_lucru (executant, 25 dec 2026 13:00; doar procesor, doar citire, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cererea 09:33 deja folosită la 11:11)
+- stare: **gata** (executant, 25 dec 2026 13:11): media simboluri / cuvânt **Wikipedia 1,722** (72.467.651 cuvinte, mediana 1; 1 simbol 58,4 %, 2 21,2 %, ≥ 3 20,5 %; tot textul / cuvinte 2,167), **conversația 1,685** (5.679.429 cuvinte, mediana 1; 59,3 / 20,8 / 19,9 %; 2,161). Felii întregi, netăiate (wiki SHA `d37b44ee…09ce35`, tokenizer `2fcb9937…4b546`). Unealta `unelte/simboluri_pe_cuvant.py` + 3 teste; 1829 trec / 1 sărit. Placa neatinsă.
+- (anterior) stare: in_lucru (executant, 25 dec 2026 13:00; doar procesor, doar citire, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cererea 09:33 deja folosită la 11:11)
 - (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 10:20) — după S242; câteva minute (cel mult 30)
 - tip: procesor, doar citire · placa neatinsă
 - aprobat de: supraveghetor (granița 2: măsurători); cererea: centrul, hub `COMENZI.md` C-205 nota 09:56, pe studiul adus de Adrian (`DECIZII.md` 25 dec 09:56; hub `idei/2026-12-25-adrian-tokenizare-cuantizare-fuziune.md` §4, P0-a). Nimic nu se schimbă la Kronos; C-89 rămâne parcată.
@@ -284,7 +285,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. O unealtă mică `unelte/simboluri_pe_cuvant.py` + un test (un text mic cu numărare cunoscută). `python -m pytest` trece.
   5. Raportul: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S241_simboluri_pe_cuvant.md` — doar cifrele și cum s-au numărat (pragul fișei: P0-a trece la ≥ 1,3 simboluri pe cuvânt; îl judec eu). `stare: gata` aici cu cele două medii; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, date; nu scrii în hub.
-- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S241_simboluri_pe_cuvant.md`
+- raport: `docs/rapoarte/2026-12-25_1311_S241_simboluri_pe_cuvant.md`
 
 ### S240 — LEGAREA MEMORIEI NUMĂRATE (T1) în Kronos, ca opțiune OPRITĂ implicit, + A / B-ul ei pre-înregistrat (DECIZII 25 dec 07:28) — doar procesor
 - verificat (supraveghetor, 25 dec 2026 12:20): pre-înregistrarea `3311677` (09:33) e înaintea piesei `9c528ff` (09:40) ✓; am refăcut calculele: numere Δ = 100 · (0,488178 − 0,482243) / 0,482243 = **+1,231 %** > 2 × 0,082 = 0,163 → pică; fabule (0,847548 − 0,844167) / 0,844167 = **+0,401 %** > 0,275 → pică; RAM 2,61 > 2 GB și 0,382 > 0,1 ms → pică; L-0 / L-1 / L-3 trec. **Verdictul „nu se pornește” e corect.** Piesa rămâne în cod, oprită (λ = 0). O versiune nouă (doar text românesc, tabel mai mic) = probă nouă cu praguri noi, doar după hotărârea lui Adrian prin centru.
