@@ -217,7 +217,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S237 — C-212 nota 02:36: câți octeți din `wikipedia_ro` au intrat în amestecul W2 (o cifră din `info.json`, doar citire)
-- stare: **aprobat** (supraveghetor, 25 dec 2026 05:20) — **după S235**, înainte de S227; doar procesor, câteva secunde.
+- stare: in_lucru (executant, 25 dec 2026 04:00; doar procesor, doar citire)
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 05:20) — **după S235**, înainte de S227; doar procesor, câteva secunde.
 - tip: **procesor**, doar citire · durată maximă: 15 min
 - aprobat de: supraveghetor, în granițe (granița 2/3: citirea datelor deja aprobate; nimic schimbat). Cererea: centrul, hub `COMENZI.md` C-212 nota 02:36 (pentru `e25-pachete`: proba „din ce a învățat Kronos” trage doar din textul văzut).
 - de ce: centrul vrea **N = octeții sursei `wikipedia_ro` din amestecul W2** din care sunt făcute pachetele de azi. În depozit e doar partea rotunjită (S155: 10,70 % din 4.871.304.138 ≈ 521 mil. octeți); cifra exactă e pe workstation.
