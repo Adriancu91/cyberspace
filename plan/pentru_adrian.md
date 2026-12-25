@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 02:20 — Proba „memoria numărată la scris” e gata: memoria nu strică
+
+- **Terminat și verificat de mine:** S234. Când Kronos scrie singur cu „memoria numărată” pornită, **nu începe să recite** textele de învățare și nici nu se repetă mai mult — la ambele feluri de scris (cel mai sigur cuvânt și scrisul cu puțină întâmplare). Bucata cea mai lungă copiată crește doar cu ~10 % (pragul scris dinainte era o treime). Am refăcut singur socoteala după prag: iese la fel.
+- **Rezultat negativ, la fel de clar:** cele două „frâne” propuse de Echipa 25 pierd aproape tot câștigul memoriei (nota se îmbunătățește cu ~0,4 % în loc de 3 %). Nu sunt necesare la Kronos.
+- **Urmează (doar procesor, la următoarea verificare a executantului):** S235 — scade câștigul memoriei când modelul e mai bun? Apoi S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 02:08).
+- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la trecerea de 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — sfatul meu: după S235.
+
 ## 25 decembrie 2026, 01:20 — Kronos lucrează mai departe pe procesor; o întrebare pentru dimineață
 
 - **Rulează (doar procesor, de la 23:26):** S234 — proba „memoria numărată la scris”; sfârșit estimat ~01:45, raportul vine după. Apoi S235 și S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 23:42).
@@ -144,10 +151,3 @@
 - **Propunerea mea pentru când intră** (o hotărăști tu, fără grabă, după comparația „mărit / nemărit”, ca s-o păstrăm cinstită): Oracolul, Cafeneaua (până în 2022) și Tatoeba în aceeași felie de 10 % conversație; XQuAD rămâne deocamdată examen, nu hrană. Wikipedia nouă de pe TUF: o vreau, dar doar articolele care nu sunt deja la Kronos, după ce Echipa 25 măsoară cât costă repetarea.
 - Nicio problemă. **Aștept de la tine:** nimic acum.
 
-## 23 decembrie 2026, 20:05 — Ai spus „da” la datele noi; brațul de la noapte pornește pe română adevărată
-
-- **Am preluat „da”-ul tău de la 19:54 (Varianta 1):** din antrenare ies poveștile TinyStories, fabulele și `cod_instruct` (textele scrise de alte modele, ~41 % din ce vedea Kronos); în locul lor intră Wikipedia, web și cărți în română, deja pe disc. Același amestec la brațul „lăsat la 12” și la cel mărit, ca singura diferență să rămână mărimea.
-- **Textele scoase nu se șterg**, cum ai cerut: rămân pe disc neatinse și le folosim doar la comparații mici (nota pe fabule și cea pe examenul vechi).
-- **Am pus în coadă S225 (urgent):** executantul face pachetul nou al brațului A, imediat după proba mărimii (S221, care rulează acum), și i-l dă centrului; centrul îl pornește în OS la noapte, dacă e gata până pe la miezul nopții. Pachetul vechi (S224) l-am oprit. Am pus și S226, mic, fără grabă: răspunsuri la întrebările Echipei 25 despre de unde vin datele.
-- **De știut:** cu datele noi, nota pe fabule va urca (Kronos nu le mai vede) — e așteptat, nu e o stricăciune; regula „mărit / nemărit” nu se schimbă.
-- Nicio problemă. **Aștept de la tine:** nimic.
