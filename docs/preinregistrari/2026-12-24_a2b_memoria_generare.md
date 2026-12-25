@@ -123,3 +123,52 @@ Se aplică la **T1 λ = 0,07**, și separat la **F1** și la **F2**, față de m
 - Legarea memoriei numărate în Kronos / OS e hotărârea separată a lui Adrian, oricare ar fi verdictul.
 - Nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nimic în datele de învățare; fără alt AI; nu se
   scrie în hub. Placa neatinsă; RAM sub ~100 GB.
+
+## Ce a ieșit
+
+*Adăugat la 2026-12-25 02:00, din jurnalul Kronos (lucru/jurnal/experimente.jsonl) și din jurnalul CONTINUUM pe bune. Verdictul se scrie dedesubt.*
+
+Niciun experiment Kronos în perioada asta.
+
+Niciun ciclu CONTINUUM pe bune în perioada asta.
+
+(Nu e o antrenare: cifrele de mai jos sunt din `lucru/a2/s234.json`, rularea 24 dec 23:26 → 25 dec 01:36, cod 0.)
+
+- Modelul: SHA `b10f71f0…b901` înainte și după (neschimbat); `.kgr` `98c154eb…08a7` ✓.
+- Tabelul T1 întreg: 9,42 GB, suma `11a274fe3f06f194…a9d3`, 548 s pe 8 procese. **Cu el, nota la română = S229
+  exact** (1,1440494116 fără / 1,1091821752 cu λ = 0,07; identic).
+- Verificarea exactă a măsurii (a): 25 din 25 răspunsuri egale (hash = căutare exactă), felia 799.346.029 … 819.346.029
+  (108.687 ferestre văzute).
+- Frâna aleasă pe reglaj (regula scrisă înainte): **k3m3** (a2 24, a1 10,74; celelalte 8: a2 24–25, a1 10,86–10,98).
+
+| brațul (200 începuturi) | a1 | a2 (≥ 13) | b (repetări) | c (din 8) |
+|---|---|---|---|---|
+| memoria oprită, argmax | 12,28 | 50 | 15 | 0,89 |
+| T1 λ 0,07, argmax | 13,535 (+10,2 %) | 53 (+6,0 %) | 17 (+2) | 0,905 |
+| F1 (c2 + frâna k3m3), argmax | 12,795 (+4,2 %) | 54 (+8,0 %) | 15 (0) | 0,885 |
+| F2 (c2), argmax | 12,75 (+3,8 %) | 53 (+6,0 %) | 15 (0) | 0,885 |
+| T1 λ 0,2, argmax (doar cifră) | 16,085 (+31,0 %) | 75 (+50 %) | 8 | 0,915 |
+| memoria oprită, 0,8 (media seriilor 1, 2) | 10,11 | 31,0 | 1,5 | 0,78 |
+| T1 λ 0,07, 0,8 | 10,075 (−0,4 %) | 25,0 (−19 %) | 1,5 (0) | 0,80 |
+| F1, 0,8 | 10,47 (+3,6 %) | 31,5 (+1,6 %) | 1,0 | 0,76 |
+| F2, 0,8 | 10,055 (−0,6 %) | 25,5 (−18 %) | 1,0 | 0,76 |
+| continuarea adevărată (reper) | 12,255 | 63 | 0 | 8 |
+
+- Zgomotul: argmax a1 0,64 / a2 4 / b 2; la 0,8 a1 0,43 / a2 8 / b 2.
+- Biți pe octet la română: model 1,144049; T1 λ 0,07 1,109182 (−3,05 %); **F2 (c2) 1,138749 (−0,46 %)**;
+  **F1 (c2 + frâna) 1,140414 (−0,32 %)**.
+- EC-1, argmax: λ = 0 → N2 50, N4 153 (= S228 ✓); λ = 0,07 → **N2 51, N4 153**.
+
+## Verdictul
+
+*Scris la 2026-12-25 02:00, strict după pragul de la pasul 7.*
+
+- **T1 λ = 0,07: „memoria nu strică” — la argmax și la 0,8.** Argmax: a1 +10,2 %, a2 +6,0 % (ambele sub o treime),
+  b +2 ≤ 2 × zgomot (4). La 0,8: a1 și a2 scad, b la fel.
+- **F1: „memoria nu strică”** (argmax și 0,8). **F2: „memoria nu strică”** (argmax și 0,8).
+- Predicția mea: verdictul („nu strică” la ambele) a ieșit, dar cifrele nu: fără memorie modelul recită deja cam cât
+  textul adevărat (a1 12,3 față de 12,3; a2 50 față de 63 — textele „nevăzute” au și ele bucăți lungi comune cu textul
+  de învățare), repetările la argmax 15, nu 40, iar (c) ~0,9 din 8, nu 3. λ = 0,2 a dat a2 75, nu 110.
+- **Rezultat negativ pentru c2:** contextul scurt pierde aproape tot câștigul la scor (−0,46 % față de −3,05 %), iar
+  frâna încă puțin (−0,32 %). Pe Kronos, F1 / F2 nu sunt de folosit în locul lui T1: T1 însuși nu strică la generare.
+- Legarea rămâne hotărârea lui Adrian.

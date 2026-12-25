@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 02:00 — S234 e gata: memoria numărată nu-l face pe Kronos să recite când scrie.** Cu tabelul pornit
+  (λ = 0,07), Kronos copiază din textul de învățare doar puțin mai mult decât fără (bucata cea mai lungă +10 %,
+  răspunsuri cu bucăți lungi 50 → 53 din 200) și nu se repetă mai des; la temperatura 0,8, deloc. După pragurile
+  scrise dinainte: „memoria nu strică”. Frânele propuse de Echipa 25 nu mai sunt necesare și ar pierde aproape tot
+  câștigul la notă (−0,46 % în loc de −3,05 %). Legarea rămâne hotărârea ta; nu ai nimic de făcut acum. Testele:
+  1810 trec. Raport: `docs/rapoarte/2026-12-25_0200_S234_A2b_memoria_generare.md`.
 - **24 dec 22:40 — S232 e gata: pachetul brațului B (modelul mărit la 16 straturi) e la centru.** Modelul mărit, fără
   niciun pas de antrenare, dă exact aceleași note ca modelul din care a pornit (româna la ultima cifră), deci mărirea
   n-a stricat nimic. Are aceleași texte de învățare ca A2. Brațul B nu pornește până nu e gata paza pentru NaN și nu se

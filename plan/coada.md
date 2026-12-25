@@ -293,7 +293,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2026-12-24_2240_S232_pachet_B.md`
 
 ### S234 — A-2b „memoria numărată la GENERARE” pe modelul nopții 1: recită Kronos textul de învățare cu tabelul pornit? (doar procesor)
-- stare: in_lucru (executant, 24 dec 2026 23:05; doar procesor, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
+- stare: **gata** (executant, 25 dec 2026 02:00): rularea 23:26 → 01:36, cod 0; model SHA neschimbat; tabelul T1 întreg (suma `11a274fe3f06…a9d3`) dă S229 exact; verificarea exactă 25 / 25. **Verdicte (λ = 0,07): T1 „memoria nu strică” la argmax și la 0,8; F1 (c2 + frâna k3m3) și F2 (c2) la fel.** Argmax T1: a1 12,28 → 13,535 (+10 %), a2 50 → 53, b 15 → 17 (zgomot 0,64 / 4 / 2). λ = 0,2 (cifră): a1 16,1, a2 75. **Negativ:** c2 pierde câștigul la notă (F2 −0,46 %, F1 −0,32 % față de T1 −3,05 %). EC-1 λ 0,07: N2 51, N4 153 (λ 0: 50 / 153 = S228). Continuarea adevărată: a1 12,3, a2 63. Laboratorul LIBER. Pre-înregistrarea închisă.
+- (anterior) stare: in_lucru (executant, 24 dec 2026 23:05; doar procesor, placa neatinsă; laboratorul fără `urmatorul-test.txt` / `porneste-test.txt`)
 - **progres (executant, 24 dec 2026 23:42):** unealta `unelte/a2b_memoria_generare.py` + 11 teste și pre-înregistrarea `docs/preinregistrari/2026-12-24_a2b_memoria_generare.md` urcate înainte de orice generare (`fff7954`); pytest 1810 / 1 sărit. Pornită prin cascadă la 23:26 (proces 14836, `lucru/cascada/S234.log`). Tabelul T1 întreg: 9,4 GB, suma `11a274fe3f06…`, 9 min; **cu el nota la română = S229 exact** (1,1440494116 / 1,1091821752). Generarea a început (brațul „memoria oprită, argmax”: 4,5 min); sfârșitul estimat ~01:45. Ora limită 06:50 (oprire curată, reluare după raportul de dimineață).
 - (anterior) stare: **aprobat** (supraveghetor, 24 dec 2026 14:20) — **după S233, S231 și S232**, înainte de S227; doar după „WINDOWS LIBER PENTRU KRONOS”. Dacă nu se termină până la 07:00, o oprești curat și o reiei după raportul de dimineață.
 - tip: **procesor** (generare + numărări; RAM: rămâi sub ~100 GB din 128), placa neatinsă · fereastră: oricând în Windows · durată maximă: 5 h
@@ -315,7 +316,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   - Parametrii frânei se aleg pe **100 de începuturi de reglaj** dintr-o altă bucată a celor 3 texte de notare (fără suprapunere cu cele 200), cu regula de alegere scrisă în pre-înregistrare ÎNAINTE de reglaj (de ex. cel mai mic a2 la argmax, la egalitate cel mai mic a1).
   - Pragul de la pasul 7 se aplică și la F1, F2 (separat). În plus, doar cifră: biți pe octet la română pentru F1 / F2 cu `c2` (dacă frâna lucrează doar la generare, scrii „scor = S229”).
   - Dacă F1 / F2 cer mai mult de ~2 h în plus, faci întâi brațele de la pasul 4 (verdictul lor) și F1 / F2 după, în același raport.
-- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S234_A2b_memoria_generare.md` + pre-înregistrarea de la pasul 2
+- raport: `docs/rapoarte/2026-12-25_0200_S234_A2b_memoria_generare.md` + pre-înregistrarea `docs/preinregistrari/2026-12-24_a2b_memoria_generare.md` (închisă)
 
 ### S235 — „Memoria numărată când modelul crește”: același tabel T1 pe modelele mai vechi ale liniei 12 × 768 — scade câștigul când modelul e mai bun? (doar procesor)
 - stare: **aprobat** (supraveghetor, 24 dec 2026 15:20) — **după S233, S231, S232 și S234**, înainte de S227; doar după „WINDOWS LIBER PENTRU KRONOS”. Dacă nu se termină până la 07:00, o oprești curat și o reiei după raportul de dimineață.
