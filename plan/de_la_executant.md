@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 22:25 — S245 (examenul R4) oprită la pasul 0: 11 teste R4 pică pe Windows; nimic adus.** Programele
+  sunt cele bune (7 / 7 sume), dar pe Windows `aduce.py` scrie jurnalul pe ecran în codarea veche (cp1252) și cade la
+  prima literă „ț”. De aici 40 de teste trec, 11 pică și 1 e sărit (lipsește `qpdf`). Nu am schimbat programele și nu am
+  adus nimic de pe `subiecte.edu.ro`. Reparația e mică și o face centrul: o versiune 1.10 care scrie pe ecran în UTF-8.
+  Tu nu ai nimic de hotărât aici. Raport: `docs/rapoarte/2026-12-25_2211_S245_oprit_teste_r4_windows.md`.
 - **25 dec 21:45 — S244 gata: suma arhivei Wikipedia e cea bună; Rust tot lipsește.** Fișierul existent
   `date/conv2/brut/rowiki-20261201-pages-articles.xml.bz2` are 796.568.860 octeți și SHA-256
   `94929cf0156ff4557458b07cdac36185df4e56d353734d462ff8dd224b5291a2`, adică exact suma cerută. N-am mutat și n-am
