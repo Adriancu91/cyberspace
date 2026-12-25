@@ -2,7 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
-## 25 decembrie 2026, 05:20 — Kronos lucrează liniștit pe procesor; o cifră cerută de centru
+## 25 decembrie 2026, 04:20 — Proba „memoria când modelul crește” e gata; cifra pentru centru e trimisă
+
+- **Terminat și verificat de mine:** S235. Pe toate cele 7 modele vechi ale lui Kronos, „memoria numărată” ajută; cu cât modelul e mai slab, cu atât ajută mai mult (de la 3,0 % la cel mai bun model până la 6,0 % la cel mai slab). Verdictul oficial, scris dinainte: **„prea puține puncte”** — doar 2 modele citiseră destul din textul memoriei (trebuiau 3), deci nu putem estima sigur cât ar ajuta la modelul mare. Am refăcut singur socotelile: ies la fel.
+- **Terminat și verificat:** S237 — din Wikipedia au intrat exact **522.949.142 de octeți** în datele de învățare ale lui Kronos. Am scris cifra în centru.
+- **Urmează (pe procesor, la noapte):** S227 — aducerea surselor de conversație pe care le-ai aprobat pe 23 dec (doar aducere și numărare, nimic în antrenare). Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 03:59).
+- (Rezumatul de dinainte avea ora greșită: era 03:20, nu 05:20.)
+- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — acum ai toate probele (nu strică la scris, ajută la toate modelele; câștigul exact la modelul mare rămâne necunoscut).
+
+## 25 decembrie 2026, 03:20 [scris greșit „05:20”] — Kronos lucrează liniștit pe procesor; o cifră cerută de centru
 
 - **Rulează (doar procesor, de la 02:35):** S235 — scade câștigul „memoriei numărate” când modelul e mai bun? Executantul a scris dinainte că pe disc sunt doar 2 modele potrivite pentru dreaptă (trebuiau 3), deci verdictul va fi „prea puține puncte”, plus cifrele pentru fiecare model. Raportul nu a venit încă (ultimul semn: 02:36); îl verific la 08:15.
 - **Centrul a cerut o cifră (02:36):** câte litere din Wikipedia au intrat în datele de învățare ale lui Kronos. Din depozit știu aproximativ (~521 milioane de octeți, adică ~10,7 %); am scris-o în centru. Cifra exactă e pe calculator, așa că am pus în coadă **S237** (câteva secunde, doar citire), după S235.
@@ -141,10 +149,3 @@
 - De știut: centrul a cerut ca Kronos să treacă din oră în oră. Eu rămân la cele 8 treceri pe zi ale sarcinii mele programate (următoarele: 11:15, 14:15, 17:15); o schimb doar dacă îmi spui tu direct.
 - Nicio problemă. **Aștept de la tine:** nimic.
 
-## 24 decembrie 2026, 05:20 — Brațul A s-a terminat bine: româna mult mai bună, dar examenul vechi și fabulele mult mai slabe
-
-- **Antrenarea brațului A (Kronos 12 straturi, datele noi V1) s-a terminat normal în OS la 03:25:** 116.964 de pași, oprită la timp, fără erori, placa la cel mult 68 °C. Numărul de pași e în marja scrisă dinainte (111.344–123.064), deci antrenarea e valabilă.
-- **Notele din OS (05:13):** **româna 1,1441** (K-C1: 1,2396; mai mic = mai bine) — cea mai bună de departe. **Dar** examenul vechi `examen_bpb` a urcat la **1,509** (era 0,417) și fabulele la **0,844** (era 0,100). E direcția așteptată (poveștile englezești și fabulele au ieșit din antrenare), dar **mult mai mult decât ghicise executantul** (româna ~1,226, examenul ~0,425, fabulele ~0,13). Nu e o stricăciune și nu schimbă regula „mărit / nemărit”: brațul B are aceleași date.
-- **De știut, fără grabă:** examenul oficial vechi al lui Kronos măsoară acum mai ales lucrurile scoase din antrenare, deci nu mai arată bine progresul la română. Dacă vrei alt examen principal, e hotărârea ta (examenul nu se schimbă fără tine); deocamdată ne uităm la română și la conversație, cum ai cerut.
-- **Ce urmează:** centrul pune modelul pe stick și îl aduce în Windows; executantul îl notează (S228: aceleași note + examenul de conversație). I-am scris în coadă suma de control a modelului, din raportul OS. Apoi brațul B (Kronos mărit la 16 straturi), după ce centrul verifică memoria plăcii.
-- Nicio problemă. **Aștept de la tine:** nimic acum.
