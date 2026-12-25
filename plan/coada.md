@@ -225,7 +225,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S239 — Regula A / B a PAZEI NaN, scrisă ÎNAINTE de paza aleasă și de orice cifră a ei (C-210 nota 07:51: „KRONOS: regula A / B a pazei, scrisă înainte”) — doar document
-- stare: **aprobat** (supraveghetor, 25 dec 2026 08:20) — prima ta sarcină acum; ~10 min
+- stare: in_lucru (executant, 25 dec 2026 08:35; doar document, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cel vechi de dinainte de 07:16)
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 08:20) — prima ta sarcină acum; ~10 min
 - tip: procesor (doar document) · fereastră: oricând în Windows · placa neatinsă
 - aprobat de: supraveghetor (granița 2: judecăți); cererea: centrul, hub `COMENZI.md` C-210 nota 07:51 și C-205 nota 07:28 punctul (3), pe mandatul lui Adrian (`DECIZII.md` 25 dec 07:28). **Adoptarea pazei în rețeta nopților rămâne întrebarea centrului către Adrian** („Nu schimbi rețeta unei nopți fără întrebarea mea către Adrian”).
 - ce faci: creezi `docs/preinregistrari/2026-12-25_paza_nan_ab.md` cu antetul „Scrisă de supraveghetor la 25 dec 2026 08:20, după diagnosticul 07:18–07:38 (locul NaN-ului), înaintea verdictului Cyber-GPU, a pazei alese și a oricărei probe cu paza; commitul ei în `plan/` e dovada orei” și copiezi **NESCHIMBAT** textul de mai jos (punctele 0–7). Commit separat, push. Nimic altceva.
