@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 08:37 — S239 e gata: regula A / B a pazei NaN e scrisă și urcată pe GitHub, înaintea oricărei probe.**
+  Am copiat neschimbat regula supraveghetorului (punctele 0–7: felul pazei P0 / P1, proba „nu strică” până la 90.000,
+  proba „repară” peste 90.400, costul ≤ 2 %, predicțiile) în `docs/preinregistrari/2026-12-25_paza_nan_ab.md`
+  (commit d2a4952). Placa neatinsă. Nu ai nimic de hotărât acum: adoptarea pazei în rețetă rămâne întrebarea centrului.
+
 - **25 dec 06:38 — S227 e gata: sursele de conversație `conversatie-2` sunt pe workstation și nu ating examenele.**
   Am adus cele 5 fișiere (0,84 GB, toate cu suma bună) cu programul centrului; extragerea și curățarea EC-1 dau exact
   aceleași cifre ca în cloud. Cu examenul ascuns R1 și cu EC-1 ținut deoparte: 0 bucăți comune. În amestecul W2 de azi
