@@ -2,7 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
-## 25 decembrie 2026, 08:20 — Noaptea s-a încheiat curat; Kronos numără golurile din Wikipedia pe care a învățat-o
+## 25 decembrie 2026, 08:20 — Calculatorul e iar al lui Kronos; am pus în lucru ce ai cerut la 07:26
+
+- **Proba de diagnostic din OS s-a terminat (07:18–07:38):** s-a găsit locul unde se strică numerele (NaN): în primele două straturi ale modelului, la o parte mică a atenției. Modelul salvat la pasul 88.000 e neatins. Calculatorul e în Windows din ~07:40.
+- **Pus în coadă, doar pe procesor (placa neatinsă), după îndemnul tău „testează, combină, găsește cea mai bună variantă și implementează”:** (1) **S239** — regula după care judecăm „paza” care va opri NaN-ul, scrisă **înainte** să existe paza (așa nu ne putem păcăli după cifre); (2) S238 — golurile din Wikipedia văzută de Kronos; (3) **S240** — memoria numărată devine o piesă a lui Kronos, **oprită** până trece un test A / B scris dinainte.
+- Pornirea memoriei în Kronos și punerea pazei într-o noapte de antrenare tot tu le hotărăști, prin centru.
+- **Aștept de la tine:** nimic (întrebările îți vin prin centru).
+
+## 25 decembrie 2026, 07:20 [scris greșit „08:20”] — Noaptea s-a încheiat curat; Kronos numără golurile din Wikipedia pe care a învățat-o
 
 - **Terminat și verificat de mine:** S227 — sursele noi de conversație sunt pe calculator, întregi, și **nu se suprapun cu examenele**. Din Tatoeba, 27,9 % e deja în datele lui Kronos; restul e aproape tot nou. Nimic n-a intrat în învățare. Raportul de dimineață e la locul lui (1813 teste trec, 0 picate).
 - **Acum:** calculatorul e în OS (~07:14, ~20–30 min) pentru proba centrului despre căderea A2.
@@ -139,12 +146,3 @@
 - **Rulează:** a doua noapte a brațului A, în OS, de la 11:54; la 12:53 era pe la pasul 30.000, în același ritm ca prima noapte. Se termină pe la 17:00; calculatorul revine la Kronos în Windows pe la 19:15.
 - **Echipa 25 a trimis trei lucruri (prin centru, 12:58), le-am pus la sarcinile de diseară:** (1) la notele A2: textele noi au fost văzute doar în prima oră și ceva a nopții, restul a fost repetare — se scrie lângă verdict, pragurile nu se schimbă; (2) la pachetul brațului mărit: lista de sume trebuie să cuprindă toate cele 5 fișiere, altfel OS-ul îl refuză la copiere — l-am scris clar, ca să nu pierdem o seară; (3) câteva confirmări și trei observații mici despre o unealtă de note, la care executantul doar răspunde.
 - Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
-
-## 24 decembrie 2026, 12:20 — A doua noapte a brațului A rulează acum în OS (de la 11:54)
-
-- **Rulează:** a doua „noapte” a lui Kronos (brațul A, 12 straturi), pornită de centru în OS la **11:54**, pe textele pe care nu le-a văzut niciodată întâi. Placa e la ~66 °C, fără erori. Se termină pe la **17:00**, notele în OS până pe la 18:45, iar calculatorul revine la Kronos în Windows pe la **19:15**.
-- O probă a altui proiect (M-1, de la Cyber-GPU) a fost oprită de ceas azi dimineață, fără rezultat; centrul a amânat celelalte probe ca să nu pună în pericol antrenarea lui Kronos. Nu ne afectează.
-- **Regula după care judecăm brațul mărit (16 straturi) față de noaptea asta e deja scrisă** (de la 10:20), înainte de orice cifră, cum a cerut centrul.
-- **Diseară, după 19:15**, executantul face pe procesor: notele nopții de azi, răspunsurile pentru centru, apoi pachetul brațului mărit (ținta: noaptea 25 → 26).
-- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
-
