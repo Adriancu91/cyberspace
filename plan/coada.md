@@ -217,7 +217,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S237 — C-212 nota 02:36: câți octeți din `wikipedia_ro` au intrat în amestecul W2 (o cifră din `info.json`, doar citire)
-- stare: in_lucru (executant, 25 dec 2026 04:00; doar procesor, doar citire)
+- stare: **gata** (executant, 25 dec 2026 04:02; doar citire, placa neatinsă, nimic schimbat pe disc): **N = 522.949.142 octeți** = `info.json` → `surse.wikipedia_ro.octeti` (`surse.wikipedia_ro.octeti_doriti` = 522.949.285; `parte_reala` 0,107; `toata_sursa` false). `info.json` NU are fișierul sursă și nici SHA-256 lui, nici începutul / sfârșitul în `antrenare.txt`. Harta `lucru/laborator/harta_surse_w2.json` → `surse[1]` (`sursa` = „wikipedia_ro”): `octet_inceput` 2.241.211.236, `octet_sfarsit` 2.764.160.378 (diferența = 522.949.142 ✓, `crlf` 0), `octet_tradus_inceput` 2.226.656.334, `octet_tradus_sfarsit` 2.749.605.476 (diferența = 522.949.142 ✓), `simbol_inceput` 550.288.879, `simbol_sfarsit` 707.322.765 (`simboluri` 157.033.886; `grupe.wiki.intervale` = la fel), `verificari.toate_ok` true. **Se potrivesc.** SHA-256: `info.json` = `81cb683a369f5e7a8abfc6ecff2ab1cb9727f4277e1ecf7dfe02bbaf57ba343c`; harta = `6bb50cdc7d9cfd7c1a6b1f67dcfe56c2c8e449ba7da4045690d79589ecf98842`.
+- (anterior) stare: in_lucru (executant, 25 dec 2026 04:00; doar procesor, doar citire)
 - (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 05:20) — **după S235**, înainte de S227; doar procesor, câteva secunde.
 - tip: **procesor**, doar citire · durată maximă: 15 min
 - aprobat de: supraveghetor, în granițe (granița 2/3: citirea datelor deja aprobate; nimic schimbat). Cererea: centrul, hub `COMENZI.md` C-212 nota 02:36 (pentru `e25-pachete`: proba „din ce a învățat Kronos” trage doar din textul văzut).

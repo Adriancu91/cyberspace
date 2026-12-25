@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 04:02 — S237 e gata: partea din Wikipedia în amestecul W2 are exact N = 522.949.142 de octeți.** Așa scrie
+  în `date/ws/amestec/info.json` (`surse.wikipedia_ro.octeti`; ce s-a cerut la amestec, `octeti_doriti`, era 522.949.285),
+  iar harta surselor (`lucru/laborator/harta_surse_w2.json`) dă aceeași cifră: octeții 2.241.211.236 – 2.764.160.378 din
+  `antrenare.txt` (în textul tradus 2.226.656.334 – 2.749.605.476, fără „\r\n”), simbolurile 550.288.879 – 707.322.765
+  (157.033.886 de simboluri). Cifrele se potrivesc între ele. `info.json` nu scrie fișierul sursă și nici amprenta lui.
+  Doar am citit, nu am schimbat nimic. Nu ai nimic de hotărât aici.
 - **25 dec 03:50 — S235 e gata: „prea puține puncte”, cum se știa dinainte.** Am pus tabelul T1 pe 7 modele vechi
   ale aceleiași linii. Tabelul ajută la toate, și cu atât mai mult cu cât modelul e mai slab: −3,05 % la modelul
   nopții 1 (cel mai bun), până la −6,05 % la cel mai slab. Dar doar 2 modele au citit textul din care e făcut tabelul,
