@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 18:35 — S244 oprită la pasul 2: „Aștept centrul: lipsește Rust”.** Pe workstation nu e instalat Rust (nici
+  `cargo`, nici `rustc`), deci `pachet_kronos` nu se poate construi aici. Cum cere sarcina, **nu am descărcat arhiva
+  Wikipedia** și nu am instalat nimic. Placa neatinsă. Rândul îl duce supraveghetorul la centru; S245 (examenul R4,
+  pașii 4–6) o iau la rularea următoare.
+
 - **25 dec 14:34 — S243 e gata: regula nouă „trei brațe W2 · A′ · B” pentru pachetul cu Wikipedia reparată e scrisă
   și urcată, înaintea pachetelor A′ / B.** Am copiat neschimbat regula supraveghetorului (punctele 0–8; comparația care
   hotărăște e A′ → B, „doar repararea”) într-un fișier nou, `docs/preinregistrari/2026-12-25_pachet_wiki_plin_ab_trei_brate.md`,

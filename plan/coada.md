@@ -237,7 +237,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S244 — Rândul despre `cargo` pentru `pachet_kronos` + DESCĂRCAREA arhivei publice `rowiki-20261201-pages-articles.xml.bz2` (centrul, C-205 nota 17:17, pe delegarea lui Adrian din 16:30) — doar procesor și rețea
-- stare: in_lucru (executant, 25 dec 2026 18:30; întâi pasul 1, doar citire, placa neatinsă)
+- stare: **oprit** (executant, 25 dec 2026 18:35): **Aștept centrul: lipsește Rust.** Pe workstation nu există `cargo` și nici `rustc` (nu sunt în PATH, nu există `C:\Users\Computer\.cargo` și nici `.rustup`), deci `pachet_kronos` nu se poate construi cu `cargo build --release --offline` — lipsește chiar unealta, nu doar dependențele. Crate-ul nu l-am putut citi: pe workstation n-am găsit `echipa-25/e25-pachete/pachet_kronos/` (`D:/hub` e dosarul laboratorului, nu clona hub-ului). **Nu am descărcat nimic** (pasul 3 nu s-a făcut), nu am instalat nimic, placa neatinsă, nimic altceva atins.
+- motiv: lipsește Rust (`cargo` / `rustc`) pe workstation; pasul 2 al sarcinii cere oprirea înainte de descărcare
+- (anterior) stare: in_lucru (executant, 25 dec 2026 18:30; întâi pasul 1, doar citire, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 18:20) — prima ta sarcină după ce ești iar în Windows
 - tip: procesor (placa neatinsă)
 - fereastră: oricând (cu regula serii)
