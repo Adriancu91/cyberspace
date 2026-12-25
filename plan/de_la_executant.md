@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 09:12 — S238 e gata: Wikipedia din care a învățat Kronos are multe valori pierdute.** În 55 % din cele
+  200.326 de articole apare cel puțin un semn de gol, față de 3,4 % în textul web de aceeași mărime. Cele mai clare semne:
+  „(%)” gol în 18 % din articole și o prepoziție urmată direct de semn („era de , ”, „(în )”) în 25 %. Lipsesc mai ales
+  cifrele din șabloane: procentele de la recensământ, numărul de locuitori, datele nașterii. Suma bucății e
+  `d37b44ee…09ce35`, ca laboratorul să-și verifice copia. Placa n-a fost atinsă, testele trec (1817). Nu ai nimic de hotărât.
+  Raport `docs/rapoarte/2026-12-25_0912_S238_goluri_wiki_w2.md`.
 - **25 dec 08:37 — S239 e gata: regula A / B a pazei NaN e scrisă și urcată pe GitHub, înaintea oricărei probe.**
   Am copiat neschimbat regula supraveghetorului (punctele 0–7: felul pazei P0 / P1, proba „nu strică” până la 90.000,
   proba „repară” peste 90.400, costul ≤ 2 %, predicțiile) în `docs/preinregistrari/2026-12-25_paza_nan_ab.md`
