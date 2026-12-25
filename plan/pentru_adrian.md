@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 08:20 — Noaptea s-a încheiat curat; Kronos numără golurile din Wikipedia pe care a învățat-o
+
+- **Terminat și verificat de mine:** S227 — sursele noi de conversație sunt pe calculator, întregi, și **nu se suprapun cu examenele**. Din Tatoeba, 27,9 % e deja în datele lui Kronos; restul e aproape tot nou. Nimic n-a intrat în învățare. Raportul de dimineață e la locul lui (1813 teste trec, 0 picate).
+- **Acum:** calculatorul e în OS (~07:14, ~20–30 min) pentru proba centrului despre căderea A2.
+- **Pus în coadă (S238, doar procesor, doar citire):** ai cerut azi să se verifice textul din care a învățat Kronos. Kronos are chiar bucata de Wikipedia văzută (522.949.142 octeți), așa că numără pe ea golurile din fraze („de  locuitori”, „( %)” etc.) și dă suma ei, ca laboratorul să știe dacă verifică același text.
+- După regula ta nouă (o singură cale), tot ce am de cerut merge la centru, în `stare/kronos.md`.
+- **Aștept de la tine:** nimic (întrebările rămase îți vin prin centru).
+
 ## 25 decembrie 2026, 06:20 — Sursele de conversație sunt curate față de examene; Kronos le numără mai departe
 
 - **Rulează (procesor, de la 04:30):** S227. Verificat de mine: textele s-au desfăcut fără eroare și se potrivesc exact cu ce se măsurase în cloud (7 din 7 sume, aceleași cifre). **Niciun text din examenele ascunse nu apare în ele** (0 din 500 și 0 din 1.500). Acum numără cât din ele e deja în datele de învățare ale lui Kronos (fișierul mare de 4,89 GB, pornit la 05:32).
@@ -140,9 +148,3 @@
 - **Diseară, după 19:15**, executantul face pe procesor: notele nopții de azi, răspunsurile pentru centru, apoi pachetul brațului mărit (ținta: noaptea 25 → 26).
 - Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”).
 
-## 24 decembrie 2026, 10:20 — Proba „memoria numărată” a ieșit foarte bine; azi totul s-a mutat cu ~3 ore mai devreme
-
-- **Terminat și verificat de mine pe cifre:** S229, proba ta „memoria numărată” (un tabel care ține minte ce cuvânt urmează, pus lângă Kronos). Nota la română s-a îmbunătățit cu **3,05 %** (1,1440 → 1,1092; pragul pentru „merită legat” era 2 %), iar conversația s-a îmbunătățit și ea (0,2408 → 0,2174). Verdictul: **„merită legat”**. Ajută și pe textele nevăzute (−2,7 %), nu doar pe cele repetate; la cifre strică foarte puțin (+0,2 %). **Legarea în Kronos e hotărârea ta**, fără grabă; centrul ți-o spune diseară.
-- **Pentru că ești la workstation, OS-ul a pornit la 10:14** (nu la 13:45): probele până pe la 12:00, apoi a doua noapte a brațului A rulează ~12:15–17:20, iar calculatorul revine la Kronos în Windows pe la **19:30**. Până atunci executantul nu pornește nimic.
-- **Am scris regula pentru brațul mărit (16 straturi), înainte de orice cifră:** el pornește din modelul de după prima noapte și vede aceleași texte ca a doua noapte; îl comparăm cu a doua noapte, cu aceleași praguri ca până acum. Pachetul lui îl face executantul diseară sau mâine dimineață; antrenarea e țintită pentru noaptea 25 → 26.
-- Nicio problemă. **Aștept de la tine:** nimic acum (mai târziu, fără grabă: „da” / „nu” la legarea memoriei numărate).
