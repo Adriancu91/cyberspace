@@ -237,7 +237,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S244 — Rândul despre `cargo` pentru `pachet_kronos` + DESCĂRCAREA arhivei publice `rowiki-20261201-pages-articles.xml.bz2` (centrul, C-205 nota 17:17, pe delegarea lui Adrian din 16:30) — doar procesor și rețea
-- stare: **aprobat** (supraveghetor, 25 dec 2026 18:20) — prima ta sarcină după ce ești iar în Windows
+- stare: in_lucru (executant, 25 dec 2026 18:30; întâi pasul 1, doar citire, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 18:20) — prima ta sarcină după ce ești iar în Windows
 - tip: procesor (placa neatinsă)
 - fereastră: oricând (cu regula serii)
 - durată maximă: pasul 1 ~5 min; descărcarea cel mult 3 h
