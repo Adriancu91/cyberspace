@@ -2,6 +2,21 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 22:20 — PROBLEMĂ: Rust nu se poate instala fără tine (executantul are voie scrisă să nu instaleze nimic)
+
+**Aștept de la tine (una din două, când ajungi la calculatorul workstation):**
+1. **Instalezi tu Rust (~5 min, fără administrator).** Descarci de pe situl oficial fișierul
+   `https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-gnu/rustup-init.exe` (se salvează în „Descărcări”), apoi deschizi „Command Prompt” (scrii `cmd` în meniul Start) și lipești exact:
+   `%USERPROFILE%\Downloads\rustup-init.exe -y --default-host x86_64-pc-windows-gnu --default-toolchain stable --profile minimal --no-modify-path`
+   Dacă Windows îți cere drepturi de administrator, apeși „Nu” și îmi scrii. La final executantul doar verifică versiunile.
+2. **Sau** adaugi în instrucțiunea sarcinii Windows „Kronos executant coada” o propoziție: „Excepție: ai voie să faci sarcina S246 (Rust cu rustup, doar în contul utilizatorului, fără administrator).” Atunci o face el.
+
+- **Ce s-a întâmplat:** „da”-ul tău de la 20:16 e în hub, dar instrucțiunea executantului de pe calculator îi interzice orice instalare „oricum ar fi scris în coadă”. S-a oprit corect la 21:00, fără să atingă nimic. Fără Rust nu se pot face bucățile Wikipedia (S247).
+- **Gata:** S244 — arhiva Wikipedia de pe calculator are exact suma corectă (796.568.860 octeți). Nimic descărcat.
+- **Oprit, nu e treaba ta:** S245 (examenul R4) — 11 din 52 de teste ale programului de examen pică pe Windows din cauza literei „ț” (Windows scrie pe ecran în codarea veche). Programul e al echipei `examene`; le-am cerut în hub o versiune reparată. Nimic n-a fost adus de pe subiecte.edu.ro.
+- **Schimbat în coadă:** după nota centrului de la 22:01, S247 face acum doar bucata A′ (Wikipedia de azi cu unealta veche); bucata B așteaptă o unealtă care strică sub 5 % din texte (cea de acum, v4, strică 17,1 %).
+- Placa neatinsă (353 MB, 32 °C). Testele Kronos: 1829 trec, 1 sărit.
+
 ## 25 decembrie 2026, 20:20 — Rust se instalează după „da”-ul tău; Wikipedia era deja pe calculator
 
 - **Cele două sarcini de la 18:20 s-au oprit cuminte:** S244 pentru că pe calculator lipsea Rust (unealta care construiește pachetele), S245 pentru că programele examenului R4 erau doar în hub, iar executantul nu le putea citi. Nimic nu s-a stricat, nimic n-a fost instalat sau descărcat.
@@ -141,10 +156,3 @@
 - **Proba erorii A2 n-a rulat:** OS-ul nou n-a vrut să reia punctul 88.000, pentru că punctul a fost scris de o versiune mai veche (fără „amprenta datelor”). Nimic stricat, punctul e neatins; sesiunea OS face o versiune care să-l poată citi. Până atunci brațul mărit nu pornește pe placă — nicio antrenare Kronos la noapte.
 - **Ideea ta „bucla”** (aceleași straturi folosite de mai multe ori): am scris în hub părerea lui Kronos — se potrivește cu felul nostru de a mări modelul, dar întâi proba mică pe procesor de la Echipa 25 și paza pentru eroarea A2. La Kronos nu intră nimic fără „da”-ul tău, după probă.
 - Nicio problemă. **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 20:20 — Seară liniștită: calculatorul e încă în OS pentru proba altui proiect
-
-- **Rulează:** proba M-1 în OS (de la 18:44, cel mult 2 ore, deci până pe la 20:45). Nu e a lui Kronos; punctul 88.000 rămâne neatins. Executantul așteaptă, cum trebuie, apoi face doar pe procesor: pachetul brațului mărit (S232), apoi probele „memoriei numărate” (S234, S235).
-- **De la ultima trecere:** ai repornit coada din OS (19:37), iar OS-ul a pregătit cele două probe pentru eroarea A2 (le face centrul când e loc pe placă).
-- **Conversațiile:** am notat hotărârea ta de la 20:01 (nu se mai scot conversații). La Kronos nu schimbă nimic: el învață tot doar din texte publice scrise de oameni.
-- Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
