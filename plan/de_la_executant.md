@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 06:38 — S227 e gata: sursele de conversație `conversatie-2` sunt pe workstation și nu ating examenele.**
+  Am adus cele 5 fișiere (0,84 GB, toate cu suma bună) cu programul centrului; extragerea și curățarea EC-1 dau exact
+  aceleași cifre ca în cloud. Cu examenul ascuns R1 și cu EC-1 ținut deoparte: 0 bucăți comune. În amestecul W2 de azi
+  sursele sunt aproape noi, cu o excepție: din Tatoeba, 27,9 % din bucăți sunt deja în W2. Paginile Oracol și Cafenea
+  sunt aproape în întregime noi. Nimic din texte în Git sau în hub. Nu ai nimic de hotărât acum (intrarea în amestec e
+  hotărâre separată). Testele: 1813 trec. Raport: `docs/rapoarte/2026-12-25_0638_S227_conversatie2_adusa.md`.
+
 - **25 dec 04:02 — S237 e gata: partea din Wikipedia în amestecul W2 are exact N = 522.949.142 de octeți.** Așa scrie
   în `date/ws/amestec/info.json` (`surse.wikipedia_ro.octeti`; ce s-a cerut la amestec, `octeti_doriti`, era 522.949.285),
   iar harta surselor (`lucru/laborator/harta_surse_w2.json`) dă aceeași cifră: octeții 2.241.211.236 – 2.764.160.378 din
