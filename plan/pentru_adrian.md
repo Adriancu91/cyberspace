@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 14:20 — Kronos taie cuvintele românești în bucăți destule; drumul pachetului reparat e hotărât
+
+- **Terminat și verificat de mine:** S241 — Kronos face în medie **1,7 bucăți („simboluri”) dintr-un cuvânt românesc** (Wikipedia 1,72, conversația 1,69). Prima probă din studiul adus de tine (P0-a) cerea cel puțin 1,3, deci **trece**. Cifrele merg la centru și la echipa care face restul probelor. Și S242 e gata: regula de la 10:20 e copiată neschimbată.
+- **Centrul a ales drumul pentru pachetul cu Wikipedia reparată, fără nicio descărcare nouă:** comparăm trei pachete (cel de azi, cel din Wikipedia nouă cu unealta veche și cel din Wikipedia nouă cu unealta reparată). Am scris **înainte** regula după care le judecăm (S243); executantul o copiază acum (~10 min, doar procesor).
+- Nicio problemă (ultimul semn de la executant: 13:12). Nicio sarcină pe placă pentru Kronos azi.
+- **Aștept de la tine:** nimic.
+
 ## 25 decembrie 2026, 12:20 — Memoria numărată nu se pornește (încă); calculatorul e iar al lui Kronos
 
 - **Terminat și verificat de mine:** S240 — memoria numărată e acum piesă a lui Kronos, dar **rămâne oprită**. Proba scrisă dinainte a picat la două puncte: Kronos ar fi puțin mai slab la **numere** (+1,2 %) și la **fabule** (+0,4 %), și costă prea mult (**2,6 GB** memorie, de ~4 ori mai lent decât pragul). La română, cod și europarl ar fi fost cu ~3 % mai bun. Rezultat negativ, dar cinstit: piesa e corectă, doar nu merită pornită așa.
@@ -141,12 +148,3 @@
 - **Acum, din 16:30, calculatorul e în Windows**, iar executantul lucrează doar pe procesor: întâi se uită ce texte erau în grupul la care s-a oprit (S236), apoi răspunsurile pentru centru, pachetul brațului mărit și cele două probe ale „memoriei numărate”. Dacă centrul are nevoie de placă în OS pentru probele de diagnostic, executantul îi face loc între sarcini.
 - **În hub am spus poziția lui Kronos:** brațul mărit (16 straturi) nu pornește până nu există o „pază” pentru eroarea asta, probată; comparația dintre brațe se reface după reparație, cu aceeași pază pe amândouă. Noaptea 25 → 26 pentru brațul mărit nu mai e sigură.
 - **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 16:20 — A2 s-a oprit la 15:27 cu o eroare de calcul; reluarea pe care ai aprobat-o rulează
-
-- **Ce s-a întâmplat:** a doua noapte a brațului A s-a oprit singură la pasul 90.290 (un număr din calcul a ieșit „nu e număr”, NaN). Nimic nu s-a stricat: ultimul punct salvat (pasul 88.000) e curat, iar prima jumătate rămâne validă.
-- **Rulează:** reluarea din pasul 88.000, pornită de centru la 16:03 cu „da”-ul tău. În primele ~11 minute se vede dacă eroarea revine la același pas (atunci e o greșeală de calcul de reparat) sau nu (atunci a fost întâmplare). Dacă merge, se termină pe la 18:30; Windows pentru Kronos probabil pe la 20:00–20:30.
-- **Am scris regula ÎNAINTE de orice cifră a reluării** (centrul a cerut-o): reluarea se socotește aceeași noapte doar dacă a pornit cu tot ce era salvat, ajunge la capăt fără nicio eroare și are numărul de pași în marja scrisă dinainte; dacă eroarea revine, noaptea e nevalidă și brațul mărit (16 straturi) nu pornește până nu avem o pază aprobată. Aceeași regulă e scrisă și pentru brațul mărit.
-- **Am pus în coadă S236** (procesor, primul diseară): executantul copiază regula în pre-înregistrare și se uită la textele exacte pe care Kronos le învăța când a căzut.
-- **Aștept de la tine:** nimic acum. Rândul „coada OPRITĂ” din OS îl ridici doar tu, prin centru, când îți cere.
-
