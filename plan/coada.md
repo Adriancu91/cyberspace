@@ -247,7 +247,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: nu e nevoie (doar pre-înregistrarea)
 
 ### S240 — LEGAREA MEMORIEI NUMĂRATE (T1) în Kronos, ca opțiune OPRITĂ implicit, + A / B-ul ei pre-înregistrat (DECIZII 25 dec 07:28) — doar procesor
-- stare: **aprobat** (supraveghetor, 25 dec 2026 08:20) — după S239 și S238; cu regula serii. Dacă nu se termină până la 18:30, o oprești curat și o reiei după următorul „WINDOWS LIBER”.
+- stare: in_lucru (executant, 25 dec 2026 09:30; doar procesor, placa neatinsă; laboratorul fără `porneste-test.txt`, `urmatorul-test.txt` e cel vechi de dinainte de 07:16)
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 08:20) — după S239 și S238; cu regula serii. Dacă nu se termină până la 18:30, o oprești curat și o reiei după următorul „WINDOWS LIBER”.
 - tip: **procesor** (RAM sub ~100 GB din 128), placa neatinsă · durată maximă: 3 h
 - aprobat de: **Adrian (hub `DECIZII.md` 25 dec 07:28: „testează combină găsește cea mai bună variantă și implementează”; citirea centrului: „Kronos pregătește legarea … ca opțiune pornită doar după A / B-ul lui”; `COMENZI.md` C-205 nota 07:28 punctul (1))**. Pornirea ei în interfață / în OS / într-o noapte = întrebare separată, prin centru.
 - de ce: S229 („merită legat”: română −3,048 %, N1 mai bun), S234 („memoria nu strică” la scris, λ 0,07), S235 (câștigul crește la modele mai slabe). Acum o facem piesă a lui Kronos, oprită până trece A / B-ul.
