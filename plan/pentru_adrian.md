@@ -2,6 +2,18 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 00:20 — PROBLEMĂ: mulțumesc pentru Rust! Mai trebuie o singură voie pentru executant
+
+**Aștept de la tine (o dată, ~2 min, când ești la calculatorul workstation):** deschizi Claude Code în dosarul `cyberspace` (unde lucrează executantul) și îi scrii exact:
+„Adaugă în setările permanente ale acestui proiect (`.claude/settings.local.json`) voie să rulez fără întrebare programul `C:\Users\Computer\.cargo\bin\cargo.exe`, cu orice argumente. Nimic altceva.”
+Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executantul face singur restul.
+
+- **Gata:** S246 — Rust e pe calculator, pus de tine la 23:29 (`rustc` / `cargo` 1.101.0, doar în contul tău). Executantul a găsit programele la 23:30.
+- **De ce mai e nevoie de tine:** în rularea automată, executantul nu are voie să pornească un program din afara dosarului proiectului fără aprobare, iar la 23:30 n-avea cine să apese „Da”. Fără voia asta nu poate construi unealta care face bucata Wikipedia (S247). S-a oprit corect, n-a ocolit nimic.
+- **Pus în coadă:** S247 (doar bucata A′, Wikipedia de azi cu unealta veche, doar procesor, ~1 h 30) pornește singură imediat după voia ta; am scris-o așa încât să-i trebuiască voie pentru un singur program (`cargo.exe`).
+- **Tot oprit, nu e treaba ta:** S245 (examenul R4) — așteaptă ca echipa `examene` să repare litera „ț” pe Windows.
+- Nicio altă problemă. Placa neatinsă; centrul spune că e liberă noaptea asta, dar Kronos nu are acum o sarcină de placă pregătită.
+
 ## 25 decembrie 2026, 22:20 — PROBLEMĂ: Rust nu se poate instala fără tine (executantul are voie scrisă să nu instaleze nimic)
 
 **Aștept de la tine (una din două, când ajungi la calculatorul workstation):**
@@ -150,9 +162,3 @@
 - **Centrul a întrebat** dacă Kronos, când scrie, refă de fiecare dată tot textul. Da — dar asta încetinește doar mostrele și poveștile, nu notele. Am propus să-l facem mai rapid mai târziu, după S227, doar cu „da”-ul tău și doar dacă scrie exact aceleași cuvinte.
 - Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
 
-## 24 decembrie 2026, 21:20 — Calculatorul e iar în Windows: Kronos își reia lucrul pe procesor
-
-- **De la 21:07 calculatorul e în Windows, placa liberă** (centrul). Am scris în coadă „Windows liber”, ca executantul să pornească la următoarea lui verificare: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235), toate doar pe procesor.
-- **Proba erorii A2 n-a rulat:** OS-ul nou n-a vrut să reia punctul 88.000, pentru că punctul a fost scris de o versiune mai veche (fără „amprenta datelor”). Nimic stricat, punctul e neatins; sesiunea OS face o versiune care să-l poată citi. Până atunci brațul mărit nu pornește pe placă — nicio antrenare Kronos la noapte.
-- **Ideea ta „bucla”** (aceleași straturi folosite de mai multe ori): am scris în hub părerea lui Kronos — se potrivește cu felul nostru de a mări modelul, dar întâi proba mică pe procesor de la Echipa 25 și paza pentru eroarea A2. La Kronos nu intră nimic fără „da”-ul tău, după probă.
-- Nicio problemă. **Aștept de la tine:** nimic acum.
