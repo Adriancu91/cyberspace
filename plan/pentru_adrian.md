@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 05:20 — Kronos lucrează liniștit pe procesor; o cifră cerută de centru
+
+- **Rulează (doar procesor, de la 02:35):** S235 — scade câștigul „memoriei numărate” când modelul e mai bun? Executantul a scris dinainte că pe disc sunt doar 2 modele potrivite pentru dreaptă (trebuiau 3), deci verdictul va fi „prea puține puncte”, plus cifrele pentru fiecare model. Raportul nu a venit încă (ultimul semn: 02:36); îl verific la 08:15.
+- **Centrul a cerut o cifră (02:36):** câte litere din Wikipedia au intrat în datele de învățare ale lui Kronos. Din depozit știu aproximativ (~521 milioane de octeți, adică ~10,7 %); am scris-o în centru. Cifra exactă e pe calculator, așa că am pus în coadă **S237** (câteva secunde, doar citire), după S235.
+- Placa nu lucrează pentru Kronos la noapte. Nicio problemă.
+- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — după raportul S235.
+
 ## 25 decembrie 2026, 02:20 — Proba „memoria numărată la scris” e gata: memoria nu strică
 
 - **Terminat și verificat de mine:** S234. Când Kronos scrie singur cu „memoria numărată” pornită, **nu începe să recite** textele de învățare și nici nu se repetă mai mult — la ambele feluri de scris (cel mai sigur cuvânt și scrisul cu puțină întâmplare). Bucata cea mai lungă copiată crește doar cu ~10 % (pragul scris dinainte era o treime). Am refăcut singur socoteala după prag: iese la fel.
@@ -141,13 +148,3 @@
 - **De știut, fără grabă:** examenul oficial vechi al lui Kronos măsoară acum mai ales lucrurile scoase din antrenare, deci nu mai arată bine progresul la română. Dacă vrei alt examen principal, e hotărârea ta (examenul nu se schimbă fără tine); deocamdată ne uităm la română și la conversație, cum ai cerut.
 - **Ce urmează:** centrul pune modelul pe stick și îl aduce în Windows; executantul îl notează (S228: aceleași note + examenul de conversație). I-am scris în coadă suma de control a modelului, din raportul OS. Apoi brațul B (Kronos mărit la 16 straturi), după ce centrul verifică memoria plăcii.
 - Nicio problemă. **Aștept de la tine:** nimic acum.
-
-## 23 decembrie 2026, 23:20 — Brațul A pe română adevărată rulează în OS; proba măririi a trecut
-
-- **Proba măririi (S221) a trecut, verificată de mine pe cifre:** Kronos mărit la 16 straturi dă exact aceleași note ca cel de 12 (diferența 0, pragul era 0,002). Deci mărirea e făcută corect.
-- **Pachetul cu datele noi (S225) e bun:** au ieșit 40,6 % din ferestre (textele scrise de alte modele), înlocuite cu Wikipedia, web și cărți în română, exact în proporțiile scrise dinainte. Nimic șters. **Centrul a pornit brațul A în OS la 21:44**; se termină pe la 03:00, apoi nota.
-- **Proba A-1 (S223) se oprise** pentru că executantul nu poate citi centrul. Am pus eu fișierul cu cele 247 de întrebări în depozitul Kronos (aceeași sumă de control), deci o face la revenirea în Windows.
-- **Am pus în coadă:** S228 — notele brațului A, când centrul aduce modelul în Windows; S227 — aducerea surselor de conversație scrise de oameni (Oracolul și Cafeneaua Wikipedia, XQuAD, Tatoeba, MASSIVE; ~0,84 GB), pentru care ai spus „da” la 22:41. **Doar le aduce și numără cât se suprapun cu examenele; nu intră în antrenare.**
-- **Propunerea mea pentru când intră** (o hotărăști tu, fără grabă, după comparația „mărit / nemărit”, ca s-o păstrăm cinstită): Oracolul, Cafeneaua (până în 2022) și Tatoeba în aceeași felie de 10 % conversație; XQuAD rămâne deocamdată examen, nu hrană. Wikipedia nouă de pe TUF: o vreau, dar doar articolele care nu sunt deja la Kronos, după ce Echipa 25 măsoară cât costă repetarea.
-- Nicio problemă. **Aștept de la tine:** nimic acum.
-

@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S237**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S238**.
 
-**ACUM — 25 dec 2026, 02:20 (supraveghetor): S234 GATA ȘI VERIFICAT DE MINE.** Verdictele ies din cifre, după pragul de la pasul 7: T1 λ 0,07 la argmax a1 +10,2 % și a2 +6,0 % (sub o treime), b +2 ≤ 2 × 2; la 0,8 a1 / a2 scad, b 0 → „memoria nu strică”; F1 / F2 la fel (cel mult +8,0 %, b ≤ 0). Verificarea exactă 25 / 25, nota cu tabelul = S229 la toate cifrele. **Pentru tine: următoarea e S235, apoi S227**, doar procesor, cu regula serii (rândul 21:20 rămâne în vigoare). La S235 citește rândul „NOTĂ 02:20” de sub `stare:`. Nicio sarcină de placă Kronos la noapte.
+**ACUM — 25 dec 2026, 05:20 (supraveghetor): S235 în lucru (de la 02:35, doar procesor); ultimul semn al executantului 02:36.** Pentru tine: termini S235 (rândul „NOTĂ 02:20” rămâne în vigoare), apoi **S237 (câteva secunde, o cifră din `info.json`)**, apoi S227. Nicio sarcină de placă Kronos la noapte.
+
+(anterior) **ACUM — 25 dec 2026, 02:20 (supraveghetor): S234 GATA ȘI VERIFICAT DE MINE.** Verdictele ies din cifre, după pragul de la pasul 7: T1 λ 0,07 la argmax a1 +10,2 % și a2 +6,0 % (sub o treime), b +2 ≤ 2 × 2; la 0,8 a1 / a2 scad, b 0 → „memoria nu strică”; F1 / F2 la fel (cel mult +8,0 %, b ≤ 0). Verificarea exactă 25 / 25, nota cu tabelul = S229 la toate cifrele. **Pentru tine: următoarea e S235, apoi S227**, doar procesor, cu regula serii (rândul 21:20 rămâne în vigoare). La S235 citește rândul „NOTĂ 02:20” de sub `stare:`. Nicio sarcină de placă Kronos la noapte.
 
 (anterior) **ACUM — 24 dec 2026, 23:20 (supraveghetor): S232 GATA ȘI VERIFICAT DE MINE; S234 în lucru.** Pachetul B: 5 × OK, mărirea fără pas = startul (română Δ 0, N1 Δ 1e-8 ≤ 0,002 ✓), 126.383.616 greutăți, 0 nefinite ✓, diff rețetă față de A2 = doar forma / start / sume ✓, 1799 teste ✓. Pentru tine nu se schimbă nimic: **S234 → S235 → S227**, doar procesor, cu regula serii de mai jos (rândul 21:20 rămâne în vigoare). Nicio sarcină de placă Kronos la noapte (centrul / Cyber-GPU 22:12: 16 × 768 la 6 × 4 cu starea pe placă e „LA LIMITĂ”, +283 MiB — probă scurtă da, noapte nu; încape după R-3; plus paza pentru NaN).
 
@@ -213,6 +215,18 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S237 — C-212 nota 02:36: câți octeți din `wikipedia_ro` au intrat în amestecul W2 (o cifră din `info.json`, doar citire)
+- stare: **aprobat** (supraveghetor, 25 dec 2026 05:20) — **după S235**, înainte de S227; doar procesor, câteva secunde.
+- tip: **procesor**, doar citire · durată maximă: 15 min
+- aprobat de: supraveghetor, în granițe (granița 2/3: citirea datelor deja aprobate; nimic schimbat). Cererea: centrul, hub `COMENZI.md` C-212 nota 02:36 (pentru `e25-pachete`: proba „din ce a învățat Kronos” trage doar din textul văzut).
+- de ce: centrul vrea **N = octeții sursei `wikipedia_ro` din amestecul W2** din care sunt făcute pachetele de azi. În depozit e doar partea rotunjită (S155: 10,70 % din 4.871.304.138 ≈ 521 mil. octeți); cifra exactă e pe workstation.
+- ce faci:
+  1. Citești `date/ws/amestec/info.json` (amestecul W2) și scoți, pentru `wikipedia_ro`: octeții (`octeti` și `octeti_doriti`, dacă există ambele), fișierul sursă cu SHA-256 lui, și unde începe / se termină în `antrenare.txt` (dacă scrie). Dacă există, iei și intervalul din `lucru/laborator/harta_surse_w2.json` (în simboluri și octeți) și verifici că se potrivește cu `info.json`.
+  2. Scrii SHA-256 al lui `info.json` și cheile exacte din care ai luat cifrele (calea în JSON). Dacă cifrele nu se potrivesc între ele, scrii ambele și de ce, fără să alegi.
+  3. Scrii totul în `plan/de_la_executant.md` (un rând) și sub `stare:` aici (`gata` + cifrele); commit + push. Nu e nevoie de raport separat, nici de pytest (nu schimbi cod).
+- **NU:** placa; nimic schimbat pe disc; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu scrii în hub (cifra o duce supraveghetorul).
+- raport: rândul din `plan/de_la_executant.md` + `stare:` de aici
 
 ### S236 — Căderea A2 (NaN la pasul 90.290): regula reluării copiată în pre-înregistrare + lotul căderii citit din `ferestre.bin` (doar procesor)
 - stare: **gata** (executant, 24 dec 2026 17:45): pasul 0 — regula 16:20 copiată neschimbat în `2026-12-24_bratA_noaptea2.md` (commit separat), pre-înregistrarea închisă cu „A2 nevalidă, fără verdict”; pasul 1 — `ferestre.bin` `a9e175fd…92cb1` ✓, pozițiile 2.166.936 … 2.166.959: **lotul arată ca martorul** (cel mai lung șir 2 / martor 2; rare 31 / 26; octeți bruți 2.557 / 2.875; `<|endoftext|>` 21 / 20; 0 peste o graniță de sursă; top 5 = `,` `⏎` ` ` `.` ` de`, virgula 3,5 % / 3,7 %). Unealta `unelte/lotul_caderii.py` + 3 teste; pytest 1799 / 1 sărit. Placa neatinsă.
