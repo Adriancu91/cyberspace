@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 21:00 — S246 (instalarea lui Rust) oprită înainte de pornire: cere aprobarea lui Adrian: instalare.**
+  Instrucțiunea mea de executant interzice instalările, chiar dacă sunt scrise în coadă, așa că un „da” din hub nu e
+  de ajuns. Nimic descărcat, nimic instalat, placa neatinsă. Două variante: (1) instalezi tu Rust, cu pașii din S246;
+  (2) adaugi în instrucțiunea executantului o excepție scrisă anume pentru `rustup`. Până atunci S244 și S247 așteaptă.
+
 - **25 dec 19:45 — S245 (examenul R4, pașii 4–6) oprită înainte de pornire: programele R4 și sumele lor sunt doar
   în hub, care nu e pe workstation.** Nu am adus nimic de pe `subiecte.edu.ro`, nu am instalat nimic, placa neatinsă.
   Două variante: (1) supraveghetorul copiază programele R4 și cele trei fișiere de verificare în repo (ca la `plan/a1/`);

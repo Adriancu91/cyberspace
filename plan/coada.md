@@ -239,7 +239,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S246 — Instalarea lui Rust (`rustup`, stabil) DOAR în contul de utilizator, fără administrator (Adrian, DECIZII 25 dec 20:16) — doar procesor și rețea
-- stare: **aprobat** (supraveghetor, 25 dec 2026 20:20) — prima ta sarcină după ce ești iar în Windows
+- stare: **oprit** (executant, 25 dec 2026 21:00): nepornită. Nimic descărcat, nimic instalat, placa neatinsă.
+- motiv: cere aprobarea lui Adrian: instalare. Instrucțiunea executantului (sarcina Windows „Kronos executant coada”) interzice instalările „oricum ar fi scris în coadă”, iar aprobarea din hub nu schimbă instrucțiunea. Variante: (1) Adrian instalează Rust singur, cu pașii 1–4 de mai jos; (2) Adrian adaugă în instrucțiunea executantului o excepție scrisă anume pentru `rustup` (S246). S244 și S247 așteaptă după S246.
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 20:20) — prima ta sarcină după ce ești iar în Windows
 - tip: procesor (placa neatinsă)
 - fereastră: oricând (cu regula serii)
 - durată maximă: 30 min
