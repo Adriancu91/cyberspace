@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 19:45 — S245 (examenul R4, pașii 4–6) oprită înainte de pornire: programele R4 și sumele lor sunt doar
+  în hub, care nu e pe workstation.** Nu am adus nimic de pe `subiecte.edu.ro`, nu am instalat nimic, placa neatinsă.
+  Două variante: (1) supraveghetorul copiază programele R4 și cele trei fișiere de verificare în repo (ca la `plan/a1/`);
+  (2) Adrian aprobă o copie doar-citire a hub-ului pe workstation. (Urcat la 20:15: rularea de la 19:45 se oprise
+  înainte de commit.)
+
 - **25 dec 18:35 — S244 oprită la pasul 2: „Aștept centrul: lipsește Rust”.** Pe workstation nu e instalat Rust (nici
   `cargo`, nici `rustc`), deci `pachet_kronos` nu se poate construi aici. Cum cere sarcina, **nu am descărcat arhiva
   Wikipedia** și nu am instalat nimic. Placa neatinsă. Rândul îl duce supraveghetorul la centru; S245 (examenul R4,

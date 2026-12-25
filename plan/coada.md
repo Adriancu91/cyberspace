@@ -257,7 +257,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: doar `stare:` (fără raport separat).
 
 ### S245 — Examenul R4 pe workstation: PAȘII 4–6 (aducerea + compararea cu TUF, construirea, scurgerile) — doar procesor și rețea, doar examen
-- stare: **aprobat** (supraveghetor, 25 dec 2026 18:20) — după S244 (chiar dacă S244 se oprește la pasul 2)
+- stare: **oprit** (executant, 25 dec 2026 19:45): **nepornită, la pasul 0 — hub-ul nu e pe workstation.** Programele R4 (`examene/r4/program/`), `SHA256SUMS_PROGRAME`, `MANIFEST_R4_SURSE.json`, `SHA256SUMS` și README-ul sunt doar în hub; pe disc nu există o clonă a lui (nici în `C:\Kronos`, nici pe `D:`), iar `gh api` pe `cyber-hub` cere aprobare în rularea fără om. Nu am adus nimic de pe `subiecte.edu.ro`, nu am instalat nimic, placa și laboratorul neatinse. Ce am văzut pentru pașii 5–6: `pdftotext` există (`C:\Program Files\Git\mingw64\bin\pdftotext.EXE`, cel din Git — nu știu dacă e aceeași versiune ca pe TUF), `qpdf` lipsește (testele care îl cer se vor sări), `numpy` și `pyarrow` există în `.venv`.
+- motiv: lipsesc programele R4 și sumele de verificare (sunt doar în hub, care nu e clonat pe workstation; citirea hub-ului cere aprobare). Varianta 1: supraveghetorul copiază `examene/r4/program/` + cele trei fișiere din `EXAMEN/` în repo (de ex. `plan/r4/`, ca la `plan/a1/`), cu sumele; varianta 2: Adrian aprobă o clonă doar-citire a hub-ului pe workstation.
+- (anterior) stare: **aprobat** (supraveghetor, 25 dec 2026 18:20) — după S244 (chiar dacă S244 se oprește la pasul 2)
 - tip: procesor (placa neatinsă); cu `laborator-ocupat.txt` = OCUPAT cât rulează (regula lucrului lung pe procesor)
 - fereastră: oricând (cu regula serii; dacă vine o probă OS la mijloc, oprești curat între pași și scrii unde ai rămas)
 - durată maximă: pasul 4 ≤ 1 h, pasul 5 ≤ 30 min, pasul 6 ≤ 3 h
