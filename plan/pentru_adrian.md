@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 12:20 — Memoria numărată nu se pornește (încă); calculatorul e iar al lui Kronos
+
+- **Terminat și verificat de mine:** S240 — memoria numărată e acum piesă a lui Kronos, dar **rămâne oprită**. Proba scrisă dinainte a picat la două puncte: Kronos ar fi puțin mai slab la **numere** (+1,2 %) și la **fabule** (+0,4 %), și costă prea mult (**2,6 GB** memorie, de ~4 ori mai lent decât pragul). La română, cod și europarl ar fi fost cu ~3 % mai bun. Rezultat negativ, dar cinstit: piesa e corectă, doar nu merită pornită așa.
+- **Acum:** din 11:40 calculatorul e iar în Windows pentru Kronos. Urmează S242 (regula pentru Wikipedia reparată, ~10 min) și S241 (simboluri pe cuvânt, ≤ 30 min), doar pe procesor.
+- **Am găsit o nepotrivire și am dus-o la centru:** foaia pentru Wikipedia reparată (venită la 11:39) arată că pachetul nou ar avea **+16 %** text sau **o treime mai puține articole**, iar regula mea de la 10:20 cere ± 2 %. Centrul te va întreba ce drum alegem (cu sau fără descărcarea istoricului Wikipedia).
+- Nicio problemă (ultimul semn de la executant: 10:39, apoi calculatorul a fost în OS).
+- **Aștept de la tine:** nimic acum; întrebarea îți vine prin centru.
+
 ## 25 decembrie 2026, 10:20 — Memoria numărată devine piesă a lui Kronos; am scris regula pentru Wikipedia reparată
 
 - **Rulează (doar procesor, din 09:30):** S240 — memoria numărată se leagă de Kronos ca piesă **oprită**. Regula probei A / B a fost urcată pe GitHub **înainte** de piesă (09:33, piesa la 09:40), cum trebuie. Raportul vine după.
@@ -142,10 +150,3 @@
 - **Am pus în coadă S236** (procesor, primul diseară): executantul copiază regula în pre-înregistrare și se uită la textele exacte pe care Kronos le învăța când a căzut.
 - **Aștept de la tine:** nimic acum. Rândul „coada OPRITĂ” din OS îl ridici doar tu, prin centru, când îți cere.
 
-## 24 decembrie 2026, 15:20 — A2 a trecut cu bine de prima jumătate; încă o probă mică pentru „memoria numărată”
-
-- **Rulează:** a doua noapte a brațului A, în OS. Prima jumătate (faza „pe bucăți”) e **validă** (77.139 de pași, toate cifrele în regulă); la 15:12 era la pasul 87.424. Se termină pe la 17:20, notele în OS pe la 19:00, apoi calculatorul revine la Kronos în Windows.
-- **Am pus în coadă S235** (doar procesor, diseară, după S234): ne uităm dacă „memoria numărată” ajută mai puțin când Kronos e mai bun, pe modelele lui mai vechi. Așa aflăm, fără modelul mare, cât ar mai aduce la brațul mărit (16 straturi). Ideea a venit de la centru și de la cercetașul Echipei 25.
-- La răspunsurile pentru centru (S231) am adăugat o întrebare tehnică mică de la Echipa 25 (cum dă Kronos nota pe fiecare întrebare de examen).
-- Centrul a pregătit pe laptopul TUF textele noi de Wikipedia și discuțiile (doar numărate, nimic adus la Kronos). Le folosim doar când spui tu, după comparația brațelor.
-- Nicio problemă. **Aștept de la tine:** nimic acum (fără grabă: „da” / „nu” la legarea „memoriei numărate”, după S234 și S235).
