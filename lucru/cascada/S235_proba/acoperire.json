@@ -1,0 +1,156 @@
+{
+ "T1_ferestre": 2807136,
+ "T1_inceputuri_distincte": 2797045,
+ "index_S225": "fb5501ecbe5f459ee9fa15edd1b21c098ac8f7dbfb2875e253eb8bd22533ef25",
+ "pachete": {
+  "S171_A_t152_s1163_lung": {
+   "pasi_pachet": 85000,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere"
+   ],
+   "index_json": null,
+   "acelasi_index_ca_S225": false,
+   "S213": {
+    "pasi": 58099,
+    "ferestre_vazute": 1394376,
+    "parte_din_T1_vazuta": 0.24602,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.24524
+   }
+  },
+  "S174_A_t304_s1163_lung": {
+   "pasi_pachet": 170000,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere"
+   ],
+   "index_json": null,
+   "acelasi_index_ca_S225": false,
+   "S214": {
+    "pasi": 117156,
+    "ferestre_vazute": 2811744,
+    "parte_din_T1_vazuta": 0.495166,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.494165
+   }
+  },
+  "S181_R0_t152_s1163_start": {
+   "pasi_pachet": 36446,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere"
+   ],
+   "index_json": null,
+   "acelasi_index_ca_S225": false,
+   "S200": {
+    "pasi": 32990,
+    "ferestre_vazute": 791760,
+    "parte_din_T1_vazuta": 0.019943,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.019383
+   },
+   "S209": {
+    "pasi": 33085,
+    "ferestre_vazute": 794040,
+    "parte_din_T1_vazuta": 0.019997,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.019435
+   }
+  },
+  "S184_R0_t304_s1163_start": {
+   "pasi_pachet": 72819,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere"
+   ],
+   "index_json": null,
+   "acelasi_index_ca_S225": false,
+   "S204": {
+    "pasi": 66480,
+    "ferestre_vazute": 1595520,
+    "parte_din_T1_vazuta": 0.040364,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.039258
+   }
+  },
+  "S196_R0_t608_s1163_start": {
+   "pasi_pachet": 145851,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere"
+   ],
+   "index_json": null,
+   "acelasi_index_ca_S225": false
+  },
+  "S218_kc1_t304": {
+   "pasi_pachet": 170000,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere",
+    "conversatie"
+   ],
+   "index_json": "fb5501ecbe5f459ee9fa15edd1b21c098ac8f7dbfb2875e253eb8bd22533ef25",
+   "acelasi_index_ca_S225": true,
+   "S218": {
+    "pasi": 117204,
+    "ferestre_vazute": 2812896,
+    "parte_din_T1_vazuta": 0.594955,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 0.594056
+   }
+  },
+  "S225_A_v1_t304": {
+   "pasi_pachet": 170000,
+   "ferestre_pe_pas": 24,
+   "grupe": [
+    "en",
+    "wiki",
+    "web",
+    "carti",
+    "ro_alt",
+    "cod",
+    "numere",
+    "conversatie"
+   ],
+   "index_json": "fb5501ecbe5f459ee9fa15edd1b21c098ac8f7dbfb2875e253eb8bd22533ef25",
+   "acelasi_index_ca_S225": true,
+   "S228": {
+    "pasi": 116964,
+    "ferestre_vazute": 2807136,
+    "parte_din_T1_vazuta": 1.0,
+    "parte_din_T1_la_aceeasi_pozitie_si_rand": 1.0
+   }
+  }
+ }
+}
