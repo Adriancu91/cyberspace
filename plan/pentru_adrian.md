@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 25 decembrie 2026, 18:20 — Kronos poate aduce Wikipedia nouă și examenul R4; centrul a dat „da”-ul în locul tău
+
+- **Pus în coadă, doar pe procesor (placa neatinsă), aprobat de centru pe delegarea ta de la 16:30:** (1) **S244** — executantul spune întâi dacă are pe calculator unealta care construiește pachetele (Rust); dacă da, descarcă arhiva publică Wikipedia (~1 GB, încet, o singură legătură) și verifică suma; dacă nu, se oprește și nu instalează nimic. (2) **S245** — examenul R4 (subiectele oficiale de pe subiecte.edu.ro): aducere, comparare cu ce a adus laboratorul, construire și căutarea scurgerilor în datele de învățare. Notarea R4 vine după ce verific eu.
+- **Proba centrului de la 17:17 (în OS):** cu scara erorii pe jumătate, antrenarea A2 a trecut de pasul 90.290 (unde cădea) până la 97.927 cu numere bune, apoi proba a fost oprită (era de cel mult o oră); modelul salvat la 88.000 rămâne neatins. Concluzia o trage centrul cu Cyber-GPU.
+- Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
+- **Aștept de la tine:** nimic.
+
 ## 25 decembrie 2026, 16:20 — Regula pentru Wikipedia reparată e la locul ei; Kronos așteaptă textul nou
 
 - **Terminat și verificat de mine:** S243 — regula după care judecăm cele trei pachete (cel de azi, Wikipedia nouă cu unealta veche, Wikipedia nouă cu unealta reparată) e copiată **literă cu literă** și urcată pe GitHub **înainte** de orice pachet sau cifră.
@@ -139,12 +146,4 @@
 - **Terminat și verificat de mine:** S231 — Kronos a răspuns la toate cele 7 întrebări ale centrului și ale Echipei 25 (cum se notează Kronos mărit, unde se oprește încetinirea învățării, ce înseamnă cifrele ceasului etc.), fiecare cu locul exact din cod. Centrul a confirmat că le-a primit. Testele trec (1799).
 - **Acum, din 18:41, calculatorul e în OS** pentru proba M-1 (cât de mare model încape pe placă ajutat de memoria calculatorului; ~30 de minute). Punctul 88.000 al lui Kronos e neatins, verificat. Probele pentru eroarea A2 de la 18:00 n-au rulat (o setare lipsă în comandă); centrul le reface.
 - **După ce calculatorul revine în Windows**, executantul face doar pe procesor: pachetul brațului mărit (S232), apoi cele două probe ale „memoriei numărate” (S234, S235). Nicio antrenare Kronos la noapte: brațul mărit nu pornește până nu există o pază pentru eroarea A2.
-- **Aștept de la tine:** nimic acum.
-
-## 24 decembrie 2026, 18:20 — Ne-am uitat la textele de la căderea A2: sunt obișnuite; calculatorul e iar în OS pentru probe
-
-- **Terminat și verificat de mine:** S236. Regula pentru reluare e copiată cuvânt cu cuvânt în regulile nopții A2, iar acolo scrie acum „A2 nevalidă, fără notă”. Cele 24 de bucăți de text pe care Kronos le învăța la pasul căderii **seamănă cu 24 alese la întâmplare** (nimic repetat, nimic ciudat). Deci textul nu e vinovatul: greșeala e în calculul motorului din OS. Testele trec (1799).
-- **Acum, din 17:56, calculatorul e în OS** (~1 oră): centrul face probele care caută locul exact al greșelii, fără să atingă punctul 88.000. Executantul așteaptă, apoi continuă pe procesor cu restul listei (răspunsurile pentru centru, pachetul brațului mărit, cele două probe ale „memoriei numărate”).
-- **Am adăugat la proba „memoriei numărate la scris” (S234)** două variante cu „frână”, propuse de Echipa 25, ca să vedem dacă frâna oprește recitarea textelor de învățare și la Kronos.
-- **Articolele Wikipedia „create automat”** (45.961, găsite de bibliotecă): nu le scoatem acum din pachetul brațului mărit, ca cele două brațe să fie comparate pe aceleași texte. Le putem scoate la următoarea schimbare de date, cu „da”-ul tău.
 - **Aștept de la tine:** nimic acum.
