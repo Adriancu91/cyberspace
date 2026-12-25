@@ -161,6 +161,9 @@ MODULE = [
     ("inferenta", "module.inferenta_kgr1:InferentaKGR1", {"cale": str(KGR_MIC), "desfacere": "la_pas"}),
     ("inferenta", "module.inferenta_ccm:InferentaCCM", {"cale": str(KGR_MIC), "cale_reglaj": "__reglaj_mic__"}),
     ("inferenta", "module.inferenta_ccm:InferentaCCM", {"cale": str(KGR_MIC), "cale_reglaj": "__fara_reglaj__"}),
+    ("inferenta", "module.memorie_numarata:MemorieNumarata", {"cale": str(KGR_MIC)}),  # oprită (implicit)
+    ("inferenta", "module.memorie_numarata:MemorieNumarata", {"cale": str(KGR_MIC), "cale_tabel": "__tabel_mic__",
+                                                               "lam": 0.07}),
 ]
 
 BUCATI_E3_MICI = [
@@ -257,6 +260,11 @@ def _setari_reale(setari, tmp_path):
         setari.update(validari={"romana_mica": str(fisier)}, amprente={str(fisier): sha256(fisier)})
     if setari.get("cale_reglaj") == "__fara_reglaj__":  # rezerva: calea inferenta_kgr1
         setari["cale_reglaj"] = str(tmp_path / "nu_exista.json")
+    if setari.get("cale_tabel") == "__tabel_mic__":  # un tabel numărat mic, nu cel de 9,4 GB din lucru/a2/
+        from module.memorie_numarata import scrie_tabel
+
+        setari.update(cale_tabel=str(tmp_path / "tabel"),
+                      suma_tabel=scrie_tabel([[1, 2, 3, 40, 500, 1, 2, 3, 7], [40, 500, 1, 2]], tmp_path / "tabel"))
     return setari
 
 

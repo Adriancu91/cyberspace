@@ -1,0 +1,24 @@
+# Scris de unelte/module_toml.py din MANIFEST-ul clasei; „descriere”, [depinde] și [ofera] se păstrează.
+[modul]
+nume = "memorie_numarata"
+proiect = "kronos"
+versiune = "0.1.0"
+descriere = "Memoria numărată (tabelul T1, S229 / S234) lângă un model gata antrenat: (1 − λ)·p_model + λ·q_tabel; OPRITĂ implicit (λ = 0 = modelul la bit)."
+format = "modul-v0"
+
+[contract]
+port = "inferenta"
+versiune_contract = "1"
+
+[depinde]
+"inferenta_kgr1" = ">=0.1.0"
+
+[ofera]
+"logits" = "scorurile simbolurilor pentru poziția următoare (log din amestec, când e pornită)"
+"genereaza" = "simboluri noi, mereu cel mai probabil (fără întâmplare)"
+"statistici" = "vocabularul, contextul, formatul și starea memoriei (λ, suma tabelului)"
+
+[rulare]
+limbaj = "python"
+intrare = "module.memorie_numarata:MemorieNumarata"
+teste = "python -m pytest teste/test_memorie_numarata.py && python -m pytest teste_contracte -k MemorieNumarata"

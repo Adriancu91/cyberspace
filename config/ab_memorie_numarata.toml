@@ -1,0 +1,14 @@
+# S240: DOAR pentru A / B-ul memoriei numărate (unelte/s240_ab_memorie.py). Nu e o configurare de antrenare și nu
+# schimbă modelul din interfață. Brațul B = modelul copiei S228_bratA + piesa, λ = 0,07 (α = 1, ordinul 4, din S229).
+# Brațul A = aceeași piesă cu λ = 0 (oprită, cum e implicit).
+
+[inferenta]
+modul = "module.memorie_numarata:MemorieNumarata"
+
+[inferenta.setari]
+cale = "lucru/os/S228_bratA/model.kgr"
+cale_tabel = "lucru/a2/s234_lucru/tabel"
+suma_tabel = "11a274fe3f06f1941d33394870deaaebae90b6e8dd24de446e2f1e15cc7fa9d3"
+lam = 0.07
+alfa = 1.0
+ordin = 4
