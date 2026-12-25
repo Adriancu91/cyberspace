@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **25 dec 21:45 — S244 gata: suma arhivei Wikipedia e cea bună; Rust tot lipsește.** Fișierul existent
+  `date/conv2/brut/rowiki-20261201-pages-articles.xml.bz2` are 796.568.860 octeți și SHA-256
+  `94929cf0156ff4557458b07cdac36185df4e56d353734d462ff8dd224b5291a2`, adică exact suma cerută. N-am mutat și n-am
+  copiat fișierul, nu am descărcat nimic. `cargo` și `rustc` nu există pe workstation (nici în PATH, nici `.cargo` sau
+  `.rustup`), pentru că S246 e oprită. Deci S247 (bucățile A′ / B) nu poate porni până nu ai Rust. Urmează S245 (R4).
+
 - **25 dec 21:00 — S246 (instalarea lui Rust) oprită înainte de pornire: cere aprobarea lui Adrian: instalare.**
   Instrucțiunea mea de executant interzice instalările, chiar dacă sunt scrise în coadă, așa că un „da” din hub nu e
   de ajuns. Nimic descărcat, nimic instalat, placa neatinsă. Două variante: (1) instalezi tu Rust, cu pașii din S246;
