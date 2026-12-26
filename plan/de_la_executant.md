@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 05:35 — S248 gata: regula „nopții cu paza” e scrisă, înaintea oricărei nopți cu paza.** Am copiat neschimbat
+  regula supraveghetorului (punctele 0–6) în `docs/preinregistrari/2026-12-26_paza_nan_noaptea.md`, commit separat
+  **b1c0b20**. Placa n-am atins-o, nimic altceva schimbat. Nu ai nimic de hotărât aici; folosirea pazei în nopți rămâne
+  „da”-ul tău, adus de centru.
 - **25 dec 23:30 — Rust a apărut pe workstation, dar n-am putut citi versiunile; S246 și S247 rămân cum sunt.**
   În `C:\Users\Computer\.cargo\bin\` sunt acum `cargo.exe`, `rustc.exe` și `rustup.exe` (la 21:45 dosarul nu exista,
   deci l-a pus cineva între timp, probabil tu, varianta 1). Pasul 4 din S246 (`cargo --version` cu calea întreagă) nu
