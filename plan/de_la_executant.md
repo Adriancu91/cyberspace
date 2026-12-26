@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 06:32 — S245 (examenul R4) oprită la pasul 4: site-ul nu trece verificarea certificatului; nimic adus.**
+  Programele noi 1.11 sunt cele bune (7 / 7) și toate testele lor trec acum pe Windows (60, unul sărit). La aducere,
+  Python nu poate verifica certificatul de siguranță (HTTPS) al lui `subiecte.edu.ro`, iar programul, cum e scris, nu
+  descarcă nimic în cazul ăsta. N-am ocolit verificarea. Reparația o face centrul cu `examene` (de ex. un fișier cu
+  certificatul lipsă, sau fișierele aduse de pe TUF). Tu nu ai nimic de hotărât aici. S247 tot așteaptă voia ta pentru
+  `cargo.exe`. Raport: `docs/rapoarte/2026-12-26_0632_S245_oprit_certificat_r4.md`.
 - **26 dec 05:35 — S248 gata: regula „nopții cu paza” e scrisă, înaintea oricărei nopți cu paza.** Am copiat neschimbat
   regula supraveghetorului (punctele 0–6) în `docs/preinregistrari/2026-12-26_paza_nan_noaptea.md`, commit separat
   **b1c0b20**. Placa n-am atins-o, nimic altceva schimbat. Nu ai nimic de hotărât aici; folosirea pazei în nopți rămâne
