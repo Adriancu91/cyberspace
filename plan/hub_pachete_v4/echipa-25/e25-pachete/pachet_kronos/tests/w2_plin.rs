@@ -4,6 +4,7 @@
 
 use std::path::{Path, PathBuf};
 use std::process::Command;
+use std::sync::Mutex;
 
 use pachet_kronos::curatare::{self, Curatare, Rezultat};
 use pachet_kronos::{amestec, parquet, pyjson, sha256::sha256_hex};
@@ -14,6 +15,21 @@ struct Rand {
     text: String,
     /// 0 = văzut (antrenare în N), 1 = antrenare nevăzută, 2 = validare, 3 = afară
     parte: u8,
+}
+
+/// Numele temporare date deja în acest proces (fel, nume). Testele unui fișier rulează **în paralel, în același proces**
+/// (deci cu același `process::id()`): două teste cu același nume ar scrie în același dosar și și-ar citi unul altuia
+/// ieșirile. Așa a picat `reparat_lipsa_si_impartirea_veche` pe Windows (26 dec, S247: „left: 0, right: 41” — a citit
+/// `antrenare.txt` scris de `neschimbat_da_bucata_vazuta_la_octet`, care folosea și el numele „veche”). Paza oprește
+/// testul **la fel pe orice sistem, oricât de repede ar merge**: un nume dat a doua oară → panică, nu o cursă.
+static NUME_DATE: Mutex<Vec<(&'static str, String)>> = Mutex::new(Vec::new());
+
+fn temporar(fel: &'static str, nume: &str, coada: &str) -> PathBuf {
+    let mut d = NUME_DATE.lock().unwrap_or_else(|e| e.into_inner());
+    assert!(!d.iter().any(|(f, n)| *f == fel && n == nume),
+        "numele temporar „{}” ({}) e folosit de două ori: testele rulează în paralel și și-ar scrie unul peste altul", nume, fel);
+    d.push((fel, nume.to_string()));
+    std::env::temp_dir().join(format!("w2_plin_{}_{}_{}{}", fel, nume, std::process::id(), coada))
 }
 
 fn pq() -> PathBuf {
@@ -57,13 +73,13 @@ fn articole(r: &[Rand], schimba: impl Fn(usize, &Rand) -> Option<String>, nume: 
             s += &l;
         }
     }
-    let p = std::env::temp_dir().join(format!("w2_plin_art_{}_{}.jsonl", nume, std::process::id()));
+    let p = temporar("art", nume, ".jsonl");
     std::fs::write(&p, s).unwrap();
     p
 }
 
 fn ruleaza(art: &Path, extra: &[&str], nume: &str) -> (std::process::Output, PathBuf) {
-    let ies = std::env::temp_dir().join(format!("w2_plin_ies_{}_{}", nume, std::process::id()));
+    let ies = temporar("ies", nume, "");
     let _ = std::fs::remove_dir_all(&ies);
     let o = Command::new(env!("CARGO_BIN_EXE_w2_plin")).arg("--parquet").arg(pq()).arg("--articole").arg(art)
         .arg("--iesire").arg(&ies).args(extra).output().unwrap();
@@ -83,7 +99,7 @@ fn neschimbat_da_bucata_vazuta_la_octet() {
     let d = n + (g[100] - n) / 2;
     let art = articole(&r, |_, x| Some(x.text.clone()), "la_fel");
     for imp in ["veche", "noua"] {
-        let (o, ies) = ruleaza(&art, &["--octeti-invatati", &n.to_string(), "--octeti-doriti", &d.to_string(), "--impartire", imp], imp);
+        let (o, ies) = ruleaza(&art, &["--octeti-invatati", &n.to_string(), "--octeti-doriti", &d.to_string(), "--impartire", imp], &format!("la_fel_{}", imp));
         assert!(o.status.success(), "{}", String::from_utf8_lossy(&o.stderr));
         let b = std::fs::read(ies.join("antrenare.txt")).unwrap();
         assert_eq!(b, &a[..n], "impartire {}", imp);
@@ -208,4 +224,16 @@ fn simbolurile_cu_tokenizerul_w2() {
     assert_eq!(m.matches(&format!("\"simboluri\": {},", asteptat)).count(), 2, "{}", m);
     std::fs::remove_dir_all(&ies).unwrap();
     std::fs::remove_file(&art).unwrap();
+}
+
+/// Paza de mai sus pică la fel pe Linux și pe Windows: același nume cerut de două ori → panică, oricare ar fi viteza.
+#[test]
+fn paza_numelor_temporare() {
+    let p = temporar("paza", "o_data", "");
+    assert!(p.to_string_lossy().contains("w2_plin_paza_o_data_"));
+    let a_doua = std::panic::catch_unwind(|| temporar("paza", "o_data", ""));
+    assert!(a_doua.is_err(), "același nume dat de două ori trebuie să oprească testul");
+    // alt fel sau alt nume: merge
+    let _ = temporar("paza", "alt_nume", "");
+    let _ = temporar("alt_fel", "o_data", "");
 }

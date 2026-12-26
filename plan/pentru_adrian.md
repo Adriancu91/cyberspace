@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 14:25 — testul Wikipedia e reparat; examenul R4 așteaptă o hotărâre a echipei `examene`; noaptea 2 pornește curând
+
+- **Oprit corect (verificat de mine):** S245 — examenul R4. Siguranța site-ului merge acum. Din 69 de fișiere, 63 sunt identice cu cele de pe TUF. Cele 6 care lipsesc sunt subiecte de **istorie**, puse greșit la matematică pe TUF; programul nou le scoate. Site-ul nu s-a schimbat. Echipa `examene` hotărăște dacă istoria intră sau nu; lucrează acum la asta.
+- **REZOLVAT:** testul care pica pe Windows la S247 (bucata Wikipedia). Vina era a testului, nu a programului. Am pus reparația în Kronos și am verificat-o eu: 237 de teste trec, 0 pică. S247 pornește singură după noaptea 2, când calculatorul revine în Windows.
+- **Noaptea 2 (centrul, în OS, de pe la ~14:40):** pornește după „da”-ul tău de la 13:46. Am scris dinainte cum o judec și dacă e pornită de la capăt (nu doar reluată), ca verdictul să nu depindă de cifrele ei.
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 12:20 — bucata Wikipedia s-a oprit la un test; examenul R4 rulează
 
 - **Oprit corect (verificat de mine):** S247 — programul pentru bucata Wikipedia s-a construit (voia ta pentru `cargo.exe` a mers), dar la verificare 1 test din 222 pică pe Windows (în cloud trece). Executantul s-a oprit, n-a atins datele și n-a ocolit testul. Am dat problema echipei `e25-pachete` prin centru.
@@ -158,11 +165,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Urmează (pe procesor, la noapte):** S227 — aducerea surselor de conversație pe care le-ai aprobat pe 23 dec (doar aducere și numărare, nimic în antrenare). Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 03:59).
 - (Rezumatul de dinainte avea ora greșită: era 03:20, nu 05:20.)
 - **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — acum ai toate probele (nu strică la scris, ajută la toate modelele; câștigul exact la modelul mare rămâne necunoscut).
-
-## 25 decembrie 2026, 03:20 [scris greșit „05:20”] — Kronos lucrează liniștit pe procesor; o cifră cerută de centru
-
-- **Rulează (doar procesor, de la 02:35):** S235 — scade câștigul „memoriei numărate” când modelul e mai bun? Executantul a scris dinainte că pe disc sunt doar 2 modele potrivite pentru dreaptă (trebuiau 3), deci verdictul va fi „prea puține puncte”, plus cifrele pentru fiecare model. Raportul nu a venit încă (ultimul semn: 02:36); îl verific la 08:15.
-- **Centrul a cerut o cifră (02:36):** câte litere din Wikipedia au intrat în datele de învățare ale lui Kronos. Din depozit știu aproximativ (~521 milioane de octeți, adică ~10,7 %); am scris-o în centru. Cifra exactă e pe calculator, așa că am pus în coadă **S237** (câteva secunde, doar citire), după S235.
-- Placa nu lucrează pentru Kronos la noapte. Nicio problemă.
-- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — după raportul S235.
 
