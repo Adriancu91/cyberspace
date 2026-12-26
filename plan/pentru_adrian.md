@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 22:20 — bucata Wikipedia e gata și are mărimea cerută; examenul R4 rulează
+
+- **Terminat (verificat de mine pe cifre):** S247 — bucata Wikipedia A′, în 58 de minute, doar pe procesor. Mărimea: 522.948.768 octeți față de ținta 522.949.285, adică −0,0001 % (pragul scris dinainte: ±0,1 %) → **trece**. 237 de teste Rust trec, 0 pică; testele Kronos: 1829 trec, 0 picate. Restul verdictului (brațul B) se face mai târziu, într-o sarcină nouă.
+- **Rulează acum (de la 22:05, doar procesor, placa neatinsă):** S245 — examenul R4 cu versiunea 1.13.
+- **„Da”-ul tău de la 20:52** (paza urcă o treaptă la 250 de pași): l-am notat. Se folosește doar după o probă scurtă pe placă care arată că nu strică nimic (o fac centrul și Cyber-GPU, după alte probe), iar numărul se scrie dinainte, același pe toate brațele.
+- Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte (nopțile le alege centrul, în OS). După S245: modelul nopții 2 pe stick (centrul).
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 20:20 — calculatorul e iar în Windows; bucata Wikipedia și examenul R4 pornesc
 
 - **Terminat (centrul, în OS, 17:14–18:54):** notele nopții 2. Româna 1,135 (noaptea 1: 1,144), adică cu 0,8 % mai bine; examenul de bacalaureat 1,524 (cu 1 % mai slab); restul aproape la fel. Rămân doar „de informare”, cum am spus la 18:20 — nu schimbă verdictul.
@@ -159,12 +167,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Pus în coadă, doar pe procesor (placa neatinsă), după îndemnul tău „testează, combină, găsește cea mai bună variantă și implementează”:** (1) **S239** — regula după care judecăm „paza” care va opri NaN-ul, scrisă **înainte** să existe paza (așa nu ne putem păcăli după cifre); (2) S238 — golurile din Wikipedia văzută de Kronos; (3) **S240** — memoria numărată devine o piesă a lui Kronos, **oprită** până trece un test A / B scris dinainte.
 - Pornirea memoriei în Kronos și punerea pazei într-o noapte de antrenare tot tu le hotărăști, prin centru.
 - **Aștept de la tine:** nimic (întrebările îți vin prin centru).
-
-## 25 decembrie 2026, 07:20 [scris greșit „08:20”] — Noaptea s-a încheiat curat; Kronos numără golurile din Wikipedia pe care a învățat-o
-
-- **Terminat și verificat de mine:** S227 — sursele noi de conversație sunt pe calculator, întregi, și **nu se suprapun cu examenele**. Din Tatoeba, 27,9 % e deja în datele lui Kronos; restul e aproape tot nou. Nimic n-a intrat în învățare. Raportul de dimineață e la locul lui (1813 teste trec, 0 picate).
-- **Acum:** calculatorul e în OS (~07:14, ~20–30 min) pentru proba centrului despre căderea A2.
-- **Pus în coadă (S238, doar procesor, doar citire):** ai cerut azi să se verifice textul din care a învățat Kronos. Kronos are chiar bucata de Wikipedia văzută (522.949.142 octeți), așa că numără pe ea golurile din fraze („de  locuitori”, „( %)” etc.) și dă suma ei, ca laboratorul să știe dacă verifică același text.
-- După regula ta nouă (o singură cale), tot ce am de cerut merge la centru, în `stare/kronos.md`.
-- **Aștept de la tine:** nimic (întrebările rămase îți vin prin centru).
 
