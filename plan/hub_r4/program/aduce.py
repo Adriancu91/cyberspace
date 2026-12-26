@@ -7,6 +7,9 @@
                                                                 # cu manifestul altei mașini (TUF → workstation)
     python aduce.py --dest D:/kronos/harta_r4 --harta [--adancime 1]   # DOAR harta: adresele și textele legăturilor,
                                                                 # fără niciun fișier descărcat (centrul, 24 dec 00:12)
+    python aduce.py --dest D:/kronos/lant_r4 --lant             # 1.12: DOAR strângerea de mână TLS (nicio cerere HTTP):
+                                                                # se verifică certificatul? lanțul verificat → LANT_R4.pem
+    ... --ca-fisier certificate.pem --ca-sha256 <suma>          # 1.12: certificate publice în plus, verificarea PORNITĂ
 
 Ce face, pe rând (doar Python standard; nu instalează nimic):
 1. citește `robots.txt` al gazdei și respectă ce cere; dacă interzice, se oprește fără să descarce nimic și scrie
@@ -63,6 +66,22 @@ adresa la care a ajuns de fapt (după redirecționarea serverului spre `…/Subi
 - o arhivă .zip pe care clasificarea nu o recunoaște se mai descarcă doar dacă stă pe una din aceste ramuri;
 - adâncimea căutării: 5 (anul → examenul → „Subiecte și bareme” → sesiunea → proba); la `--harta`, `--adancime` până la 3;
 - în `pagini` se scrie și adresa finală, când diferă de cea cerută.
+**Versiunea 1.12** (centrul, 26 dec 07:07; S245 pe workstation, 26 dec 06:32: `CERTIFICATE_VERIFY_FAILED: unable to
+get local issuer certificate` la `robots.txt`, nimic adus; pe TUF, cu Linux, același `https://subiecte.edu.ro/robots.txt`
+a răspuns 404 — deci serverul trimite un lanț bun, iar pe Windows lipsește autoritatea rădăcină din ce încarcă Python:
+Python ia din magazinul Windows doar certificatele aflate deja acolo, iar Windows le aduce pe celelalte abia când le
+cere un program al lui, nu Python). Verificarea certificatului și a numelui gazdei **rămâne pornită, mereu** — nu
+există nicio opțiune care s-o oprească. Ce e nou:
+- `--ca-fisier F --ca-sha256 S`: certificate publice **în plus** față de magazinul sistemului (de ex. lista de
+  autorități a Mozilla, aceeași pe care o folosește Linux, sau lanțul adus de pe TUF cu `--lant`). Fișierul se
+  folosește doar dacă suma lui SHA-256 = `S` și dacă are **doar** blocuri `CERTIFICATE` (orice cheie sau alt bloc =
+  oprire); altfel oprire înainte de orice cerere. Numele, suma și numărul certificatelor intră în jurnal și manifest;
+- `--lant`: **o singură strângere de mână TLS** cu gazda (nicio cerere HTTP, nimic citit de pe site): scrie în
+  `LANT_R4.json` versiunea Python / OpenSSL, câte autorități a încărcat magazinul, dacă certificatul s-a verificat
+  (și eroarea, dacă nu), certificatul site-ului (subiect, emitent, valabil până) și, dacă s-a verificat, lanțul
+  verificat (subiect, emitent, SHA-256 pentru fiecare); autoritățile din lanț (fără certificatul site-ului) le scrie
+  în `LANT_R4.pem` — certificate publice, câțiva kB, se pot pune în hub. Pe TUF dă lanțul; pe workstation spune,
+  înainte de pasul 4, dacă `--ca-fisier` rezolvă (cod 0 = verificat, 1 = nu).
 Site-ul ține azi doar anul curent: `/2024/` și `/2025/` dau 404 (și pe http), `/2026/` merge doar pe http. Anii
 rămân cei din `PREINREGISTRARE.md` (2024–2026); un an care lipsește se scrie în jurnal, nu se caută în altă parte.
 """
@@ -73,6 +92,8 @@ import argparse
 import io
 import json
 import re
+import socket
+import ssl
 import sys
 import time
 import urllib.error
@@ -239,7 +260,7 @@ def pe_ramura(url: str, start: str) -> bool:
 class Client:
     def __init__(self, pauza: float, baza: str = f"https://{GAZDA}", max_fisier: int = 50 * MB,
                  max_total: int = 3000 * MB, jurnal=print, viteza_max_kb: float = VITEZA_IMPLICITA_KB,
-                 ceas=time.monotonic, dormi=time.sleep):
+                 ceas=time.monotonic, dormi=time.sleep, ctx: ssl.SSLContext | None = None):
         if not viteza_max_kb or viteza_max_kb <= 0:
             raise ValueError("--viteza-max-kb trebuie să fie mai mare ca 0")
         self.viteza = viteza_max_kb * 1000.0      # octeți pe secundă
@@ -253,7 +274,10 @@ class Client:
         self.scris = 0              # octeți scriși pe disc (prin `scrie`)
         self.jurnal = jurnal
         self.gazda = gazda_de(baza)
-        self.opener = urllib.request.build_opener(_DoarAceeasiGazda(self.gazda, jurnal))
+        manere = [_DoarAceeasiGazda(self.gazda, jurnal)]
+        if ctx is not None:                         # 1.12: contextul cu verificarea pornită (+ --ca-fisier)
+            manere.insert(0, urllib.request.HTTPSHandler(context=ctx))
+        self.opener = urllib.request.build_opener(*manere)
 
     def scrie(self, tinta: Path, continut: bytes) -> None:
         """Scrie pe disc doar dacă plafonul total rămâne respectat."""
@@ -507,6 +531,95 @@ def scrie_harta(dest: Path, h: dict) -> Path:
     return tinta
 
 
+LANT_JSON = "LANT_R4.json"
+LANT_PEM = "LANT_R4.pem"
+_BLOC_PEM = re.compile(r"-----BEGIN ([A-Z0-9 ]+)-----")
+
+
+def context_tls(ca_fisier: Path | None, ca_sha256: str | None) -> tuple[ssl.SSLContext, dict]:
+    """1.12: contextul TLS al programului. Verificarea certificatului și a numelui gazdei e PORNITĂ, mereu.
+    `--ca-fisier` doar ADAUGĂ certificate publice de autorități, și doar dacă suma lor e cea dată."""
+    ctx = ssl.create_default_context()
+    info: dict = {"python": sys.version.split()[0], "openssl": ssl.OPENSSL_VERSION,
+                  "magazin_sistem": ctx.cert_store_stats(), "ca_fisier": None}
+    if (ca_fisier is None) != (not ca_sha256):
+        raise SystemExit("OPRIT: --ca-fisier și --ca-sha256 merg doar împreună; nu cer nimic")
+    if ca_fisier is not None:
+        try:
+            date_ = ca_fisier.read_bytes()
+        except OSError as e:
+            raise SystemExit(f"OPRIT: fișierul de certificate nu se poate citi ({e}); nu cer nimic") from e
+        sha = sha256_octeti(date_)
+        if sha != ca_sha256.strip().lower():
+            raise SystemExit(f"OPRIT: suma fișierului de certificate {ca_fisier.name} = {sha}, nu {ca_sha256}; "
+                             f"nu cer nimic")
+        try:
+            text = date_.decode("ascii")
+        except UnicodeDecodeError as e:
+            raise SystemExit("OPRIT: fișierul de certificate nu e PEM (text ASCII); nu cer nimic") from e
+        blocuri = _BLOC_PEM.findall(text)
+        if not blocuri or any(b != "CERTIFICATE" for b in blocuri):
+            raise SystemExit(f"OPRIT: fișierul de certificate trebuie să aibă doar blocuri CERTIFICATE publice "
+                             f"(găsite: {sorted(set(blocuri)) or 'niciunul'}); nu cer nimic")
+        try:
+            ctx.load_verify_locations(cadata=text)
+        except ssl.SSLError as e:
+            raise SystemExit(f"OPRIT: certificatele din {ca_fisier.name} nu se pot încărca ({e}); nu cer nimic") from e
+        info["ca_fisier"] = {"nume": ca_fisier.name, "sha256": sha, "certificate": len(blocuri)}
+        info["magazin_cu_ca_fisier"] = ctx.cert_store_stats()
+    if ctx.verify_mode != ssl.CERT_REQUIRED or not ctx.check_hostname:     # paza: niciodată fără verificare
+        raise SystemExit("OPRIT: verificarea certificatului nu e pornită; nu cer nimic")
+    return ctx, info
+
+
+def _nume_dn(dn) -> str:
+    return ", ".join(f"{k}={v}" for rdn in (dn or ()) for k, v in rdn)
+
+
+def lant(baza: str, ctx: ssl.SSLContext, info_tls: dict, dest: Path, jurnal) -> dict:
+    """1.12, `--lant`: o singură strângere de mână TLS, fără nicio cerere HTTP; scrie LANT_R4.json (+ LANT_R4.pem)."""
+    u = urllib.parse.urlsplit(baza)
+    if u.scheme != "https" or not u.hostname:
+        raise SystemExit("OPRIT: --lant merge doar pe https")
+    gazda, port = u.hostname, u.port or 443
+    rez: dict = {"nume": "R4 — strângerea de mână TLS cu subiecte.edu.ro (nicio cerere HTTP, nimic descărcat)",
+                 "gazda": gazda, "port": port, "data": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                 **info_tls, "verificat": False}
+    try:
+        with socket.create_connection((gazda, port), timeout=30) as s:
+            with ctx.wrap_socket(s, server_hostname=gazda) as t:
+                rez["verificat"] = True
+                rez["tls"] = t.version()
+                pc = t.getpeercert() or {}
+                rez["certificatul_site"] = {"subiect": _nume_dn(pc.get("subject")),
+                                            "emitent": _nume_dn(pc.get("issuer")),
+                                            "valabil_pana": pc.get("notAfter")}
+                f = getattr(getattr(t, "_sslobj", None), "get_verified_chain", None)   # Python ≥ 3.10
+                certs = f() if f else None
+                if not certs:
+                    rez["lant_verificat"] = "nu se poate citi pe această versiune de Python"
+                else:
+                    enc_pem = getattr(ssl._ssl, "ENCODING_PEM", 1)   # noqa: SLF001
+                    enc_der = getattr(ssl._ssl, "ENCODING_DER", 2)   # noqa: SLF001
+                    rez["lant_verificat"] = [
+                        {"subiect": _nume_dn(c.get_info().get("subject")),
+                         "emitent": _nume_dn(c.get_info().get("issuer")),
+                         "valabil_pana": c.get_info().get("notAfter"),
+                         "sha256_der": sha256_octeti(c.public_bytes(enc_der))} for c in certs]
+                    pem = "".join(c.public_bytes(enc_pem) for c in certs[1:])   # autoritățile, fără site
+                    if pem:
+                        (dest / LANT_PEM).write_text(pem, encoding="ascii", newline="\n")
+                        rez["lant_pem"] = {"fisier": LANT_PEM, "certificate": len(certs) - 1,
+                                           "sha256": sha256_fisier(dest / LANT_PEM)}
+    except ssl.SSLCertVerificationError as e:
+        rez["eroare"] = f"certificatul nu se verifică: {e.verify_message} (cod {e.verify_code})"
+    except (OSError, ssl.SSLError) as e:
+        rez["eroare"] = f"{type(e).__name__}: {e}"
+    jurnal(f"TLS {gazda}:{port}: " + ("VERIFICAT" if rez["verificat"] else f"NU — {rez.get('eroare')}"))
+    (dest / LANT_JSON).write_text(json.dumps(rez, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return rez
+
+
 def citeste_robots(client: Client, baza: str, jurnal):
     """robots.txt întâi: 404 / 410 = fără restricții (Adrian, 23 dec 23:09); orice altă eroare = oprire."""
     robots = urllib.robotparser.RobotFileParser()
@@ -592,6 +705,11 @@ def main() -> None:
                    help="doar harta legăturilor (pornirea, paginile anilor și primul nivel), fără niciun fișier descărcat")
     p.add_argument("--adancime", type=int, default=1, choices=(1, 2, 3),
                    help="la --harta: câte niveluri sub paginile de pornire (implicit 1)")
+    p.add_argument("--lant", action="store_true",
+                   help="1.12: doar strângerea de mână TLS (nicio cerere HTTP); scrie LANT_R4.json și LANT_R4.pem")
+    p.add_argument("--ca-fisier", type=Path, default=None,
+                   help="1.12: certificate publice de autorități, în plus față de sistem (doar cu --ca-sha256)")
+    p.add_argument("--ca-sha256", default=None, help="1.12: suma SHA-256 a fișierului --ca-fisier")
     p.add_argument("--compara", type=Path, help="manifestul altei rulări: după aducere, aceleași adrese → aceleași sume?")
     p.add_argument("--baza", default=f"https://{GAZDA}", help=argparse.SUPPRESS)   # doar pentru teste
     a = p.parse_args()
@@ -602,6 +720,13 @@ def main() -> None:
                 if not (dest / f["fisier_local"]).exists() or sha256_fisier(dest / f["fisier_local"]) != f["sha256"]]
         print(f"{len(man['fisiere']) - len(rele)} / {len(man['fisiere'])} ok" + (f"; RĂU: {rele[:10]}" if rele else ""))
         sys.exit(1 if rele else 0)
+    ctx, info_tls = context_tls(a.ca_fisier, a.ca_sha256)    # 1.12: înainte de orice cerere
+    if a.lant:
+        dest.mkdir(parents=True, exist_ok=True)
+        rez = lant(a.baza, ctx, info_tls, dest, print)
+        print(f"LANT: {dest / LANT_JSON}" + (f"; {LANT_PEM}: {rez['lant_pem']['certificate']} certificate, SHA-256 "
+                                            f"{rez['lant_pem']['sha256']}" if rez.get("lant_pem") else ""))
+        sys.exit(0 if rez["verificat"] else 1)
     if a.harta:
         dest.mkdir(parents=True, exist_ok=True)
     else:
@@ -612,7 +737,12 @@ def main() -> None:
         jurnal_l.append(t)
         print(t, flush=True)
 
-    client = Client(a.pauza, a.baza, int(a.max_fisier_mb * MB), int(a.max_total_mb * MB), jurnal, a.viteza_max_kb)
+    client = Client(a.pauza, a.baza, int(a.max_fisier_mb * MB), int(a.max_total_mb * MB), jurnal, a.viteza_max_kb,
+                    ctx=ctx)
+    if info_tls["ca_fisier"]:
+        cf = info_tls["ca_fisier"]
+        jurnal(f"certificate în plus: {cf['nume']} ({cf['certificate']} certificate, SHA-256 {cf['sha256']}); "
+               f"verificarea certificatului pornită")
     jurnal(f"pauza {client.pauza:g} s; viteza cel mult {client.viteza / 1000:g} kB/s; "
            f"plafoane: {client.max_fisier} octeți pe fișier, {client.max_total} în total; "
            f"doar gazda {client.gazda}")
@@ -695,6 +825,7 @@ def main() -> None:
            "octeti_descarcati": client.descarcat, "octeti_scrisi": client.scris, "oprit": oprit,
            "plafoane": {"pe_fisier": client.max_fisier, "total": client.max_total, "pauza_s": client.pauza,
                         "viteza_max_octeti_pe_s": client.viteza},
+           "tls": {"ca_fisier": info_tls["ca_fisier"], "verificare": "pornită (CERT_REQUIRED, numele gazdei)"},
            "respinse_la_clasificare": respinse, "termeni_gasiti": termeni[:50],
            "pagini": incercate[:400], "legaturi_negasite": negasite[:300], "jurnal": jurnal_l[-200:],
            "regula": "doar ca examen, niciodată ca text de învățare; textele nu intră în hub (Adrian, 23 dec 2026 10:48)",

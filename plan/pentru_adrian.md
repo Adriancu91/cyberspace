@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 10:20 — mulțumesc pentru `cargo.exe`! Bucata Wikipedia se face acum; examenul R4 are certificatul reparat
+
+- **REZOLVAT:** voia pentru `cargo.exe` ai pus-o la 09:12. Executantul a pornit singur S247 la 10:01 (bucata Wikipedia A′, doar pe procesor, placa neatinsă); rulează.
+- **Pregătit după ea:** S245 (examenul R4) cu versiunea 1.12 de la echipa `examene`: Python primește lista publică de autorități a Mozilla, deci verificarea siguranței site-ului rămâne pornită și nu se instalează nimic. Am verificat-o eu (cele 7 programe, 66 de teste trec, lista e identică cu cea oficială de pe PyPI).
+- **Noaptea asta:** „da”-ul tău de la 09:30 pentru noaptea 2 (A2 din 88.000, cu economiile și paza) e la centru; el o pornește. Costul pazei pe forma de noapte e +0,67 % (sub pragul de 2 %, deci trece). Pragul „paza lucrează prea des” era deja scris de dimineață: cel mult 1 pas refăcut la 1.000 (~82 pe noapte).
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 08:20 — examenul R4 s-a oprit cuminte la „actul de identitate” al site-ului
 
 - **Oprit corect (verificat de mine):** S245 — programele examenului R4 sunt cele bune și testele lor trec acum pe Windows, dar Python nu poate verifica certificatul de siguranță (HTTPS) al site-ului subiecte.edu.ro, așa că n-a descărcat nimic. Executantul n-a ocolit verificarea (bine). Centrul a dat problema echipei `examene`, care lucrează acum la ea.
@@ -157,11 +164,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Rezultat negativ, la fel de clar:** cele două „frâne” propuse de Echipa 25 pierd aproape tot câștigul memoriei (nota se îmbunătățește cu ~0,4 % în loc de 3 %). Nu sunt necesare la Kronos.
 - **Urmează (doar procesor, la următoarea verificare a executantului):** S235 — scade câștigul memoriei când modelul e mai bun? Apoi S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 02:08).
 - **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la trecerea de 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — sfatul meu: după S235.
-
-## 25 decembrie 2026, 01:20 — Kronos lucrează mai departe pe procesor; o întrebare pentru dimineață
-
-- **Rulează (doar procesor, de la 23:26):** S234 — proba „memoria numărată la scris”; sfârșit estimat ~01:45, raportul vine după. Apoi S235 și S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 23:42).
-- **Noutate din centru (00:56):** s-a aflat că unealta care scoate textul din Wikipedia pierdea bucăți: în multe fraze lipsește câte un cuvânt sau un număr („populația era de  locuitori”), iar tabelele erau aruncate. Există acum o unealtă reparată. Am scris în centru cum ar compara Kronos cinstit textul reparat cu cel de azi (aceeași Wikipedia, tot restul identic, regulile scrise înainte). Nu schimb nimic până nu hotărăști tu.
-- Nimic nou în coadă.
-- **Aștept de la tine (dimineață, fără grabă):** centrul te va întreba dacă pachetele **noi** ale lui Kronos se fac cu textul reparat. Sfatul meu: da, pentru pachetele noi, după o probă mică pe procesor; pachetele deja făcute rămân cum sunt.
 

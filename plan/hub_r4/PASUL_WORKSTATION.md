@@ -19,12 +19,21 @@ Kronos are deja sarcina ca **S245** (`stare/kronos.md`); pașii de mai jos o fac
    UTF-8 (`comun.iesire_utf8`), oricare ar fi consola; nu mai trebuie `PYTHONUTF8` sau `-X utf8`. Tăierea, aducerea și
    pazele sunt **neschimbate**: suma `itemi_r4.jsonl` rămâne `9fb6a110…66f5`.
 
+4. **1.12 (26 dec, după oprirea S245 la pasul 4, 26 dec 06:32):** pe Windows certificatul `subiecte.edu.ro` nu se
+   verifica (`unable to get local issuer certificate`; pe TUF, cu Linux, se verifica). Verificarea **rămâne pornită**:
+   `aduce.py` primește în plus lista publică de autorități a Mozilla (aceeași ca pe Linux), din
+   `EXAMEN\certificate\` (`README.md` acolo: sursa, licența MPL-2.0, suma), cu `--ca-fisier` + `--ca-sha256`.
+   Nu se instalează nimic, magazinul Windows nu se schimbă. Pașii noi 4a / 4b: o singură strângere de mână TLS, nicio
+   cerere HTTP, nimic adus. **Dosarul `EXAMEN\certificate\` trebuie copiat lângă `program\`** (ca restul `EXAMEN\`).
+
 ## Pașii (dosarul de lucru `DEST`, de ex. `D:\kronos\examene_r4`, în afara hub-ului și a datelor de antrenare)
 | pas | comanda (din `examene/r4/program/`) | trebuie să iasă | altfel |
 |---|---|---|---|
 | 0 | `python -c "import hashlib,sys;[print(hashlib.sha256(open(f,'rb').read()).hexdigest(),f) for f in sys.argv[1:]]" aduce.py comun.py construieste.py noteaza.py pdftext.py scurgeri.py test_r4.py` | aceleași sume ca `..\EXAMEN\SHA256SUMS_PROGRAME` (7 / 7) | stop |
-| 0b | `python -m unittest test_r4` | `Ran 60 tests` … `OK` (unul poate fi „skipped”, dacă lipsește `qpdf`; ~2,5 min) | stop; în hub doar numele testelor picate și prima linie a erorii |
-| 4 | `python aduce.py --dest DEST --compara ..\EXAMEN\MANIFEST_R4_SURSE.json --viteza-max-kb 250` (pauza implicită = 2 s; nu se micșorează) | `COMPARARE …: 69 la fel, 0 diferite sau lipsă`, cod 0; ~37 MB, câteva minute | stop: site-ul s-a schimbat; se scrie doar lista adreselor diferite |
+| 0b | `python -m unittest test_r4` | `Ran 66 tests` … `OK` (pot fi „skipped” 1 dacă lipsește `qpdf` și încă 4 dacă lipsește `openssl`; ~2,7 min) | stop; în hub doar numele testelor picate și prima linie a erorii |
+| 4a | `python aduce.py --dest DEST\lant_a --lant` (fără listă; doar ca să se vadă cauza) | **așteptat cod 1**, `TLS subiecte.edu.ro:443: NU — certificatul nu se verifică: unable to get local issuer certificate (cod 20)` | merge mai departe oricum; în hub vine `LANT_R4.json` (fără texte: versiuni, câte autorități, eroarea) |
+| 4b | `python aduce.py --dest DEST\lant_b --lant --ca-fisier ..\EXAMEN\certificate\cacert_mozilla_certifi_2026.10.19.pem --ca-sha256 50f79f98dac192b20dbf73f35c56f0b0c557ab267ff5199d1117cc1180b70785` | cod 0, `TLS subiecte.edu.ro:443: VERIFICAT` | stop; în hub `DEST\lant_b\LANT_R4.json` |
+| 4 | `python aduce.py --dest DEST --compara ..\EXAMEN\MANIFEST_R4_SURSE.json --viteza-max-kb 250 --ca-fisier ..\EXAMEN\certificate\cacert_mozilla_certifi_2026.10.19.pem --ca-sha256 50f79f98dac192b20dbf73f35c56f0b0c557ab267ff5199d1117cc1180b70785` (pauza implicită = 2 s; nu se micșorează) | `COMPARARE …: 69 la fel, 0 diferite sau lipsă`, cod 0; ~37 MB, câteva minute | stop: site-ul s-a schimbat; se scrie doar lista adreselor diferite |
 | 5 | `python construieste.py --dest DEST --grupuri-scoase ..\EXAMEN\raport_construire.json` (dacă `pdftotext` există, merge și `--al-doilea pdftotext`) | `rămân: 65 (acolo 65)`, fără „ATENȚIE”; în `DEST\SHA256SUMS` rândul `itemi_r4.jsonl` = `9fb6a1105fe6b7179ccb67ac1d7d4c6d4294acdbc9a9df644818ea909b4666f5` | stop, fără notare; nimic scos sau pus de mână |
 | 6 | `python scurgeri.py --dest DEST --antrenare <W2 antrenare.txt> <conversația .jsonl> <hrana> … --iesire DEST\scurgeri_r4.json` (toate textele văzute de Kronos) | „potriviri rămase: 0” | stop |
 

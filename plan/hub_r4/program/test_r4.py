@@ -240,7 +240,7 @@ class TestCapLaCap(unittest.TestCase):
 class _Server:
     """Un server local (127.0.0.1), pornit doar în teste: robots.txt, o pagină de an și fișiere de probă."""
 
-    def __init__(self, rute: dict):
+    def __init__(self, rute: dict, tls=None):
         import http.server
         import threading
         rute_ = rute
@@ -269,6 +269,10 @@ class _Server:
         self.srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
         self.port = self.srv.server_address[1]
         self.baza = f"http://127.0.0.1:{self.port}"
+        if tls is not None:                     # 1.12: același server, pe https, cu un certificat de probă
+            self.srv.socket = tls.wrap_socket(self.srv.socket, server_side=True)
+            self.srv.handle_error = lambda *a: None     # `--lant` închide după strângerea de mână: fără zgomot
+            self.baza = f"https://127.0.0.1:{self.port}"
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
 
     def opreste(self):
@@ -1306,6 +1310,137 @@ class TestWindowsCp1252111(unittest.TestCase):
             self.assertEqual(sys.stdout.getvalue(), "ț\n")
         finally:
             sys.stdout, sys.stderr = vechi
+
+
+
+def _openssl(*argumente: str, cwd: Path) -> None:
+    subprocess.run(["openssl", *argumente], cwd=cwd, check=True, capture_output=True, timeout=60)
+
+
+@unittest.skipUnless(shutil.which("openssl"), "openssl lipsește (certificatele de probă se fac doar unde există)")
+class TestTls112(unittest.TestCase):
+    """1.12 (centrul, 26 dec 07:07): pe workstation certificatul site-ului nu se verifica (lipsea autoritatea din ce
+    încarcă Python). O autoritate de probă, făcută aici, ține locul autorității lipsă: fără ea = oprit, ca pe Windows;
+    cu `--ca-fisier` (și suma lui) = merge, cu verificarea pornită. Cheile de probă trăiesc doar în dosarul temporar."""
+
+    PDF = b"%PDF-1.4 proba tls"
+    PAGINA = b'<a href="ENVIII_Matematica_2025_Test_01_LRO.pdf">1</a>'
+
+    @classmethod
+    def setUpClass(cls):
+        import ssl
+        cls._tmp = tempfile.TemporaryDirectory()
+        d = cls.d = Path(cls._tmp.name)
+        _openssl("req", "-x509", "-newkey", "rsa:2048", "-nodes", "-keyout", "ca.key", "-out", "ca.pem", "-days", "2",
+                 "-subj", "/CN=Autoritate de proba R4", "-addext", "basicConstraints=critical,CA:TRUE",
+                 "-addext", "keyUsage=critical,keyCertSign,cRLSign", cwd=d)
+        _openssl("req", "-newkey", "rsa:2048", "-nodes", "-keyout", "site.key", "-out", "site.csr",
+                 "-subj", "/CN=127.0.0.1", cwd=d)
+        (d / "ext.cnf").write_text("subjectAltName=IP:127.0.0.1\nbasicConstraints=CA:FALSE\n", encoding="ascii")
+        _openssl("x509", "-req", "-in", "site.csr", "-CA", "ca.pem", "-CAkey", "ca.key", "-CAcreateserial",
+                 "-out", "site.pem", "-days", "2", "-extfile", "ext.cnf", cwd=d)
+        cls.ca = d / "ca.pem"
+        cls.ca_sha = hashlib.sha256(cls.ca.read_bytes()).hexdigest()
+        cls.tls = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+        cls.tls.load_cert_chain(d / "site.pem", d / "site.key")
+
+    @classmethod
+    def tearDownClass(cls):
+        cls._tmp.cleanup()
+
+    def setUp(self):
+        self.s = _Server({"/2025/": (200, {"Content-Type": "text/html"}, self.PAGINA),
+                          "/2025/ENVIII_Matematica_2025_Test_01_LRO.pdf": (200, {}, self.PDF)}, tls=self.tls)
+
+    def tearDown(self):
+        self.s.opreste()
+
+    def test_fara_autoritate_oprit_ca_pe_workstation(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = _ruleaza_aduce(Path(d), self.s.baza)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("OPRIT: robots.txt nu se poate citi", r.stderr)
+            self.assertIn("CERTIFICATE_VERIFY_FAILED", r.stderr)
+            self.assertFalse((Path(d) / "MANIFEST_R4_SURSE.json").exists())
+            self.assertEqual(self.s.cereri, [])                 # nicio cerere HTTP n-a ajuns la server
+
+    def test_cu_ca_fisier_merge_cu_verificarea_pornita(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = _ruleaza_aduce(Path(d), self.s.baza, "--ca-fisier", str(self.ca), "--ca-sha256", self.ca_sha)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            man = json.loads((Path(d) / "MANIFEST_R4_SURSE.json").read_text(encoding="utf-8"))
+            self.assertEqual(man["tls"]["ca_fisier"], {"nume": "ca.pem", "sha256": self.ca_sha, "certificate": 1})
+            self.assertTrue(man["tls"]["verificare"].startswith("pornită"))
+            self.assertTrue(any(j.startswith("certificate în plus: ca.pem") for j in man["jurnal"]))
+            self.assertEqual([f["sha256"] for f in man["fisiere"]], [hashlib.sha256(self.PDF).hexdigest()])
+
+    def test_suma_gresita_cheia_sau_fara_suma_refuzate_inainte_de_orice_cerere(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            cu_cheie = d / "cu_cheie.pem"
+            cu_cheie.write_bytes(self.ca.read_bytes() + (self.d / "ca.key").read_bytes())
+            cazuri = ((("--ca-fisier", str(self.ca), "--ca-sha256", "0" * 64), "suma fișierului de certificate"),
+                      (("--ca-fisier", str(cu_cheie), "--ca-sha256", hashlib.sha256(cu_cheie.read_bytes()).hexdigest()),
+                       "doar blocuri CERTIFICATE"),
+                      (("--ca-fisier", str(self.ca)), "merg doar împreună"),
+                      (("--ca-sha256", self.ca_sha), "merg doar împreună"))
+            for extra, mesaj in cazuri:
+                r = _ruleaza_aduce(d / "dest", self.s.baza, *extra)
+                self.assertNotEqual(r.returncode, 0)
+                self.assertIn(mesaj, r.stderr)
+            self.assertEqual(self.s.cereri, [])
+            self.assertFalse((d / "dest" / "MANIFEST_R4_SURSE.json").exists())
+
+    def test_lant_doar_strangerea_de_mana(self):
+        import ssl
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            r = _ruleaza_aduce(d / "a", self.s.baza, "--lant")              # ca pe workstation: nu se verifică
+            self.assertEqual(r.returncode, 1, r.stderr)
+            rez = json.loads((d / "a" / "LANT_R4.json").read_text(encoding="utf-8"))
+            self.assertFalse(rez["verificat"])
+            self.assertIn("certificatul nu se verifică", rez["eroare"])
+            self.assertFalse((d / "a" / "LANT_R4.pem").exists())
+            r = _ruleaza_aduce(d / "b", self.s.baza, "--lant", "--ca-fisier", str(self.ca), "--ca-sha256", self.ca_sha)
+            self.assertEqual(r.returncode, 0, r.stderr)                     # ca pe TUF: se verifică, lanțul iese
+            rez = json.loads((d / "b" / "LANT_R4.json").read_text(encoding="utf-8"))
+            self.assertTrue(rez["verificat"])
+            self.assertIn("Autoritate de proba R4", rez["certificatul_site"]["emitent"])
+            pem = (d / "b" / "LANT_R4.pem").read_text(encoding="ascii")
+            self.assertEqual(pem.count("BEGIN CERTIFICATE"), 1)
+            self.assertNotIn("PRIVATE", pem)
+            self.assertEqual(hashlib.sha256(ssl.PEM_cert_to_DER_cert(pem)).hexdigest(),
+                             hashlib.sha256(ssl.PEM_cert_to_DER_cert(self.ca.read_text(encoding="ascii"))).hexdigest())
+            self.assertEqual(rez["lant_pem"]["sha256"], hashlib.sha256((d / "b" / "LANT_R4.pem").read_bytes()).hexdigest())
+            r = _ruleaza_aduce(d / "c", self.s.baza, "--lant", "--ca-fisier", str(d / "b" / "LANT_R4.pem"),
+                               "--ca-sha256", rez["lant_pem"]["sha256"])     # lanțul de pe o mașină, folosit pe alta
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(self.s.cereri, [])                 # --lant nu trimite nicio cerere HTTP
+
+
+class TestFaraOcolire112(unittest.TestCase):
+    """1.12: nicio cale de a opri verificarea certificatului; lista de autorități din hub e cea cu suma scrisă."""
+
+    def test_codul_nu_opreste_verificarea(self):
+        import ssl
+        cod = Path(aduce.__file__).read_text(encoding="utf-8")
+        for rau in ("CERT_NONE", "_create_unverified_context", "check_hostname = False", "check_hostname=False"):
+            self.assertNotIn(rau, cod)
+        ctx, info = aduce.context_tls(None, None)
+        self.assertEqual(ctx.verify_mode, ssl.CERT_REQUIRED)
+        self.assertTrue(ctx.check_hostname)
+        self.assertIsNone(info["ca_fisier"])
+
+    def test_lista_mozilla_din_hub(self):
+        dosar = Path(aduce.__file__).resolve().parent.parent / "EXAMEN" / "certificate"
+        sume = dosar / "SHA256SUMS"
+        if not sume.exists():
+            self.skipTest("lista de autorități nu e lângă program (copie fără dosarul EXAMEN)")
+        sha, nume = sume.read_text(encoding="ascii").split()[:2]
+        ctx, info = aduce.context_tls(dosar / nume, sha)
+        self.assertEqual(info["ca_fisier"]["sha256"], sha)
+        self.assertGreaterEqual(info["ca_fisier"]["certificate"], 100)
+        self.assertGreaterEqual(info["magazin_cu_ca_fisier"]["x509_ca"], 100)
 
 
 if __name__ == "__main__":
