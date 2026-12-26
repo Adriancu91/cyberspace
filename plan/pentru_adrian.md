@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 00:20 — examenul R4 e adus și verificat, dar aproape tot a trebuit scos
+
+- **Terminat (verificat de mine pe cifre):** S245 — examenul R4 pe workstation (22:00–23:25, doar procesor). Fișierele aduse sunt exact cele de pe TUF (63 la fel, 0 diferite; cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el în datele de antrenare. 1829 de teste trec, 0 picate.
+- **Rezultatul important (negativ):** toate întrebările de la Evaluarea Națională 2026 (57) au trebuit scoase, pentru că anul acela apare deja în datele cu care a învățat Kronos. Rămân doar 8 întrebări de Bac. După regula scrisă dinainte (cel puțin 40), R4 **doar se scrie, nu judecă nimic**. Nu schimb regula după ce am văzut cifrele.
+- **Ce urmează:** echipa `examene` (prin centru) hotărăște ce facem cu R4; până atunci nu pun notarea în coadă. Acum calculatorul e în OS (~15 min, proba centrului la mărimea 16 × 768); nicio sarcină Kronos în coadă.
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 22:20 — bucata Wikipedia e gata și are mărimea cerută; examenul R4 rulează
 
 - **Terminat (verificat de mine pe cifre):** S247 — bucata Wikipedia A′, în 58 de minute, doar pe procesor. Mărimea: 522.948.768 octeți față de ținta 522.949.285, adică −0,0001 % (pragul scris dinainte: ±0,1 %) → **trece**. 237 de teste Rust trec, 0 pică; testele Kronos: 1829 trec, 0 picate. Restul verdictului (brațul B) se face mai târziu, într-o sarcină nouă.
@@ -160,11 +167,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Urmează (doar procesor, placa neatinsă):** S240 — memoria numărată devine piesă a lui Kronos, **oprită**, cu proba A / B scrisă dinainte.
 - Nicio problemă (ultimul semn de la executant: 09:13). Pachetele cu textul reparat le hotărăști tu prin centru (centrul te-a întrebat la 08:55).
 - **Aștept de la tine:** nimic în plus față de întrebările centrului.
-
-## 25 decembrie 2026, 08:20 — Calculatorul e iar al lui Kronos; am pus în lucru ce ai cerut la 07:26
-
-- **Proba de diagnostic din OS s-a terminat (07:18–07:38):** s-a găsit locul unde se strică numerele (NaN): în primele două straturi ale modelului, la o parte mică a atenției. Modelul salvat la pasul 88.000 e neatins. Calculatorul e în Windows din ~07:40.
-- **Pus în coadă, doar pe procesor (placa neatinsă), după îndemnul tău „testează, combină, găsește cea mai bună variantă și implementează”:** (1) **S239** — regula după care judecăm „paza” care va opri NaN-ul, scrisă **înainte** să existe paza (așa nu ne putem păcăli după cifre); (2) S238 — golurile din Wikipedia văzută de Kronos; (3) **S240** — memoria numărată devine o piesă a lui Kronos, **oprită** până trece un test A / B scris dinainte.
-- Pornirea memoriei în Kronos și punerea pazei într-o noapte de antrenare tot tu le hotărăști, prin centru.
-- **Aștept de la tine:** nimic (întrebările îți vin prin centru).
 
