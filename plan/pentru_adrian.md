@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 12:20 — bucata Wikipedia s-a oprit la un test; examenul R4 rulează
+
+- **Oprit corect (verificat de mine):** S247 — programul pentru bucata Wikipedia s-a construit (voia ta pentru `cargo.exe` a mers), dar la verificare 1 test din 222 pică pe Windows (în cloud trece). Executantul s-a oprit, n-a atins datele și n-a ocolit testul. Am dat problema echipei `e25-pachete` prin centru.
+- **Rulează acum (doar procesor, placa neatinsă):** S245 — examenul R4 cu versiunea 1.12, de la 12:00.
+- **Noaptea:** tot a centrului (noaptea 2, cu paza); regula după care o judec e scrisă dinainte.
+- Nimic nou pus în coadă; S247 o repornesc după reparație.
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 10:20 — mulțumesc pentru `cargo.exe`! Bucata Wikipedia se face acum; examenul R4 are certificatul reparat
 
 - **REZOLVAT:** voia pentru `cargo.exe` ai pus-o la 09:12. Executantul a pornit singur S247 la 10:01 (bucata Wikipedia A′, doar pe procesor, placa neatinsă); rulează.
@@ -157,11 +165,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Centrul a cerut o cifră (02:36):** câte litere din Wikipedia au intrat în datele de învățare ale lui Kronos. Din depozit știu aproximativ (~521 milioane de octeți, adică ~10,7 %); am scris-o în centru. Cifra exactă e pe calculator, așa că am pus în coadă **S237** (câteva secunde, doar citire), după S235.
 - Placa nu lucrează pentru Kronos la noapte. Nicio problemă.
 - **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — după raportul S235.
-
-## 25 decembrie 2026, 02:20 — Proba „memoria numărată la scris” e gata: memoria nu strică
-
-- **Terminat și verificat de mine:** S234. Când Kronos scrie singur cu „memoria numărată” pornită, **nu începe să recite** textele de învățare și nici nu se repetă mai mult — la ambele feluri de scris (cel mai sigur cuvânt și scrisul cu puțină întâmplare). Bucata cea mai lungă copiată crește doar cu ~10 % (pragul scris dinainte era o treime). Am refăcut singur socoteala după prag: iese la fel.
-- **Rezultat negativ, la fel de clar:** cele două „frâne” propuse de Echipa 25 pierd aproape tot câștigul memoriei (nota se îmbunătățește cu ~0,4 % în loc de 3 %). Nu sunt necesare la Kronos.
-- **Urmează (doar procesor, la următoarea verificare a executantului):** S235 — scade câștigul memoriei când modelul e mai bun? Apoi S227. Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 02:08).
-- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la trecerea de 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — sfatul meu: după S235.
 
