@@ -886,6 +886,11 @@ def text_pdf(cale: Path, extractor: str = "auto") -> tuple[str, str]:
 
 
 if __name__ == "__main__":
+    for _flux in (sys.stdout, sys.stderr):           # 1.11: UTF-8 și pe Windows (ca comun.iesire_utf8)
+        try:
+            _flux.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError, OSError):
+            pass
     ex = sys.argv[2] if len(sys.argv) > 2 else "auto"
     t, cine = text_pdf(Path(sys.argv[1]), ex)
     sys.stdout.write(t)

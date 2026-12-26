@@ -1,6 +1,13 @@
 """Face itemii R4 din fișierele aduse de `aduce.py` (pe mașina unde stau fișierele; nimic nu intră în hub).
 
     python construieste.py --dest D:/kronos/examene_r4 [--extractor propriu] [--al-doilea pdftotext]
+    python construieste.py --dest D:/kronos/examene_r4 --grupuri-scoase raport_construire_TUF.json   # 1.10
+
+`--grupuri-scoase` (1.10, pentru o mașină fără `pdftotext`, de ex. workstation-ul): în loc să ruleze din nou al doilea
+cititor, scoate exact grupurile pe care paza le-a scos la rularea cu `--al-doilea` de pe altă mașină (lista
+`verificare_al_doilea_cititor.scoase_nepotrivire` din `raport_construire.json` de acolo). Cititorul propriu e doar
+Python standard, deci pe aceleași PDF-uri dă aceleași itemi: suma lui `itemi_r4.jsonl` trebuie să iasă la fel ca acolo
+(altfel stop). Tăierea și regula de comparare nu se schimbă.
 
 Intră: `MANIFEST_R4_SURSE.json` + PDF-urile din `--dest/fisiere/`. Iese, tot în `--dest`:
 - `text/<sha256>.txt` — textul fiecărui PDF (cu numele extractorului în `raport_construire.json`);
@@ -36,10 +43,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comun import (DATA_REGULII, TEMEI, alta_proba_e_c, cheie_pereche, normalizeaza, prompt_alegere, scrie_jsonl,  # noqa: E402
-                   sha256_fisier)
+                   iesire_utf8, sha256_fisier)
 from pdftext import _SYMBOL, PdfNecitit, text_pdf  # noqa: E402
 
-VERSIUNE = "1.9"
+VERSIUNE = "1.11"
 ITEMI = "itemi_r4.jsonl"
 MANIFEST_SURSE = "MANIFEST_R4_SURSE.json"
 LITERE = "abcd"
@@ -563,9 +570,31 @@ def forma_diferentei(d1: dict, d2: dict, t1: str, t2: str) -> dict:
             "randuri_1": randuri(d1), "randuri_2": randuri(d2)}
 
 
-def construieste(dest: Path, extractor: str, al_doilea: str | None = None) -> dict:
+def citeste_grupuri_scoase(raport: Path) -> dict:
+    """1.10: lista grupurilor scoase de paza celor doi cititori la o rulare de pe altă mașină (`raport_construire.json`
+    de acolo). Refuză (SystemExit) un raport fără verificarea celui de-al doilea cititor sau cu lista stricată."""
+    try:
+        r = json.loads(Path(raport).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise SystemExit(f"REFUZ: raportul {raport} nu se poate citi ({type(e).__name__})")
+    v = r.get("verificare_al_doilea_cititor") if isinstance(r, dict) else None
+    lista = v.get("scoase_nepotrivire") if isinstance(v, dict) else None
+    if not isinstance(lista, list) or not all(isinstance(g, str) and g for g in lista) or len(set(lista)) != len(lista):
+        raise SystemExit(f"REFUZ: {raport} nu are o listă bună „verificare_al_doilea_cititor.scoase_nepotrivire” "
+                         "(trebuie un raport făcut cu --al-doilea)")
+    return {"fisier": Path(raport).name, "sha256_raport": sha256_fisier(Path(raport)),
+            "versiune_acolo": r.get("versiune"), "al_doilea_cititor_acolo": v.get("al_doilea_cititor"),
+            "grupuri_acolo": v.get("grupuri"), "la_fel_acolo": v.get("la_fel"), "lista": sorted(lista)}
+
+
+def construieste(dest: Path, extractor: str, al_doilea: str | None = None, grupuri_scoase: Path | None = None) -> dict:
     """`al_doilea`: un al doilea cititor PDF (pdftotext / pypdf). Dacă e dat, rămân doar grupurile la care ambii
-    cititori dau același text (fără spații) și aceeași variantă corectă — paza împotriva tăierilor greșite."""
+    cititori dau același text (fără spații) și aceeași variantă corectă — paza împotriva tăierilor greșite.
+    `grupuri_scoase` (1.10): în locul celui de-al doilea cititor, raportul unei rulări cu `--al-doilea` de pe altă
+    mașină; se scot exact grupurile scoase acolo (vezi `citeste_grupuri_scoase`)."""
+    if al_doilea and grupuri_scoase:
+        raise SystemExit("REFUZ: --al-doilea și --grupuri-scoase nu merg împreună (alege una)")
+    din_alt_raport = citeste_grupuri_scoase(grupuri_scoase) if grupuri_scoase else None
     man = json.loads((dest / MANIFEST_SURSE).read_text(encoding="utf-8"))
     (dest / "text").mkdir(exist_ok=True)
     itemi, rapoarte, bune, singure = _itemi(dest, man, extractor, True)
@@ -587,6 +616,15 @@ def construieste(dest: Path, extractor: str, al_doilea: str | None = None) -> di
                       "de_ce_pe_scurt": dict(sorted(Counter(v["fel"] for v in de_ce.values()).items())),
                       "de_ce": de_ce,
                       "grupuri_doar_la_al_doilea": len({r["grup"] for r in itemi2} - grupuri)}
+        itemi = [r for r in itemi if r["grup"] not in rau]
+    elif din_alt_raport:
+        grupuri = {r["grup"] for r in itemi}
+        rau = set(din_alt_raport["lista"])
+        negasite = sorted(rau - grupuri)
+        verificare = {k: v for k, v in din_alt_raport.items() if k != "lista"}
+        verificare.update({"al_doilea_cititor": None, "grupuri": len(grupuri), "pe_lista": len(rau),
+                           "scoase_nepotrivire": sorted(rau & grupuri), "pe_lista_negasite": negasite,
+                           "la_fel": len(grupuri - rau)})
         itemi = [r for r in itemi if r["grup"] not in rau]
     vazute = set()
     unice = []
@@ -618,6 +656,8 @@ def construieste(dest: Path, extractor: str, al_doilea: str | None = None) -> di
                 "nu_intra_in_antrenare": ["tot ce e pe subiecte.edu.ro (EN, Bac, simulări, modele) și copiile lor "
                                           "(edupedu.ro, site-urile de știri, culegeri)", ITEMI],
                 "regula": "doar examen (Adrian, 23 dec 2026 10:48)"}
+    if din_alt_raport:      # 1.10: doar când e folosit (altfel MANIFEST.json rămâne ca în 1.9)
+        manifest["grupuri_scoase_din"] = {k: v for k, v in din_alt_raport.items() if k != "lista"}
     (dest / "MANIFEST.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     with (dest / "SHA256SUMS").open("w", encoding="utf-8", newline="\n") as f:
         for nume in (ITEMI, MANIFEST_SURSE, "MANIFEST.json"):
@@ -626,15 +666,26 @@ def construieste(dest: Path, extractor: str, al_doilea: str | None = None) -> di
 
 
 def main() -> None:
+    iesire_utf8()                                    # 1.11: UTF-8 și pe Windows
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--dest", type=Path, required=True)
     p.add_argument("--extractor", default="propriu", choices=["propriu", "pdftotext", "pypdf", "auto"],
                    help="implicit «propriu» (doar Python standard, același text pe orice mașină)")
-    p.add_argument("--al-doilea", choices=["pdftotext", "pypdf", "propriu"],
-                   help="al doilea cititor, pentru paza tăierii (vezi PREINREGISTRARE.md §3)")
+    paza = p.add_mutually_exclusive_group()
+    paza.add_argument("--al-doilea", choices=["pdftotext", "pypdf", "propriu"],
+                      help="al doilea cititor, pentru paza tăierii (vezi PREINREGISTRARE.md §3)")
+    paza.add_argument("--grupuri-scoase", type=Path, metavar="RAPORT",
+                      help="1.10: raport_construire.json al unei rulări cu --al-doilea (altă mașină); "
+                           "se scot exact grupurile scoase acolo")
     a = p.parse_args()
-    r = construieste(a.dest, a.extractor, a.al_doilea)
+    r = construieste(a.dest, a.extractor, a.al_doilea, a.grupuri_scoase)
     print(json.dumps({k: r[k] for k in ("perechi", "itemi_pe_parte")}, ensure_ascii=False))
+    v = r.get("verificare_al_doilea_cititor") or {}
+    if a.grupuri_scoase:
+        print(f"grupuri: {v['grupuri']} (acolo {v['grupuri_acolo']}); scoase după listă: {len(v['scoase_nepotrivire'])} "
+              f"din {v['pe_lista']}; rămân: {v['la_fel']} (acolo {v['la_fel_acolo']})")
+        if v["pe_lista_negasite"] or v["grupuri"] != v["grupuri_acolo"] or v["la_fel"] != v["la_fel_acolo"]:
+            print("ATENȚIE: grupurile nu sunt aceleași ca acolo — itemii nu vor avea aceeași sumă; stop, fără notare.")
     print(f"fără pereche: {len(r['fara_pereche'])}; detalii în raport_construire.json; uitați-vă în previzualizare.txt")
     print(open(a.dest / "SHA256SUMS", encoding="utf-8").read())
 

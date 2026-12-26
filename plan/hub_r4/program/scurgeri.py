@@ -34,7 +34,7 @@ from typing import Iterator
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comun import SEDILA, citeste_jsonl  # noqa: E402
+from comun import SEDILA, citeste_jsonl, iesire_utf8  # noqa: E402
 
 LUNGIME = 50
 BAZA = np.uint64(1_000_003)
@@ -205,6 +205,7 @@ def judeca(itemi: list[dict], gasite: np.ndarray, data_surse: date) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
+    iesire_utf8()                                    # 1.11: UTF-8 și pe Windows
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--dest", type=Path, required=True)
     p.add_argument("--antrenare", type=Path, nargs="+", required=True)

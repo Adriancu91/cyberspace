@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 from typing import Iterable
@@ -21,6 +22,17 @@ ANI_IMPLICITI = (2024, 2025, 2026)
 TEMEI = ("text oficial al Ministerului Educației (subiecte.edu.ro); licență neverificată; folosit DOAR ca examen, "
          "niciodată ca text de învățare, și nepus în hub (Adrian, 23 dec 2026 10:48, DECIZII.md)")
 DATA_REGULII = "2026-12-23"
+
+
+def iesire_utf8() -> None:
+    """1.11 (centrul, 25 dec 23:09): ieșirea programelor se scrie mereu în UTF-8, oricare ar fi consola. Pe Windows
+    țeava scrie altfel în cp1252, iar „ț” / „ș” opresc programul (UnicodeEncodeError); `-I` ignoră PYTHONUTF8 și
+    PYTHONIOENCODING, deci îndreptarea stă în program. O ieșire fără `reconfigure` (de ex. StringIO) se lasă în pace."""
+    for flux in (sys.stdout, sys.stderr):
+        try:
+            flux.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError, OSError):
+            pass
 
 # ---------------------------------------------------------------- texte
 _SPATII = re.compile(r"[ \t\u00a0\u2007\u202f]+")

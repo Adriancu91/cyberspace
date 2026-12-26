@@ -85,7 +85,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comun import ANI_IMPLICITI, GAZDA, TEMEI, clasifica, sha256_fisier, sha256_octeti  # noqa: E402
+from comun import ANI_IMPLICITI, GAZDA, TEMEI, clasifica, iesire_utf8, sha256_fisier, sha256_octeti  # noqa: E402
 
 AGENT = "Kronos-examene-R4/1.5 (descarcare unica, doar examen; fara antrenare)"
 MANIFEST = "MANIFEST_R4_SURSE.json"
@@ -577,6 +577,7 @@ def unul(client: Client, intrari: list, dest: Path, url: str, nume: str, info: d
 
 
 def main() -> None:
+    iesire_utf8()                                    # 1.11: UTF-8 și pe Windows
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--dest", type=Path, required=True, help="dosarul local (în afara hub-ului și a datelor de antrenare)")
     p.add_argument("--ani", type=int, nargs="+", default=list(ANI_IMPLICITI))

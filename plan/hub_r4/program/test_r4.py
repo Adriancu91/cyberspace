@@ -277,8 +277,25 @@ class _Server:
 
 
 def _ruleaza_aduce(dest: Path, baza: str, *extra: str) -> subprocess.CompletedProcess:
+    # 1.11: ieșirea copilului se citește în UTF-8 (pe Windows `text=True` ar citi-o în cp1252)
     return subprocess.run([sys.executable, "-I", str(Path(aduce.__file__)), "--dest", str(dest), "--ani", "2025",
-                           "--baza", baza, "--pauza", "0", *extra], capture_output=True, text=True, timeout=120)
+                           "--baza", baza, "--pauza", "0", *extra], capture_output=True, encoding="utf-8", timeout=120)
+
+
+# 1.11 (centrul, 25 dec 23:09; S245 pe Windows): consola / țeava Windows scrie în cp1252, iar `-I` ignoră PYTHONUTF8 și
+# PYTHONIOENCODING. Ca s-o vedem și pe Linux, copilul își pune singur ieșirile în cp1252 strict (stderr cu
+# backslashreplace, ca Python pe Windows) și abia apoi pornește programul, cu `-I`, exact ca pe workstation.
+_CP1252 = ("import io, runpy, sys\n"
+           "sys.stdout = io.TextIOWrapper(sys.stdout.detach(), encoding='cp1252', errors='strict', line_buffering=True)\n"
+           "sys.stderr = io.TextIOWrapper(sys.stderr.detach(), encoding='cp1252', errors='backslashreplace',"
+           " line_buffering=True)\n"
+           "sys.argv = sys.argv[1:]\n"
+           "runpy.run_path(sys.argv[0], run_name='__main__')\n")
+
+
+def _ruleaza_cp1252(program: Path, *argumente: str) -> subprocess.CompletedProcess:
+    return subprocess.run([sys.executable, "-I", "-c", _CP1252, str(program), *argumente],
+                          capture_output=True, timeout=120)
 
 
 class TestPaze(unittest.TestCase):
@@ -1162,6 +1179,133 @@ class TestCititor19(unittest.TestCase):
         self.assertEqual(c["barem fără literă: „:” / „–” chiar înainte de literă"], 1)
         self.assertEqual(c["barem fără literă: după literă — un semn, apoi text"], 1)
         self.assertNotIn("indicarea", " ".join(c))
+
+
+class TestGrupuriScoase110(unittest.TestCase):
+    """Versiunea 1.10 (nota centrului 25 dec 16:30: R4 pe workstation, unde poate lipsi `pdftotext`): `--grupuri-scoase`
+    scoate exact grupurile scoase de paza celor doi cititori pe altă mașină; tăierea neschimbată."""
+
+    def _dosar(self, d: Path) -> Path:
+        (d / "fisiere").mkdir()
+        fis = []
+        for nume, rand, fel in (("ENVIII_Matematica_2025_Test_01_LRO.pdf", SUBIECT_MAT, "subiect"),
+                                ("ENVIII_Matematica_2025_bar_01_LRO.pdf", BAREM_MAT, "barem")):
+            c = d / "fisiere" / nume
+            c.write_bytes(pdf_simplu(rand))
+            fis.append({"url": "https://subiecte.edu.ro/2025/evaluarenationala/" + nume, "nume": nume,
+                        "examen": "EN", "proba": "matematica", "sesiune": "examen", "fel": fel, "an": 2025,
+                        "octeti": c.stat().st_size, "sha256": sha256_fisier(c), "fisier_local": "fisiere/" + nume})
+        (d / "MANIFEST_R4_SURSE.json").write_text(json.dumps({"fisiere": fis}), encoding="utf-8")
+        return d
+
+    def _raport(self, d: Path, lista, **extra) -> Path:
+        v = {"al_doilea_cititor": "pdftotext", "grupuri": 3, "la_fel": 3 - len(lista), "scoase_nepotrivire": lista}
+        v.update(extra)
+        c = d / "raport_tuf.json"
+        c.write_text(json.dumps({"versiune": "1.9", "verificare_al_doilea_cititor": v}), encoding="utf-8")
+        return c
+
+    def test_scoate_exact_grupurile_din_raport(self):
+        with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+            a, b = self._dosar(Path(d1)), self._dosar(Path(d2))
+            cz.construieste(a, "propriu")
+            toti = (a / cz.ITEMI).read_text(encoding="utf-8").splitlines()
+            g2 = sorted({json.loads(x)["grup"] for x in toti if json.loads(x)["grup"].endswith("sI-02")})
+            self.assertEqual(len(g2), 1)
+            r = cz.construieste(b, "propriu", grupuri_scoase=self._raport(Path(d1), g2))
+            fara = [x for x in toti if json.loads(x)["grup"] not in g2]
+            self.assertEqual((b / cz.ITEMI).read_text(encoding="utf-8").splitlines(), fara)   # aceiași itemi, la octet
+            v = r["verificare_al_doilea_cititor"]
+            self.assertEqual((v["grupuri"], v["la_fel"], v["scoase_nepotrivire"], v["pe_lista_negasite"]), (3, 2, g2, []))
+            self.assertEqual((v["al_doilea_cititor"], v["al_doilea_cititor_acolo"], v["versiune_acolo"]),
+                             (None, "pdftotext", "1.9"))
+            m = json.loads((b / "MANIFEST.json").read_text(encoding="utf-8"))
+            self.assertEqual(m["grupuri_scoase_din"]["la_fel_acolo"], 2)
+            self.assertNotIn("grupuri_scoase_din", json.loads((a / "MANIFEST.json").read_text(encoding="utf-8")))
+
+    def test_grup_negasit_se_numara(self):
+        with tempfile.TemporaryDirectory() as d:
+            b = self._dosar(Path(d))
+            r = cz.construieste(b, "propriu", grupuri_scoase=self._raport(Path(d), ["r4-alt-grup-sI-09"]))
+            v = r["verificare_al_doilea_cititor"]
+            self.assertEqual((v["la_fel"], v["scoase_nepotrivire"], v["pe_lista_negasite"]), (3, [], ["r4-alt-grup-sI-09"]))
+
+    def test_refuzuri(self):
+        with tempfile.TemporaryDirectory() as d:
+            b = self._dosar(Path(d))
+            fara = Path(d) / "fara.json"
+            fara.write_text(json.dumps({"versiune": "1.9", "verificare_al_doilea_cititor": None}), encoding="utf-8")
+            for rau in (fara, self._raport(Path(d), ["x", "x"]), self._raport(Path(d), "nu-e-lista"),
+                        Path(d) / "lipsa.json"):
+                with self.assertRaises(SystemExit):
+                    cz.construieste(b, "propriu", grupuri_scoase=rau)
+            with self.assertRaises(SystemExit):
+                cz.construieste(b, "propriu", "pdftotext", self._raport(Path(d), []))
+            self.assertFalse((b / cz.ITEMI).exists())          # nimic scris la refuz
+            rez = subprocess.run([sys.executable, "-I", str(Path(cz.__file__)), "--dest", str(b), "--al-doilea",
+                                  "pdftotext", "--grupuri-scoase", str(fara)], capture_output=True, encoding="utf-8")
+            self.assertEqual(rez.returncode, 2)                # argparse: cele două nu merg împreună
+
+
+class TestWindowsCp1252111(unittest.TestCase):
+    """1.11 (centrul, 25 dec 23:09): pe Windows 11 teste au picat cu UnicodeEncodeError cp1252 („ț” din jurnalul lui
+    `aduce.py`). Programele își scriu acum singure ieșirea în UTF-8 (`comun.iesire_utf8`), oricare ar fi consola."""
+
+    def test_proba_e_adevarata(self):
+        # contra-proba: fără îndreptare, un print cu „ț” chiar pică în copilul cp1252 — deci testele de mai jos dovedesc ceva
+        with tempfile.TemporaryDirectory() as d:
+            prog = Path(d) / "fara_indreptare.py"
+            prog.write_text('print("ț")\n', encoding="utf-8")
+            r = _ruleaza_cp1252(prog)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn(b"UnicodeEncodeError", r.stderr)
+
+    def test_aduce_in_cp1252(self):
+        s = _Server(TestRobotsLipsa()._rute(None))            # robots.txt 404 → continuă; un PDF
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                r = _ruleaza_cp1252(Path(aduce.__file__), "--dest", d, "--ani", "2025", "--baza", s.baza,
+                                    "--pauza", "0")
+                self.assertEqual(r.returncode, 0, r.stderr.decode("utf-8", "replace"))
+                iesire = r.stdout.decode("utf-8")              # UTF-8 curat, nu cp1252
+                self.assertIn("lipsește (404): fără restricții", iesire)
+                self.assertIn("MANIFEST:", iesire)
+                man = json.loads((Path(d) / "MANIFEST_R4_SURSE.json").read_text(encoding="utf-8"))
+                self.assertEqual(len(man["fisiere"]), 1)
+                r = _ruleaza_cp1252(Path(aduce.__file__), "--dest", d, "--verifica")
+                self.assertEqual(r.returncode, 0, r.stderr.decode("utf-8", "replace"))
+                self.assertEqual(r.stdout.decode("utf-8").strip(), "1 / 1 ok")
+        finally:
+            s.opreste()
+
+    def test_ajutorul_tuturor_in_cp1252(self):
+        # `--help` tipărește descrierea cu diacritice: fiecare program trebuie să treacă prin consola cp1252
+        for prog in (aduce.__file__, cz.__file__, noteaza.__file__, Path(aduce.__file__).with_name("scurgeri.py")):
+            r = _ruleaza_cp1252(Path(prog), "--help")
+            self.assertEqual(r.returncode, 0, (prog, r.stderr.decode("utf-8", "replace")))
+            self.assertTrue(r.stdout.decode("utf-8").startswith("usage:"), prog)
+
+    def test_pdftext_in_cp1252(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "p.pdf"
+            f.write_bytes(pdf_simplu(["Enunț de probă cu ă â î ș ț"]))
+            r = _ruleaza_cp1252(Path(pdftext.__file__), str(f), "propriu")
+            self.assertEqual(r.returncode, 0, r.stderr.decode("utf-8", "replace"))
+            self.assertIn("Enunț de probă cu ă â î ș ț", r.stdout.decode("utf-8"))
+            self.assertIn(b"[extractor: propriu]", r.stderr)
+
+    def test_iesire_utf8_fara_reconfigure(self):
+        # o ieșire fără `reconfigure` (de ex. StringIO sub un alt program) se lasă în pace, fără eroare
+        import io
+        from comun import iesire_utf8
+        vechi = sys.stdout, sys.stderr
+        try:
+            sys.stdout, sys.stderr = io.StringIO(), io.StringIO()
+            iesire_utf8()
+            print("ț")
+            self.assertEqual(sys.stdout.getvalue(), "ț\n")
+        finally:
+            sys.stdout, sys.stderr = vechi
 
 
 if __name__ == "__main__":

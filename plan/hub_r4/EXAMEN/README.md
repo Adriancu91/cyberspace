@@ -211,7 +211,7 @@ sub 40, R4 doar se scrie (`PREINREGISTRARE.md` §5). Atenție: e un singur an (2
 ## Pe TUF (Laboratorul)
 | pas | comanda (din `examene/r4/program/`) | ce iese | durata |
 |---|---|---|---|
-| 0 | `python3 -m unittest test_r4` | 52 de teste „OK” (unul se sare fără `qpdf`, unul fără `pdftotext`) | ~2,5 min |
+| 0 | `python3 -m unittest test_r4` | 55 de teste „OK” (unul se sare fără `qpdf`, unul fără `pdftotext`) | ~2,5 min |
 | 1 | `python3 aduce.py --dest DEST` | `DEST/fisiere/*.pdf`, `DEST/MANIFEST_R4_SURSE.json` | ~10 min – 1 h (la 250 kB/s: 100 MB ≈ 7 min; în 1.5 fără arhivele de olimpiadă) |
 | 2 | `python3 aduce.py --dest DEST --verifica` | „N / N ok” | secunde |
 | 3 | `python3 construieste.py --dest DEST --al-doilea pdftotext` (fără `--al-doilea` dacă lipsește `pdftotext`) | `itemi_r4.jsonl`, `raport_construire.json`, `previzualizare.txt`, `MANIFEST.json`, `SHA256SUMS` | minute |
@@ -226,7 +226,7 @@ citi din cloud). Se trimit manifestul + raportul (fără texte) și programul se
 | pas | comanda | ce iese |
 |---|---|---|
 | 4 | `python aduce.py --dest DEST --compara MANIFEST_R4_SURSE.json` (manifestul de pe TUF, din hub) | aceleași fișiere; „0 diferite” (altfel stop: site-ul s-a schimbat) |
-| 5 | `python construieste.py --dest DEST` (aceleași opțiuni ca pe TUF) | `SHA256SUMS` identic cu cel de pe TUF (altfel stop) |
+| 5 | `python construieste.py --dest DEST --grupuri-scoase raport_construire.json` (raportul de pe TUF, din hub; 1.10 — sau `--al-doilea pdftotext`, dacă există) | rândul `itemi_r4.jsonl` din `SHA256SUMS` identic cu cel de pe TUF și „rămân: 65 (acolo 65)” (altfel stop); `MANIFEST_R4_SURSE.json` și `MANIFEST.json` au data descărcării, deci nu ies la fel — vezi `../PASUL_WORKSTATION.md` |
 | 6 | `python scurgeri.py --dest DEST --antrenare <W2 antrenare.txt> <conversația .jsonl> <hrana> … --iesire DEST/scurgeri_r4.json` | ce iese din examen și de ce; „potriviri rămase: 0” (~1–2 h pe W2) |
 | 7 | unealta Kronos: biții pe fiecare rând din `itemi_r4.jsonl` → `biti.jsonl` `{"id", "biti", "octeti"}` (biți doar pe `raspuns`, `prompt` în față, tăiat din stânga) | `biti.jsonl` |
 | 8 | `python noteaza.py --dest DEST --raspunsuri biti.jsonl --excluse DEST/scurgeri_r4.json --iesire nota_r4.json` | nota pe părți |
@@ -239,7 +239,7 @@ Din `scurgeri_r4.json` merg în hub doar numerele (`pe_parte`, `ani_scosi`, `mot
 `url_barem`, `sha256_subiect`, `sha256_barem`, `temei`.
 
 ## Cum verifică centrul programul (înainte de rularea pe TUF)
-1. `python3 -m unittest test_r4` → 52 „OK”, ~2,5 min (`TestCititor19` — 1.9: la română litera de după „răspuns … corect:” doar când e singura literă din item („a treia” nu e „a”), semnele Symbol din zona privată traduse la ambii cititori (paranteze mari neatinse), cap la cap cu `pdftotext` (2 / 2); `TestCititor18` — 1.8: la română litera singură în barem doar când itemul nu are nimic altceva, semnele de control scoase la ambii cititori, numărătorii noi doar numere, cap la cap cu `pdftotext` (2 / 2); `TestCititor17` — 1.7: fontul Symbol fără /ToUnicode la fel ca
+1. `python3 -m unittest test_r4` → 60 „OK”, ~2,5 min (`TestWindowsCp1252111` — 1.11: copilul pornit cu `-I` și cu ieșirile puse în cp1252 strict, ca pe Windows; contra-proba (un `print("ț")` fără îndreptare chiar pică), `aduce.py` cap la cap și `--verifica`, `--help` la `aduce` / `construieste` / `noteaza` / `scurgeri`, `pdftext.py` cu diacritice, ieșire fără `reconfigure` lăsată în pace; `TestGrupuriScoase110` — 1.10: `--grupuri-scoase` scoate exact grupurile din raportul altei mașini, itemii la octet ca la filtrarea de mână a aceleiași rulări, grupul negăsit numărat, refuz la raport fără listă / listă dublată / fișier lipsă / ambele opțiuni, nimic scris la refuz; `TestCititor19` — 1.9: la română litera de după „răspuns … corect:” doar când e singura literă din item („a treia” nu e „a”), semnele Symbol din zona privată traduse la ambii cititori (paranteze mari neatinse), cap la cap cu `pdftotext` (2 / 2); `TestCititor18` — 1.8: la română litera singură în barem doar când itemul nu are nimic altceva, semnele de control scoase la ambii cititori, numărătorii noi doar numere, cap la cap cu `pdftotext` (2 / 2); `TestCititor17` — 1.7: fontul Symbol fără /ToUnicode la fel ca
    `pdftotext`, semnele de control nescrise, titlul de Subiect repetat în instrucțiuni, română „a. b. c. d.” cap la cap
    cu `pdftotext` (2 / 2), forma diferenței doar numere; `TestCititor16` — 1.6: obiectele /Form citite pe loc cu
    fonturile lor, o formă care se cheamă pe ea însăși nu blochează, exponentul pe rândul lui, Bac E.c istorie scos,

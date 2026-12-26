@@ -21,7 +21,7 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comun import citeste_jsonl, sha256_fisier  # noqa: E402
+from comun import citeste_jsonl, iesire_utf8, sha256_fisier  # noqa: E402
 
 ITEMI = "itemi_r4.jsonl"
 PRINCIPALA = {"R4-EN": "acc_norm", "R4-EN-MAT": "acc_norm", "R4-EN-RO": "acc_norm",
@@ -89,6 +89,7 @@ def noteaza(itemi: list[dict], biti: dict[str, dict], excluse: set[str]) -> dict
 
 
 def main() -> None:
+    iesire_utf8()                                    # 1.11: UTF-8 și pe Windows
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--dest", type=Path, required=True)
     p.add_argument("--raspunsuri", type=Path, required=True)
