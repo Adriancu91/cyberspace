@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 23:40 — S245 e gata: examenul R4 e adus, construit și verificat.** Fișierele aduse sunt exact cele așteptate
+  (63, cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el
+  în datele de antrenare. Dar: tot ce e de la Evaluarea Națională 2026 (57 de întrebări) a trebuit scos, pentru că anul
+  acela apare în datele noastre; rămân de notat doar 8 întrebări de Bac. Tu nu ai nimic de hotărât acum.
+  Raportul: `docs/rapoarte/2026-12-26_2340_S245_r4_pasii_4_6.md`.
 - **26 dec 21:40 — S247 e gata: bucata Wikipedia A′ e făcută și are mărimea cerută.** Are 522.948.768 octeți, cu doar
   517 sub țintă (toleranța era 0,1 %). Testele programului Rust trec toate (237 / 0 / 4), cât și în cloud. Brațul B nu
   s-a făcut acum, cum a cerut sarcina. Următoarea e S245 (examenul R4). Tu nu ai nimic de hotărât aici.
