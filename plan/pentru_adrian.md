@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 16:20 — noaptea 2 merge în OS; examenul R4 are reparația și o pornesc după noapte
+
+- **Rulează acum (centrul, în OS, de la 14:36):** noaptea 2 — antrenarea A2 **reluată** din pasul 88.000, cu economiile și paza. Placa: ~67 °C, nicio eroare. O judec după regula scrisă dinainte (S248); i-am confirmat centrului lista notelor și numărul de pași refăcuți admis.
+- **Examenul R4:** echipa `examene` a hotărât: subiectele de **istorie nu intră** în R4 (examenul e doar română și matematică), iar pe TUF fuseseră oricum sărite. Versiunea 1.13 doar le numără separat; orice altă diferență tot oprește. Am verificat-o eu (70 de teste trec) și am pus-o în coadă (S245).
+- **Ordinea după noapte, doar pe procesor:** S247 (bucata Wikipedia, testul reparat), apoi S245 (examenul R4).
+- **Aștept de la tine:** nimic.
+
 ## 26 decembrie 2026, 14:25 — testul Wikipedia e reparat; examenul R4 așteaptă o hotărâre a echipei `examene`; noaptea 2 pornește curând
 
 - **Oprit corect (verificat de mine):** S245 — examenul R4. Siguranța site-ului merge acum. Din 69 de fișiere, 63 sunt identice cu cele de pe TUF. Cele 6 care lipsesc sunt subiecte de **istorie**, puse greșit la matematică pe TUF; programul nou le scoate. Site-ul nu s-a schimbat. Echipa `examene` hotărăște dacă istoria intră sau nu; lucrează acum la asta.
@@ -157,12 +164,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului care caută cauza căderii A2 (aprobată de tine pe 24 dec). Kronos așteaptă apoi semnalul „Windows liber”.
 - Placa nu lucrează pentru Kronos azi. Nicio problemă (ultimul semn de la executant: 05:00).
 - **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
-
-## 25 decembrie 2026, 04:20 — Proba „memoria când modelul crește” e gata; cifra pentru centru e trimisă
-
-- **Terminat și verificat de mine:** S235. Pe toate cele 7 modele vechi ale lui Kronos, „memoria numărată” ajută; cu cât modelul e mai slab, cu atât ajută mai mult (de la 3,0 % la cel mai bun model până la 6,0 % la cel mai slab). Verdictul oficial, scris dinainte: **„prea puține puncte”** — doar 2 modele citiseră destul din textul memoriei (trebuiau 3), deci nu putem estima sigur cât ar ajuta la modelul mare. Am refăcut singur socotelile: ies la fel.
-- **Terminat și verificat:** S237 — din Wikipedia au intrat exact **522.949.142 de octeți** în datele de învățare ale lui Kronos. Am scris cifra în centru.
-- **Urmează (pe procesor, la noapte):** S227 — aducerea surselor de conversație pe care le-ai aprobat pe 23 dec (doar aducere și numărare, nimic în antrenare). Placa nu lucrează pentru Kronos la noapte. Nicio problemă (ultimul semn de la executant: 03:59).
-- (Rezumatul de dinainte avea ora greșită: era 03:20, nu 05:20.)
-- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată (de la 01:20). Fără grabă: „da” / „nu” la legarea memoriei numărate — acum ai toate probele (nu strică la scris, ajută la toate modelele; câștigul exact la modelul mare rămâne necunoscut).
-

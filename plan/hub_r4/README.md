@@ -1,4 +1,13 @@
-# Copie din Cyber-hub pentru S245 (supraveghetorul; adusă la zi 26 dec 2026 10:20)
+# Copie din Cyber-hub pentru S245 (supraveghetorul; adusă la zi 26 dec 2026 16:20)
+
+- **R4 1.13** (26 dec 16:20): copiate din nou de la hub `31944ded1` (capul hub-ului la copiere: `bc0babd57`) doar fișierele
+  schimbate: `program/aduce.py` (`cb0cc131…5dbb`), `program/test_r4.py` (`2b647212…ec4b`), `EXAMEN/SHA256SUMS_PROGRAME`
+  (`5f91001e…44d3`), `EXAMEN/README.md`, `PASUL_WORKSTATION.md`. Restul la octet același cu hub-ul (verificat cu `cmp`).
+  `program/*` cu `EXAMEN/SHA256SUMS_PROGRAME`: 7 / 7 OK. `python3 -m unittest test_r4` în cloud: **70 teste, OK** (160 s).
+  Citit `compara()`: doar intrările vechi pe care regula 1.6 le scoate se scriu separat, pe nume; orice altă diferență = cod 1.
+  `SHA256SUMS_COPIE` refăcut (17 fișiere, suma `613a2818…8bb`).
+
+Mai jos, copia anterioară (1.12):
 
 - **R4 1.12** (26 dec 10:20): `program/` = `examene/r4/program/`, `EXAMEN/` = `examene/r4/EXAMEN/` (cu dosarul nou
   `EXAMEN/certificate/`) și `PASUL_WORKSTATION.md` = `examene/r4/PASUL_WORKSTATION.md`, de la hub `ca0aa4c97`

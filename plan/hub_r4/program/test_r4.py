@@ -1443,5 +1443,58 @@ class TestFaraOcolire112(unittest.TestCase):
         self.assertGreaterEqual(info["magazin_cu_ca_fisier"]["x509_ca"], 100)
 
 
+class TestCompara113(unittest.TestCase):
+    """Versiunea 1.13 (centrul, 26 dec 12:50): S245 pe workstation a dat `63 la fel, 6 diferite sau lipsă`; cele 6 sunt
+    PDF-urile `E_c_istorie_…` pe care manifestul TUF (1.5) le pusese la „matematica” și pe care regula 1.6 le scoate.
+    Se folosește manifestul adevărat din hub (doar adrese și sume, fără texte)."""
+
+    REF = Path(__file__).resolve().parent.parent / "EXAMEN" / "MANIFEST_R4_SURSE.json"
+
+    def _ref(self) -> list:
+        return json.loads(self.REF.read_text(encoding="utf-8"))["fisiere"]
+
+    def test_ca_pe_workstation_63_la_fel_6_scoase_pe_nume(self):
+        ref = self._ref()
+        self.assertEqual(len(ref), 69)
+        azi = [f for f in ref if "istorie" not in f["nume"]]      # ce a adus 1.12 pe workstation
+        r = aduce.compara(ref, azi)
+        self.assertEqual((r["la_fel"], r["diferite_sau_lipsa"]), (63, []))
+        self.assertEqual(len(r["scoase_regula_1_6"]), 6)
+        self.assertTrue(all(n.startswith("E_c_istorie_2026_") for n in r["scoase_regula_1_6"]))
+        self.assertEqual(sum(f["octeti"] for f in ref if f["nume"] in r["scoase_regula_1_6"]), 1024408)
+
+    def test_orice_alta_lipsa_sau_suma_ramane_oprire(self):
+        ref = self._ref()
+        azi = [f for f in ref if "istorie" not in f["nume"]]
+        mat = next(k for k, f in enumerate(azi) if "matematica" in f["nume"].lower())
+        r = aduce.compara(ref, azi[:mat] + azi[mat + 1:])               # lipsește un fișier de matematică
+        self.assertEqual(len(r["diferite_sau_lipsa"]), 1)
+        alta = [dict(f) for f in azi]
+        alta[0]["sha256"] = "0" * 64                                      # altă sumă
+        self.assertEqual(len(aduce.compara(ref, alta)["diferite_sau_lipsa"]), 1)
+        plus = azi + [dict(azi[0], url=azi[0]["url"] + "?x")]           # un fișier în plus azi
+        self.assertEqual(len(aduce.compara(ref, plus)["diferite_sau_lipsa"]), 1)
+
+    def test_istoria_adusa_si_azi_se_compara_ca_oricare(self):
+        ref = self._ref()
+        azi = [dict(f) for f in ref]
+        ist = next(f for f in azi if "istorie" in f["nume"])
+        ist["sha256"] = "1" * 64
+        r = aduce.compara(ref, azi)
+        self.assertEqual((r["la_fel"], len(r["diferite_sau_lipsa"]), r["scoase_regula_1_6"]), (68, 1, []))
+
+    def test_construieste_la_fel_cu_sau_fara_istoria_in_manifest(self):
+        sume = []
+        for cu in (True, False):
+            with tempfile.TemporaryDirectory() as d:
+                dest = Path(d)
+                TestCititor16._dosar(None, dest, _subiect_cu_forme(), cu_istorie=cu)
+                r = cz.construieste(dest, "propriu")
+                self.assertEqual(r["itemi_pe_parte"], {"R4-EN-MAT": 2})
+                self.assertEqual(r["scoase_bac_e_c_istorie"], 2 if cu else 0)
+                sume.append(sha256_fisier(dest / "itemi_r4.jsonl"))
+        self.assertEqual(sume[0], sume[1])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -82,6 +82,14 @@ există nicio opțiune care s-o oprească. Ce e nou:
   verificat (subiect, emitent, SHA-256 pentru fiecare); autoritățile din lanț (fără certificatul site-ului) le scrie
   în `LANT_R4.pem` — certificate publice, câțiva kB, se pot pune în hub. Pe TUF dă lanțul; pe workstation spune,
   înainte de pasul 4, dacă `--ca-fisier` rezolvă (cod 0 = verificat, 1 = nu).
+**Versiunea 1.13** (centrul, 26 dec 12:50; S245 pe workstation, 26 dec 12:07: `63 la fel, 6 diferite sau lipsă`).
+Cele 6 sunt PDF-urile `E_c_istorie_…` (Bac, proba profilului **uman**): în manifestul de pe TUF (adus cu 1.5, 24 dec
+01:57) ele stau la „matematica”, fiindcă atunci clasificarea lua orice `E_c_` drept matematică. Greșeala era a lui
+1.5; regula `comun.alta_proba_e_c` (1.6, 24 dec 02:38, cu test) le scoate, cum cere `PREINREGISTRARE.md` §1 (doar
+română și matematică), iar `construieste.py` le sărea deja pe TUF (`scoase_bac_e_c_istorie: 6`), deci niciun item
+R4 nu vine din ele. Ce e nou: la `--compara`, intrările **manifestului vechi** pe care aceeași regulă 1.6 le scoate se
+numără și se scriu **pe nume**, separat, și nu mai sunt socotite „lipsă”. **Orice altă diferență rămâne oprire**
+(cod 1), iar dacă un astfel de fișier ar apărea totuși în rularea de azi, se compară ca oricare altul.
 Site-ul ține azi doar anul curent: `/2024/` și `/2025/` dau 404 (și pe http), `/2026/` merge doar pe http. Anii
 rămân cei din `PREINREGISTRARE.md` (2024–2026); un an care lipsește se scrie în jurnal, nu se caută în altă parte.
 """
@@ -106,7 +114,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comun import ANI_IMPLICITI, GAZDA, TEMEI, clasifica, iesire_utf8, sha256_fisier, sha256_octeti  # noqa: E402
+from comun import (ANI_IMPLICITI, GAZDA, TEMEI, alta_proba_e_c, clasifica, iesire_utf8, sha256_fisier,  # noqa: E402
+                   sha256_octeti)
 
 AGENT = "Kronos-examene-R4/1.5 (descarcare unica, doar examen; fara antrenare)"
 MANIFEST = "MANIFEST_R4_SURSE.json"
@@ -689,6 +698,27 @@ def unul(client: Client, intrari: list, dest: Path, url: str, nume: str, info: d
         adauga(client, intrari, dest, date_, url, mn, m, info, c2, acum)
 
 
+def compara(fisiere_alt: list, intrari: list) -> dict:
+    """1.13: manifestul altei rulări (TUF) față de cel de azi, pe (adresă, membru zip) → SHA-256.
+
+    Intrările manifestului vechi pe care regula 1.6 (`comun.alta_proba_e_c`: Bac E.c istorie, nu e R4) le scoate și
+    care **nu** sunt nici azi se numără separat, pe nume (`scoase_regula_1_6`). Tot restul se compară ca înainte:
+    orice adresă lipsă de o parte sau cu altă sumă intră în `diferite_sau_lipsa` (→ cod 1)."""
+    aici = {(f["url"], f.get("membru_zip")): f["sha256"] for f in intrari}
+    alt: dict = {}
+    scoase: list = []
+    for f in fisiere_alt:
+        k = (f["url"], f.get("membru_zip"))
+        if alta_proba_e_c(f["nume"]) and k not in aici:
+            scoase.append(f["nume"])
+            continue
+        alt[k] = f["sha256"]
+    comune = set(alt) & set(aici)
+    dif = sorted(str(k) for k in set(alt) | set(aici) if alt.get(k) != aici.get(k))
+    return {"la_fel": len([k for k in comune if alt[k] == aici[k]]), "diferite_sau_lipsa": dif,
+            "scoase_regula_1_6": sorted(scoase)}
+
+
 def main() -> None:
     iesire_utf8()                                    # 1.11: UTF-8 și pe Windows
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -842,12 +872,13 @@ def main() -> None:
         print(f"OPRIT CURAT: {oprit}")
         sys.exit(2)
     if a.compara:
-        alt = {(f["url"], f.get("membru_zip")): f["sha256"]
-               for f in json.loads(a.compara.read_text(encoding="utf-8"))["fisiere"]}
-        aici = {(f["url"], f.get("membru_zip")): f["sha256"] for f in intrari}
-        dif = sorted(str(k) for k in set(alt) | set(aici) if alt.get(k) != aici.get(k))
-        print(f"COMPARARE cu {a.compara.name}: {len(set(alt) & set(aici)) - len([k for k in set(alt) & set(aici) if alt[k] != aici[k]])}"
-              f" la fel, {len(dif)} diferite sau lipsă" + (f": {dif[:10]}" if dif else ""))
+        r = compara(json.loads(a.compara.read_text(encoding="utf-8"))["fisiere"], intrari)
+        dif = r["diferite_sau_lipsa"]
+        print(f"COMPARARE cu {a.compara.name}: {r['la_fel']} la fel, {len(dif)} diferite sau lipsă"
+              + (f": {dif[:10]}" if dif else ""))
+        sc = r["scoase_regula_1_6"]
+        print(f"SCOASE din {a.compara.name} după regula 1.6 (Bac E.c istorie, nu e R4): {len(sc)}"
+              + (f": {sc}" if sc else ""))
         sys.exit(1 if dif else 0)
 
 
