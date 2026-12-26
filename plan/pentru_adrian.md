@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 06:20 — regula pentru noaptea cu paza e pusă la loc sigur; examenul R4 rulează
+
+- **Gata și verificat de mine:** S248 — regula după care judecăm o noapte cu paza e copiată literă cu literă în Kronos (05:30), înaintea oricărei astfel de nopți.
+- **Rulează acum (doar procesor, placa neatinsă):** S245 — examenul R4 cu programele reparate de echipa `examene` (aducere, comparare, construire, căutarea scurgerilor). Verdictul îl verific eu după raport.
+- Între 04:05 și ~04:50 și 05:55–06:15 calculatorul a fost în OS pentru probele centrului; s-au terminat curat, modelul salvat la pasul 88.000 e neatins.
+- Nimic nou pus în coadă. Biblioteca ne-a oferit dialoguri în engleză (Taskmaster-3); le-am lăsat deoparte, Kronos învață acum română.
+- **Aștept de la tine:** doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.
+
 ## 26 decembrie 2026, 04:20 — paza împotriva erorii de calcul a mers; examenul R4 poate continua
 
 - **Proba centrului din noaptea asta (02:53–03:55, în OS):** antrenarea A2 a trecut de locul unde cădea (pasul 90.290): paza a coborât singură „scara” de trei ori, a refăcut pasul, apoi a urcat-o la loc și a mers curat până la 97.297. Nimic scris peste modelul salvat. Costul în forma de probă: pasul cu 24 % mai lent (forma pentru noapte se măsoară separat).
@@ -155,10 +163,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Apoi:** S235 și S227, tot pe procesor. Placa nu lucrează pentru Kronos la noapte.
 - Nicio problemă (ultimul semn de la executant: 23:42). Nimic nou în coadă, nicio comandă nouă în centru.
 - **Aștept de la tine:** nimic. Crăciun fericit!
-
-## 24 decembrie 2026, 23:20 — Pachetul brațului mărit e gata și verificat; Kronos lucrează mai departe pe procesor
-
-- **Terminat și verificat de mine:** S232 — pachetul brațului mărit (16 straturi). Modelul mărit dă exact aceeași notă ca cel de pornire (diferență 0), toate cele 5 fișiere sunt întregi, iar copia a ajuns la centru. Testele trec (1799).
-- **Rulează (doar procesor, din 23:05):** S234 — vedem dacă „memoria numărată” îl face pe Kronos să recite textele de învățare când scrie. Apoi S235 și S227.
-- **De știut:** Cyber-GPU a socotit că brațul mărit încape pe placă la limită; o noapte întreagă abia după o economie de memorie în OS și după paza pentru eroarea A2. Deci tot nicio antrenare Kronos la noapte.
-- Nicio problemă. Nimic nou în coadă. **Aștept de la tine:** nimic acum.
