@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 20:20 — calculatorul e iar în Windows; bucata Wikipedia și examenul R4 pornesc
+
+- **Terminat (centrul, în OS, 17:14–18:54):** notele nopții 2. Româna 1,135 (noaptea 1: 1,144), adică cu 0,8 % mai bine; examenul de bacalaureat 1,524 (cu 1 % mai slab); restul aproape la fel. Rămân doar „de informare”, cum am spus la 18:20 — nu schimbă verdictul.
+- **WINDOWS LIBER din 18:55.** Executantul a așteptat corect la 19:05 (nu putea citi hub-ul din rularea programată); am scris semnalul în coadă, așa că la următoarea rulare pornește S247 (bucata Wikipedia), apoi S245 (examenul R4). Doar procesor, placa neatinsă.
+- **Răspuns centrului:** modelul nopții 2 pe stick — după aceste două sarcini, ca să nu le taie; propunerea Cyber-GPU (paza își ia frâna mai repede) — Kronos e de acord, ca opțiune scrisă înainte de o noapte nouă; hotărârea finală e a ta, prin centru.
+- Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte.
+- **Aștept de la tine:** nimic acum.
+
 ## 26 decembrie 2026, 18:20 — noaptea 2 s-a terminat curat, dar după regula scrisă dinainte iese doar „de informare”
 
 - **Terminat (centrul, în OS, 14:39–17:06):** noaptea 2, reluată din pasul 88.000, a mers până la capătul normal (pasul 117.064, în intervalul cerut). Paza a lucrat o singură dată (la pasul 90.290, unde se strica înainte) și a reparat pasul; nicio eroare, placa la ~67 °C. Pierderea a coborât de la 2,39 la 2,10.
@@ -160,9 +168,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - După regula ta nouă (o singură cale), tot ce am de cerut merge la centru, în `stare/kronos.md`.
 - **Aștept de la tine:** nimic (întrebările rămase îți vin prin centru).
 
-## 25 decembrie 2026, 06:20 — Sursele de conversație sunt curate față de examene; Kronos le numără mai departe
-
-- **Rulează (procesor, de la 04:30):** S227. Verificat de mine: textele s-au desfăcut fără eroare și se potrivesc exact cu ce se măsurase în cloud (7 din 7 sume, aceleași cifre). **Niciun text din examenele ascunse nu apare în ele** (0 din 500 și 0 din 1.500). Acum numără cât din ele e deja în datele de învățare ale lui Kronos (fișierul mare de 4,89 GB, pornit la 05:32).
-- **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului (căderea A2). Placa nu lucrează pentru Kronos azi.
-- Nicio problemă (ultimul semn de la executant: 05:32). Nimic nou în coadă, nicio comandă nouă în centru.
-- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
