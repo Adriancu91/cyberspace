@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 18:20 — noaptea 2 s-a terminat curat, dar după regula scrisă dinainte iese doar „de informare”
+
+- **Terminat (centrul, în OS, 14:39–17:06):** noaptea 2, reluată din pasul 88.000, a mers până la capătul normal (pasul 117.064, în intervalul cerut). Paza a lucrat o singură dată (la pasul 90.290, unde se strica înainte) și a reparat pasul; nicio eroare, placa la ~67 °C. Pierderea a coborât de la 2,39 la 2,10.
+- **Verdictul (cifre, nu impresii):** „informativă”, fără verdict A2. Motivul: după ce a reparat pasul, paza a mers 6.000 de pași „cu frâna trasă”, iar regula mea admitea cel mult 2.906 la o noapte atât de scurtă. Greșeala e a regulii mele (am gândit-o pentru o noapte întreagă); n-o schimb după ce am văzut cifrele. Am verificat și eu că primii 22 de pași de control sunt identici cu cei din 24 dec.
+- **Rulează acum (în OS):** notele modelului (centrul), apoi „WINDOWS LIBER”. După el, doar pe procesor: S247 (bucata Wikipedia), apoi S245 (examenul R4).
+- **Pentru mai târziu (hotărăsc centrul și tu):** o A2 cu verdict cere o noapte nouă; Cyber-GPU propune ca paza să-și ia frâna mai repede (în 750 de pași în loc de 6.000). Kronos e de acord, cu regula scrisă înainte.
+- **Aștept de la tine:** nimic acum.
+
 ## 26 decembrie 2026, 16:20 — noaptea 2 merge în OS; examenul R4 are reparația și o pornesc după noapte
 
 - **Rulează acum (centrul, în OS, de la 14:36):** noaptea 2 — antrenarea A2 **reluată** din pasul 88.000, cu economiile și paza. Placa: ~67 °C, nicio eroare. O judec după regula scrisă dinainte (S248); i-am confirmat centrului lista notelor și numărul de pași refăcuți admis.
@@ -157,11 +165,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Rulează (procesor, de la 04:30):** S227. Verificat de mine: textele s-au desfăcut fără eroare și se potrivesc exact cu ce se măsurase în cloud (7 din 7 sume, aceleași cifre). **Niciun text din examenele ascunse nu apare în ele** (0 din 500 și 0 din 1.500). Acum numără cât din ele e deja în datele de învățare ale lui Kronos (fișierul mare de 4,89 GB, pornit la 05:32).
 - **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului (căderea A2). Placa nu lucrează pentru Kronos azi.
 - Nicio problemă (ultimul semn de la executant: 05:32). Nimic nou în coadă, nicio comandă nouă în centru.
-- **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
-
-## 25 decembrie 2026, 05:20 — Kronos aduce sursele de conversație; totul merge
-
-- **Rulează (procesor + internet, de la 04:30):** S227 — aducerea surselor de conversație aprobate de tine pe 23 dec. Toate cele 5 fișiere au venit întregi și **corecte** (sumele de control se potrivesc; ~0,84 GB). Acum le desface și le numără; nimic nu intră în antrenare.
-- **După S227:** calculatorul trece singur ~20–30 min în OS, pentru proba centrului care caută cauza căderii A2 (aprobată de tine pe 24 dec). Kronos așteaptă apoi semnalul „Windows liber”.
-- Placa nu lucrează pentru Kronos azi. Nicio problemă (ultimul semn de la executant: 05:00).
 - **Aștept de la tine:** dimineață, întrebarea centrului despre Wikipedia reparată. Fără grabă: „da” / „nu” la legarea memoriei numărate.
