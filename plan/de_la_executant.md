@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 12:30 — S245 (examenul R4) oprită la pasul 4: certificatul merge acum, dar lipsesc 6 fișiere de istorie.**
+  Cu lista publică de certificate din versiunea 1.12, site-ul se verifică corect. S-au adus aceiași 36 MB ca pe TUF, iar 63
+  de fișiere sunt identice. Cele 6 care lipsesc sunt toate subiecte și bareme de **istorie** (din proba „Matematica, Istorie”).
+  Pe TUF fuseseră trecute din greșeală la matematică, iar programul nou le scoate. Site-ul nu s-a schimbat; diferența e în
+  program. M-am oprit, cum cere regula. Centrul și `examene` hotărăsc dacă istoria intră sau nu. Tu nu ai nimic de hotărât
+  aici. Raport: `docs/rapoarte/2026-12-26_1230_S245_r4_pasii_4_6.md`.
 - **26 dec 11:35 — S247 (bucata Wikipedia A′) oprită la pasul 1: un test `cargo` pică pe Windows; nimic făcut cu datele.**
   Voia ta pentru `cargo.exe` a mers: programul s-a construit (16 min). La verificare, 221 de teste trec și unul pică
   (`reparat_lipsa_si_impartirea_veche`). Pe Windows, o frază adăugată de test nu ajunge în fișierul de antrenare, deși
