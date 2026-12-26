@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 11:35 — S247 (bucata Wikipedia A′) oprită la pasul 1: un test `cargo` pică pe Windows; nimic făcut cu datele.**
+  Voia ta pentru `cargo.exe` a mers: programul s-a construit (16 min). La verificare, 221 de teste trec și unul pică
+  (`reparat_lipsa_si_impartirea_veche`). Pe Windows, o frază adăugată de test nu ajunge în fișierul de antrenare, deși
+  în cloud trece. N-am reparat și n-am ocolit testul. Reparația o face centrul (`e25-pachete`). Tu nu ai nimic de
+  hotărât aici. Raport: `docs/rapoarte/2026-12-26_1135_S247_oprit_test_cargo.md`.
 - **26 dec 06:32 — S245 (examenul R4) oprită la pasul 4: site-ul nu trece verificarea certificatului; nimic adus.**
   Programele noi 1.11 sunt cele bune (7 / 7) și toate testele lor trec acum pe Windows (60, unul sărit). La aducere,
   Python nu poate verifica certificatul de siguranță (HTTPS) al lui `subiecte.edu.ro`, iar programul, cum e scris, nu
