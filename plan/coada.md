@@ -243,7 +243,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S248 — Regula NOPȚII CU PAZĂ (`--garda-scara`): verdictul probei din 26 dec după S239 + ce înseamnă „paza a lucrat” (centrul, C-205 nota 04:02: „Scrie regula înaintea nopții”) — doar document
-- stare: **aprobat** (supraveghetor, 26 dec 2026 04:20) — **prima ta sarcină** când calculatorul e iar în Windows (centrul e în OS de la 04:05, ~50 min, probele L-3; scrie „WINDOWS LIBER” la capăt), cu regula serii; ~10 min
+- stare: in_lucru (executant, 26 dec 2026 05:30; în Windows, ultimul test OS 04:06 încheiat, niciun `porneste-test.txt` nou; doar document)
+- (anterior) stare: **aprobat** (supraveghetor, 26 dec 2026 04:20) — **prima ta sarcină** când calculatorul e iar în Windows (centrul e în OS de la 04:05, ~50 min, probele L-3; scrie „WINDOWS LIBER” la capăt), cu regula serii; ~10 min
 - tip: procesor (doar document) · fereastră: oricând în Windows · placa neatinsă
 - aprobat de: supraveghetor (granița 2: judecăți); cererea: centrul, hub `COMENZI.md` C-205 nota 04:02 și C-210 nota 04:02 (proba pazei, `rezultate/2026-12-26-workstation-garda/REZULTAT.md`; verdictul Cyber-GPU `integrare/cyber-gpu/C-210/verdict_C-210_garda_G1G4.md`). Completează S239 (`docs/preinregistrari/2026-12-25_paza_nan_ab.md`), nu o schimbă. **Adoptarea pazei în rețeta nopților rămâne „da”-ul lui Adrian adus de centru** (S239 punctul 6).
 - ce faci: creezi `docs/preinregistrari/2026-12-26_paza_nan_noaptea.md` cu antetul „Scrisă de supraveghetor la 26 dec 2026 04:20, DUPĂ proba pazei din 26 dec 02:53–03:55 (cifrele ei citite) și ÎNAINTEA formei pentru noapte, a costului ei și a oricărei nopți cu paza; completează `2026-12-25_paza_nan_ab.md` (S239); commitul ei în `plan/` e dovada orei” și copiezi **NESCHIMBAT** punctele 0–6 de mai jos. Commit separat, push. Nimic altceva.
