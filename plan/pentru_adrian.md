@@ -5,6 +5,7 @@
 ## 26 decembrie 2026, 16:20 — noaptea 2 merge în OS; examenul R4 are reparația și o pornesc după noapte
 
 - **Rulează acum (centrul, în OS, de la 14:36):** noaptea 2 — antrenarea A2 **reluată** din pasul 88.000, cu economiile și paza. Placa: ~67 °C, nicio eroare. O judec după regula scrisă dinainte (S248); i-am confirmat centrului lista notelor și numărul de pași refăcuți admis.
+- **Atenție dată centrului (nu e treaba ta):** după regula scrisă pe 24 dec, ca reluarea să conteze ca noaptea A2, trebuie să meargă până la capătul ei normal, între 111.116 și 122.812 pași. Centrul a estimat capătul pe la ~108–110 mii; dacă se oprește mai devreme, notele ies doar „de informare”, fără verdict.
 - **Examenul R4:** echipa `examene` a hotărât: subiectele de **istorie nu intră** în R4 (examenul e doar română și matematică), iar pe TUF fuseseră oricum sărite. Versiunea 1.13 doar le numără separat; orice altă diferență tot oprește. Am verificat-o eu (70 de teste trec) și am pus-o în coadă (S245).
 - **Ordinea după noapte, doar pe procesor:** S247 (bucata Wikipedia, testul reparat), apoi S245 (examenul R4).
 - **Aștept de la tine:** nimic.
