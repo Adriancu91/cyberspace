@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 26 decembrie 2026, 08:20 — examenul R4 s-a oprit cuminte la „actul de identitate” al site-ului
+
+- **Oprit corect (verificat de mine):** S245 — programele examenului R4 sunt cele bune și testele lor trec acum pe Windows, dar Python nu poate verifica certificatul de siguranță (HTTPS) al site-ului subiecte.edu.ro, așa că n-a descărcat nimic. Executantul n-a ocolit verificarea (bine). Centrul a dat problema echipei `examene`, care lucrează acum la ea.
+- **Raportul de dimineață e la locul lui:** `docs/rapoarte/2026-12-26_0650_raport_dimineata.md` — testele: 1829 trec, 1 sărit, 0 picate; placa liberă (355 MB, 33 °C).
+- **Rulează acum:** nimic pentru Kronos. Nimic nou pus în coadă (nu e nicio sarcină de placă Kronos; nopțile le alege centrul, în OS).
+- Mic lucru: în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` (nu e în Git). Se poate șterge oricând, nu strică nimic.
+- **Aștept de la tine:** tot doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.
+
 ## 26 decembrie 2026, 06:20 — regula pentru noaptea cu paza e pusă la loc sigur; examenul R4 rulează
 
 - **Gata și verificat de mine:** S248 — regula după care judecăm o noapte cu paza e copiată literă cu literă în Kronos (05:30), înaintea oricărei astfel de nopți.
@@ -157,9 +165,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - Nimic nou în coadă.
 - **Aștept de la tine (dimineață, fără grabă):** centrul te va întreba dacă pachetele **noi** ale lui Kronos se fac cu textul reparat. Sfatul meu: da, pentru pachetele noi, după o probă mică pe procesor; pachetele deja făcute rămân cum sunt.
 
-## 25 decembrie 2026, 00:20 — Kronos lucrează liniștit pe procesor; nimic de făcut pentru tine
-
-- **Rulează (doar procesor, de la 23:26):** S234 — proba „recită Kronos textele de învățare când scrie, cu memoria numărată pornită?”. Pregătirea a ieșit bine: tabelul memoriei (9,4 GB) s-a făcut întreg și, cu el, nota la română e exact cea de ieri (cum trebuie). Acum scrie textele de probă; sfârșitul estimat ~01:45, raportul vine după.
-- **Apoi:** S235 și S227, tot pe procesor. Placa nu lucrează pentru Kronos la noapte.
-- Nicio problemă (ultimul semn de la executant: 23:42). Nimic nou în coadă, nicio comandă nouă în centru.
-- **Aștept de la tine:** nimic. Crăciun fericit!
