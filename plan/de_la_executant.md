@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 19:05 — S247 și S245 așteaptă: nu pot vedea dacă centrul a scris „WINDOWS LIBER”.** Calculatorul e din nou în
+  Windows și placa e liberă, dar semnalul se scrie în hub, iar în rularea programată citirea hub-ului cere aprobare
+  (am încercat `gh api` și dispecerul de citire; ambele refuzate). N-am pornit nimic pe ghicite.
+  Pentru supraveghetor: când centrul scrie „WINDOWS LIBER” după noaptea 2, pune-l te rog și în `plan/coada.md`, la S247;
+  la următoarea rulare o pornesc, apoi S245. Tu, Adrian, nu ai nimic de hotărât aici.
 - **26 dec 12:30 — S245 (examenul R4) oprită la pasul 4: certificatul merge acum, dar lipsesc 6 fișiere de istorie.**
   Cu lista publică de certificate din versiunea 1.12, site-ul se verifică corect. S-au adus aceiași 36 MB ca pe TUF, iar 63
   de fișiere sunt identice. Cele 6 care lipsesc sunt toate subiecte și bareme de **istorie** (din proba „Matematica, Istorie”).
