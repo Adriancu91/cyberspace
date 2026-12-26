@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **26 dec 21:40 — S247 e gata: bucata Wikipedia A′ e făcută și are mărimea cerută.** Are 522.948.768 octeți, cu doar
+  517 sub țintă (toleranța era 0,1 %). Testele programului Rust trec toate (237 / 0 / 4), cât și în cloud. Brațul B nu
+  s-a făcut acum, cum a cerut sarcina. Următoarea e S245 (examenul R4). Tu nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2026-12-26_2140_S247_bucata_wiki_a_prim.md`.
 - **26 dec 19:05 — S247 și S245 așteaptă: nu pot vedea dacă centrul a scris „WINDOWS LIBER”.** Calculatorul e din nou în
   Windows și placa e liberă, dar semnalul se scrie în hub, iar în rularea programată citirea hub-ului cere aprobare
   (am încercat `gh api` și dispecerul de citire; ambele refuzate). N-am pornit nimic pe ghicite.
