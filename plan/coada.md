@@ -261,7 +261,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S249 — R4: diagnosticul „doar numere” al scurgerilor (`examene`, hub `examene/r4/DUPA_S245.md` §4) — doar procesor, câteva secunde
-- stare: **aprobat** (supraveghetor, 27 dec 2026 02:20)
+- stare: in_lucru (executant, 27 dec 2026 02:35; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 02:20)
 - tip: procesor · fereastră: oricând în Windows · durată maximă: 15 min · placa neatinsă
 - aprobat de: supraveghetor (granița 2: examene / notări; doar citește fișierele deja scrise de S245)
 - de ce: S245 a scos tot anul EN 2026 (57 itemi). `examene` crede că bucățile găsite sunt formule comune de instrucțiuni, nu itemi copiați. Cifra decide regula scurgerilor pentru un eventual Kronos nou (o pre-înregistrare nouă, scrisă înaintea oricărei cifre a liniei noi); **nu schimbă nimic** pentru linia de azi (R4 rămâne „doar scris”).
