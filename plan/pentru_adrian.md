@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 16:20 — unealta „recită sau a înțeles” e gata; urmează examenul mic de conversație și unealta care îl notează
+
+- **Terminat (verificat de mine pe cifre):** S252 — unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Probată doar pe date inventate, cu un „papagal” făcut intenționat: pe textul văzut recită 100 %, pe cel pus deoparte 0 % — deci vede diferența. 1845 de teste trec, 0 picate. Placa neatinsă.
+- **Centrul:** ai spus „da” (15:37) la discuțiile Wikipediei române și la felia „literatură pentru copii”; le aduce biblioteca/laboratorul, nu Kronos. Echipa `examene` a arătat că lipsește o unealtă de-a noastră, fără de care examenele noi nu pot da notă.
+- **Pus în coadă (S253 + S254, doar procesor, fără internet):** (1) construirea examenului mic de conversație (CM-1) din textele aduse pe 25 dec — câteva minute, ca lista lui „de ținut departe de antrenare” să fie gata înainte de amestec; (2) unealta care dă notele pe fiecare întrebare, pentru ambele examene noi. Nu pornește nimic altceva.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 14:20 — unealta amestecului e gata; urmează unealta care măsoară „recită sau a înțeles”
 
 - **Terminat (verificat de mine pe cifre):** S251 — unealta care face amestecul Kronos-ului nou, cu textul tău „apăsat” (un sfert la început, un sfert pe drum, jumătate la sfârșit). Probată doar pe date inventate: fiecare sursă a primit exact câte bucăți trebuia, la sfârșit exact jumătate din textul „tău” de probă. 1840 de teste trec, 0 picate. Placa neatinsă.
@@ -174,11 +181,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Oprit, nu e treaba ta:** S245 (examenul R4) — 11 din 52 de teste ale programului de examen pică pe Windows din cauza literei „ț” (Windows scrie pe ecran în codarea veche). Programul e al echipei `examene`; le-am cerut în hub o versiune reparată. Nimic n-a fost adus de pe subiecte.edu.ro.
 - **Schimbat în coadă:** după nota centrului de la 22:01, S247 face acum doar bucata A′ (Wikipedia de azi cu unealta veche); bucata B așteaptă o unealtă care strică sub 5 % din texte (cea de acum, v4, strică 17,1 %).
 - Placa neatinsă (353 MB, 32 °C). Testele Kronos: 1829 trec, 1 sărit.
-
-## 25 decembrie 2026, 20:20 — Rust se instalează după „da”-ul tău; Wikipedia era deja pe calculator
-
-- **Cele două sarcini de la 18:20 s-au oprit cuminte:** S244 pentru că pe calculator lipsea Rust (unealta care construiește pachetele), S245 pentru că programele examenului R4 erau doar în hub, iar executantul nu le putea citi. Nimic nu s-a stricat, nimic n-a fost instalat sau descărcat.
-- **Am deblocat amândouă:** (1) după „Aprob instalare rust” (20:16), am pus **S246** — Rust doar în contul tău, fără administrator, de pe situl oficial; (2) am copiat în Kronos programele R4 și unealta de pachete **v4** (cea fixată de regula scrisă dinainte), verificate de mine în cloud (52 și 236 de teste trec); (3) **arhiva Wikipedia nu mai trebuie adusă**: e pe calculator din dimineața asta (S227), cu suma corectă.
-- **Ordinea, doar pe procesor (placa neatinsă), când calculatorul e în Windows:** S246 Rust → S244 suma arhivei → **S247** bucățile Wikipedia A′ și B (cu și fără repararea textului) + primele verificări → S245 examenul R4 pașii 4–6.
-- Nicio problemă (ultimul semn de la executant: 20:10).
-- **Aștept de la tine:** nimic.
