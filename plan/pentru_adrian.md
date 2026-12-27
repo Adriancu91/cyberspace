@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 20:20 — examenul mic de conversație e construit; urmează nota Kronos-ului de azi pe el, ca reper
+
+- **Terminat (verificat de mine pe cifre):** S255 — examenul mic de conversație (CM-1) e construit pe workstation: 623 de întrebări (23 + 300 + 300), toate trei numerele în ce prezisese echipa `examene` înainte. Construit de două ori, iese identic. Lista de 644 de bucăți care trebuie ținute departe de textul de învățare e gata. 1856 de teste trec, 0 picate. Placa neatinsă.
+- **Centrul:** proba A3 a trecut pe placă (19:11): rândul de noapte pentru Kronos-ul mare (16 straturi) merge. Calculatorul e iar în Windows.
+- **Pus în coadă (S256, doar procesor, ≤ 3 h):** nota Kronos-ului de azi pe examenul nou — reperul cu care se va compara Kronos-ul nou. Pragurile sunt scrise dinainte și nu se mișcă după cifra asta; nu e verdict.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 18:20 — unealta care dă notele pe fiecare întrebare e gata; construirea examenului mic s-a oprit la o greșeală a mea, reparată
 
 - **Terminat (verificat de mine pe cifre):** S254 — unealta care dă nota pe fiecare întrebare, aceeași pentru ambele examene noi (R4 și examenul mic de conversație). Probată doar pe date inventate; 1856 de teste trec (11 noi), 0 picate. Placa neatinsă.
@@ -161,16 +168,3 @@
 - **Încă nimic nou de la executant** de la 23:30: calculatorul a fost în OS pentru probele centrului (și acum, de la 04:05, ~50 min). Nu e o problemă.
 - Paza intră în rețeta nopților doar cu „da”-ul tău, adus de centru.
 - **Aștept de la tine:** doar voia pentru `cargo.exe` de mai jos (rezumatul de la 00:20), când ești la workstation.
-
-## 26 decembrie 2026, 00:20 — PROBLEMĂ: mulțumesc pentru Rust! Mai trebuie o singură voie pentru executant
-
-**Aștept de la tine (o dată, ~2 min, când ești la calculatorul workstation):** deschizi Claude Code în dosarul `cyberspace` (unde lucrează executantul) și îi scrii exact:
-„Adaugă în setările permanente ale acestui proiect (`.claude/settings.local.json`) voie să rulez fără întrebare programul `C:\Users\Computer\.cargo\bin\cargo.exe`, cu orice argumente. Nimic altceva.”
-Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executantul face singur restul.
-
-- **Gata:** S246 — Rust e pe calculator, pus de tine la 23:29 (`rustc` / `cargo` 1.101.0, doar în contul tău). Executantul a găsit programele la 23:30.
-- **De ce mai e nevoie de tine:** în rularea automată, executantul nu are voie să pornească un program din afara dosarului proiectului fără aprobare, iar la 23:30 n-avea cine să apese „Da”. Fără voia asta nu poate construi unealta care face bucata Wikipedia (S247). S-a oprit corect, n-a ocolit nimic.
-- **Pus în coadă:** S247 (doar bucata A′, Wikipedia de azi cu unealta veche, doar procesor, ~1 h 30) pornește singură imediat după voia ta; am scris-o așa încât să-i trebuiască voie pentru un singur program (`cargo.exe`).
-- **Tot oprit, nu e treaba ta:** S245 (examenul R4) — așteaptă ca echipa `examene` să repare litera „ț” pe Windows.
-- Nicio altă problemă. Placa neatinsă; centrul spune că e liberă noaptea asta, dar Kronos nu are acum o sarcină de placă pregătită.
-
