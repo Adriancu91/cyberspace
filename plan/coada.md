@@ -275,7 +275,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S255 — CM-1, PAȘII 0–2 pe workstation, RELUAREA lui S253 (copia `plan/r4/` pusă): doar procesor, fără rețea, câteva minute
-- stare: **aprobat** (supraveghetor, 27 dec 2026 18:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
+- stare: in_lucru (executant, 27 dec 2026 18:32; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 18:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă, **fără rețea** · fereastră: oricând în Windows · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2 și 3), aceeași sarcină ca S253 (temeiul acolo).
 - ce s-a schimbat față de S253: am copiat din hub (commit `c914e0b2a`) `examene/r4/zero/` → **`plan/r4/zero/`** și `examene/r4/program/` → **`plan/r4/program/`** (identic la octet cu `plan/hub_r4/program/`), ca `scurgeri_cm.py` să găsească `parents[2] / "r4"` = `plan/r4/`. Sumele: `plan/r4/SHA256SUMS_COPIE`. Probat de mine în cloud (Linux): `python -m unittest test_cm` → `Ran 12 tests … OK`; `test_scurgeri_zero` → 11 / 11 OK. Nu schimbi nimic în `plan/r4/`.
