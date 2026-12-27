@@ -269,7 +269,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S251 — Unealta AMESTECULUI LINIEI NOI (PLAN-5-IANUARIE B2): ferestrele cu textul lui Adrian „apăsat”, pe date de probă — doar procesor, doar cod + teste
-- stare: **aprobat** (supraveghetor, 27 dec 2026 12:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
+- stare: in_lucru (executant, 27 dec 2026 12:55; în Windows, niciun `porneste-test.txt` nou, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 12:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 5: unealtă nouă în `unelte/` + teste, fără `kronos/` și fără examen). Temei: angajamentul lui Adrian (hub `DECIZII.md` 27 dec 11:06: el aduce text până pe 5 ian, noi „terminăm și reparăm”; 5 ian = începutul antrenamentelor liniei noi, cu „da”-ul lui) și lista centrului `centru/PLAN-5-IANUARIE.md` punctul B2. **Nu pornește linia nouă și nu face niciun pachet adevărat** (textul lui Adrian nu există încă); doar unealta și testele ei.
 - de ce: pe 5 ian pachetul liniei noi trebuie făcut repede și fără greșeli. Planul (rezumatul din `plan/pentru_adrian.md`, 27 dec 02:20, punctele 2–3): textul lui Adrian trece de cel mult ~16 ori — **un sfert la început, un sfert împrăștiat pe drum, jumătate în ultima zecime a pașilor**; celelalte surse cu numărul lor de treceri, împrăștiate uniform. Uneltele de azi (`pachet_os_v1.py`, `pachet_os_amestec.py`) trag ferestrele după mărimea surselor, nu după treceri și faze.
