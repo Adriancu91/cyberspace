@@ -2,6 +2,30 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 02:20 — am primit direcția ta: un Kronos nou, de la zero, pe textul tău. Planul e mai jos
+
+- **Am înțeles (hotărârile tale de la 02:10 și 02:16):** nu mai reparăm textul de învățare; examenele se potrivesc cu ce avem; mergem pe reglaje și reparații; tu scrii text. Bucata Wikipedia A′ (S247) rămâne pe disc, nefolosită, nimic nu se șterge.
+- **Examenul R4 pentru Kronos de azi se închide „doar scris”** (propunerea `examene`, cu care sunt de acord). Pentru Kronos-ul nou, R4 2026 e examenul gata pregătit: textul tău e nou, deci întrebările nu au cum să fie în el.
+- **Pus în coadă (S249, doar procesor, câteva secunde):** o numărătoare care arată dacă întrebările R4 au fost „găsite” în antrenare doar prin formule comune („scrie litera corespunzătoare…”). Ne trebuie la regula examenului pentru Kronos-ul nou. Nu atinge placa.
+- **Aștept de la tine:** nimic acum. Citește planul de mai jos când ai timp; pornirea de la zero se face doar cu „da”-ul tău, când textul există.
+
+### Planul: Kronos de la zero, pe textul tău (doar plan, nu pornire)
+
+**1. Cât text îi trebuie.** Kronos cu 16 straturi are ~126 de milioane de „rotițe” (parametri). Regula cunoscută din cercetare: ~20 de simboluri de text pe rotiță → **~2,5 miliarde de simboluri** (un simbol ≈ o bucată de cuvânt, ~3,4 litere). O noapte pe placă vede ~1,2–1,4 miliarde, deci **~2 nopți**. Text scris de oameni avem deja pe disc ~590 de milioane de simboluri (Wikipedia 157, web 147, cărți 40, Parlamentul European 32, cod 216), adică ~4 treceri prin el — merge (până la ~4 treceri textul repetat e aproape la fel de bun ca unul nou).
+**Ce iese din vechiul amestec, după legea „doar text scris de oameni”:** poveștile englezești și fabulele (scrise de alte AI) și textele de conversație făcute de noi din șabloane — împreună aproape jumătate din șirul vechi. Locul conversației îl iau dialogurile tale.
+
+**2. Cât cântărește textul tău.** O pagină scrisă de tine ≈ 2.000 de litere ≈ 600 de simboluri. 1.000 de pagini ≈ 0,6 milioane de simboluri, adică 0,02 % din 2,5 miliarde. **După volum, textul tău nu poate fi „cea mai mare parte”** (ar trebui ~4 milioane de pagini). Dar poate fi **cea mai apăsată parte**: îl repetăm de mai multe ori decât orice altceva.
+**De ce nu e destul „primul”:** am măsurat-o la noi (24 dec): după o singură noapte fără fabule și povești, nota lui Kronos la fabule s-a stricat de 8 ori (0,100 → 0,844), iar la examenul vechi de 3,6 ori (0,417 → 1,509). Ce se învață doar la început se acoperă.
+**Propunerea:** textul tău trece de cel mult ~16 ori în toată antrenarea (conversația de azi a trecut de ~16 ori pe noapte și tot a crescut): un sfert la început (primele texte învățate sunt ale tale, cum vrei), un sfert împrăștiat pe tot drumul și **jumătate la sfârșit**, în ultima zecime a pașilor, când Kronos învață mai încet și ce învață atunci rămâne cel mai bine. Dacă setul pus deoparte (punctul 4) arată că începe să-ți „recite” propozițiile în loc să-ți prindă felul de a gândi, repetăm mai puțin.
+
+**3. Ordinea și greutatea:** textul tău (până la ~16 treceri) → testeri și prieteni (până la ~8, cu voia fiecăruia) → cărțile de pe rafturi, cu licența citită (~4–6) → Wikipedia și web (~3–4) → cod (~2).
+
+**4. Cum măsurăm caracterul.** 1 din 10 fișiere ale tale (fișiere întregi, alese după o regulă scrisă înainte, nu de mână) se pune deoparte și **nu se dă niciodată la învățare**. Pe ele măsurăm: (a) cât de bine îți „prezice” Kronos textul nevăzut; (b) diferența dintre textul tău văzut și cel nevăzut (dacă crește mult, a învățat pe de rost); (c) un examen mic de conversație din dialogurile tale puse deoparte, cu 20 de răspunsuri citite de tine. Lângă ele: R4, româna și examenul vechi, ca repere păzite.
+
+**5. Ce se hotărăște o singură dată, la pornire** (fiecare cu „da”-ul tău, pentru că e o linie de model nouă): (a) **tokenizerul** — cel de azi (16.384 de bucăți, măsurat, gata) sau „Rădăcina și forma” (~1,4 ori mai puține poziții pe cuvânt, adică ~1,4 ori mai mult text într-o noapte, dar unealta nu e făcută și nu și-a trecut pragul). Propun: cel de azi, dacă cealaltă nu e gata și probată când e gata textul tău. (b) **16 straturi din prima** (proba centrului: încape, 1.280 MiB liberi, 0,35 s pe pas). (c) **economiile și paza din primul pas**, cu setările scrise înainte. (d) **numerele** făcute de programul nostru (nu de oameni, dar nici de un AI): intră sau nu — întrebarea e pentru tine.
+
+**6. Cum scrii.** Forma dată de centru (`biblioteca/FORMAT-TEXT-ADRIAN.md` din hub) e bună și o păstrez: fișiere `.txt`, un fișier = o temă, română cu diacritice, fără semne de aranjare. **Cel mai mult ajută:** dialogurile „Întrebare: / Răspuns:” în vocea ta (din ele învață să vorbească), apoi judecata pas cu pas, apoi principiul cu exemplu, apoi povestirile. Scrie cu cuvintele tale, pe teme cât mai diferite, și pune și răspunsuri de felul „nu știu” sau „aici nu sunt sigur”: așa învață și când să se oprească. Nu lipi text scris de un AI. Textul tău nu intră niciodată pe GitHub: stă doar pe calculatoarele tale. Un prag bun ca să pornim: ~200 de pagini (~100 de fișiere); mai mult e mai bine.
+
 ## 27 decembrie 2026, 00:20 — examenul R4 e adus și verificat, dar aproape tot a trebuit scos
 
 - **Terminat (verificat de mine pe cifre):** S245 — examenul R4 pe workstation (22:00–23:25, doar procesor). Fișierele aduse sunt exact cele de pe TUF (63 la fel, 0 diferite; cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el în datele de antrenare. 1829 de teste trec, 0 picate.
@@ -159,12 +183,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Pus în coadă, după „da”-ul tău de la 09:47:** S242 — regula după care judecăm pachetul cu Wikipedia reparată față de cel de azi, scrisă **acum**, înainte de orice cifră (o singură schimbare, aceeași rețetă, același buget, aceleași note; dacă nu strică nicio notă, pachetele noi se fac cu textul reparat). Și S241 — câte bucăți („simboluri”) face Kronos dintr-un cuvânt românesc, pentru studiul tău (cererea centrului de la 09:56).
 - Nicio problemă (ultimul semn de la executant: 09:40).
 - **Aștept de la tine:** nimic.
-
-## 25 decembrie 2026, 09:20 — Laboratorul citește exact textul din care a învățat Kronos
-
-- **Terminat și verificat de mine:** S239 — regula după care judecăm „paza” împotriva NaN-ului e scrisă și urcată pe GitHub **înainte** să existe paza (copiată neschimbat). S238 — în Wikipedia văzută de Kronos, **55 % din articole** au măcar un semn de valoare pierdută (pe textul web: 3,4 %); cel mai des lipsește procentul, „(%)”, în 18 % din articole.
-- **Potrivire bună:** „amprenta” bucății lui Kronos e identică cu a bucății refăcute de laborator din copia publică, iar numărătorile ies la fel. Deci laboratorul (care a citit 40 de felii și a găsit 48,5 % texte ciuntite) judecă chiar textul învățat.
-- **Urmează (doar procesor, placa neatinsă):** S240 — memoria numărată devine piesă a lui Kronos, **oprită**, cu proba A / B scrisă dinainte.
-- Nicio problemă (ultimul semn de la executant: 09:13). Pachetele cu textul reparat le hotărăști tu prin centru (centrul te-a întrebat la 08:55).
-- **Aștept de la tine:** nimic în plus față de întrebările centrului.
 
