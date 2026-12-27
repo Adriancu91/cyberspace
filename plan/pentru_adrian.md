@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 08:20 — dimineață liniștită: totul e în ordine, nimic nou de pornit
+
+- **Verificat:** raportul de dimineață e la locul lui (06:50): azi-noapte S247, S245 și S249 s-au terminat curat, doar pe procesor; 1829 de teste trec, 0 picate; placa rece și liberă (338 MB, 31 °C). Executantul a pornit corect din jumătate în jumătate de oră și n-a făcut nimic, cum scrisesem.
+- **Ce rulează:** calculatorul e în OS de la 07:07 (~10–20 de minute): centrul pune **modelul nopții 2 pe stick**, cum ceruserăm. Nu atinge nimic de-al lui Kronos.
+- **Din hub, legat de Kronos-ul nou:** centrul a citit planul și ți-l aduce pe scurt; biblioteca are acum rețeta pentru textul tău (fișierele tale merg în `primire/adrian/`, 1 din 10 pus deoparte, ca în plan); echipa `examene` lucrează acum la regula examenului pentru Kronos-ul nou și la un examen mic de conversație. Totul rămâne plan până la „da”-ul tău.
+- **Pus în coadă:** nimic (Kronos-ul nou e doar plan; ziua placa e a testelor OS).
+- **Aștept de la tine:** nimic urgent. Un lucru mic, când ai chef (îl întreabă executantul): în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` și un rând schimbat în `.gitignore`; spune dacă `--help` se poate șterge și dacă rândul se păstrează.
+
 ## 27 decembrie 2026, 04:20 — numărătoarea R4 a ieșit: întrebările n-au fost „văzute”, doar formulele comune
 
 - **Terminat (verificat de mine pe cifre):** S249, în 2 secunde, doar pe procesor. Din cele 12 întrebări de română „găsite” în antrenare, **toate 12** au fost găsite doar prin formule comune („scrie litera corespunzătoare…”), nu prin bucăți proprii; textele literare din examen nu apar deloc. La matematică: **nicio** întrebare găsită — au ieșit doar pentru că regula scoate tot anul. 1829 de teste trec, 0 picate.
@@ -174,11 +182,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Centrul a ales drumul pentru pachetul cu Wikipedia reparată, fără nicio descărcare nouă:** comparăm trei pachete (cel de azi, cel din Wikipedia nouă cu unealta veche și cel din Wikipedia nouă cu unealta reparată). Am scris **înainte** regula după care le judecăm (S243); executantul o copiază acum (~10 min, doar procesor).
 - Nicio problemă (ultimul semn de la executant: 13:12). Nicio sarcină pe placă pentru Kronos azi.
 - **Aștept de la tine:** nimic.
-
-## 25 decembrie 2026, 12:20 — Memoria numărată nu se pornește (încă); calculatorul e iar al lui Kronos
-
-- **Terminat și verificat de mine:** S240 — memoria numărată e acum piesă a lui Kronos, dar **rămâne oprită**. Proba scrisă dinainte a picat la două puncte: Kronos ar fi puțin mai slab la **numere** (+1,2 %) și la **fabule** (+0,4 %), și costă prea mult (**2,6 GB** memorie, de ~4 ori mai lent decât pragul). La română, cod și europarl ar fi fost cu ~3 % mai bun. Rezultat negativ, dar cinstit: piesa e corectă, doar nu merită pornită așa.
-- **Acum:** din 11:40 calculatorul e iar în Windows pentru Kronos. Urmează S242 (regula pentru Wikipedia reparată, ~10 min) și S241 (simboluri pe cuvânt, ≤ 30 min), doar pe procesor.
-- **Am găsit o nepotrivire și am dus-o la centru:** foaia pentru Wikipedia reparată (venită la 11:39) arată că pachetul nou ar avea **+16 %** text sau **o treime mai puține articole**, iar regula mea de la 10:20 cere ± 2 %. Centrul te va întreba ce drum alegem (cu sau fără descărcarea istoricului Wikipedia).
-- Nicio problemă (ultimul semn de la executant: 10:39, apoi calculatorul a fost în OS).
-- **Aștept de la tine:** nimic acum; întrebarea îți vine prin centru.
