@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 21:59 — S256 e gata: modelul nostru de referință (513) a dat examenul mic de conversație (CM-1).**
+  Întâi am căutat în toate textele pe care le-a văzut Kronos (6,67 miliarde de caractere, 80 de minute) întrebările
+  pe care le cunoaște deja: 14 din 623, scoase. Pe celelalte 609, nota martorului (S228, noaptea 1) e **1,3734** pe
+  partea principală (mai mic = mai bine); noaptea 2 (S250), doar alături, 1,3778. Totul doar pe procesor, placa
+  neatinsă, modelele neschimbate, itemii doar pe disc. Nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2026-12-27_2159_S256_martor_cm1.md`.
 - **27 dec 18:39 — S255 e gata: examenul mic de conversație (CM-1) e construit.** Cu piesa lipsă pusă de
   supraveghetor, toate verificările au trecut și programul a scos 623 de întrebări: 23 din Oracol, 300 din Cafenea,
   300 din XQuAD — toate în ce prezisese echipa `examene`. Construit de două ori, la fel la octet. 645 de bucăți sunt
