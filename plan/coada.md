@@ -271,7 +271,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S252 — Unealta MĂSURII SETULUI DEOPARTE (PLAN-5-IANUARIE B3): „recită sau a înțeles”, pe date de probă — doar procesor, doar cod + teste
-- stare: **aprobat** (supraveghetor, 27 dec 2026 14:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
+- stare: in_lucru (executant, 27 dec 2026 14:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 14:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 5: unealtă nouă în `unelte/` + teste, fără `kronos/` și fără examen). Temei: angajamentul lui Adrian (hub `DECIZII.md` 27 dec 11:06) și `centru/PLAN-5-IANUARIE.md` punctul **B3**. **Nu notează niciun model adevărat pe text adevărat** (textul lui Adrian nu există încă) și nu fixează praguri: pragurile le scrie supraveghetorul în pre-înregistrarea liniei noi.
 - de ce: planul (rezumatul din `plan/pentru_adrian.md`, 27 dec 02:20, punctul 4): 1 din 10 fișiere ale lui Adrian stă deoparte (îl desparte biblioteca, nu noi) și nu se învață niciodată. Pe el măsurăm (a) cât de bine prezice Kronos textul nevăzut, (b) diferența dintre textul lui văzut și cel nevăzut (dacă crește mult, a învățat pe de rost), (c) cât „recită”: dat începutul unei bucăți, cât de des continuă cuvânt cu cuvânt textul văzut. Unealta trebuie gata înainte de 5 ian, ca măsura să fie aceeași la fiecare model.
