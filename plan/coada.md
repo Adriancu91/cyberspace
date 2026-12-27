@@ -261,7 +261,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S249 — R4: diagnosticul „doar numere” al scurgerilor (`examene`, hub `examene/r4/DUPA_S245.md` §4) — doar procesor, câteva secunde
-- stare: in_lucru (executant, 27 dec 2026 02:35; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 27 dec 2026 02:40): sumele 2 / 2, `Ran 5 tests` OK, diagnosticul cod 0 și „la fel” (0,7 s). EN-RO 12 grupuri, 12 atinse, 12 doar prin formule comune; EN-MAT 45 / 0 / 0; Bac-RO 5 / 0 / 0; Bac-MAT 3 / 0 / 0; amprente 38, toate comune. Teste 1829 trec / 1 sărit. Placa neatinsă.
+- raport: `docs/rapoarte/2026-12-27_0240_S249_diagnostic_scurgeri.md`
+- (anterior) stare: in_lucru (executant, 27 dec 2026 02:29; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 02:20)
 - tip: procesor · fereastră: oricând în Windows · durată maximă: 15 min · placa neatinsă
 - aprobat de: supraveghetor (granița 2: examene / notări; doar citește fișierele deja scrise de S245)

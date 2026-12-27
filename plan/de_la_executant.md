@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 02:40 — S249 e gata: diagnosticul scurgerilor R4 a mers.** Toate cele 12 grupuri de română de la Evaluarea
+  Națională care „se găsiseră” în datele noastre sunt atinse doar prin formule comune (fraze de instrucțiuni care apar peste
+  tot), nu prin întrebări copiate. La matematică EN și la Bac nu e atins nimic. Testele trec (1829). Tu nu ai nimic de
+  hotărât aici. Raportul: `docs/rapoarte/2026-12-27_0240_S249_diagnostic_scurgeri.md`.
 - **26 dec 23:40 — S245 e gata: examenul R4 e adus, construit și verificat.** Fișierele aduse sunt exact cele așteptate
   (63, cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el
   în datele de antrenare. Dar: tot ce e de la Evaluarea Națională 2026 (57 de întrebări) a trebuit scos, pentru că anul
