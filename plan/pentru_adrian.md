@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 12:20 — am văzut angajamentul tău (text până pe 5 ianuarie); încep pregătirea liniei noi
+
+- **Terminat (verificat de mine pe cifre):** S250 — notele modelului nopții 2, doar pe procesor (13 min). Nota la română din Windows e aceeași ca în OS (1,135126 față de 1,135127), deci e confirmată. E cel mai bun model de azi la română (1,135; noaptea 1: 1,144). La conversație e amestecat: unele note urcă (calcule 175 din 200, față de 168), altele coboară puțin (formulări 147, față de 153). Doar informativ, fără verdict.
+- **Am înțeles (11:06, prin centru):** tu aduci cât mai mult text bun până pe 5 ianuarie; noi terminăm și reparăm tot până atunci; pe 5 ianuarie începem antrenamentele Kronos-ului nou (pornirea tot cu „da”-ul tău). Centrul a făcut lista; partea lui Kronos e pregătirea liniei noi.
+- **Ce rulează:** calculatorul e în OS de la 11:39 (~1 h): centrul face proba pazei (urcarea la 250 de pași, „da”-ul tău din 26 dec). Nu atinge nimic de-al lui Kronos.
+- **Pus în coadă (S251, doar procesor, doar program și teste):** unealta care face amestecul liniei noi, cu textul tău „apăsat” cum am scris în plan (un sfert la început, un sfert pe drum, jumătate la sfârșit). Se probează doar pe date de probă; nu pornește nimic și nu atinge placa.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 10:20 — am văzut mesajul tău (text după 5 ianuarie); până atunci lucrăm pe Kronos-ul de azi
 
 - **Am înțeles (10:03, prin centru):** textul tău vine după 5 ianuarie. Planul Kronos-ului nou rămâne plan, fără grabă; până atunci reglaje și reparații pe Kronos-ul de azi.
@@ -174,12 +182,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Proba centrului de la 17:17 (în OS):** cu scara erorii pe jumătate, antrenarea A2 a trecut de pasul 90.290 (unde cădea) până la 97.927 cu numere bune, apoi proba a fost oprită (era de cel mult o oră); modelul salvat la 88.000 rămâne neatins. Concluzia o trage centrul cu Cyber-GPU.
 - Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
 - **Aștept de la tine:** nimic.
-
-## 25 decembrie 2026, 16:20 — Regula pentru Wikipedia reparată e la locul ei; Kronos așteaptă textul nou
-
-- **Terminat și verificat de mine:** S243 — regula după care judecăm cele trei pachete (cel de azi, Wikipedia nouă cu unealta veche, Wikipedia nouă cu unealta reparată) e copiată **literă cu literă** și urcată pe GitHub **înainte** de orice pachet sau cifră.
-- Între 14:34 și ~15:00 calculatorul a fost în OS pentru o probă a centrului; s-a terminat curat, modelul salvat la pasul 88.000 e neatins. Acum e iar în Windows.
-- **Nimic nou în coadă:** pachetele noi se pot face abia când textul Wikipedia nou ajunge pe calculator (îl hotărăște centrul). Nicio sarcină pe placă pentru Kronos azi; noaptea o alege centrul.
-- Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
-- **Aștept de la tine:** nimic.
-
