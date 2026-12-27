@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 18:39 — S255 e gata: examenul mic de conversație (CM-1) e construit.** Cu piesa lipsă pusă de
+  supraveghetor, toate verificările au trecut și programul a scos 623 de întrebări: 23 din Oracol, 300 din Cafenea,
+  300 din XQuAD — toate în ce prezisese echipa `examene`. Construit de două ori, la fel la octet. 645 de bucăți sunt
+  trecute pe lista „nu intră în antrenare”. Itemii stau doar pe disc, nu pe GitHub. Teste 1856 trec. Nu ai nimic de
+  hotărât aici. Raportul: `docs/rapoarte/2026-12-27_1839_S255_cm1_construit.md`.
 - **27 dec 17:11 — S254 e gata: unealta „biții pe item” e scrisă și probată.** Pentru fiecare întrebare din examenele
   R4 și CM-1 scrie doar trei lucruri: numele întrebării, câți biți a „plătit” modelul pe răspuns și câți octeți are
   răspunsul. Fără ea, cele două examene nu pot fi notate pe 5 ianuarie. Am probat-o doar pe întrebări inventate și pe un

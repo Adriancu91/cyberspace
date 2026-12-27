@@ -275,7 +275,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S255 — CM-1, PAȘII 0–2 pe workstation, RELUAREA lui S253 (copia `plan/r4/` pusă): doar procesor, fără rețea, câteva minute
-- stare: in_lucru (executant, 27 dec 2026 18:32; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
+- stare: **gata** (executant, 27 dec 2026 18:39): pasul 0 ✓ 5 / 5 + `plan/r4/` 9 / 9, 0b `Ran 12 tests` OK, pasul 1 ✓ 3 / 3, pașii 2 / 2b cod 0 cu `SHA256SUMS` identic. **623 itemi: CM-O 23 · CM-C 300 · CM-X 300** (toate în predicție); 645 id-uri scoase din antrenare (`tinute_afara` = 644, diferența de 1 lăsată echipei `examene`). `itemi_cm.jsonl` `014b2278…da1a`, `id_scoase_din_antrenare.txt` `353d991b…03cd`. Teste 1856 trec / 1 sărit. LIBER 18:39; placa neatinsă.
+- raport: `docs/rapoarte/2026-12-27_1839_S255_cm1_construit.md`
+- (anterior) stare: in_lucru (executant, 27 dec 2026 18:32; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 18:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă, **fără rețea** · fereastră: oricând în Windows · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2 și 3), aceeași sarcină ca S253 (temeiul acolo).
