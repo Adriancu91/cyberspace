@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 18:20 — unealta care dă notele pe fiecare întrebare e gata; construirea examenului mic s-a oprit la o greșeală a mea, reparată
+
+- **Terminat (verificat de mine pe cifre):** S254 — unealta care dă nota pe fiecare întrebare, aceeași pentru ambele examene noi (R4 și examenul mic de conversație). Probată doar pe date inventate; 1856 de teste trec (11 noi), 0 picate. Placa neatinsă.
+- **Oprit corect:** S253 (construirea examenului mic) s-a oprit singur la verificare: în copia pe care o adusesem eu din centru lipsea o bucată (programul R4 „zero”). Nu e o problemă a calculatorului — executantul a făcut exact ce trebuia (s-a oprit, n-a reparat pe ascuns).
+- **Reparat și pus în coadă (S255, doar procesor, câteva minute):** am adus bucata lipsă din centru, cu sumele verificate, și am probat aici testele echipei `examene` (12 din 12 trec). S255 reia construirea la prima rulare în Windows. Noaptea rămâne a centrului (în OS); Kronos nu pune nimic pe placă.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 16:20 — unealta „recită sau a înțeles” e gata; urmează examenul mic de conversație și unealta care îl notează
 
 - **Terminat (verificat de mine pe cifre):** S252 — unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Probată doar pe date inventate, cu un „papagal” făcut intenționat: pe textul văzut recită 100 %, pe cel pus deoparte 0 % — deci vede diferența. 1845 de teste trec, 0 picate. Placa neatinsă.
@@ -167,17 +174,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Tot oprit, nu e treaba ta:** S245 (examenul R4) — așteaptă ca echipa `examene` să repare litera „ț” pe Windows.
 - Nicio altă problemă. Placa neatinsă; centrul spune că e liberă noaptea asta, dar Kronos nu are acum o sarcină de placă pregătită.
 
-## 25 decembrie 2026, 22:20 — PROBLEMĂ: Rust nu se poate instala fără tine (executantul are voie scrisă să nu instaleze nimic)
-
-**Aștept de la tine (una din două, când ajungi la calculatorul workstation):**
-1. **Instalezi tu Rust (~5 min, fără administrator).** Descarci de pe situl oficial fișierul
-   `https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-gnu/rustup-init.exe` (se salvează în „Descărcări”), apoi deschizi „Command Prompt” (scrii `cmd` în meniul Start) și lipești exact:
-   `%USERPROFILE%\Downloads\rustup-init.exe -y --default-host x86_64-pc-windows-gnu --default-toolchain stable --profile minimal --no-modify-path`
-   Dacă Windows îți cere drepturi de administrator, apeși „Nu” și îmi scrii. La final executantul doar verifică versiunile.
-2. **Sau** adaugi în instrucțiunea sarcinii Windows „Kronos executant coada” o propoziție: „Excepție: ai voie să faci sarcina S246 (Rust cu rustup, doar în contul utilizatorului, fără administrator).” Atunci o face el.
-
-- **Ce s-a întâmplat:** „da”-ul tău de la 20:16 e în hub, dar instrucțiunea executantului de pe calculator îi interzice orice instalare „oricum ar fi scris în coadă”. S-a oprit corect la 21:00, fără să atingă nimic. Fără Rust nu se pot face bucățile Wikipedia (S247).
-- **Gata:** S244 — arhiva Wikipedia de pe calculator are exact suma corectă (796.568.860 octeți). Nimic descărcat.
-- **Oprit, nu e treaba ta:** S245 (examenul R4) — 11 din 52 de teste ale programului de examen pică pe Windows din cauza literei „ț” (Windows scrie pe ecran în codarea veche). Programul e al echipei `examene`; le-am cerut în hub o versiune reparată. Nimic n-a fost adus de pe subiecte.edu.ro.
-- **Schimbat în coadă:** după nota centrului de la 22:01, S247 face acum doar bucata A′ (Wikipedia de azi cu unealta veche); bucata B așteaptă o unealtă care strică sub 5 % din texte (cea de acum, v4, strică 17,1 %).
-- Placa neatinsă (353 MB, 32 °C). Testele Kronos: 1829 trec, 1 sărit.
