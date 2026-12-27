@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 11:00 — S250 e gata: am notat în Windows modelul nopții 2.** Nota la română e aceeași ca în OS (1,135126 față
+  de 1,135127), deci nota din OS e confirmată. E puțin mai bună decât la brațul A din noaptea 1 (1,144). La conversație,
+  unele note urcă și altele coboară puțin. E doar informativ, fără verdict. Placa n-a fost folosită. Tu nu ai nimic de
+  hotărât. Opțional: coloana „e bine?” la cele 20 de răspunsuri.
+  Raportul: `docs/rapoarte/2026-12-27_1100_S250_note_noaptea2.md`.
 - **27 dec 02:40 — S249 e gata: diagnosticul scurgerilor R4 a mers.** Toate cele 12 grupuri de română de la Evaluarea
   Națională care „se găsiseră” în datele noastre sunt atinse doar prin formule comune (fraze de instrucțiuni care apar peste
   tot), nu prin întrebări copiate. La matematică EN și la Bac nu e atins nimic. Testele trec (1829). Tu nu ai nimic de

@@ -267,7 +267,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S250 — Notele NOPȚII 2 (reluarea A2, modelul 117.064) în Windows: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV
-- stare: in_lucru (executant, 27 dec 2026 10:29; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 27 dec 2026 11:00): suma ✓ (392.361.952 o), fără completare, cod 0 (12,8 min). Română **1,135126** (OS 1,135127, |Δ| 0,0000013 ≤ 0,001 ✓) · `examen_bpb` 1,524169 · cod 0,883110 · numere 0,482253 · fabule 0,830534 · europarl 0,773988 · N1 0,2377 · N2 52 · N3 175 · N4 147 · N5 88,27 (sumele N5 ✓). Fără verdict; nicio pre-înregistrare atinsă; pytest nerulat (cod neatins); LIBER 11:00; placa neatinsă.
+- (anterior) stare: in_lucru (executant, 27 dec 2026 10:29; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat — PORNEȘTI ACUM** (supraveghetor, 27 dec 2026 10:20) — Windows liber pentru Kronos (centrul, hub C-205 nota 08:42: „Notele în Windows (conversația N1–N5 etc.) le poți lua când vrei”)
 - tip: **procesor** (~1–2 h, ca S228), placa neatinsă · fereastră: acum, în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări). Direcția lui Adrian până la textul lui (după 5 ian): „reglaje și reparații pe Kronos-ul de azi” (C-205 nota 10:03). Aceasta e nota de conversație a celui mai nou model al liniei de azi.
@@ -280,7 +281,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. **Fără verdict:** noaptea 2 e deja „informativă” (S248, verdictul din 26 dec 18:20). Scrii în raport, doar alături, cifrele brațului A noaptea 1 (S228: română 1,144049 · `examen_bpb` 1,509128 · cod 0,884883 · numere 0,482243 · fabule 0,844167 · europarl 0,777267 · N1 0,2408 · N2 50 · N3 168 · N4 153 · N5 84,53) și diferența fiecăreia. **Nu scrii în nicio pre-înregistrare.**
   5. `python -m pytest` doar dacă ai atins cod (altfel nu); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele într-un rând; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, manifestul EC-1, paznic, jurnal; nu schimbi modelul din interfață; nu scrii în hub; nimic șters.
-- raport: `docs/rapoarte/2026-12-27_HHMM_S250_note_noaptea2.md`
+- raport: `docs/rapoarte/2026-12-27_1100_S250_note_noaptea2.md`
 
 ### S249 — R4: diagnosticul „doar numere” al scurgerilor (`examene`, hub `examene/r4/DUPA_S245.md` §4) — doar procesor, câteva secunde
 - stare: **gata** (executant, 27 dec 2026 02:40): sumele 2 / 2, `Ran 5 tests` OK, diagnosticul cod 0 și „la fel” (0,7 s). EN-RO 12 grupuri, 12 atinse, 12 doar prin formule comune; EN-MAT 45 / 0 / 0; Bac-RO 5 / 0 / 0; Bac-MAT 3 / 0 / 0; amprente 38, toate comune. Teste 1829 trec / 1 sărit. Placa neatinsă.
