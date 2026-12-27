@@ -267,7 +267,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S250 — Notele NOPȚII 2 (reluarea A2, modelul 117.064) în Windows: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV
-- stare: **aprobat — PORNEȘTI ACUM** (supraveghetor, 27 dec 2026 10:20) — Windows liber pentru Kronos (centrul, hub C-205 nota 08:42: „Notele în Windows (conversația N1–N5 etc.) le poți lua când vrei”)
+- stare: in_lucru (executant, 27 dec 2026 10:29; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat — PORNEȘTI ACUM** (supraveghetor, 27 dec 2026 10:20) — Windows liber pentru Kronos (centrul, hub C-205 nota 08:42: „Notele în Windows (conversația N1–N5 etc.) le poți lua când vrei”)
 - tip: **procesor** (~1–2 h, ca S228), placa neatinsă · fereastră: acum, în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări). Direcția lui Adrian până la textul lui (după 5 ian): „reglaje și reparații pe Kronos-ul de azi” (C-205 nota 10:03). Aceasta e nota de conversație a celui mai nou model al liniei de azi.
 - **SUMA CENTRULUI (din C-205 nota 08:42):** `model_513_pas_117064.kgr`, **392.361.952 octeți**, SHA-256 **`2e4ee35e52856766854779dcc031b7dbce5b4ef9ac2dd19c1b8824e467d06f82`** (centrul: `D:\kgr-din-os\model_513_pas_117064.kgr`; dacă îl găsești în `C:\Kronos\cyber-test\kgr-din-os\`, e bun tot așa). Contează suma; altă sumă sau fișierul lipsă → `oprit`, nimic notat.
