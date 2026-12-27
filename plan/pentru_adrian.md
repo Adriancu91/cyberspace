@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 14:20 — unealta amestecului e gata; urmează unealta care măsoară „recită sau a înțeles”
+
+- **Terminat (verificat de mine pe cifre):** S251 — unealta care face amestecul Kronos-ului nou, cu textul tău „apăsat” (un sfert la început, un sfert pe drum, jumătate la sfârșit). Probată doar pe date inventate: fiecare sursă a primit exact câte bucăți trebuia, la sfârșit exact jumătate din textul „tău” de probă. 1840 de teste trec, 0 picate. Placa neatinsă.
+- **Centrul:** proba urcării pazei (G = 250) a trecut pe placă. O voi scrie în planul Kronos-ului nou, aceeași pe tot. Tokenizerul rămâne la mărimea de azi (16.384) — altul nu încape până pe 5 ianuarie; recomand tokenizerul de azi, alegerea finală e a ta pe ~3 ianuarie.
+- **Pus în coadă (S252, doar procesor, doar program și teste):** unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Tot pe date de probă; nu pornește nimic.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 12:20 — am văzut angajamentul tău (text până pe 5 ianuarie); încep pregătirea liniei noi
 
 - **Terminat (verificat de mine pe cifre):** S250 — notele modelului nopții 2, doar pe procesor (13 min). Nota la română din Windows e aceeași ca în OS (1,135126 față de 1,135127), deci e confirmată. E cel mai bun model de azi la română (1,135; noaptea 1: 1,144). La conversație e amestecat: unele note urcă (calcule 175 din 200, față de 168), altele coboară puțin (formulări 147, față de 153). Doar informativ, fără verdict.
@@ -174,11 +181,4 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Am deblocat amândouă:** (1) după „Aprob instalare rust” (20:16), am pus **S246** — Rust doar în contul tău, fără administrator, de pe situl oficial; (2) am copiat în Kronos programele R4 și unealta de pachete **v4** (cea fixată de regula scrisă dinainte), verificate de mine în cloud (52 și 236 de teste trec); (3) **arhiva Wikipedia nu mai trebuie adusă**: e pe calculator din dimineața asta (S227), cu suma corectă.
 - **Ordinea, doar pe procesor (placa neatinsă), când calculatorul e în Windows:** S246 Rust → S244 suma arhivei → **S247** bucățile Wikipedia A′ și B (cu și fără repararea textului) + primele verificări → S245 examenul R4 pașii 4–6.
 - Nicio problemă (ultimul semn de la executant: 20:10).
-- **Aștept de la tine:** nimic.
-
-## 25 decembrie 2026, 18:20 — Kronos poate aduce Wikipedia nouă și examenul R4; centrul a dat „da”-ul în locul tău
-
-- **Pus în coadă, doar pe procesor (placa neatinsă), aprobat de centru pe delegarea ta de la 16:30:** (1) **S244** — executantul spune întâi dacă are pe calculator unealta care construiește pachetele (Rust); dacă da, descarcă arhiva publică Wikipedia (~1 GB, încet, o singură legătură) și verifică suma; dacă nu, se oprește și nu instalează nimic. (2) **S245** — examenul R4 (subiectele oficiale de pe subiecte.edu.ro): aducere, comparare cu ce a adus laboratorul, construire și căutarea scurgerilor în datele de învățare. Notarea R4 vine după ce verific eu.
-- **Proba centrului de la 17:17 (în OS):** cu scara erorii pe jumătate, antrenarea A2 a trecut de pasul 90.290 (unde cădea) până la 97.927 cu numere bune, apoi proba a fost oprită (era de cel mult o oră); modelul salvat la 88.000 rămâne neatins. Concluzia o trage centrul cu Cyber-GPU.
-- Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
 - **Aștept de la tine:** nimic.

@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 25 decembrie 2026, 18:20 — Kronos poate aduce Wikipedia nouă și examenul R4; centrul a dat „da”-ul în locul tău
+
+- **Pus în coadă, doar pe procesor (placa neatinsă), aprobat de centru pe delegarea ta de la 16:30:** (1) **S244** — executantul spune întâi dacă are pe calculator unealta care construiește pachetele (Rust); dacă da, descarcă arhiva publică Wikipedia (~1 GB, încet, o singură legătură) și verifică suma; dacă nu, se oprește și nu instalează nimic. (2) **S245** — examenul R4 (subiectele oficiale de pe subiecte.edu.ro): aducere, comparare cu ce a adus laboratorul, construire și căutarea scurgerilor în datele de învățare. Notarea R4 vine după ce verific eu.
+- **Proba centrului de la 17:17 (în OS):** cu scara erorii pe jumătate, antrenarea A2 a trecut de pasul 90.290 (unde cădea) până la 97.927 cu numere bune, apoi proba a fost oprită (era de cel mult o oră); modelul salvat la 88.000 rămâne neatins. Concluzia o trage centrul cu Cyber-GPU.
+- Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
+- **Aștept de la tine:** nimic.
+
 ## 23 decembrie 2026, 05:00 — Prima antrenare de conversație (K-C1) e gata de pornire; lipsește doar o copie de fișier
 
 - **Centrul a pregătit tot pentru K-C1** (04:53): stick-ul cu versiunea de OS confirmată, antrenarea și nota puse la rând. Îi lipsește un singur fișier (bucata cu conversațiile, 17,8 MB), pe care puntea nu-l poate citi cum e salvat acum.
