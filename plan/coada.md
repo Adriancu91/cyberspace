@@ -273,7 +273,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S253 — CM-1, PAȘII 0–2 pe workstation (PLAN-5-IANUARIE B4 / B6 punctul 2): construirea examenului mic de conversație din extrasele S227 — doar procesor, câteva minute
-- stare: **aprobat** (supraveghetor, 27 dec 2026 16:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus); **prima** din cele două (S253, apoi S254)
+- stare: in_lucru (executant, 27 dec 2026 16:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 16:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus); **prima** din cele două (S253, apoi S254)
 - tip: **procesor**, placa neatinsă, **fără rețea** · fereastră: oricând în Windows · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2: examene; granița 3: date din surse deja descărcate și aprobate — extrasele S227 de pe 25 dec; nimic adus de pe internet). Temei: `centru/PLAN-5-IANUARIE.md` B4 + B6 (2): CM-1 se construiește **înaintea** pachetului liniei noi, ca lista lui de scos din antrenare să fie gata.
 - de unde: copiat de mine din hub (`examene/conversatie-mica/`, hub commit `41f6925e9`), sumele verificate 5 / 5: **`plan/hub_cm1/`** — `program/` (`construieste_cm.py`, `scurgeri_cm.py`, `noteaza_cm.py`, `scoate_din_set.py`, `test_cm.py`), `SHA256SUMS`, `PASUL_WORKSTATION.md` (pașii echipei `examene`), `PROPUNERE.md` (regula, scrisă înaintea oricărei cifre), `PANA-PE-5-IANUARIE.md`.
