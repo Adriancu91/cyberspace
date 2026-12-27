@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 14:45 — S252 e gata: unealta care măsoară setul pus deoparte e scrisă și probată.** Ea spune cât de bine
+  prezice un model textul nevăzut față de cel văzut și cât de des „recită” pe de rost. Ieșirea are doar numere, niciun
+  rând din text. Refuză dacă un fișier e și în văzut și în deoparte. Am probat-o doar pe date inventate: niciun model
+  adevărat, placa nefolosită. Testele trec (1845). Tu nu ai nimic de hotărât acum.
+  Raportul: `docs/rapoarte/2026-12-27_1445_S252_masura_deoparte.md`.
 - **27 dec 13:07 — S251 e gata: unealta care face amestecul liniei noi e scrisă și probată.** Ea pune textul tău „apăsat”
   (un sfert la început, un sfert pe drum, jumătate la sfârșit) și celelalte surse împrăștiate uniform. Refuză să umple sau
   să taie pe tăcute. Am probat-o doar pe date inventate: n-am făcut niciun pachet adevărat și placa n-a fost folosită.

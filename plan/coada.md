@@ -271,7 +271,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S252 — Unealta MĂSURII SETULUI DEOPARTE (PLAN-5-IANUARIE B3): „recită sau a înțeles”, pe date de probă — doar procesor, doar cod + teste
-- stare: in_lucru (executant, 27 dec 2026 14:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 27 dec 2026 14:45): `unelte/masura_deoparte.py` (`masoara` importată din `examen_validari_ws.py`, neschimbată) + `teste/test_masura_deoparte.py` (5 teste); toată suita **1845 trec / 1 sărit / 0 picate**. Proba cu „papagalul” pe date inventate: bpc văzut 1,2512 / deoparte 7,7545 (diferența +6,5033), recită 100 % / 0 %. Niciun model adevărat, niciun text adevărat; LIBER 14:45; placa neatinsă.
+- raport: `docs/rapoarte/2026-12-27_1445_S252_masura_deoparte.md`
+- (anterior) stare: in_lucru (executant, 27 dec 2026 14:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 14:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 5: unealtă nouă în `unelte/` + teste, fără `kronos/` și fără examen). Temei: angajamentul lui Adrian (hub `DECIZII.md` 27 dec 11:06) și `centru/PLAN-5-IANUARIE.md` punctul **B3**. **Nu notează niciun model adevărat pe text adevărat** (textul lui Adrian nu există încă) și nu fixează praguri: pragurile le scrie supraveghetorul în pre-înregistrarea liniei noi.
@@ -283,7 +285,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. Teste NOI `teste/test_masura_deoparte.py`, doar pe date **mici, făcute în test** și pe un model mic făcut în test (cum fac testele de azi pentru `examen_validari_ws.py`; fără date sau modele adevărate): aceeași sămânță → același JSON la octet; refuzul la fișier comun; un „model” care știe pe de rost textul văzut (de ex. antrenat câțiva pași pe el, sau un model de probă care întoarce simbolul următor din text) dă `recita_vazut` > `recita_deoparte` și `diferenta` > 0; ieșirea nu conține niciun șir din textul de intrare; `bpc_deoparte` = ce dă `masoara` direct pe același text.
   5. `python -m pytest` (toată suita); toate trebuie să treacă (azi 1840 / 1 sărit). `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu numărul de teste; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu schimbi `examen_validari_ws.py` și nici `amestec_linia_noua.py`; niciun model adevărat notat, niciun text adevărat citit; nicio pre-înregistrare; nu scrii în hub; nimic șters.
-- raport: `docs/rapoarte/2026-12-27_HHMM_S252_masura_deoparte.md`
+- raport: `docs/rapoarte/2026-12-27_1445_S252_masura_deoparte.md`
 
 ### S251 — Unealta AMESTECULUI LINIEI NOI (PLAN-5-IANUARIE B2): ferestrele cu textul lui Adrian „apăsat”, pe date de probă — doar procesor, doar cod + teste
 - **verificat de supraveghetor (27 dec 2026 14:20): gata confirmat.** Țintele refăcute de mine: 16 × 206.400 / 516 = 6.400 · 3 × 3.096.000 / 516 = 18.000 · 3.921.600 / 516 = 7.600, suma 32.000 = 1.000 × 4 × 8 ✓; `apasat` ultimii 10 % 3.200 = 50,00 % ✓, primii 10 % 1.689 ≥ 1.600 fixate ✓; teste 1829 + 11 = 1840 ✓. Răspunsuri: (1) „pe drum” = uniform pe toți pașii, rămâne așa; (2) refuzul peste 20 % rămâne (cu textul real e ~0,1 %).
