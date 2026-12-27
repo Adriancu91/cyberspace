@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 16:40 — S253 e oprită: examenul mic de conversație (CM-1) nu s-a construit încă.** Sumele programelor și ale
+  textelor de la S227 sunt bune, dar testele programelor nici nu pornesc: le lipsește o piesă din examenul R4
+  (`scurgeri_zero.py`), care n-a fost copiată din hub în repo. N-am ocolit nimic. Hotărăște supraveghetorul (copia piesei),
+  nu tu. S254 n-am pornit-o. Raportul: `docs/rapoarte/2026-12-27_1640_S253_cm1_construit.md`.
 - **27 dec 14:45 — S252 e gata: unealta care măsoară setul pus deoparte e scrisă și probată.** Ea spune cât de bine
   prezice un model textul nevăzut față de cel văzut și cât de des „recită” pe de rost. Ieșirea are doar numere, niciun
   rând din text. Refuză dacă un fișier e și în văzut și în deoparte. Am probat-o doar pe date inventate: niciun model

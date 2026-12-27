@@ -273,7 +273,10 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S253 — CM-1, PAȘII 0–2 pe workstation (PLAN-5-IANUARIE B4 / B6 punctul 2): construirea examenului mic de conversație din extrasele S227 — doar procesor, câteva minute
-- stare: in_lucru (executant, 27 dec 2026 16:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
+- stare: **oprit** (executant, 27 dec 2026 16:40): pasul 0 ✓ 5 / 5, pasul 1 ✓ 3 / 3, dar **pasul 0b pică**: `Ran 1 test` · `FAILED (errors=1)` — `test_cm` nu se poate importa.
+- motiv: `scurgeri_cm.py` (rândul 27–29) caută `parents[2] / "r4" / "zero"` = `plan/r4/zero/scurgeri_zero.py`, iar `scurgeri_zero.py` (`examene/r4/zero/` din hub) nu e copiat nicăieri în repo (`plan/hub_r4/` are doar `program/` și `diagnostic/`). Pașii 2 / 2b nefăcuți, nimic în `D:\kronos\examene_cm1`; programele neschimbate; placa neatinsă; LIBER 16:40.
+- raport: `docs/rapoarte/2026-12-27_1640_S253_cm1_construit.md`
+- (anterior) stare: in_lucru (executant, 27 dec 2026 16:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, fără rețea, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 16:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus); **prima** din cele două (S253, apoi S254)
 - tip: **procesor**, placa neatinsă, **fără rețea** · fereastră: oricând în Windows · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2: examene; granița 3: date din surse deja descărcate și aprobate — extrasele S227 de pe 25 dec; nimic adus de pe internet). Temei: `centru/PLAN-5-IANUARIE.md` B4 + B6 (2): CM-1 se construiește **înaintea** pachetului liniei noi, ca lista lui de scos din antrenare să fie gata.
