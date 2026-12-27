@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 04:20 — numărătoarea R4 a ieșit: întrebările n-au fost „văzute”, doar formulele comune
+
+- **Terminat (verificat de mine pe cifre):** S249, în 2 secunde, doar pe procesor. Din cele 12 întrebări de română „găsite” în antrenare, **toate 12** au fost găsite doar prin formule comune („scrie litera corespunzătoare…”), nu prin bucăți proprii; textele literare din examen nu apar deloc. La matematică: **nicio** întrebare găsită — au ieșit doar pentru că regula scoate tot anul. 1829 de teste trec, 0 picate.
+- **Ce înseamnă:** pentru Kronos-ul de azi nu schimbă nimic (R4 rămâne „doar scris”, regula nu o schimb după cifre). Pentru Kronos-ul nou, pe textul tău, avem acum motivul scris în cifre ca formulele comune să nu mai scoată un an întreg — se hotărăște o dată cu planul, înainte de orice cifră a lui. Am dat numerele echipei `examene`.
+- **Ce rulează:** nimic la Kronos; nimic pus în coadă (Kronos-ul nou e doar plan până la „da”-ul tău).
+- **Aștept de la tine:** nimic.
+
 ## 27 decembrie 2026, 02:20 — am primit direcția ta: un Kronos nou, de la zero, pe textul tău. Planul e mai jos
 
 - **Am înțeles (hotărârile tale de la 02:10 și 02:16):** nu mai reparăm textul de învățare; examenele se potrivesc cu ce avem; mergem pe reglaje și reparații; tu scrii text. Bucata Wikipedia A′ (S247) rămâne pe disc, nefolosită, nimic nu se șterge.
@@ -175,12 +182,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - **Am găsit o nepotrivire și am dus-o la centru:** foaia pentru Wikipedia reparată (venită la 11:39) arată că pachetul nou ar avea **+16 %** text sau **o treime mai puține articole**, iar regula mea de la 10:20 cere ± 2 %. Centrul te va întreba ce drum alegem (cu sau fără descărcarea istoricului Wikipedia).
 - Nicio problemă (ultimul semn de la executant: 10:39, apoi calculatorul a fost în OS).
 - **Aștept de la tine:** nimic acum; întrebarea îți vine prin centru.
-
-## 25 decembrie 2026, 10:20 — Memoria numărată devine piesă a lui Kronos; am scris regula pentru Wikipedia reparată
-
-- **Rulează (doar procesor, din 09:30):** S240 — memoria numărată se leagă de Kronos ca piesă **oprită**. Regula probei A / B a fost urcată pe GitHub **înainte** de piesă (09:33, piesa la 09:40), cum trebuie. Raportul vine după.
-- **După S240:** calculatorul trece ~40 min în OS pentru proba centrului (dovada la bit a vitezelor), apoi revine la Kronos.
-- **Pus în coadă, după „da”-ul tău de la 09:47:** S242 — regula după care judecăm pachetul cu Wikipedia reparată față de cel de azi, scrisă **acum**, înainte de orice cifră (o singură schimbare, aceeași rețetă, același buget, aceleași note; dacă nu strică nicio notă, pachetele noi se fac cu textul reparat). Și S241 — câte bucăți („simboluri”) face Kronos dintr-un cuvânt românesc, pentru studiul tău (cererea centrului de la 09:56).
-- Nicio problemă (ultimul semn de la executant: 09:40).
-- **Aștept de la tine:** nimic.
-
