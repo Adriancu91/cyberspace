@@ -1,5 +1,13 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 26 decembrie 2026, 04:20 — paza împotriva erorii de calcul a mers; examenul R4 poate continua
+
+- **Proba centrului din noaptea asta (02:53–03:55, în OS):** antrenarea A2 a trecut de locul unde cădea (pasul 90.290): paza a coborât singură „scara” de trei ori, a refăcut pasul, apoi a urcat-o la loc și a mers curat până la 97.297. Nimic scris peste modelul salvat. Costul în forma de probă: pasul cu 24 % mai lent (forma pentru noapte se măsoară separat).
+- **Pus în coadă (doar procesor, placa neatinsă):** **S248** — regula după care judecăm o noapte cu paza, scrisă de mine înainte de noapte, cum a cerut centrul (pragul de cost rămâne 2 %; o noapte în care paza lucrează prea des nu primește verdict). **S245 reluată** — echipa `examene` a reparat litera „ț” pe Windows (R4 1.11); am verificat-o (60 / 60 teste) și am pus-o în Kronos.
+- **Încă nimic nou de la executant** de la 23:30: calculatorul a fost în OS pentru probele centrului (și acum, de la 04:05, ~50 min). Nu e o problemă.
+- Paza intră în rețeta nopților doar cu „da”-ul tău, adus de centru.
+- **Aștept de la tine:** doar voia pentru `cargo.exe` de mai jos (rezumatul de la 00:20), când ești la workstation.
+
 ## 26 decembrie 2026, 00:20 — PROBLEMĂ: mulțumesc pentru Rust! Mai trebuie o singură voie pentru executant
 
 **Aștept de la tine (o dată, ~2 min, când ești la calculatorul workstation):** deschizi Claude Code în dosarul `cyberspace` (unde lucrează executantul) și îi scrii exact:

@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 22:20 — avem nota Kronos-ului de azi pe examenul mic de conversație (reperul)
+
+- **Terminat (verificat de mine pe cifre):** S256, doar pe procesor (20:31–21:53). Din cele 623 de întrebări ale examenului mic, 14 erau deja în textele văzute de Kronos și s-au scos (rămân 609); după scoatere nu mai rămâne nicio bucată „văzută”. **Nota de reper (modelul nopții 1): 1,373** (cu cât mai mică, cu atât mai bine); modelul nopții 2: 1,378, aproape la fel. Nota e valabilă (destule întrebări în fiecare parte). 1856 de teste trec, 0 picate. Placa neatinsă.
+- **Ce înseamnă:** e linia de pornire cu care se va compara Kronos-ul nou. Pragurile erau scrise dinainte și nu se mișcă după cifra asta; nu e verdict.
+- **Ce rulează:** Windows-ul e liber de la 21:59; la noapte centrul face în OS proba ZERO-ACC (~1 h). Nu atinge nimic de-al lui Kronos.
+- **Pus în coadă:** nimic. Următorul lucru de-al lui Kronos pe workstation vine când e fixat amestecul nou (~3–4 ianuarie). Până atunci scriu eu ciorna pre-înregistrării liniei noi.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 20:20 — examenul mic de conversație e construit; urmează nota Kronos-ului de azi pe el, ca reper
 
 - **Terminat (verificat de mine pe cifre):** S255 — examenul mic de conversație (CM-1) e construit pe workstation: 623 de întrebări (23 + 300 + 300), toate trei numerele în ce prezisese echipa `examene` înainte. Construit de două ori, iese identic. Lista de 644 de bucăți care trebuie ținute departe de textul de învățare e gata. 1856 de teste trec, 0 picate. Placa neatinsă.
@@ -160,11 +168,3 @@
 - Între 04:05 și ~04:50 și 05:55–06:15 calculatorul a fost în OS pentru probele centrului; s-au terminat curat, modelul salvat la pasul 88.000 e neatins.
 - Nimic nou pus în coadă. Biblioteca ne-a oferit dialoguri în engleză (Taskmaster-3); le-am lăsat deoparte, Kronos învață acum română.
 - **Aștept de la tine:** doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.
-
-## 26 decembrie 2026, 04:20 — paza împotriva erorii de calcul a mers; examenul R4 poate continua
-
-- **Proba centrului din noaptea asta (02:53–03:55, în OS):** antrenarea A2 a trecut de locul unde cădea (pasul 90.290): paza a coborât singură „scara” de trei ori, a refăcut pasul, apoi a urcat-o la loc și a mers curat până la 97.297. Nimic scris peste modelul salvat. Costul în forma de probă: pasul cu 24 % mai lent (forma pentru noapte se măsoară separat).
-- **Pus în coadă (doar procesor, placa neatinsă):** **S248** — regula după care judecăm o noapte cu paza, scrisă de mine înainte de noapte, cum a cerut centrul (pragul de cost rămâne 2 %; o noapte în care paza lucrează prea des nu primește verdict). **S245 reluată** — echipa `examene` a reparat litera „ț” pe Windows (R4 1.11); am verificat-o (60 / 60 teste) și am pus-o în Kronos.
-- **Încă nimic nou de la executant** de la 23:30: calculatorul a fost în OS pentru probele centrului (și acum, de la 04:05, ~50 min). Nu e o problemă.
-- Paza intră în rețeta nopților doar cu „da”-ul tău, adus de centru.
-- **Aștept de la tine:** doar voia pentru `cargo.exe` de mai jos (rezumatul de la 00:20), când ești la workstation.
