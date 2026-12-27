@@ -1,5 +1,17 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 26 decembrie 2026, 00:20 — PROBLEMĂ: mulțumesc pentru Rust! Mai trebuie o singură voie pentru executant
+
+**Aștept de la tine (o dată, ~2 min, când ești la calculatorul workstation):** deschizi Claude Code în dosarul `cyberspace` (unde lucrează executantul) și îi scrii exact:
+„Adaugă în setările permanente ale acestui proiect (`.claude/settings.local.json`) voie să rulez fără întrebare programul `C:\Users\Computer\.cargo\bin\cargo.exe`, cu orice argumente. Nimic altceva.”
+Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executantul face singur restul.
+
+- **Gata:** S246 — Rust e pe calculator, pus de tine la 23:29 (`rustc` / `cargo` 1.101.0, doar în contul tău). Executantul a găsit programele la 23:30.
+- **De ce mai e nevoie de tine:** în rularea automată, executantul nu are voie să pornească un program din afara dosarului proiectului fără aprobare, iar la 23:30 n-avea cine să apese „Da”. Fără voia asta nu poate construi unealta care face bucata Wikipedia (S247). S-a oprit corect, n-a ocolit nimic.
+- **Pus în coadă:** S247 (doar bucata A′, Wikipedia de azi cu unealta veche, doar procesor, ~1 h 30) pornește singură imediat după voia ta; am scris-o așa încât să-i trebuiască voie pentru un singur program (`cargo.exe`).
+- **Tot oprit, nu e treaba ta:** S245 (examenul R4) — așteaptă ca echipa `examene` să repare litera „ț” pe Windows.
+- Nicio altă problemă. Placa neatinsă; centrul spune că e liberă noaptea asta, dar Kronos nu are acum o sarcină de placă pregătită.
+
 ## 25 decembrie 2026, 18:20 — Kronos poate aduce Wikipedia nouă și examenul R4; centrul a dat „da”-ul în locul tău
 
 - **Pus în coadă, doar pe procesor (placa neatinsă), aprobat de centru pe delegarea ta de la 16:30:** (1) **S244** — executantul spune întâi dacă are pe calculator unealta care construiește pachetele (Rust); dacă da, descarcă arhiva publică Wikipedia (~1 GB, încet, o singură legătură) și verifică suma; dacă nu, se oprește și nu instalează nimic. (2) **S245** — examenul R4 (subiectele oficiale de pe subiecte.edu.ro): aducere, comparare cu ce a adus laboratorul, construire și căutarea scurgerilor în datele de învățare. Notarea R4 vine după ce verific eu.
