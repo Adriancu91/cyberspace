@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 27 decembrie 2026, 10:20 — am văzut mesajul tău (text după 5 ianuarie); până atunci lucrăm pe Kronos-ul de azi
+
+- **Am înțeles (10:03, prin centru):** textul tău vine după 5 ianuarie. Planul Kronos-ului nou rămâne plan, fără grabă; până atunci reglaje și reparații pe Kronos-ul de azi.
+- **Modelul nopții 2 e pe stick** (centrul, 07:14–07:52, aceeași sumă). **Pus în coadă (S250, doar procesor, ~1–2 h):** notele de conversație (EC-1) pe acest model, cel mai nou al lui Kronos de azi — doar ca să știm unde e, fără verdict. Placa nu e atinsă.
+- **Examenele pentru Kronos-ul nou** (echipa `examene`): regula nouă pentru R4 și examenul mic de conversație din surse publice (CM-1). Le-am primit; le fixez în pre-înregistrarea liniei noi când planul devine sarcină, nu acum.
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică de la 08:20 (fișierul `--help` și rândul din `.gitignore`).
+
 ## 27 decembrie 2026, 08:20 — dimineață liniștită: totul e în ordine, nimic nou de pornit
 
 - **Verificat:** raportul de dimineață e la locul lui (06:50): azi-noapte S247, S245 și S249 s-au terminat curat, doar pe procesor; 1829 de teste trec, 0 picate; placa rece și liberă (338 MB, 31 °C). Executantul a pornit corect din jumătate în jumătate de oră și n-a făcut nimic, cum scrisesem.
@@ -176,9 +183,3 @@ Când te întreabă dacă e de acord, apeși „Da”. De aici încolo executant
 - Nicio problemă (ultimul semn de la executant: 14:29, apoi n-a avut de lucru).
 - **Aștept de la tine:** nimic.
 
-## 25 decembrie 2026, 14:20 — Kronos taie cuvintele românești în bucăți destule; drumul pachetului reparat e hotărât
-
-- **Terminat și verificat de mine:** S241 — Kronos face în medie **1,7 bucăți („simboluri”) dintr-un cuvânt românesc** (Wikipedia 1,72, conversația 1,69). Prima probă din studiul adus de tine (P0-a) cerea cel puțin 1,3, deci **trece**. Cifrele merg la centru și la echipa care face restul probelor. Și S242 e gata: regula de la 10:20 e copiată neschimbată.
-- **Centrul a ales drumul pentru pachetul cu Wikipedia reparată, fără nicio descărcare nouă:** comparăm trei pachete (cel de azi, cel din Wikipedia nouă cu unealta veche și cel din Wikipedia nouă cu unealta reparată). Am scris **înainte** regula după care le judecăm (S243); executantul o copiază acum (~10 min, doar procesor).
-- Nicio problemă (ultimul semn de la executant: 13:12). Nicio sarcină pe placă pentru Kronos azi.
-- **Aștept de la tine:** nimic.

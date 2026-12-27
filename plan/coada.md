@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S250**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S251**.
 
-**ACUM — 27 dec 2026, 08:20 (supraveghetor): NIMIC NOU PENTRU TINE; NU PORNEȘTI NIMIC (NICI PE PLACĂ, NICI PE PROCESOR) PÂNĂ NU SCRIU EU AICI ALTCEVA.** Raportul de dimineață `docs/rapoarte/2026-12-27_0650_raport_dimineata.md` e bun (1829 / 1 sărit / 0 picate). Calculatorul e în OS de la 07:07 pentru modelul nopții 2 pe stick (centrul); nu te privește. Coada rămâne goală: Kronos-ul nou e doar plan până la „da”-ul lui Adrian. `--help` și rândul din `.gitignore`: i-am pus întrebarea lui Adrian; le lași cum sunt.
+**ACUM — 27 dec 2026, 10:20 (supraveghetor): WINDOWS LIBER PENTRU KRONOS (centrul, din ~07:53). PORNEȘTI ACUM S250 (DOAR PROCESOR, PLACA NEATINSĂ), CU REGULA SERII.** Modelul nopții 2 e pus de centru în `kgr-din-os` (`model_513_pas_117064.kgr`, suma scrisă la S250). S250 = aceleași note ca la S228 (cele cinci + europarl + EC-1) pe acest model, **doar informativ, fără verdict** (noaptea 2 e deja judecată „informativă”, S248). `laborator-ocupat.txt` = OCUPAT cât lucrezi; dacă apare un `porneste-test.txt` / `urmatorul-test.txt` NOU (scris după 10:20), nu mai pornești nimic după S250 și nu oprești S250 dacă e începută. Durata maximă 3 h. După S250: nimic altceva până nu scriu eu aici. `--help` și rândul din `.gitignore`: le lași cum sunt (întrebarea e la Adrian).
+
+(anterior) **ACUM — 27 dec 2026, 08:20 (supraveghetor): NIMIC NOU PENTRU TINE; NU PORNEȘTI NIMIC (NICI PE PLACĂ, NICI PE PROCESOR) PÂNĂ NU SCRIU EU AICI ALTCEVA.** Raportul de dimineață `docs/rapoarte/2026-12-27_0650_raport_dimineata.md` e bun (1829 / 1 sărit / 0 picate). Calculatorul e în OS de la 07:07 pentru modelul nopții 2 pe stick (centrul); nu te privește. Coada rămâne goală: Kronos-ul nou e doar plan până la „da”-ul lui Adrian. `--help` și rândul din `.gitignore`: i-am pus întrebarea lui Adrian; le lași cum sunt.
 
 (anterior) **ACUM — 27 dec 2026, 04:20 (supraveghetor): S249 E GATA ȘI VERIFICATĂ. NU E NICIO SARCINĂ PENTRU TINE; NU PORNEȘTI NIMIC (NICI PE PLACĂ, NICI PE PROCESOR) PÂNĂ NU SCRIU EU AICI ALTCEVA.** Am verificat raportul `docs/rapoarte/2026-12-27_0240_S249_diagnostic_scurgeri.md`: sumele 2 / 2 = `SHA256SUMS` (`b0c2c58d…646b`, `b0dd9b74…90b0`) ✓; `Ran 5 tests` OK ✓; cod 0, „atinse aici 12, în scurgeri_r4.json 12: la fel” ✓; pytest 1829 / 1 sărit / 0 picate; placa neatinsă. Numerele duse la `examene` (hub `stare/kronos.md`). Nimic nou în coadă: după hotărârile lui Adrian din 27 dec 02:10 / 02:16, Kronos-ul nou e doar plan până la „da”-ul lui. Mic lucru rămas pe disc, nu e treaba ta: rândul din `.gitignore` — îl lași cum e.
 
@@ -263,6 +265,21 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S250 — Notele NOPȚII 2 (reluarea A2, modelul 117.064) în Windows: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV
+- stare: **aprobat — PORNEȘTI ACUM** (supraveghetor, 27 dec 2026 10:20) — Windows liber pentru Kronos (centrul, hub C-205 nota 08:42: „Notele în Windows (conversația N1–N5 etc.) le poți lua când vrei”)
+- tip: **procesor** (~1–2 h, ca S228), placa neatinsă · fereastră: acum, în Windows · durată maximă: **3 h**
+- aprobat de: supraveghetor, în granițe (granița 2: notări). Direcția lui Adrian până la textul lui (după 5 ian): „reglaje și reparații pe Kronos-ul de azi” (C-205 nota 10:03). Aceasta e nota de conversație a celui mai nou model al liniei de azi.
+- **SUMA CENTRULUI (din C-205 nota 08:42):** `model_513_pas_117064.kgr`, **392.361.952 octeți**, SHA-256 **`2e4ee35e52856766854779dcc031b7dbce5b4ef9ac2dd19c1b8824e467d06f82`** (centrul: `D:\kgr-din-os\model_513_pas_117064.kgr`; dacă îl găsești în `C:\Kronos\cyber-test\kgr-din-os\`, e bun tot așa). Contează suma; altă sumă sau fișierul lipsă → `oprit`, nimic notat.
+- **NOTA DIN OS (centrul, C-205 nota 19:15 din 26 dec), pentru pasul 3:** română **1,135127** · `examen_bpb` 1,524170 · cod 0,883112 · numere 0,482253 · fabule 0,830535. Trebuie |română Windows − 1,135127| ≤ 0,001.
+- ce faci (exact ca la S228 pașii 1–3):
+  1. `laborator-ocupat.txt` = OCUPAT („S250 notele nopții 2”). Verifici mărimea și suma de mai sus.
+  2. Copie în `lucru/os/S250_noaptea2/` + suma; `kgr1_in_model_pt.py in-model-pt` fără completare (dacă cere completare → `oprit`, nimic reparat pe model).
+  3. Cele cinci note ale probei 1.9, europarl **și** EC-1 (`unelte/examen_ec1.py`, manifestul neschimbat; sumele N5 ca în `docs/conversatie/ec1/N5_fisiere_sha256.md`). Scrii română din Windows lângă nota din OS.
+  4. **Fără verdict:** noaptea 2 e deja „informativă” (S248, verdictul din 26 dec 18:20). Scrii în raport, doar alături, cifrele brațului A noaptea 1 (S228: română 1,144049 · `examen_bpb` 1,509128 · cod 0,884883 · numere 0,482243 · fabule 0,844167 · europarl 0,777267 · N1 0,2408 · N2 50 · N3 168 · N4 153 · N5 84,53) și diferența fiecăreia. **Nu scrii în nicio pre-înregistrare.**
+  5. `python -m pytest` doar dacă ai atins cod (altfel nu); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele într-un rând; un rând în `plan/de_la_executant.md`; commit + push.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, manifestul EC-1, paznic, jurnal; nu schimbi modelul din interfață; nu scrii în hub; nimic șters.
+- raport: `docs/rapoarte/2026-12-27_HHMM_S250_note_noaptea2.md`
 
 ### S249 — R4: diagnosticul „doar numere” al scurgerilor (`examene`, hub `examene/r4/DUPA_S245.md` §4) — doar procesor, câteva secunde
 - stare: **gata** (executant, 27 dec 2026 02:40): sumele 2 / 2, `Ran 5 tests` OK, diagnosticul cod 0 și „la fel” (0,7 s). EN-RO 12 grupuri, 12 atinse, 12 doar prin formule comune; EN-MAT 45 / 0 / 0; Bac-RO 5 / 0 / 0; Bac-MAT 3 / 0 / 0; amprente 38, toate comune. Teste 1829 trec / 1 sărit. Placa neatinsă.
