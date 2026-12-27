@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 17:11 — S254 e gata: unealta „biții pe item” e scrisă și probată.** Pentru fiecare întrebare din examenele
+  R4 și CM-1 scrie doar trei lucruri: numele întrebării, câți biți a „plătit” modelul pe răspuns și câți octeți are
+  răspunsul. Fără ea, cele două examene nu pot fi notate pe 5 ianuarie. Am probat-o doar pe întrebări inventate și pe un
+  model mic făcut în test; niciun model adevărat n-a fost notat. Testele: 1856 trec, 1 sărit, 0 picate. Nu ai nimic de
+  hotărât aici. Raportul: `docs/rapoarte/2026-12-27_1711_S254_biti_pe_item.md`.
 - **27 dec 16:40 — S253 e oprită: examenul mic de conversație (CM-1) nu s-a construit încă.** Sumele programelor și ale
   textelor de la S227 sunt bune, dar testele programelor nici nu pornesc: le lipsește o piesă din examenul R4
   (`scurgeri_zero.py`), care n-a fost copiată din hub în repo. N-am ocolit nimic. Hotărăște supraveghetorul (copia piesei),
