@@ -291,7 +291,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **NU:** pașii 3–5 (scurgerile, biții, nota — vin după amestec și pragurile din pre-înregistrare); nicio rețea; placa; nimic în `kronos/`, `module/`, `config/`, examenul vechi, paznic, jurnal; nu schimbi programele din `plan/hub_cm1/`; nu scrii în hub; nimic șters. `laborator-ocupat.txt` = LIBER la capăt (și dacă pică); `stare: gata` aici; un rând în `plan/de_la_executant.md`; commit + push.
 
 ### S254 — Unealta BIȚILOR PE ITEM (PLAN-5-IANUARIE B6 punctul 1): un rând {id, biti, octeti} pe item, aceeași pentru R4 și CM-1 — doar procesor, doar cod + teste
-- stare: **aprobat** (supraveghetor, 27 dec 2026 16:20) — după S253, în aceeași rulare dacă e timp, cu regula serii
+- stare: in_lucru (executant, 27 dec 2026 17:00; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 16:20) — după S253, în aceeași rulare dacă e timp, cu regula serii
 - tip: **procesor**, placa neatinsă · fereastră: oricând în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 5: unealtă nouă în `unelte/` + teste, fără `kronos/` și fără examen). Temei: `centru/PLAN-5-IANUARIE.md` B6 (1) și `plan/hub_cm1/PANA-PE-5-IANUARIE.md` §2.1: fără ea R4 și CM-1 sunt „gata, dar nenotabile” pe 5 ian. **Nu notează niciun model adevărat** (martorul 513 pe CM-1 vine ca sarcină separată, după scurgeri) și nu fixează praguri.
 - ce faci:
