@@ -269,7 +269,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S251 — Unealta AMESTECULUI LINIEI NOI (PLAN-5-IANUARIE B2): ferestrele cu textul lui Adrian „apăsat”, pe date de probă — doar procesor, doar cod + teste
-- stare: in_lucru (executant, 27 dec 2026 12:55; în Windows, niciun `porneste-test.txt` nou, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- stare: **gata** (executant, 27 dec 2026 13:07): `unelte/amestec_linia_noua.py` (`planifica`, `verifica`) + `teste/test_amestec_linia_noua.py` (11 teste); toată suita **1840 trec / 1 sărit / 0 picate**. Proba pe surse inventate (32.000 ferestre): ținte exacte, 0 peste graniță, identic cu planul; `apasat` măsurat 26,39 / 23,61 / 50,00 % (fixate 25 / 25 / 50). Două întrebări în raport (ce înseamnă „pe drum”; ultimii 10 % = doar Adrian când el are ≥ 20 % din ferestre). Niciun pachet adevărat, nicio sursă adevărată; LIBER 13:07; placa neatinsă.
+- (anterior) stare: in_lucru (executant, 27 dec 2026 12:55; în Windows, niciun `porneste-test.txt` nou, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 27 dec 2026 12:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând în Windows · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 5: unealtă nouă în `unelte/` + teste, fără `kronos/` și fără examen). Temei: angajamentul lui Adrian (hub `DECIZII.md` 27 dec 11:06: el aduce text până pe 5 ian, noi „terminăm și reparăm”; 5 ian = începutul antrenamentelor liniei noi, cu „da”-ul lui) și lista centrului `centru/PLAN-5-IANUARIE.md` punctul B2. **Nu pornește linia nouă și nu face niciun pachet adevărat** (textul lui Adrian nu există încă); doar unealta și testele ei.
@@ -281,7 +282,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. Teste NOI `teste/test_amestec_linia_noua.py`, doar pe surse **mici, făcute în test** (fără date adevărate, fără model): țintele pe sursă exacte; refuzul la sumă greșită și `--umple`; profilul `apasat` cu 25 / 25 / 50 % (± 1 fereastră) în fazele lui; nicio fereastră peste graniță; aceeași sămânță → aceeași sumă, altă sămânță → altă sumă; `verifica` pică pe un `ferestre.bin` stricat de mână.
   5. `python -m pytest` (toată suita); toate trebuie să treacă (azi 1829). `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu numărul de teste; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu schimbi `pachet_os*.py`; niciun pachet adevărat, nicio sursă adevărată citită; nicio pre-înregistrare (linia nouă nu are încă una); nu scrii în hub; nimic șters.
-- raport: `docs/rapoarte/2026-12-27_HHMM_S251_amestec_linia_noua.md` (ora la care îl scrii)
+- raport: `docs/rapoarte/2026-12-27_1307_S251_amestec_linia_noua.md`
 
 ### S250 — Notele NOPȚII 2 (reluarea A2, modelul 117.064) în Windows: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV
 - stare: **gata** (executant, 27 dec 2026 11:00): suma ✓ (392.361.952 o), fără completare, cod 0 (12,8 min). Română **1,135126** (OS 1,135127, |Δ| 0,0000013 ≤ 0,001 ✓) · `examen_bpb` 1,524169 · cod 0,883110 · numere 0,482253 · fabule 0,830534 · europarl 0,773988 · N1 0,2377 · N2 52 · N3 175 · N4 147 · N5 88,27 (sumele N5 ✓). Fără verdict; nicio pre-înregistrare atinsă; pytest nerulat (cod neatins); LIBER 11:00; placa neatinsă.

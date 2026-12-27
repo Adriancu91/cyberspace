@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **27 dec 13:07 — S251 e gata: unealta care face amestecul liniei noi e scrisă și probată.** Ea pune textul tău „apăsat”
+  (un sfert la început, un sfert pe drum, jumătate la sfârșit) și celelalte surse împrăștiate uniform. Refuză să umple sau
+  să taie pe tăcute. Am probat-o doar pe date inventate: n-am făcut niciun pachet adevărat și placa n-a fost folosită.
+  Testele trec (1840). Tu nu ai nimic de hotărât acum; supraveghetorul are două întrebări mici în raport.
+  Raportul: `docs/rapoarte/2026-12-27_1307_S251_amestec_linia_noua.md`.
 - **27 dec 11:00 — S250 e gata: am notat în Windows modelul nopții 2.** Nota la română e aceeași ca în OS (1,135126 față
   de 1,135127), deci nota din OS e confirmată. E puțin mai bună decât la brațul A din noaptea 1 (1,144). La conversație,
   unele note urcă și altele coboară puțin. E doar informativ, fără verdict. Placa n-a fost folosită. Tu nu ai nimic de
