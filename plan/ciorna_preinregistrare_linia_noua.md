@@ -4,7 +4,7 @@
 (pe linia nouă nu s-a antrenat nimic). **NU e în vigoare.** Devine pre-înregistrare doar după „da”-ul lui Adrian la pornire
 (~3 ian, prin centru); atunci executantul o copiază neschimbată în `docs/preinregistrari/2027-01-0X_linia_noua.md`, cu
 alegerile lui Adrian trecute la §6. Până atunci o pot îndrepta doar ca să adaug ce lipsește (§8) — nu după vreo cifră.
-Commitul ei în `plan/` e dovada orei.*
+Commitul ei în `plan/` e dovada orei. Adaosuri: §9 (RoGPT2) și §10 (alegerile pe scurt), 28 dec 15:20.*
 
 ## 1. Întrebarea
 **Un Kronos de 16 × 768 antrenat de la zero doar pe text scris de oameni, cu textul lui Adrian „apăsat”, vorbește mai bine
@@ -88,3 +88,56 @@ cifră; nicio comparație cu modele străine în verdict (RoGPT2-base etc. = mă
   `itemi_r4.jsonl` = `9fb6a1105fe6b7179ccb67ac1d7d4c6d4294acdbc9a9df644818ea909b4666f5` (65 de grupuri). Executantul le
   verifică pe workstation înainte de pornire; dacă diferă, se oprește. Rămâne: sămânța rețetei;
 - predicția Kronos (o scriu înainte de pornire, cu procente).
+
+## 9. Adaos 28 dec 2026, 15:20 — măsurătoarea față de RoGPT2-base (separată de verdict)
+*Scris de supraveghetor după „Da … 3” al lui Adrian (`DECIZII.md` 28 dec 14:57; C-205, nota centrului 14:58), **înaintea
+oricărei cifre**: niciun model n-a fost rulat pe niciun text de probă; RoGPT2 nu e descărcat. Nu schimbă nimic din §1–§8.*
+
+1. **Întrebarea:** pe același text românesc, nevăzut de niciunul, Kronos-ul nou prezice textul mai bine, la fel sau mai
+   prost decât `readerbench/RoGPT2-base` (~124 mil. de greutăți, aceeași clasă de mărime)? RoGPT2 e **doar măsurat**: nu e
+   profesor, nu e evaluator, nu dă text, nu intră în §4. Cifra publicată (perplexitate 52,34 pe wiki-ro) nu se compară cu
+   nimic de-al nostru (alt text, alt tokenizer) — se scrie doar ca informație.
+2. **Măsura:** **biți pe octet** (bpO) = suma −log₂ p a simbolurilor notate ÷ numărul de octeți UTF-8 ai textului, cu
+   **același numitor pentru ambele modele** (același text normalizat, aceiași octeți; fiecare octet numărat o dată). Nu biți pe
+   simbol: tokenizerele diferă. Fiecare simbol al fiecărui model notat exact o dată; fiecare document începe cu separatorul
+   propriu al modelului (`<|endoftext|>` la RoGPT2, separatorul de document la noi), ca nimeni să nu primească context din
+   documentul vecin.
+3. **Fereastra:** documentele tăiate în bucăți consecutive, fără suprapunere, de W simboluri ale modelului respectiv.
+   **Principal: W = 512 la amândouă** (aceeași lungime de context ca la noi). **Informativ:** RoGPT2 și la W = 1.024 (fereastra
+   lui), fără verdict.
+4. **Textul de probă** (propunerea concretă o face echipa `examene`; o fixează centrul cu Kronos **înainte de orice cifră**):
+   (a) scris de oameni, licență citită de bibliotecă; (b) **publicat după 1 ianuarie 2023** (RoGPT2 a văzut texte până în
+   ~2021: OSCAR, Wikipedia RO, cărți, știri; marja de un an), cu data dovedită din sursă (data paginii / a creării articolului
+   / a actului); (c) **scos din amestecul nostru înainte de fixarea lui** (trecut în lista de scos, ca lista CM-1) și verificat
+   cu aceeași unealtă de scurgeri ca la CM-1 pe amestecul final: documentele cu potriviri se scot, lista se fixează cu sumă;
+   (d) cel puțin **200 de documente și 500.000 de octeți** după scoateri, altfel măsurătoarea „doar se scrie”, fără verdict;
+   (e) fișierul final cu SHA-256 scris în hub înainte de prima rulare a oricărui model pe el.
+5. **Normalizarea** (aceeași pentru amândouă, înainte de numărarea octeților): Unicode NFC, **ș / ț cu virgulă** (U+0219 /
+   U+021B, și majusculele) — principal. **Informativ:** aceeași măsurătoare pe varianta cu sedilă (ş / ţ), ca să se vadă dacă
+   unul dintre modele depinde de forma literei. Nimic altceva nu se schimbă în text.
+6. **Pragurile (scrise acum, fără cifre):** Δ = bpO(Kronos) − bpO(RoGPT2) la W = 512, pe varianta cu virgulă. Zgomotul:
+   reeșantionare pe documente (1.000 de reeșantionări, sămânța 20261228), intervalul 95 % al lui Δ.
+   - **PESTE** (Kronos mai bun): capătul de sus al intervalului < 0 **și** |Δ| ≥ 1 % din bpO(RoGPT2);
+   - **SUB** (Kronos mai slab): capătul de jos > 0 **și** |Δ| ≥ 1 % din bpO(RoGPT2);
+   - **LA FEL:** orice altceva.
+   Se scrie și Δ în procente; nu se schimbă pragul după nicio cifră.
+7. **Când:** o dată pe modelul de la capătul bugetului (același ca la §4) = rezultatul măsurătorii. După prima noapte:
+   aceeași măsurătoare, **doar informativă**. Înaintea primei rulări, Kronos scrie predicția (cu procente) în hub.
+8. **Unde și cu ce:** pe workstation, în Windows, **doar pe procesor** (124 mil. de greutăți încap; placa rămâne a nopților),
+   fără rețea după descărcare. Unealta de biți pe octet pentru un model străin o face `examene`, probată întâi pe un
+   model-jucărie; executantul o copiază cu sume, ca la S253. **Descărcarea** greutăților RoGPT2 (sub 1 GB) doar după ce
+   biblioteca a citit licența lor și a scris „merge”; se notează SHA-256 al fiecărui fișier. Dacă unealta cere un pachet Python
+   care nu e deja pe workstation, asta e instalare → întrebare la Adrian înainte (`plan/REGULI_CASCADA.md`).
+9. **Valabil:** toate pierderile finite la amândouă; numitorul (octeții) identic la amândouă, scris în raport; sumele textului,
+   ale greutăților RoGPT2 și ale modelului Kronos în raport.
+
+## 10. Cele patru alegeri de la pornire, pe scurt pentru Adrian (B5, 28 dec 15:20)
+*Aceleași ca §6 a–d, în cuvinte simple; recomandarea mea la fiecare. Le hotărăști pe ~3 ianuarie.*
+1. **Cum „taie” Kronos textul în bucăți (tokenizerul):** păstrăm felul de azi (16.384 de bucăți, 512 la o privire).
+   **Recomand: da.** Unul nou ar cere încă o săptămână de muncă și o probă; nu încape până pe 5 ianuarie.
+2. **Mărimea: 16 straturi din prima noapte** (~126 mil. de greutăți, cât RoGPT2-base). **Recomand: da.**
+   Placa a trecut toate cele patru probe la mărimea asta (A1–A4).
+3. **Economiile și paza din primul pas** (pornirea mai rapidă, lucrul pe bucăți, paza care oprește „căderile” de tip NaN).
+   **Recomand: da.** Fără ele, o noapte poate cădea ca A2 pe 24 decembrie.
+4. **Numerele făcute de programul nostru** (exerciții de socotit generate automat, nu scrise de oameni și nici de alt AI):
+   intră sau nu în învățare. **Recomand: nu, la prima linie** — ca să știm sigur că orice creștere vine din text scris de oameni.

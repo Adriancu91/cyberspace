@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 15:20 — „da 3”-ul tău: regula comparației cu RoGPT2 e scrisă, înaintea oricărei cifre
+
+- **Ce am făcut:** după „da”-ul tău de la 14:57, am scris în ciorna Kronos-ului nou (§9) cum îl comparăm cu RoGPT2-base (un model românesc public de aceeași mărime): același text românesc, publicat după 2023 (deci nevăzut de el) și scos din învățarea noastră; măsura „biți pe octet”, aceeași pentru amândouă; „peste / la fel / sub” cu marja zgomotului scrisă acum. RoGPT2 e doar măsurat — nu ne învață și nu ne notează. Se face după prima noapte (informativ) și pe modelul de la capăt.
+- **Tot azi (§10):** cele patru alegeri de la pornire, pe scurt, cu recomandarea mea: tokenizerul de azi — da; 16 straturi din prima — da; economiile + paza din primul pas — da; numerele făcute de program — nu, la prima linie.
+- **Ce urmează la alții:** biblioteca citește licența lui RoGPT2 (nimic nu se descarcă înainte); `examene` propune textul de probă și face unealta. Pachetul amestecului și setul deoparte au uneltele gata (S251, S252); se rulează când sunt rafturile finale și textul tău (~3–4 ian).
+- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
+
 ## 28 decembrie 2026, 14:20 — echipa `examene` a verificat ciorna Kronos-ului nou: cifrele sunt corecte; am adăugat ce lipsea
 
 - **Kronos:** nimic de făcut azi (nicio sarcină în coadă), nicio problemă nouă; workstation-ul n-are treabă de-a noastră.
@@ -160,11 +167,4 @@
 - **Atenție dată centrului (nu e treaba ta):** după regula scrisă pe 24 dec, ca reluarea să conteze ca noaptea A2, trebuie să meargă până la capătul ei normal, între 111.116 și 122.812 pași. Centrul a estimat capătul pe la ~108–110 mii; dacă se oprește mai devreme, notele ies doar „de informare”, fără verdict.
 - **Examenul R4:** echipa `examene` a hotărât: subiectele de **istorie nu intră** în R4 (examenul e doar română și matematică), iar pe TUF fuseseră oricum sărite. Versiunea 1.13 doar le numără separat; orice altă diferență tot oprește. Am verificat-o eu (70 de teste trec) și am pus-o în coadă (S245).
 - **Ordinea după noapte, doar pe procesor:** S247 (bucata Wikipedia, testul reparat), apoi S245 (examenul R4).
-- **Aștept de la tine:** nimic.
-
-## 26 decembrie 2026, 14:25 — testul Wikipedia e reparat; examenul R4 așteaptă o hotărâre a echipei `examene`; noaptea 2 pornește curând
-
-- **Oprit corect (verificat de mine):** S245 — examenul R4. Siguranța site-ului merge acum. Din 69 de fișiere, 63 sunt identice cu cele de pe TUF. Cele 6 care lipsesc sunt subiecte de **istorie**, puse greșit la matematică pe TUF; programul nou le scoate. Site-ul nu s-a schimbat. Echipa `examene` hotărăște dacă istoria intră sau nu; lucrează acum la asta.
-- **REZOLVAT:** testul care pica pe Windows la S247 (bucata Wikipedia). Vina era a testului, nu a programului. Am pus reparația în Kronos și am verificat-o eu: 237 de teste trec, 0 pică. S247 pornește singură după noaptea 2, când calculatorul revine în Windows.
-- **Noaptea 2 (centrul, în OS, de pe la ~14:40):** pornește după „da”-ul tău de la 13:46. Am scris dinainte cum o judec și dacă e pornită de la capăt (nu doar reluată), ca verdictul să nu depindă de cifrele ei.
 - **Aștept de la tine:** nimic.
