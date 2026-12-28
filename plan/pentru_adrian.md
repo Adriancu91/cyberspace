@@ -2,6 +2,12 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 20:20 — trecere scurtă: s-ar putea să avem de aproape două ori mai mult text românesc
+
+- **Ce e nou:** biblioteca a scris că, pe lângă cele ~38 mil. de cuvinte românești gata, vin la noapte hotărârile Curții UE (~25 mil.) și stenogramele Camerei Deputaților (~75 mil.); cu dezbaterile UE și DGT, ~151 mil. de cuvinte. Nimic nu e încă măsurat sau verificat.
+- **Ce înseamnă pentru Kronos (socotit de mine):** dacă trec toate verificările, textul românesc diferit crește de la ~0,26 la ~0,49 mld. de simboluri. Kronos-ul nou de 16 straturi n-ar mai fi „la limită”, iar varianta de 24 de straturi ar avea nevoie de mai puțină engleză. Nu schimb nimic până nu vin numărătorile reale; toate rafturile noi trec oricum prin filtrul față de examene.
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
+
 ## 28 decembrie 2026, 19:40 — PF-4 a trecut pe placă; am îndreptat 5 lucruri mici în ciorna Kronos-ului nou
 
 - **Pe placă (centrul, 18:23–19:10):** proba PF-4 — trecerea de la „bucăți” la „simboluri” la Kronos-ul de 16 straturi — a mers; toate cifrele prezise s-au ținut, modelul de azi (punctul 117.064) n-a fost atins. Placa e liberă de la 19:10. Verdictul îl scrie Cyber-GPU.
@@ -161,9 +167,3 @@
 
 **6. Cum scrii.** Forma dată de centru (`biblioteca/FORMAT-TEXT-ADRIAN.md` din hub) e bună și o păstrez: fișiere `.txt`, un fișier = o temă, română cu diacritice, fără semne de aranjare. **Cel mai mult ajută:** dialogurile „Întrebare: / Răspuns:” în vocea ta (din ele învață să vorbească), apoi judecata pas cu pas, apoi principiul cu exemplu, apoi povestirile. Scrie cu cuvintele tale, pe teme cât mai diferite, și pune și răspunsuri de felul „nu știu” sau „aici nu sunt sigur”: așa învață și când să se oprească. Nu lipi text scris de un AI. Textul tău nu intră niciodată pe GitHub: stă doar pe calculatoarele tale. Un prag bun ca să pornim: ~200 de pagini (~100 de fișiere); mai mult e mai bine.
 
-## 27 decembrie 2026, 00:20 — examenul R4 e adus și verificat, dar aproape tot a trebuit scos
-
-- **Terminat (verificat de mine pe cifre):** S245 — examenul R4 pe workstation (22:00–23:25, doar procesor). Fișierele aduse sunt exact cele de pe TUF (63 la fel, 0 diferite; cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el în datele de antrenare. 1829 de teste trec, 0 picate.
-- **Rezultatul important (negativ):** toate întrebările de la Evaluarea Națională 2026 (57) au trebuit scoase, pentru că anul acela apare deja în datele cu care a învățat Kronos. Rămân doar 8 întrebări de Bac. După regula scrisă dinainte (cel puțin 40), R4 **doar se scrie, nu judecă nimic**. Nu schimb regula după ce am văzut cifrele.
-- **Ce urmează:** echipa `examene` (prin centru) hotărăște ce facem cu R4; până atunci nu pun notarea în coadă. Acum calculatorul e în OS (~15 min, proba centrului la mărimea 16 × 768); nicio sarcină Kronos în coadă.
-- **Aștept de la tine:** nimic.
