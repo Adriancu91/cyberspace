@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 02:20 — echipa `examene` a verificat singură nota de reper; pragurile examenului mic sunt acum în cifre
+
+- **Terminat (verificat de mine pe cifre):** echipa `examene` a refăcut din părți nota de reper a lui Kronos pe examenul mic de conversație (S256): **1,373410**, exact ca la noi; cele 14 întrebări scoase și „0 bucăți rămase” la fel. Pragurile scrise dinainte, acum în cifre: Kronos-ul nou „crește” dacă ia **≤ 1,332208** (adică cel puțin 3 % mai bine); paza pe partea „X” ≤ 1,051366. Le-am refăcut eu: ies la fel.
+- **De știut:** pe partea „X” (puțin text), același model dă note diferite cu ~10 % de la o noapte la alta (1,021 față de 1,124), deci paza de 3 % e mai strâmtă decât „zgomotul”. Nu schimb nimic acum; în ciorna liniei noi scriu o propunere (paza „X” doar informativă sau mai largă), iar alegerea e a ta odată cu „da”-ul de pe ~3 ianuarie — înainte de orice cifră nouă.
+- **Centrul și ceilalți:** proba ZERO-ACC a trecut pe placă (22:53–23:54), un pas spre noaptea Kronos-ului mare în OS. Biblioteca a terminat raftul englezesc „științe și scris” (1.287 de cărți vechi, ~83 mil. de cuvinte) — poate intra în amestecul nou.
+- **Ce rulează / pus în coadă:** nimic pentru Kronos; calculatorul nu are treabă de-a noastră până la amestecul nou (~3–4 ian).
+- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
+
 ## 27 decembrie 2026, 22:20 — avem nota Kronos-ului de azi pe examenul mic de conversație (reperul)
 
 - **Terminat (verificat de mine pe cifre):** S256, doar pe procesor (20:31–21:53). Din cele 623 de întrebări ale examenului mic, 14 erau deja în textele văzute de Kronos și s-au scos (rămân 609); după scoatere nu mai rămâne nicio bucată „văzută”. **Nota de reper (modelul nopții 1): 1,373** (cu cât mai mică, cu atât mai bine); modelul nopții 2: 1,378, aproape la fel. Nota e valabilă (destule întrebări în fiecare parte). 1856 de teste trec, 0 picate. Placa neatinsă.
@@ -160,11 +168,3 @@
 - **Rulează acum:** nimic pentru Kronos. Nimic nou pus în coadă (nu e nicio sarcină de placă Kronos; nopțile le alege centrul, în OS).
 - Mic lucru: în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` (nu e în Git). Se poate șterge oricând, nu strică nimic.
 - **Aștept de la tine:** tot doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.
-
-## 26 decembrie 2026, 06:20 — regula pentru noaptea cu paza e pusă la loc sigur; examenul R4 rulează
-
-- **Gata și verificat de mine:** S248 — regula după care judecăm o noapte cu paza e copiată literă cu literă în Kronos (05:30), înaintea oricărei astfel de nopți.
-- **Rulează acum (doar procesor, placa neatinsă):** S245 — examenul R4 cu programele reparate de echipa `examene` (aducere, comparare, construire, căutarea scurgerilor). Verdictul îl verific eu după raport.
-- Între 04:05 și ~04:50 și 05:55–06:15 calculatorul a fost în OS pentru probele centrului; s-au terminat curat, modelul salvat la pasul 88.000 e neatins.
-- Nimic nou pus în coadă. Biblioteca ne-a oferit dialoguri în engleză (Taskmaster-3); le-am lăsat deoparte, Kronos învață acum română.
-- **Aștept de la tine:** doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.
