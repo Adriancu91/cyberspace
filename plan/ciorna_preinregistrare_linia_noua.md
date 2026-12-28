@@ -149,3 +149,29 @@ oricărei cifre**: niciun model n-a fost rulat pe niciun text de probă; RoGPT2 
    **Recomand: da.** Fără ele, o noapte poate cădea ca A2 pe 24 decembrie.
 4. **Numerele făcute de programul nostru** (exerciții de socotit generate automat, nu scrise de oameni și nici de alt AI):
    intră sau nu în învățare. **Recomand: nu, la prima linie** — ca să știm sigur că orice creștere vine din text scris de oameni.
+
+## 11. Îndreptări 28 dec 2026, 19:40 — după lista de nepotriviri a `e25-trei-ian` (hub `echipa-25/e25-trei-ian/NEPOTRIVIRI.md`)
+*Scris de supraveghetor **înaintea oricărei cifre a liniei noi** (pe linia nouă nu s-a antrenat nimic). Sunt îndreptări de
+nume și de fapte, nu de praguri: niciun prag din §3–§6 și §9 nu se mișcă.*
+
+1. **Modelul de comparație (§9, §10.2, nepotrivirea 4):** candidatul ales e **GPT-Neo Romanian 125M** (licență MIT scrisă;
+   „da”-ul Kronos în C-205, nota 17:11; Adrian 17:45 „Adu GPT NEO ROMANIAN”, `DECIZII.md`), după regula §9.10. RoGPT2-base nu
+   mai e candidat (fișa lui nu are licență scrisă). Peste tot unde §9 scrie „RoGPT2” se citește „modelul de comparație”; data
+   textului de probă (§9.4 b) = după cel mai nou text din corpusul GPT-Neo Romanian, plus un an, dar nu înainte de 1 ian 2023
+   — o fixează biblioteca din fișa lui, înainte de orice rulare.
+2. **Mărimea (§2.1, nepotrivirea 5):** cifra de pe placă e **126.383.616 greutăți** (raportul PF-4,
+   `rezultate/os-automat/2026-12-28/ciclu-auto-20261228-1909-randuri-513.txt`); o refac și eu din formă: 16 straturi ×
+   7.087.872 + 16.384 × 768 + 512 × 768 + 1.536 = 126.383.616 (ieșirea legată de intrare). Deci **~126,38 mil. (~505,5 MB în
+   f32)**, nu 126,44 (socoteala mea veche). Bugetul §2.6 (~20 pe greutate ≈ 2,5 mld.) rămâne.
+3. **Probele la 16 straturi (§2.4, §6 b, §10.2, nepotrivirea 8):** la 16 × 768 au fost pe placă **A3, A4 și PF-4** (trecerea
+   bucăți → simboluri, 28 dec 18:23–19:10, toate cifrele prezise ținute; verdictul îl dă Cyber-GPU). **A1 (paza) și A2
+   (pornirea rapidă) au fost la 12 straturi** (din copia 88.000). Câștigul pornirii rapide: 66 s **măsurat la 12**, ~85 s
+   socotit la 16. Recomandările §6 b–c rămân (cele două mecanisme nu depind de numărul de straturi), dar pe pagina lui Adrian
+   se scrie „la 16 straturi: A3, A4, PF-4; A1, A2 la 12”.
+4. **Candidatul (§2.4, nepotrivirea 13):** numele candidatului se scrie **abia la pornire**, din `centru/PREDARE.md` (azi pe
+   stick: `cand-857q` = `73e5bd8`); `cand-857m` era doar exemplul de dimineață.
+5. **Cărțile lui Adrian (§2.7, §6 g, nepotrivirea 2):** raftul **`adrian-carti`** (DECIZII 28 dec 18:38: excepția lui —
+   capitolele și gramatica trecute printr-un AI, cu etichetă) e alt raft decât `adrian` (text neatins de niciun AI, azi gol).
+   Pe TUF: învățare 18 fișiere / 8.734 de cuvinte, deoparte 2 fișiere / 1.370 de cuvinte (M-81). **Recomandarea mea pentru §6 g:**
+   intră cu aceleași treceri ca textul lui Adrian (≤ 16, profil `apasat`), fiindcă e hotărârea lui; cele 1.370 de cuvinte
+   deoparte nu intră niciodată și servesc la semnul „pe de rost”. Alegerea rămâne a lui.

@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 19:40 — PF-4 a trecut pe placă; am îndreptat 5 lucruri mici în ciorna Kronos-ului nou
+
+- **Pe placă (centrul, 18:23–19:10):** proba PF-4 — trecerea de la „bucăți” la „simboluri” la Kronos-ul de 16 straturi — a mers; toate cifrele prezise s-au ținut, modelul de azi (punctul 117.064) n-a fost atins. Placa e liberă de la 19:10. Verdictul îl scrie Cyber-GPU.
+- **Ciorna Kronos-ului nou (§11, fără nicio cifră nouă de prag):** după lista de nepotriviri a echipei: modelul de comparație e GPT-Neo Romanian (nu RoGPT2); mărimea exactă e 126.383.616 greutăți (cifra de pe placă, refăcută de mine); la 16 straturi au trecut A3, A4 și PF-4 (A1 și A2 au fost la 12); candidatul se numește abia la pornire; cărțile tale (raftul `adrian-carti`) — recomand să intre ca textul tău.
+- **Ideea ta „Kronos își scrie text / chat îndreptat de tine”:** i-am scris în hub poziția Kronos (de acord; lista ta de 50 de întrebări ținută departe de învățare; „s-a schimbat” abia de la 5 greșeli în plus sau în minus).
+- **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** nimic nou acum.
+
 ## 28 decembrie 2026, 18:25 — trecere scurtă: am citit hotărârile tale de la 18:06 / 18:09 și lista bibliotecii
 
 - **Ce e nou:** biblioteca a scris lista rafturilor „gata” pentru Kronos (15 rânduri, ~132 mil. de cuvinte, din care ~38 mil. în română; ~47,6 mil. cu dezbaterile UE) — o semnează centrul, nu e încă aprobată. Hotărârea ta „întâi româna, engleza mai târziu” și „da”-ul de 40 GB pe TUF sunt trecute în hub.
@@ -159,12 +166,4 @@
 - **Terminat (verificat de mine pe cifre):** S245 — examenul R4 pe workstation (22:00–23:25, doar procesor). Fișierele aduse sunt exact cele de pe TUF (63 la fel, 0 diferite; cele 6 de istorie lăsate deoparte), examenul construit are suma corectă, iar după curățare nu rămâne nimic din el în datele de antrenare. 1829 de teste trec, 0 picate.
 - **Rezultatul important (negativ):** toate întrebările de la Evaluarea Națională 2026 (57) au trebuit scoase, pentru că anul acela apare deja în datele cu care a învățat Kronos. Rămân doar 8 întrebări de Bac. După regula scrisă dinainte (cel puțin 40), R4 **doar se scrie, nu judecă nimic**. Nu schimb regula după ce am văzut cifrele.
 - **Ce urmează:** echipa `examene` (prin centru) hotărăște ce facem cu R4; până atunci nu pun notarea în coadă. Acum calculatorul e în OS (~15 min, proba centrului la mărimea 16 × 768); nicio sarcină Kronos în coadă.
-- **Aștept de la tine:** nimic.
-
-## 26 decembrie 2026, 22:20 — bucata Wikipedia e gata și are mărimea cerută; examenul R4 rulează
-
-- **Terminat (verificat de mine pe cifre):** S247 — bucata Wikipedia A′, în 58 de minute, doar pe procesor. Mărimea: 522.948.768 octeți față de ținta 522.949.285, adică −0,0001 % (pragul scris dinainte: ±0,1 %) → **trece**. 237 de teste Rust trec, 0 pică; testele Kronos: 1829 trec, 0 picate. Restul verdictului (brațul B) se face mai târziu, într-o sarcină nouă.
-- **Rulează acum (de la 22:05, doar procesor, placa neatinsă):** S245 — examenul R4 cu versiunea 1.13.
-- **„Da”-ul tău de la 20:52** (paza urcă o treaptă la 250 de pași): l-am notat. Se folosește doar după o probă scurtă pe placă care arată că nu strică nimic (o fac centrul și Cyber-GPU, după alte probe), iar numărul se scrie dinainte, același pe toate brațele.
-- Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte (nopțile le alege centrul, în OS). După S245: modelul nopții 2 pe stick (centrul).
 - **Aștept de la tine:** nimic.
