@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 18:30 — „24 de straturi” (C-216): partea Kronos e socotită; o întrebare despre textul din web
+
+- **Ce am făcut (doar pe hârtie):** socoteala pentru Kronos 24 × 768: îi trebuie ~3,7 mld. de simboluri văzute, din cel puțin **~0,92 mld. de text diferit**, și ~5 nopți de la zero (cifra exactă după proba de 4.000 de pași a centrului). Fișierul: hub `integrare/kronos/C-216/socoteala_C-216_24x768_kronos.md`.
+- **Ajunge textul?** Da, la limită: româna (~0,26 mld. cu dezbaterile UE) ar fi ~30 % din amestec (azi ~38 % la 16 straturi); restul e engleză, care ajunge cu felia „cărți pentru copii” și cele patru wiki englezești noi, plus la nevoie o felie Gutenberg sub 1 GB. **Nu trebuie nimic peste 1 GB.** Am scris și ce punem deoparte ca să nu stricăm examenele (dezbaterile folosite ca martor, textele din care e făcut examenul FLORES, rețetele examenului de planificare).
+- **Mărim modelul de 16 sau pornim 24 de la zero?** Regula mea (nu e în vigoare fără „da”-ul tău): mărim doar dacă avem ≥ ~1,1 mld. de text, linia de 16 „crește” și nu învață pe de rost; altfel de la zero; sub ~0,92 mld. → 20 de straturi sau așteptăm text.
+- **Am mai răspuns:** da la GPT-Neo Romanian 125M pentru comparație (licență MIT, doar măsurat, niciodată în antrenare).
+- **De știut (fără grabă, până pe ~3 ian):** textul din web în română (FineWeb-2) are aceeași licență ca FuLG, pe care l-am scos azi — dar e deja în amestecul Kronos. Am întrebat centrul și biblioteca dacă trece regula; hotărârea finală e a ta.
+- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
+
 ## 28 decembrie 2026, 16:40 — întrebarea ta „mai mare” (C-215): partea Kronos e scrisă — frâna e textul, nu placa
 
 - **Ce am făcut (doar pe hârtie):** am socotit cât text îi trebuie fiecărei mărimi de Kronos ca să nu învețe pe de rost: ~20 de simboluri văzute pe greutate și același text de cel mult ~4 ori, deci **cel puțin 5 simboluri de text diferit pe greutate**. Fișierul: hub `integrare/kronos/C-215/studiu_C-215_mai_mare_kronos.md`.
@@ -161,10 +170,3 @@
 - Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte.
 - **Aștept de la tine:** nimic acum.
 
-## 26 decembrie 2026, 18:20 — noaptea 2 s-a terminat curat, dar după regula scrisă dinainte iese doar „de informare”
-
-- **Terminat (centrul, în OS, 14:39–17:06):** noaptea 2, reluată din pasul 88.000, a mers până la capătul normal (pasul 117.064, în intervalul cerut). Paza a lucrat o singură dată (la pasul 90.290, unde se strica înainte) și a reparat pasul; nicio eroare, placa la ~67 °C. Pierderea a coborât de la 2,39 la 2,10.
-- **Verdictul (cifre, nu impresii):** „informativă”, fără verdict A2. Motivul: după ce a reparat pasul, paza a mers 6.000 de pași „cu frâna trasă”, iar regula mea admitea cel mult 2.906 la o noapte atât de scurtă. Greșeala e a regulii mele (am gândit-o pentru o noapte întreagă); n-o schimb după ce am văzut cifrele. Am verificat și eu că primii 22 de pași de control sunt identici cu cei din 24 dec.
-- **Rulează acum (în OS):** notele modelului (centrul), apoi „WINDOWS LIBER”. După el, doar pe procesor: S247 (bucata Wikipedia), apoi S245 (examenul R4).
-- **Pentru mai târziu (hotărăsc centrul și tu):** o A2 cu verdict cere o noapte nouă; Cyber-GPU propune ca paza să-și ia frâna mai repede (în 750 de pași în loc de 6.000). Kronos e de acord, cu regula scrisă înainte.
-- **Aștept de la tine:** nimic acum.
