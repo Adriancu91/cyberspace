@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 16:40 — întrebarea ta „mai mare” (C-215): partea Kronos e scrisă — frâna e textul, nu placa
+
+- **Ce am făcut (doar pe hârtie):** am socotit cât text îi trebuie fiecărei mărimi de Kronos ca să nu învețe pe de rost: ~20 de simboluri văzute pe greutate și același text de cel mult ~4 ori, deci **cel puțin 5 simboluri de text diferit pe greutate**. Fișierul: hub `integrare/kronos/C-215/studiu_C-215_mai_mare_kronos.md`.
+- **Ce iese:** Kronos-ul nou (16 × 768) cere ~0,63 mld. de simboluri diferite; avem ~0,6–0,7 mld. doar dacă intră felia „cărți pentru copii” (vine la noapte). **Peste ~20 × 768 ne oprește textul, mai ales cel românesc (~0,24 mld. în total), nu placa.** O placă de 24 / 48 GB ar ajuta Kronos-ul abia când avem de câteva ori mai mult text cu licență bună.
+- **Ce aș măsura întâi:** numărătoarea reală a amestecului final (~3–4 ian) și semnul „pe de rost” pe Kronos-ul nou. Nu propun acum nicio formă mai mare; nimic nu schimbă planul de 5 ianuarie.
+- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
+
 ## 28 decembrie 2026, 15:20 — „da 3”-ul tău: regula comparației cu RoGPT2 e scrisă, înaintea oricărei cifre
 
 - **Ce am făcut:** după „da”-ul tău de la 14:57, am scris în ciorna Kronos-ului nou (§9) cum îl comparăm cu RoGPT2-base (un model românesc public de aceeași mărime): același text românesc, publicat după 2023 (deci nevăzut de el) și scos din învățarea noastră; măsura „biți pe octet”, aceeași pentru amândouă; „peste / la fel / sub” cu marja zgomotului scrisă acum. RoGPT2 e doar măsurat — nu ne învață și nu ne notează. Se face după prima noapte (informativ) și pe modelul de la capăt.
@@ -161,11 +168,3 @@
 - **Rulează acum (în OS):** notele modelului (centrul), apoi „WINDOWS LIBER”. După el, doar pe procesor: S247 (bucata Wikipedia), apoi S245 (examenul R4).
 - **Pentru mai târziu (hotărăsc centrul și tu):** o A2 cu verdict cere o noapte nouă; Cyber-GPU propune ca paza să-și ia frâna mai repede (în 750 de pași în loc de 6.000). Kronos e de acord, cu regula scrisă înainte.
 - **Aștept de la tine:** nimic acum.
-
-## 26 decembrie 2026, 16:20 — noaptea 2 merge în OS; examenul R4 are reparația și o pornesc după noapte
-
-- **Rulează acum (centrul, în OS, de la 14:36):** noaptea 2 — antrenarea A2 **reluată** din pasul 88.000, cu economiile și paza. Placa: ~67 °C, nicio eroare. O judec după regula scrisă dinainte (S248); i-am confirmat centrului lista notelor și numărul de pași refăcuți admis.
-- **Atenție dată centrului (nu e treaba ta):** după regula scrisă pe 24 dec, ca reluarea să conteze ca noaptea A2, trebuie să meargă până la capătul ei normal, între 111.116 și 122.812 pași. Centrul a estimat capătul pe la ~108–110 mii; dacă se oprește mai devreme, notele ies doar „de informare”, fără verdict.
-- **Examenul R4:** echipa `examene` a hotărât: subiectele de **istorie nu intră** în R4 (examenul e doar română și matematică), iar pe TUF fuseseră oricum sărite. Versiunea 1.13 doar le numără separat; orice altă diferență tot oprește. Am verificat-o eu (70 de teste trec) și am pus-o în coadă (S245).
-- **Ordinea după noapte, doar pe procesor:** S247 (bucata Wikipedia, testul reparat), apoi S245 (examenul R4).
-- **Aștept de la tine:** nimic.

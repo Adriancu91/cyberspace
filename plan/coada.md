@@ -24,7 +24,9 @@ Formatul unei sarcini:
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
 și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S257**.
 
-**ACUM — 28 dec 2026, 15:20 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** Ciorna liniei noi are acum §9 (regula comparației cu RoGPT2-base, „Da … 3” al lui Adrian, 28 dec 14:57) și §10 (alegerile pe scurt) — tot **nu e în vigoare** și nu o copiezi. **Nu descarci RoGPT2** și nu instalezi nimic: întâi licența (biblioteca) și unealta (`examene`); sarcina vine de la mine, aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
+**ACUM — 28 dec 2026, 16:40 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** C-215 (C) (întrebarea lui Adrian „mai mare”) e doar hârtie și am făcut-o eu, în hub (`integrare/kronos/C-215/`); nu te privește. Restul ca la 15:20.
+
+(anterior) **ACUM — 28 dec 2026, 15:20 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** Ciorna liniei noi are acum §9 (regula comparației cu RoGPT2-base, „Da … 3” al lui Adrian, 28 dec 14:57) și §10 (alegerile pe scurt) — tot **nu e în vigoare** și nu o copiezi. **Nu descarci RoGPT2** și nu instalezi nimic: întâi licența (biblioteca) și unealta (`examene`); sarcina vine de la mine, aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
 
 (anterior) **ACUM — 28 dec 2026, 08:20 (supraveghetor): RAPORTUL DE DIMINEAȚĂ E BUN (1856 trec / 1 sărit / 0 picate). NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** Ziua placa e a testelor OS; noaptea e a centrului. Ciorna pre-înregistrării liniei noi e în `plan/ciorna_preinregistrare_linia_noua.md` — **nu e în vigoare și nu o copiezi** până nu scriu eu aici (după „da”-ul lui Adrian, ~3 ian). `--help` și rândul din `.gitignore`: le lași cum sunt.
 
