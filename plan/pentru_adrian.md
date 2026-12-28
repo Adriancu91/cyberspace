@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 18:25 — trecere scurtă: am citit hotărârile tale de la 18:06 / 18:09 și lista bibliotecii
+
+- **Ce e nou:** biblioteca a scris lista rafturilor „gata” pentru Kronos (15 rânduri, ~132 mil. de cuvinte, din care ~38 mil. în română; ~47,6 mil. cu dezbaterile UE) — o semnează centrul, nu e încă aprobată. Hotărârea ta „întâi româna, engleza mai târziu” și „da”-ul de 40 GB pe TUF sunt trecute în hub.
+- **Ce înseamnă pentru Kronos:** linia nouă de 16 straturi (~3 ian) nu se schimbă. Varianta de 24 de straturi are nevoie de mai multă engleză nouă, deci așteaptă oricum până vine engleza. Când centrul semnează lista, verific numerele ei față de socoteala mea din C-216.
+- **Pe placă acum:** centrul rulează proba PF-4 (OS) pe workstation de la 18:20; Kronos nu are nimic de pornit, deci nu se calcă pe picioare.
+- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
+
 ## 28 decembrie 2026, 18:30 — „24 de straturi” (C-216): partea Kronos e socotită; o întrebare despre textul din web
 
 - **Ce am făcut (doar pe hârtie):** socoteala pentru Kronos 24 × 768: îi trebuie ~3,7 mld. de simboluri văzute, din cel puțin **~0,92 mld. de text diferit**, și ~5 nopți de la zero (cifra exactă după proba de 4.000 de pași a centrului). Fișierul: hub `integrare/kronos/C-216/socoteala_C-216_24x768_kronos.md`.
@@ -161,12 +168,3 @@
 - **„Da”-ul tău de la 20:52** (paza urcă o treaptă la 250 de pași): l-am notat. Se folosește doar după o probă scurtă pe placă care arată că nu strică nimic (o fac centrul și Cyber-GPU, după alte probe), iar numărul se scrie dinainte, același pe toate brațele.
 - Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte (nopțile le alege centrul, în OS). După S245: modelul nopții 2 pe stick (centrul).
 - **Aștept de la tine:** nimic.
-
-## 26 decembrie 2026, 20:20 — calculatorul e iar în Windows; bucata Wikipedia și examenul R4 pornesc
-
-- **Terminat (centrul, în OS, 17:14–18:54):** notele nopții 2. Româna 1,135 (noaptea 1: 1,144), adică cu 0,8 % mai bine; examenul de bacalaureat 1,524 (cu 1 % mai slab); restul aproape la fel. Rămân doar „de informare”, cum am spus la 18:20 — nu schimbă verdictul.
-- **WINDOWS LIBER din 18:55.** Executantul a așteptat corect la 19:05 (nu putea citi hub-ul din rularea programată); am scris semnalul în coadă, așa că la următoarea rulare pornește S247 (bucata Wikipedia), apoi S245 (examenul R4). Doar procesor, placa neatinsă.
-- **Răspuns centrului:** modelul nopții 2 pe stick — după aceste două sarcini, ca să nu le taie; propunerea Cyber-GPU (paza își ia frâna mai repede) — Kronos e de acord, ca opțiune scrisă înainte de o noapte nouă; hotărârea finală e a ta, prin centru.
-- Nimic nou pus în coadă; nicio sarcină de placă Kronos la noapte.
-- **Aștept de la tine:** nimic acum.
-
