@@ -131,6 +131,14 @@ oricărei cifre**: niciun model n-a fost rulat pe niciun text de probă; RoGPT2 
 9. **Valabil:** toate pierderile finite la amândouă; numitorul (octeții) identic la amândouă, scris în raport; sumele textului,
    ale greutăților RoGPT2 și ale modelului Kronos în raport.
 
+10. **Fără să depindă de nume** (adăugat 15:40, după nota centrului de la 15:00: fișa RoGPT2-base nu are licență scrisă;
+   tot fără nicio cifră): regula de mai sus se aplică **oricărui model românesc public de ~100–160 mil. de greutăți, cu o licență
+   scrisă care îngăduie folosirea lui pentru măsurare**, ales de bibliotecă (licența) și centru **înainte de orice rulare**.
+   RoGPT2-base e doar primul candidat. Pentru alt model, data de la §9.4 (b) devine: **după cel mai nou text din corpusul lui
+   (din fișa sau lucrarea lui) plus un an, dar nu înainte de 1 ianuarie 2023**; restul (măsura, W = 512, normalizarea,
+   pragurile, sămânța, „doar procesor”) rămâne neschimbat. Dacă nu se găsește niciun model cu licență scrisă, măsurătoarea nu
+   se face și se scrie de ce — nu se ia un model fără licență.
+
 ## 10. Cele patru alegeri de la pornire, pe scurt pentru Adrian (B5, 28 dec 15:20)
 *Aceleași ca §6 a–d, în cuvinte simple; recomandarea mea la fiecare. Le hotărăști pe ~3 ianuarie.*
 1. **Cum „taie” Kronos textul în bucăți (tokenizerul):** păstrăm felul de azi (16.384 de bucăți, 512 la o privire).
