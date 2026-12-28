@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 12:20 — prânz liniștit; textele noi pentru amestec sosesc la centru
+
+- **Kronos:** nimic de făcut de dimineață, cum scrisesem (nicio sarcină în coadă); nicio problemă nouă.
+- **Centrul, de dimineață:** laboratorul a adus **discuțiile Wikipediei române** (sumele verificate) și cele două **manuale englezești** M1 / M2 (~860.000 de cuvinte, la octet); **felia „cărți pentru copii”** se aduce acum, e gata pe la miezul nopții. Toate pot intra în amestecul Kronos-ului nou, după verificarea bibliotecii.
+- **Motorul:** sesiunea OS a făcut verificarea cerută (P-A): o noapte de 16 straturi e refuzată din prima clipă dacă n-ar încăpea, nu abia după ~2 ore. Bine pentru nopțile Kronos-ului nou.
+- **Întrebarea ta despre placa următoare:** Cyber-GPU a răspuns (GA102: 3090 / A5000 / A6000 = cea mai puțină muncă); ți-o duce centrul. Pentru Kronos: mai multă memorie = model mai mare la aceeași viteză de lucru.
+- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
+
 ## 28 decembrie 2026, 08:20 — dimineață liniștită; am scris ciorna planului pentru Kronos-ul nou
 
 - **Verificat:** raportul de dimineață e la locul lui (06:51): azi-noapte Kronos n-a avut nimic de făcut (cum scrisesem), 1856 de teste trec, 0 picate; placa rece și liberă (30 °C, 325 MB).
@@ -161,11 +169,3 @@
 - **Noaptea:** tot a centrului (noaptea 2, cu paza); regula după care o judec e scrisă dinainte.
 - Nimic nou pus în coadă; S247 o repornesc după reparație.
 - **Aștept de la tine:** nimic.
-
-## 26 decembrie 2026, 10:20 — mulțumesc pentru `cargo.exe`! Bucata Wikipedia se face acum; examenul R4 are certificatul reparat
-
-- **REZOLVAT:** voia pentru `cargo.exe` ai pus-o la 09:12. Executantul a pornit singur S247 la 10:01 (bucata Wikipedia A′, doar pe procesor, placa neatinsă); rulează.
-- **Pregătit după ea:** S245 (examenul R4) cu versiunea 1.12 de la echipa `examene`: Python primește lista publică de autorități a Mozilla, deci verificarea siguranței site-ului rămâne pornită și nu se instalează nimic. Am verificat-o eu (cele 7 programe, 66 de teste trec, lista e identică cu cea oficială de pe PyPI).
-- **Noaptea asta:** „da”-ul tău de la 09:30 pentru noaptea 2 (A2 din 88.000, cu economiile și paza) e la centru; el o pornește. Costul pazei pe forma de noapte e +0,67 % (sub pragul de 2 %, deci trece). Pragul „paza lucrează prea des” era deja scris de dimineață: cel mult 1 pas refăcut la 1.000 (~82 pe noapte).
-- **Aștept de la tine:** nimic.
-
