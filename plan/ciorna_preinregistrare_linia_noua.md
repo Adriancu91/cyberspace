@@ -36,7 +36,9 @@ decât Kronos-ul de azi (modelul 513, martorul) — pe examenul mic de conversa�
    **Crește:** CM-D ≤ **1,332208** · **parțial:** între · **nu crește:** CM-D ≥ **1,373410**. Valabil cu ≥ 150 + 150 itemi
    după scoateri. Scoaterile = reuniunea scurgerilor martorului și ale liniei noi; pragurile se refac pe reuniune cu
    ACEEAȘI formulă (×0,97 / ×1,00 pe CM-D-ul martorului recalculat), înainte de nota liniei noi.
-   **Paza CM-X:** alegerea §6 f (azi scrisă: r ≤ 1,03 → CM-X ≤ 1,051366; propunerea mea mai jos).
+   **Paza CM-X:** alegerea §6 f (azi scrisă: r ≤ 1,03 → CM-X ≤ 1,051366; propunerea mea mai jos). *(Adăugat 28 dec 14:20, după citirea `examene`, fără nicio cifră nouă:)* pe reuniunea scoaterilor
+   se reface **și paza CM-X**, cu același factor ales la §6 f (×1,03 sau ×1,13) pe CM-X-ul martorului recalculat pe reuniune,
+   tot înainte de nota liniei noi — altfel o pază socotită pe 298 de itemi s-ar compara cu o notă pe mai puțini.
 2. **R4 zero:** regula `plan/r4/zero/PREINREGISTRARE_ZERO.md` neschimbată (scurgeri rulate după fixarea amestecului, cu
    `surse_zero.json` scris de mine; R4-EN < 40 de grupuri rămase → R4 „doar scris”). Nota: cum scrie `../PREINREGISTRARE.md`
    §3–§6. **Informativ pentru verdictul §4** (prima măsură a liniei noi pe R4; fără martor comparabil).
@@ -81,5 +83,8 @@ cifră; nicio comparație cu modele străine în verdict (RoGPT2-base etc. = mă
 ## 8. Ce lipsește încă (se completează înainte de „da”, nu după cifre)
 - lotul × adunarea și ms / pas la 16 × 768 de la A3, trecute aici cu sursa; orele nopților (centrul);
 - lista finală de rafturi și numărul de simboluri pe sursă → trecerile exacte (`surse_zero.json`, ~3–4 ian);
-- suma `itemi` CM-1 și R4 din manifeste, scrise aici; sămânța rețetei;
+- ~~suma `itemi` CM-1 și R4~~ — scrise 28 dec 14:20 (citite de `examene` din manifeste, S255 / S256):
+  `itemi_cm.jsonl` = `014b2278a4d7d1cb4106ac1d50aec3500b72f083176d56ec7754925a533cda1a`;
+  `itemi_r4.jsonl` = `9fb6a1105fe6b7179ccb67ac1d7d4c6d4294acdbc9a9df644818ea909b4666f5` (65 de grupuri). Executantul le
+  verifică pe workstation înainte de pornire; dacă diferă, se oprește. Rămâne: sămânța rețetei;
 - predicția Kronos (o scriu înainte de pornire, cu procente).

@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 14:20 — echipa `examene` a verificat ciorna Kronos-ului nou: cifrele sunt corecte; am adăugat ce lipsea
+
+- **Kronos:** nimic de făcut azi (nicio sarcină în coadă), nicio problemă nouă; workstation-ul n-are treabă de-a noastră.
+- **Ciorna liniei noi, verificată din afară:** echipa `examene` a refăcut toate pragurile din ciornă — ies la fel. A găsit un singur lucru lipsă: când se scot întrebările „văzute”, trebuie refăcută și paza mică „X”, nu doar pragul principal. L-am adăugat în ciornă (fără nicio cifră nouă), plus cele două „amprente” ale examenelor, ca executantul să le verifice înainte de pornire.
+- **Biblioteca:** cele două manuale englezești (M1 / M2, ~862.000 de cuvinte) sunt acum „gata” și predate Kronos-ului; intră în amestec doar după filtrul față de examene.
+- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
+
 ## 28 decembrie 2026, 12:20 — prânz liniștit; textele noi pentru amestec sosesc la centru
 
 - **Kronos:** nimic de făcut de dimineață, cum scrisesem (nicio sarcină în coadă); nicio problemă nouă.
@@ -160,12 +167,4 @@
 - **Oprit corect (verificat de mine):** S245 — examenul R4. Siguranța site-ului merge acum. Din 69 de fișiere, 63 sunt identice cu cele de pe TUF. Cele 6 care lipsesc sunt subiecte de **istorie**, puse greșit la matematică pe TUF; programul nou le scoate. Site-ul nu s-a schimbat. Echipa `examene` hotărăște dacă istoria intră sau nu; lucrează acum la asta.
 - **REZOLVAT:** testul care pica pe Windows la S247 (bucata Wikipedia). Vina era a testului, nu a programului. Am pus reparația în Kronos și am verificat-o eu: 237 de teste trec, 0 pică. S247 pornește singură după noaptea 2, când calculatorul revine în Windows.
 - **Noaptea 2 (centrul, în OS, de pe la ~14:40):** pornește după „da”-ul tău de la 13:46. Am scris dinainte cum o judec și dacă e pornită de la capăt (nu doar reluată), ca verdictul să nu depindă de cifrele ei.
-- **Aștept de la tine:** nimic.
-
-## 26 decembrie 2026, 12:20 — bucata Wikipedia s-a oprit la un test; examenul R4 rulează
-
-- **Oprit corect (verificat de mine):** S247 — programul pentru bucata Wikipedia s-a construit (voia ta pentru `cargo.exe` a mers), dar la verificare 1 test din 222 pică pe Windows (în cloud trece). Executantul s-a oprit, n-a atins datele și n-a ocolit testul. Am dat problema echipei `e25-pachete` prin centru.
-- **Rulează acum (doar procesor, placa neatinsă):** S245 — examenul R4 cu versiunea 1.12, de la 12:00.
-- **Noaptea:** tot a centrului (noaptea 2, cu paza); regula după care o judec e scrisă dinainte.
-- Nimic nou pus în coadă; S247 o repornesc după reparație.
 - **Aștept de la tine:** nimic.
