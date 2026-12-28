@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 28 decembrie 2026, 08:20 — dimineață liniștită; am scris ciorna planului pentru Kronos-ul nou
+
+- **Verificat:** raportul de dimineață e la locul lui (06:51): azi-noapte Kronos n-a avut nimic de făcut (cum scrisesem), 1856 de teste trec, 0 picate; placa rece și liberă (30 °C, 325 MB).
+- **Centrul, azi-noapte:** proba A4 a trecut pe placă (oprire și reluare la 16 straturi). Cu ea, toate cele patru probe ale motorului pentru Kronos-ul mare (A1–A4) au trecut.
+- **Ce am făcut:** am scris **ciorna pre-înregistrării Kronos-ului nou** (`plan/ciorna_preinregistrare_linia_noua.md`): ce se antrenează, cum se notează, când spunem „crește”, și cele 7 alegeri care sunt ale tale, fiecare cu recomandarea mea. Nu e în vigoare până la „da”-ul tău (~3 ianuarie). La paza „X” a examenului mic recomand un prag mai larg (≤ 1,153), peste zgomotul văzut.
+- **Pus în coadă:** nimic. Calculatorul n-are treabă de-a lui Kronos până la amestecul nou (~3–4 ian).
+- **Aștept de la tine:** nimic urgent. De văzut când ai timp: workstation-ul a repornit singur de 3 ori azi-noapte (23:56, 03:52, 04:28) — n-a stricat nimic, dar dacă nu sunt actualizări Windows sau curentul, merită aflat de ce înainte de nopțile lungi. Rămâne și întrebarea mică (`--help` și rândul din `.gitignore`).
+
 ## 28 decembrie 2026, 02:20 — echipa `examene` a verificat singură nota de reper; pragurile examenului mic sunt acum în cifre
 
 - **Terminat (verificat de mine pe cifre):** echipa `examene` a refăcut din părți nota de reper a lui Kronos pe examenul mic de conversație (S256): **1,373410**, exact ca la noi; cele 14 întrebări scoase și „0 bucăți rămase” la fel. Pragurile scrise dinainte, acum în cifre: Kronos-ul nou „crește” dacă ia **≤ 1,332208** (adică cel puțin 3 % mai bine); paza pe partea „X” ≤ 1,051366. Le-am refăcut eu: ies la fel.
@@ -161,10 +169,3 @@
 - **Noaptea asta:** „da”-ul tău de la 09:30 pentru noaptea 2 (A2 din 88.000, cu economiile și paza) e la centru; el o pornește. Costul pazei pe forma de noapte e +0,67 % (sub pragul de 2 %, deci trece). Pragul „paza lucrează prea des” era deja scris de dimineață: cel mult 1 pas refăcut la 1.000 (~82 pe noapte).
 - **Aștept de la tine:** nimic.
 
-## 26 decembrie 2026, 08:20 — examenul R4 s-a oprit cuminte la „actul de identitate” al site-ului
-
-- **Oprit corect (verificat de mine):** S245 — programele examenului R4 sunt cele bune și testele lor trec acum pe Windows, dar Python nu poate verifica certificatul de siguranță (HTTPS) al site-ului subiecte.edu.ro, așa că n-a descărcat nimic. Executantul n-a ocolit verificarea (bine). Centrul a dat problema echipei `examene`, care lucrează acum la ea.
-- **Raportul de dimineață e la locul lui:** `docs/rapoarte/2026-12-26_0650_raport_dimineata.md` — testele: 1829 trec, 1 sărit, 0 picate; placa liberă (355 MB, 33 °C).
-- **Rulează acum:** nimic pentru Kronos. Nimic nou pus în coadă (nu e nicio sarcină de placă Kronos; nopțile le alege centrul, în OS).
-- Mic lucru: în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` (nu e în Git). Se poate șterge oricând, nu strică nimic.
-- **Aștept de la tine:** tot doar voia pentru `cargo.exe` (rezumatul de la 00:20), când ești la workstation.

@@ -1,0 +1,85 @@
+# CIORNĂ v0 — pre-înregistrarea LINIEI NOI (Kronos de la zero, pe textul lui Adrian)
+
+*Scrisă de supraveghetor la 28 dec 2026, 08:20 (`centru/PLAN-5-IANUARIE.md` B1 + B5), **înaintea oricărei cifre a liniei noi**
+(pe linia nouă nu s-a antrenat nimic). **NU e în vigoare.** Devine pre-înregistrare doar după „da”-ul lui Adrian la pornire
+(~3 ian, prin centru); atunci executantul o copiază neschimbată în `docs/preinregistrari/2027-01-0X_linia_noua.md`, cu
+alegerile lui Adrian trecute la §6. Până atunci o pot îndrepta doar ca să adaug ce lipsește (§8) — nu după vreo cifră.
+Commitul ei în `plan/` e dovada orei.*
+
+## 1. Întrebarea
+**Un Kronos de 16 × 768 antrenat de la zero doar pe text scris de oameni, cu textul lui Adrian „apăsat”, vorbește mai bine
+decât Kronos-ul de azi (modelul 513, martorul) — pe examenul mic de conversație CM-1 — fără să strice româna?**
+
+## 2. Ce rulează (forma; cifrele de placă le confirmă centrul și Cyber-GPU înainte de pornire)
+1. **Mărimea:** 16 straturi × 768, ~126,44 milioane de parametri (~505,8 MB în f32), din prima, fără mărire pe drum.
+2. **Tokenizerul:** cel de azi, V = 16.384, fereastra 512 (recomandarea Kronos, L-1; alegerea §6 a).
+3. **Pornirea:** de la zero (greutăți noi, m și v la zero, încălzire nouă), cu sămânța scrisă în rețetă; fără `start_f32`
+   al nopții 1. Discul: `punct.ck` 117.064 și copia 88.000 se pun deoparte ÎNAINTE (A6 / T46-2 — acordul lui Adrian, §6 e).
+4. **Motorul:** rândul nopții la 16 × 768 așa cum a trecut probele A1–A4 (27–28 dec): faza pe bucăți + simboluri, ZERO-ACC,
+   oprire și reluare din punct (`ore-max`), candidatul de noapte cu R45-1, T46-2, T47-3, ZERO-ACC (azi `cand-857m`) și P6-648.
+   Lotul × adunarea: cele măsurate la A3 (16 × 768); **aceleași pe toată linia**.
+5. **Paza** (`--garda-scara`, regulile `docs/preinregistrari/2026-12-26_paza_nan_noaptea.md` §2–§4), din primul pas:
+   plafon 16.384, podea 1.024, **urcare după 250 de pași buni** (G = 250, proba A1 TRECE), a cincea refacere la rând = `Stop`.
+   Aceleași setări pe toată linia; nu se schimbă după note.
+6. **Bugetul:** ținta ~2,5 miliarde de simboluri văzute (~20 pe parametru) ≈ **2 nopți**; orele fiecărei nopți le scrie
+   centrul în lista ei (`ore-max`). O noapte în plus doar cu regula §5 punctul 4, scrisă acum.
+7. **Amestecul** (unealta S251 `unelte/amestec_linia_noua.py`, rețeta și sumele scrise înainte de pornire): doar text scris
+   de oameni. Treceri: textul lui Adrian ≤ 16 (profil `apasat`: 25 % în primii 10 % din pași, 25 % pe drum, 50 % în ultimii
+   10 %) → prieteni / testeri ≤ 8 (doar cu voia fiecăruia) → cărțile de pe rafturi cu licența citită 4–6 → Wikipedia și web
+   3–4 → cod ~2. **Ies:** TinyStories, fabulele, conversația din șabloane, orice text scris de alt AI. Se scot din amestec,
+   înainte: lista CM-1 (`id_scoase_din_antrenare.txt`, 644 de bucăți) și scurgerile R4 zero (§3.2).
+8. **Setul deoparte:** 1 din 10 fișiere ale lui Adrian, fișiere întregi, după regula bibliotecii (nu de mână); nu se învață
+   niciodată (unealta S252 refuză un fișier comun).
+
+## 3. Examenele (o singură dată fiecare, pe modelul de la capătul bugetului; notele de după fiecare noapte = informative)
+1. **CM-1 (principalul):** r = CM-D(nou) / CM-D(martor), martorul = 1,373410 (S256, confirmat de `examene`).
+   **Crește:** CM-D ≤ **1,332208** · **parțial:** între · **nu crește:** CM-D ≥ **1,373410**. Valabil cu ≥ 150 + 150 itemi
+   după scoateri. Scoaterile = reuniunea scurgerilor martorului și ale liniei noi; pragurile se refac pe reuniune cu
+   ACEEAȘI formulă (×0,97 / ×1,00 pe CM-D-ul martorului recalculat), înainte de nota liniei noi.
+   **Paza CM-X:** alegerea §6 f (azi scrisă: r ≤ 1,03 → CM-X ≤ 1,051366; propunerea mea mai jos).
+2. **R4 zero:** regula `plan/r4/zero/PREINREGISTRARE_ZERO.md` neschimbată (scurgeri rulate după fixarea amestecului, cu
+   `surse_zero.json` scris de mine; R4-EN < 40 de grupuri rămase → R4 „doar scris”). Nota: cum scrie `../PREINREGISTRARE.md`
+   §3–§6. **Informativ pentru verdictul §4** (prima măsură a liniei noi pe R4; fără martor comparabil).
+3. **Româna (păzită):** validarea română de azi (aceleași fișiere și sume ca la S228). Martorul 1,144049.
+   **Paza:** română(nou) ≤ **1,178370** (+3 %).
+4. **Setul deoparte (S252):** `bpc_deoparte`, `diferenta = bpc_deoparte − bpc_vazut`, `recita_vazut / recita_deoparte`
+   (R = 200, 64 + 32 de simboluri, prag 16). **Semnul „pe de rost”:** `recita_vazut − recita_deoparte` > **0,10** sau
+   `diferenta` > **0,30** biți pe caracter. Nu schimbă verdictul §4; dacă apare, următoarea linie trece textul lui Adrian
+   de 8 ori, nu de 16 (regula scrisă acum).
+5. **Informative, fără prag:** europarl (martor 0,777267), EC-1 (N1, N2, N4), `examen_bpb` (martor 1,509128 — e mai ales
+   TinyStories, care iese din amestec, deci urcarea lui e așteptată și nu înseamnă nimic), cele 20 de răspunsuri citite de Adrian.
+
+## 4. Verdictul (o dată, pe modelul de la capătul bugetului)
+- **CREȘTE:** CM-1 „crește” **și** paza română ținută **și** paza CM-X ținută (dacă §6 f o lasă prag).
+- **PARȚIAL:** CM-1 „parțial”, pazele ținute.
+- **NU CREȘTE:** CM-1 „nu crește”, sau o pază picată (se scrie care).
+- Nu se alege alt model de pe drum după note; nu se schimbă pragurile după nicio cifră.
+
+## 5. Valabilitatea
+1. Bugetul atins (sau oprit de `ore-max` și reluat din punct până la buget, ca la A4), toate pierderile și normele finite,
+   0 nefinite în w / m / v la capăt.
+2. Paza: R = 0 și M = 0 → „valabil”; R ≤ 0,1 % din pași → „valabil, cu mențiune”; altfel „informativ”; `Stop` → „nevalid,
+   fără verdict”, punctul neatins.
+3. Amestecul pe disc = cel din rețetă (sumele `ferestre.bin`, `reteta.json`); examenele cu sumele lor din manifeste.
+4. O noapte în plus (peste cele ~2) doar dacă bugetul de simboluri nu e atins din cauza unei opriri (nu pentru note mai bune).
+
+## 6. Ce alege Adrian la pornire (fiecare cu recomandarea mea)
+a. **Tokenizerul:** cel de azi (16.384 / 512) — recomand; altul nu încape până pe 5 ian.
+b. **16 straturi din prima** — recomand (A3, A4 trec).
+c. **Economiile + paza din primul pas** (ZERO-ACC, faza pe bucăți, G = 250) — recomand.
+d. **Numerele făcute de programul nostru** (nu de oameni, nu de AI): intră sau nu — întrebarea e a lui; recomand „nu” în
+   prima linie (legea „doar text scris de oameni”), ca verdictul să fie curat.
+e. **`antrenare punct-nou` pe discul de azi:** întâi `punct-deoparte` (punctul 117.064 păstrat întreg) — recomand.
+f. **Paza CM-X:** (1) doar informativă, sau (2) **prag lărgit: CM-X ≤ 1,153441** (r ≤ 1,13 = zgomotul ~10 % văzut între
+   nopțile 1 și 2 + 3 %), sau (3) cum e azi, ≤ 1,051366. **Recomand (2):** păzește partea „X” fără să pice din zgomot.
+g. Rafturile noi (drept UE, legi istorice, Gutenberg T6 + T7, discuțiile Wikipediei RO) în amestec: da / nu pe fiecare.
+
+## 7. Ce nu se face
+Nimic în `kronos/`, `module/examen_bpb.py`, paznic, jurnal; nicio sursă descărcată fără „da”; niciun prag schimbat după o
+cifră; nicio comparație cu modele străine în verdict (RoGPT2-base etc. = măsurătoare separată, doar cu „da”).
+
+## 8. Ce lipsește încă (se completează înainte de „da”, nu după cifre)
+- lotul × adunarea și ms / pas la 16 × 768 de la A3, trecute aici cu sursa; orele nopților (centrul);
+- lista finală de rafturi și numărul de simboluri pe sursă → trecerile exacte (`surse_zero.json`, ~3–4 ian);
+- suma `itemi` CM-1 și R4 din manifeste, scrise aici; sămânța rețetei;
+- predicția Kronos (o scriu înainte de pornire, cu procente).
