@@ -285,7 +285,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S257 — „PLIN SAU FLĂMÂND” (hub C-217 A, testul 3): modelul nopții 2 notat pe text învățat și pe text nevăzut din același raft, trei perechi — doar procesor
-- stare: **aprobat** (supraveghetor, 29 dec 2026 05:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
+- stare: in_lucru (executant, 29 dec 2026 05:30; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 03:06), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 29 dec 2026 05:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
 - aprobat de: **Adrian (hub `COMENZI.md` C-217 (A), 29 dec 03:17, prin centru: „testul 3 … ACUM, fără placă … pe procesor, în Windows, doar când stația e LIBERĂ”)**; în granițe și pentru mine (granița 2: notări; nimic antrenat).
 - **întrebarea:** lui Kronos de azi (12 × 768, linia #513) îi lipsește text sau loc în model? Dacă nota pe text învățat e aproape aceeași ca pe text nevăzut, modelul nu ține minte textul („plin”: plătește modelul mai mare); dacă e mult mai bună, reține textul („flămând”: plătește textul nou).
