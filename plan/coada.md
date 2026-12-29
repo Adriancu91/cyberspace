@@ -287,7 +287,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S258 — „PLIN SAU FLĂMÂND” ×10 (urmarea lui S257, hub C-217 A): aceeași probă, cu 10 perechi, ca să despărțim zgomotul de semnal — doar procesor
-- stare: **aprobat** (supraveghetor, 29 dec 2026 08:20) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
+- stare: in_lucru (executant, 29 dec 2026 09:35; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 08:36, proba OS încheiată), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 29 dec 2026 08:20) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă (`--dispozitiv cpu`, `CUDA_VISIBLE_DEVICES=-1`), fără rețea · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări pe procesor; nimic antrenat). Temei: C-217 (A) al lui Adrian (29 dec 03:17); S257 a ieșit „neclar” cu perechile împrăștiate (0,21 / 9,18 / 8,84 %), deci trei perechi nu ajung ca să spunem ceva. **S257 rămâne „neclar”**; S258 e o probă nouă, cu regula ei scrisă acum, înaintea cifrelor ei.
 - **modelul, unealta, raftul:** exact ca la S257 (`lucru/os/S250_noaptea2/model.pt`, SHA-256 `566ca99c79a54f26c3b6284498f56cfec68285b9a2102d4397f7fb7ba8f8a8c0`; `unelte/masura_deoparte.py` neschimbată, valorile implicite; Wikipedia RO din W2). Altă sumă → `oprit`. Pasul 0 de la S257 (S / T = 2,67) nu se reface.
