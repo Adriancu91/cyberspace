@@ -66,3 +66,33 @@ M ≈ **7 %** (între 4 și 10 %); „neclar” **55 %**, „flămând” **35 %
 - Dacă apare un semn nou în laborator cât lucrez: termin perechea curentă curat, urc ce am și las LIBER (restul pe rularea
   următoare, cu aceleași intrări).
 - `laborator-ocupat.txt` = LIBER la sfârșit, și dacă pică ceva.
+
+## Ce a ieșit
+
+*Adăugat la închidere, 29 dec 2026 11:30 (perechile 09:31–11:15, cod 0 la toate zece). Raportul întreg:
+`docs/rapoarte/2026-12-29_1130_S258_plin_sau_flamand_x10.md`.*
+
+| pereche | bpc văzut | bpc deoparte | dif_rel | recită văzut / deoparte | „pe de rost” |
+|---|---:|---:|---:|---|---|
+| 1 (D1, sămânța 1) | 1,0337 | 1,1084 | 6,74 % | 2,5 % / 0,0 % | nu |
+| 2 (D2, sămânța 2) | 1,0345 | 1,0758 | 3,84 % | 1,0 % / 0,0 % | nu |
+| 3 (D3, sămânța 3) | 1,0793 | 1,1517 | 6,28 % | 2,0 % / 0,5 % | nu |
+| 4 (D4, sămânța 4) | 1,0701 | 1,1847 | 9,68 % | 0,5 % / 0,5 % | nu |
+| 5 (D5, sămânța 5) | 1,0936 | 1,1263 | 2,90 % | 1,5 % / 0,0 % | nu |
+| 6 (D6, sămânța 6) | 1,1431 | 1,1385 | −0,40 % | 2,0 % / 0,5 % | nu |
+| 7 (D7, sămânța 7) | 1,0749 | 1,1655 | 7,77 % | 0,0 % / 0,0 % | nu |
+| 8 (D8, sămânța 8) | 1,1513 | 1,1531 | 0,16 % | 0,0 % / 0,0 % | nu |
+| 9 (D9, sămânța 9) | 1,0992 | 1,2109 | 9,23 % | 1,5 % / 0,0 % | nu |
+| 10 (D10, sămânța 10) | 1,0537 | 0,8975 | −17,40 % | 0,5 % / 7,5 % | nu |
+
+M = **2,88 %**, mediana **5,06 %**, min −17,40 %, max 9,68 %, abaterea standard (n − 1) **7,94** puncte.
+Perechi ≤ 3,00 %: **4 din 10**; perechi > 8,00 %: **2 din 10**. Predicția (M ≈ 7 %, între 4 și 10 %; cel mult 2
+perechi sub 3 %) nu s-a potrivit: M 2,88 %, 4 perechi sub 3 %. „Pe de rost” la nicio pereche ✓ (cum s-a prezis).
+
+## Verdictul
+
+- **valabilă:** suma modelului ✓ (în toate cele 10 ieșiri), N = 10 ≥ 6 ✓, 10 × cod 0 ✓, toate numerele finite ✓, sumele
+  intrărilor scrise ✓.
+- „plin” cere M ≤ 3,00 % **și** ≥ 8 din 10 perechi ≤ 3,00 % → **nu** (M 2,88 % ✓, dar doar 4 din 10).
+- „flămând” cere M > 8,00 % **și** ≥ 8 din 10 perechi > 8,00 % → **nu** (M 2,88 %; doar 2 din 10).
+- → **„NECLAR”**. Nu schimbă nimic. Verdictul final îl scrie supraveghetorul.

@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **29 dec 11:30 — S258 e gata (aceeași probă, de data asta cu 10 perechi), rezultatul e tot „neclar”.** Diferența
+  dintre textul învățat și cel nevăzut iese foarte diferit de la o pereche la alta: de la −17,40 % la 9,68 %; media
+  2,88 %, mijlocul șirului 5,06 %. Patru perechi sunt sub 3 %, două peste 8 %; regula cere 8 din 10 de aceeași parte,
+  deci „neclar”. Perechea 10 iese invers (textul nevăzut iese *mai bine*), iar acolo modelul recită 7,5 % din textul
+  nevăzut. Asta arată că grupa aceea de text are ceva aparte; e doar o observație, verdictul nu se schimbă. Modelul nu
+  recită pe de rost textul învățat. Doar procesor, placa neatinsă. Nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2026-12-29_1130_S258_plin_sau_flamand_x10.md`.
 - **29 dec 06:30 — S257 e gata („plin sau flămând”), rezultatul e „neclar”.** Am comparat nota modelului de azi pe
   text pe care l-a învățat cu nota pe text pe care nu l-a văzut niciodată, de trei ori. O dată ies aproape la fel
   (0,21 % diferență), de două ori textul învățat iese clar mai bine (9,18 % și 8,84 %); media 6,08 %. Regula scrisă
