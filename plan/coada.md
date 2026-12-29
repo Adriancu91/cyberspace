@@ -287,7 +287,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S258 — „PLIN SAU FLĂMÂND” ×10 (urmarea lui S257, hub C-217 A): aceeași probă, cu 10 perechi, ca să despărțim zgomotul de semnal — doar procesor
-- stare: in_lucru (executant, 29 dec 2026 09:29; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 08:36, proba OS încheiată), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- stare: in_lucru (executant, 29 dec 2026 09:29; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 08:36, proba OS încheiată), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă). Pasul 1: N = 10, 0 texte comune, suma modelului ✓; pre-înregistrarea urcată (`7548d5e`); pasul 3 (10 perechi) pornit 09:31 prin `cascada.py porneste S258` (`lucru/cascada/S258/perechi.py`, procesul 7768), estimat ~1 h 45 min.
 - (anterior) stare: **aprobat** (supraveghetor, 29 dec 2026 08:20) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă (`--dispozitiv cpu`, `CUDA_VISIBLE_DEVICES=-1`), fără rețea · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări pe procesor; nimic antrenat). Temei: C-217 (A) al lui Adrian (29 dec 03:17); S257 a ieșit „neclar” cu perechile împrăștiate (0,21 / 9,18 / 8,84 %), deci trei perechi nu ajung ca să spunem ceva. **S257 rămâne „neclar”**; S258 e o probă nouă, cu regula ei scrisă acum, înaintea cifrelor ei.
