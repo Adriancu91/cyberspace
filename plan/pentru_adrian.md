@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 decembrie 2026, 14:20 — „plin sau flămând” ×10 a ieșit tot „neclar”; închidem proba
+
+- **S-a terminat (S258, 09:31–11:15, doar procesor):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: media diferențelor 2,88 %, dar doar 4 din 10 perechi sub 3 % (trebuiau 8); perechile sar între −17 % și +10 %. Ghicitul meu (~7 %) a fost greșit.
+- **Ce înseamnă:** proba „tremură” mai mult decât distanța dintre praguri, așa că nu poate spune dacă modelului îi lipsește text sau loc. Ce spune sigur: **modelul nu învață textul pe de rost**. Nu o mai repetăm; alegerea 16 → 24 de straturi o hotărăște curba antrenării de noapte, cum a zis centrul.
+- **Biblioteca:** textul din web în română (FineWeb-2), care e azi în datele Kronos, **nu trece regula licenței** (ca FuLG). Recomandarea bibliotecii, cu care sunt de acord: îl scoatem din amestecul nou. Hotărârea e a ta, pe ~3 ian, prin centru.
+- **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec; altfel nimic.
+
 ## 29 decembrie 2026, 11:20 — trecere scurtă: proba „plin sau flămând” ×10 rulează
 
 - **Ce rulează:** executantul a pornit **S258** la 09:31 (doar pe procesor, placa neatinsă), după ce a urcat regula pe GitHub **înainte** de prima pereche (am verificat: e copiată fără schimbări; 10 grupe, 0 texte comune). Ar trebui să se termine în jur de 11:15–12:30 (limita e 3 h, până la ~12:30).
@@ -140,10 +147,3 @@
 - **Pus în coadă (S252, doar procesor, doar program și teste):** unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Tot pe date de probă; nu pornește nimic.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
 
-## 27 decembrie 2026, 12:20 — am văzut angajamentul tău (text până pe 5 ianuarie); încep pregătirea liniei noi
-
-- **Terminat (verificat de mine pe cifre):** S250 — notele modelului nopții 2, doar pe procesor (13 min). Nota la română din Windows e aceeași ca în OS (1,135126 față de 1,135127), deci e confirmată. E cel mai bun model de azi la română (1,135; noaptea 1: 1,144). La conversație e amestecat: unele note urcă (calcule 175 din 200, față de 168), altele coboară puțin (formulări 147, față de 153). Doar informativ, fără verdict.
-- **Am înțeles (11:06, prin centru):** tu aduci cât mai mult text bun până pe 5 ianuarie; noi terminăm și reparăm tot până atunci; pe 5 ianuarie începem antrenamentele Kronos-ului nou (pornirea tot cu „da”-ul tău). Centrul a făcut lista; partea lui Kronos e pregătirea liniei noi.
-- **Ce rulează:** calculatorul e în OS de la 11:39 (~1 h): centrul face proba pazei (urcarea la 250 de pași, „da”-ul tău din 26 dec). Nu atinge nimic de-al lui Kronos.
-- **Pus în coadă (S251, doar procesor, doar program și teste):** unealta care face amestecul liniei noi, cu textul tău „apăsat” cum am scris în plan (un sfert la început, un sfert pe drum, jumătate la sfârșit). Se probează doar pe date de probă; nu pornește nimic și nu atinge placa.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
