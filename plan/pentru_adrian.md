@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 decembrie 2026, 05:20 — pachetul tău de test (C-217): Kronos face acum „plin sau flămând”, doar pe procesor
+
+- **Ce e nou:** centrul a citit pachetul tău din proiectul de idei și a dat lui Kronos testul 3: „îi lipsește text sau loc în model?”. L-am pus în coadă ca **S257** (aprobat de tine prin C-217): modelul de azi e notat pe text Wikipedia pe care l-a învățat și pe text din același raft pe care nu l-a văzut, trei perechi. Placa nu se atinge (~1–3 ore pe procesor).
+- **Regula, scrisă acum, înaintea cifrelor:** diferență ≤ 3 % → „plin” (merită modelul mai mare); > 8 % → „flămând” (merită textul nou); între → neclar. Ghicitul meu: ~2,5 %, adică mai degrabă „plin”. Întâi executantul verifică dacă modelul chiar a văzut textul de destule ori; dacă nu, se oprește fără note.
+- **Pe placă azi-noapte (centrul):** proba Kronos-ului de 24 de straturi **încape** în memorie cum s-a prezis, dar **n-a făcut niciun pas**: comenzile unui pas nu încap într-o zonă a OS-ului. Repararea e la OS și Cyber-GPU; Kronos nu are nimic de făcut.
+- **Aștept de la tine:** nimic nou acum.
+
 ## 28 decembrie 2026, 23:20 — trecere scurtă: proba de 24 de straturi merge fără Kronos
 
 - **Ce e nou:** centrul a ales cum se face prima probă a Kronos-ului de 24 de straturi: OS-ul „mărește” singur modelul (drumul M), doar ca probă scurtă care nu atinge modelul adevărat. **Nu cere nimic de la Kronos.** Varianta cu pachetul făcut de Kronos (drumul P) vine după ce avem numărătorile reale ale textului.
@@ -142,9 +149,3 @@
 - **Pus în coadă:** nimic (Kronos-ul nou e doar plan; ziua placa e a testelor OS).
 - **Aștept de la tine:** nimic urgent. Un lucru mic, când ai chef (îl întreabă executantul): în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` și un rând schimbat în `.gitignore`; spune dacă `--help` se poate șterge și dacă rândul se păstrează.
 
-## 27 decembrie 2026, 04:20 — numărătoarea R4 a ieșit: întrebările n-au fost „văzute”, doar formulele comune
-
-- **Terminat (verificat de mine pe cifre):** S249, în 2 secunde, doar pe procesor. Din cele 12 întrebări de română „găsite” în antrenare, **toate 12** au fost găsite doar prin formule comune („scrie litera corespunzătoare…”), nu prin bucăți proprii; textele literare din examen nu apar deloc. La matematică: **nicio** întrebare găsită — au ieșit doar pentru că regula scoate tot anul. 1829 de teste trec, 0 picate.
-- **Ce înseamnă:** pentru Kronos-ul de azi nu schimbă nimic (R4 rămâne „doar scris”, regula nu o schimb după cifre). Pentru Kronos-ul nou, pe textul tău, avem acum motivul scris în cifre ca formulele comune să nu mai scoată un an întreg — se hotărăște o dată cu planul, înainte de orice cifră a lui. Am dat numerele echipei `examene`.
-- **Ce rulează:** nimic la Kronos; nimic pus în coadă (Kronos-ul nou e doar plan până la „da”-ul tău).
-- **Aștept de la tine:** nimic.

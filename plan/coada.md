@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S257**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S258**.
 
-**ACUM — 28 dec 2026, 16:40 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** C-215 (C) (întrebarea lui Adrian „mai mare”) e doar hârtie și am făcut-o eu, în hub (`integrare/kronos/C-215/`); nu te privește. Restul ca la 15:20.
+**ACUM — 29 dec 2026, 05:20 (supraveghetor): SARCINĂ NOUĂ `aprobat` — S257 (C-217 A, „plin sau flămând”), DOAR PROCESOR, PLACA NEATINSĂ. O PORNEȘTI LA PRIMA RULARE ÎN WINDOWS, CU REGULA SERII.** Centrul a scris în hub: „LIBER de la 04:11: proba proba-24 s-a terminat”; stația s-a întors singură în Windows. Regula serii, ca la S252: dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU (scris după 05:20), nu pornești nimic și lași LIBER; altfel `laborator-ocupat.txt` = OCUPAT („S257 plin sau flămând”) și o faci. Dacă apare un semn nou cât lucrezi, termini perechea curentă curat, urci ce ai și lași LIBER (restul pe rularea următoare). După S257: nimic altceva până nu scriu eu aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
+
+(anterior) **ACUM — 28 dec 2026, 16:40 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** C-215 (C) (întrebarea lui Adrian „mai mare”) e doar hârtie și am făcut-o eu, în hub (`integrare/kronos/C-215/`); nu te privește. Restul ca la 15:20.
 
 (anterior) **ACUM — 28 dec 2026, 15:20 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** Ciorna liniei noi are acum §9 (regula comparației cu RoGPT2-base, „Da … 3” al lui Adrian, 28 dec 14:57) și §10 (alegerile pe scurt) — tot **nu e în vigoare** și nu o copiezi. **Nu descarci RoGPT2** și nu instalezi nimic: întâi licența (biblioteca) și unealta (`examene`); sarcina vine de la mine, aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
 
@@ -281,6 +283,32 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S257 — „PLIN SAU FLĂMÂND” (hub C-217 A, testul 3): modelul nopții 2 notat pe text învățat și pe text nevăzut din același raft, trei perechi — doar procesor
+- stare: **aprobat** (supraveghetor, 29 dec 2026 05:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
+- tip: **procesor**, placa neatinsă · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
+- aprobat de: **Adrian (hub `COMENZI.md` C-217 (A), 29 dec 03:17, prin centru: „testul 3 … ACUM, fără placă … pe procesor, în Windows, doar când stația e LIBERĂ”)**; în granițe și pentru mine (granița 2: notări; nimic antrenat).
+- **întrebarea:** lui Kronos de azi (12 × 768, linia #513) îi lipsește text sau loc în model? Dacă nota pe text învățat e aproape aceeași ca pe text nevăzut, modelul nu ține minte textul („plin”: plătește modelul mai mare); dacă e mult mai bună, reține textul („flămând”: plătește textul nou).
+- **modelul:** `lucru/os/S250_noaptea2/model.pt` (din `model_513_pas_117064.kgr`, cel folosit și la S256 ca M2), SHA-256 **`566ca99c79a54f26c3b6284498f56cfec68285b9a2102d4397f7fb7ba8f8a8c0`**, 392.388.003 o. Altă sumă sau lipsă → `oprit`, nimic notat.
+- **unealta:** `unelte/masura_deoparte.py` (S252), **neschimbată**, cu valorile ei implicite (R = 200, 64 + 32 de simboluri, prag 16), `--dispozitiv cpu`.
+- **raftul:** Wikipedia RO din W2. **văzut** = textele din `date/ws/curat/wikipedia_ro/antrenare.txt` (partea care a intrat în `date/ws/amestec/antrenare.txt`); **deoparte** = textele din `date/ws/curat/wikipedia_ro/validare_curata.txt` (1 % pus deoparte, pe care nu s-a antrenat nimic). Textele se despart la separatorul validărilor (`<|endoftext|>`, ca în `unelte/validari_text.py`).
+- ce faci:
+  0. **Verificarea „a văzut textul”** (≤ 30 min, doar citit): din jurnalul Kronos / rapoartele liniei #513 (și ale OS-ului dacă sunt în repo) scrii câte simboluri a văzut în total modelul până la pasul 117.064 (S) și câte simboluri are fluxul de antrenare al liniei (T: W2, plus `hrana_fineweb_rest` dacă a fost în flux), cu sursa fiecărei cifre. **Dacă S / T ≥ 1,5** → mergi mai departe. **Dacă S / T < 1,5 sau nu găsești cifrele** → `oprit`, scrii ce ai găsit, nimic notat (aleg eu altă cale: un raft văzut de mai multe ori). Verifici și că `wikipedia_ro` e o sursă din `date/ws/amestec/info.json` cu aceiași octeți ca `antrenare.txt` de mai sus.
+  1. Construiești intrările (script mic în `lucru/cascada/S257/`, nu în `unelte/`): (a) **deoparte:** toate textele din `validare_curata.txt`, amestecate o dată cu `random.Random(2217)`, apoi luate pe rând în trei grupe **disjuncte** D1, D2, D3, fiecare cu texte întregi până trece de **150.000 de caractere**; câte un `.jsonl` (câmpul `text`). (b) **văzut:** un `.jsonl` cu **5.000** de texte din `antrenare.txt`, alese cu `random.Random(2217)` (fiecare text ≥ 500 de caractere). Scrii sumele SHA-256 ale celor patru fișiere. Dacă textele deoparte nu ajung pentru trei grupe → `oprit`.
+  2. Trei rulări: perechea *k* = `--vazut vazut.jsonl --deoparte D<k>.jsonl --samanta <k>` (k = 1, 2, 3), câte o ieșire JSON în `lucru/cascada/S257/`. Dacă unealta refuză (cod 1) → scrii mesajul exact, `oprit`, nimic reparat.
+  3. Pentru fiecare pereche socotești **dif_rel_k = (bpc_deoparte − bpc_vazut) / bpc_deoparte × 100 %** (cu 2 zecimale), apoi media M și cea mai mică / mai mare valoare.
+  4. **Pre-înregistrarea**, ÎNAINTEA pasului 2: `docs/preinregistrari/2026-12-29_C217_plin_sau_flamand.md` cu întrebarea, modelul, intrările, regula și predicția de mai jos, **copiate fără nicio schimbare**; commit + push înainte de prima rulare.
+- **regula (fixată acum, 29 dec 05:20, înaintea oricărei cifre; pragurile din pachet, fără schimbare):**
+  - **„plin”** (nu ține minte textul): M ≤ **3,00 %** și toate trei ≤ 3,00 %;
+  - **„flămând”** (reține textul): M > **8,00 %** și toate trei > 8,00 %;
+  - altfel **„neclar”** (inclusiv când perechile cad de părți diferite ale unui prag); nu schimbă nimic.
+  - Doar alături, informativ: semnul „pe de rost” din ciornă §3.4 (`recita_vazut − recita_deoparte` > 0,10 sau `diferenta` > 0,30 bpc) pe fiecare pereche.
+  - De ținut minte (centrul): „plin” spune doar „nu ține minte textul”; între „mai mulți pași” și „model mai mare” alege curba de la sfârșitul nopții, nu proba asta. Verdictul îl scriu eu, din cifre.
+  - **valabilă** dacă: suma modelului ✓, pasul 0 trecut, cele trei rulări cu cod 0, toate numerele finite, sumele intrărilor scrise. Altfel „nevalidă”, fără verdict.
+- **predicția mea (scrisă înainte):** M ≈ **2,5 %** (între 1 și 5 %); „plin” **50 %**, „neclar” **40 %**, „flămând” **10 %**; recitarea pe văzut sub 5 % la toate perechile.
+- la sfârșit: un tabel cu cele trei perechi (bpc văzut / deoparte, dif_rel, recita văzut / deoparte), M, verdictul după regulă; `python -m pytest` doar dacă ai atins cod (altfel nu); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele într-un rând; un rând în `plan/de_la_executant.md`; commit + push.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu schimbi `masura_deoparte.py`; nu schimbi modelul; nu scrii în hub (pagina din `integrare/kronos/C-217/` o scriu eu); nimic șters; niciun text din surse în raport (doar numere și sume).
+- raport: `docs/rapoarte/2026-12-29_HHMM_S257_plin_sau_flamand.md`
 
 ### S256 — MARTORUL CM-1 (PLAN-5-IANUARIE B6 / `examene` PANA-PE-5-IANUARIE §2.5): modelele 513 notate pe CM-1, cu scurgerile lor — doar procesor, fără rețea
 - verificat (supraveghetor, 27 dec 2026 22:20): **gata, închisă** — pașii 0 (5 / 5 + 9 / 9, itemi, ambele modele) și 1 (5 / 5 texte = tabelul S245) ✓; pasul 2 cod 0, „bucăți proprii rămase: 0”, 623 − 14 = 609 ✓ (O 23 − 1 = 22, C 300 − 11 = 289, X 300 − 2 = 298); pașii 3–4 cod 0, 623 rânduri, modelele neschimbate ✓. CM-D = 22 + 289 = 311 itemi, 7.410 + 80.714 = 88.124 octeți; media ponderată (7.410 × 1,398329 + 80.714 × 1,371122) / 88.124 = 1,373410 ✓ (refăcută de mine). `valabil`: CM-D 311 ≥ 150, CM-X 298 ≥ 150 ✓. **Martorul 513 pe CM-1 = 1,373410** (M1, S228); M2 1,377802 informativ. Fără verdict; pragurile §6 neschimbate. 1856 trec / 1 sărit / 0 picate.
