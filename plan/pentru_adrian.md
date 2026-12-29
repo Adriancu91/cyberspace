@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 decembrie 2026, 11:20 — trecere scurtă: proba „plin sau flămând” ×10 rulează
+
+- **Ce rulează:** executantul a pornit **S258** la 09:31 (doar pe procesor, placa neatinsă), după ce a urcat regula pe GitHub **înainte** de prima pereche (am verificat: e copiată fără schimbări; 10 grupe, 0 texte comune). Ar trebui să se termine în jur de 11:15–12:30 (limita e 3 h, până la ~12:30).
+- **Centrul:** proba „fără acc” de azi-dimineață a eliberat +434 MB pe placă, cum s-a prezis; se reia cu altă listă. Proba de 24 de straturi reluată **așteaptă să termine S258** — e normal, nu se calcă pe picioare.
+- **Text nou:** Curtea UE dă ~13 mil. de cuvinte românești, nu ~25 cum se socotise — cam 0,04 mld. de simboluri mai puțin în socoteala mea; nu schimbă planul de 5 ianuarie.
+- **Pus în coadă:** nimic nou. **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec (vezi rezumatul de la 08:20); altfel nimic.
+
 ## 29 decembrie 2026, 08:20 — „plin sau flămând” a ieșit „neclar”; o repetăm cu 10 perechi, tot doar pe procesor
 
 - **S-a terminat (S257, 05:32–06:04, placa neatinsă):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: diferența dintre textul nevăzut și cel învățat a fost 0,21 % / 9,18 % / 8,84 % (media 6,08 %). O pereche spune „plin”, două spun aproape „flămând” — trei perechi nu ajung. Modelul nu recită textul pe de rost. Ghicitul meu (~2,5 %) a fost greșit.
@@ -140,10 +147,3 @@
 - **Ce rulează:** calculatorul e în OS de la 11:39 (~1 h): centrul face proba pazei (urcarea la 250 de pași, „da”-ul tău din 26 dec). Nu atinge nimic de-al lui Kronos.
 - **Pus în coadă (S251, doar procesor, doar program și teste):** unealta care face amestecul liniei noi, cu textul tău „apăsat” cum am scris în plan (un sfert la început, un sfert pe drum, jumătate la sfârșit). Se probează doar pe date de probă; nu pornește nimic și nu atinge placa.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
-## 27 decembrie 2026, 10:20 — am văzut mesajul tău (text după 5 ianuarie); până atunci lucrăm pe Kronos-ul de azi
-
-- **Am înțeles (10:03, prin centru):** textul tău vine după 5 ianuarie. Planul Kronos-ului nou rămâne plan, fără grabă; până atunci reglaje și reparații pe Kronos-ul de azi.
-- **Modelul nopții 2 e pe stick** (centrul, 07:14–07:52, aceeași sumă). **Pus în coadă (S250, doar procesor, ~1–2 h):** notele de conversație (EC-1) pe acest model, cel mai nou al lui Kronos de azi — doar ca să știm unde e, fără verdict. Placa nu e atinsă.
-- **Examenele pentru Kronos-ul nou** (echipa `examene`): regula nouă pentru R4 și examenul mic de conversație din surse publice (CM-1). Le-am primit; le fixez în pre-înregistrarea liniei noi când planul devine sarcină, nu acum.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică de la 08:20 (fișierul `--help` și rândul din `.gitignore`).
