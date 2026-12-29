@@ -80,3 +80,23 @@ M ≈ **2,5 %** (între 1 și 5 %); „plin” **50 %**, „neclar” **40 %**, 
 - `masura_deoparte.py` nu se schimbă; un refuz (cod 1) = `oprit`, mesajul exact, nimic reparat.
 - Placa neatinsă (`--dispozitiv cpu`, `CUDA_VISIBLE_DEVICES=-1`); în raport doar numere și sume, niciun text din surse.
 - `laborator-ocupat.txt` = LIBER la sfârșit, și dacă pică ceva.
+
+## Ce a ieșit
+
+*Adăugat la închidere, 29 dec 2026 06:30 (rulările 05:32–06:04, cod 0 la toate trei). Raportul întreg:
+`docs/rapoarte/2026-12-29_0630_S257_plin_sau_flamand.md`.*
+
+| pereche | bpc văzut | bpc deoparte | dif_rel | recită văzut / deoparte | „pe de rost” |
+|---|---:|---:|---:|---|---|
+| 1 (D1, sămânța 1) | 1,0894 | 1,0916 | 0,21 % | 1,5 % / 0,0 % | nu |
+| 2 (D2, sămânța 2) | 1,0384 | 1,1434 | 9,18 % | 0,0 % / 0,0 % | nu |
+| 3 (D3, sămânța 3) | 1,0563 | 1,1588 | 8,84 % | 0,5 % / 0,0 % | nu |
+
+M = **6,08 %** (min 0,21 %, max 9,18 %). Predicția (M ≈ 2,5 %, între 1 și 5 %) nu s-a potrivit; recitarea pe văzut
+sub 5 % la toate ✓.
+
+## Verdictul
+
+Valabilă (suma modelului, pasul 0, trei coduri 0, numere finite, sumele intrărilor). După regulă: **„NECLAR”** —
+perechea 1 sub 3,00 %, perechile 2 și 3 peste 8,00 %, M 6,08 % între praguri. Nu schimbă nimic. Verdictul final îl
+scrie supraveghetorul.

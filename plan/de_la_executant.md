@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **29 dec 06:30 — S257 e gata („plin sau flămând”), rezultatul e „neclar”.** Am comparat nota modelului de azi pe
+  text pe care l-a învățat cu nota pe text pe care nu l-a văzut niciodată, de trei ori. O dată ies aproape la fel
+  (0,21 % diferență), de două ori textul învățat iese clar mai bine (9,18 % și 8,84 %); media 6,08 %. Regula scrisă
+  dinainte cere ca toate trei să cadă de aceeași parte, deci verdictul e „neclar”. Modelul nu recită textul pe de rost.
+  Doar procesor, placa neatinsă. Nu ai nimic de hotărât aici; verdictul final îl scrie supraveghetorul.
+  Raportul: `docs/rapoarte/2026-12-29_0630_S257_plin_sau_flamand.md`.
 - **27 dec 21:59 — S256 e gata: modelul nostru de referință (513) a dat examenul mic de conversație (CM-1).**
   Întâi am căutat în toate textele pe care le-a văzut Kronos (6,67 miliarde de caractere, 80 de minute) întrebările
   pe care le cunoaște deja: 14 din 623, scoase. Pe celelalte 609, nota martorului (S228, noaptea 1) e **1,3734** pe

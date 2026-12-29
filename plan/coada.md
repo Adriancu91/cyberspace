@@ -285,7 +285,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S257 — „PLIN SAU FLĂMÂND” (hub C-217 A, testul 3): modelul nopții 2 notat pe text învățat și pe text nevăzut din același raft, trei perechi — doar procesor
-- stare: in_lucru (executant, 29 dec 2026 05:30; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 03:06), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
+- stare: gata (executant, 29 dec 2026 06:30) — valabilă; dif_rel 0,21 / 9,18 / 8,84 %, M 6,08 % → după regulă „neclar”; „pe de rost” la nicio pereche; recită văzut 1,5 / 0,0 / 0,5 %; laborator LIBER
+- (anterior) stare: in_lucru (executant, 29 dec 2026 05:30; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 03:06), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 29 dec 2026 05:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
 - tip: **procesor**, placa neatinsă · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
 - aprobat de: **Adrian (hub `COMENZI.md` C-217 (A), 29 dec 03:17, prin centru: „testul 3 … ACUM, fără placă … pe procesor, în Windows, doar când stația e LIBERĂ”)**; în granițe și pentru mine (granița 2: notări; nimic antrenat).
@@ -309,7 +310,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - **predicția mea (scrisă înainte):** M ≈ **2,5 %** (între 1 și 5 %); „plin” **50 %**, „neclar” **40 %**, „flămând” **10 %**; recitarea pe văzut sub 5 % la toate perechile.
 - la sfârșit: un tabel cu cele trei perechi (bpc văzut / deoparte, dif_rel, recita văzut / deoparte), M, verdictul după regulă; `python -m pytest` doar dacă ai atins cod (altfel nu); `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele într-un rând; un rând în `plan/de_la_executant.md`; commit + push.
 - **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu schimbi `masura_deoparte.py`; nu schimbi modelul; nu scrii în hub (pagina din `integrare/kronos/C-217/` o scriu eu); nimic șters; niciun text din surse în raport (doar numere și sume).
-- raport: `docs/rapoarte/2026-12-29_HHMM_S257_plin_sau_flamand.md`
+- raport: `docs/rapoarte/2026-12-29_0630_S257_plin_sau_flamand.md`
 
 ### S256 — MARTORUL CM-1 (PLAN-5-IANUARIE B6 / `examene` PANA-PE-5-IANUARIE §2.5): modelele 513 notate pe CM-1, cu scurgerile lor — doar procesor, fără rețea
 - verificat (supraveghetor, 27 dec 2026 22:20): **gata, închisă** — pașii 0 (5 / 5 + 9 / 9, itemi, ambele modele) și 1 (5 / 5 texte = tabelul S245) ✓; pasul 2 cod 0, „bucăți proprii rămase: 0”, 623 − 14 = 609 ✓ (O 23 − 1 = 22, C 300 − 11 = 289, X 300 − 2 = 298); pașii 3–4 cod 0, 623 rânduri, modelele neschimbate ✓. CM-D = 22 + 289 = 311 itemi, 7.410 + 80.714 = 88.124 octeți; media ponderată (7.410 × 1,398329 + 80.714 × 1,371122) / 88.124 = 1,373410 ✓ (refăcută de mine). `valabil`: CM-D 311 ≥ 150, CM-X 298 ≥ 150 ✓. **Martorul 513 pe CM-1 = 1,373410** (M1, S228); M2 1,377802 informativ. Fără verdict; pragurile §6 neschimbate. 1856 trec / 1 sărit / 0 picate.
