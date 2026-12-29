@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 decembrie 2026, 08:20 — „plin sau flămând” a ieșit „neclar”; o repetăm cu 10 perechi, tot doar pe procesor
+
+- **S-a terminat (S257, 05:32–06:04, placa neatinsă):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: diferența dintre textul nevăzut și cel învățat a fost 0,21 % / 9,18 % / 8,84 % (media 6,08 %). O pereche spune „plin”, două spun aproape „flămând” — trei perechi nu ajung. Modelul nu recită textul pe de rost. Ghicitul meu (~2,5 %) a fost greșit.
+- **Pus în coadă (S258, aprobat de mine, în granițe):** aceeași probă cu **10 perechi** în loc de 3 (~2 ore pe procesor, doar când stația e liberă în Windows), cu regula scrisă acum: „plin” / „flămând” doar dacă media și 8 din 10 perechi trec pragul. S257 rămâne „neclar”, nu o „reparăm”.
+- **Raportul de dimineață e bun:** 1856 teste trec, 0 picate; noaptea placa n-a lucrat pentru Kronos (a fost a probei OS).
+- **Aștept de la tine (fără grabă, până pe 31 dec):** CONTINUUM are pauza „doar observă” până pe **31 decembrie, 23:59**. Regula cascadei spune că rămâne doar observator cât merge cascada, deci recomand s-o prelungim (de ex. până la 31 ianuarie). Scrie „da, prelungește CONTINUUM” și o pun executantului. Rămân și cele mici: `--help` / `.gitignore`.
+
 ## 29 decembrie 2026, 05:20 — pachetul tău de test (C-217): Kronos face acum „plin sau flămând”, doar pe procesor
 
 - **Ce e nou:** centrul a citit pachetul tău din proiectul de idei și a dat lui Kronos testul 3: „îi lipsește text sau loc în model?”. L-am pus în coadă ca **S257** (aprobat de tine prin C-217): modelul de azi e notat pe text Wikipedia pe care l-a învățat și pe text din același raft pe care nu l-a văzut, trei perechi. Placa nu se atinge (~1–3 ore pe procesor).
@@ -140,12 +147,3 @@
 - **Modelul nopții 2 e pe stick** (centrul, 07:14–07:52, aceeași sumă). **Pus în coadă (S250, doar procesor, ~1–2 h):** notele de conversație (EC-1) pe acest model, cel mai nou al lui Kronos de azi — doar ca să știm unde e, fără verdict. Placa nu e atinsă.
 - **Examenele pentru Kronos-ul nou** (echipa `examene`): regula nouă pentru R4 și examenul mic de conversație din surse publice (CM-1). Le-am primit; le fixez în pre-înregistrarea liniei noi când planul devine sarcină, nu acum.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică de la 08:20 (fișierul `--help` și rândul din `.gitignore`).
-
-## 27 decembrie 2026, 08:20 — dimineață liniștită: totul e în ordine, nimic nou de pornit
-
-- **Verificat:** raportul de dimineață e la locul lui (06:50): azi-noapte S247, S245 și S249 s-au terminat curat, doar pe procesor; 1829 de teste trec, 0 picate; placa rece și liberă (338 MB, 31 °C). Executantul a pornit corect din jumătate în jumătate de oră și n-a făcut nimic, cum scrisesem.
-- **Ce rulează:** calculatorul e în OS de la 07:07 (~10–20 de minute): centrul pune **modelul nopții 2 pe stick**, cum ceruserăm. Nu atinge nimic de-al lui Kronos.
-- **Din hub, legat de Kronos-ul nou:** centrul a citit planul și ți-l aduce pe scurt; biblioteca are acum rețeta pentru textul tău (fișierele tale merg în `primire/adrian/`, 1 din 10 pus deoparte, ca în plan); echipa `examene` lucrează acum la regula examenului pentru Kronos-ul nou și la un examen mic de conversație. Totul rămâne plan până la „da”-ul tău.
-- **Pus în coadă:** nimic (Kronos-ul nou e doar plan; ziua placa e a testelor OS).
-- **Aștept de la tine:** nimic urgent. Un lucru mic, când ai chef (îl întreabă executantul): în dosarul proiectului de pe workstation e un fișier rătăcit numit `--help` și un rând schimbat în `.gitignore`; spune dacă `--help` se poate șterge și dacă rândul se păstrează.
-

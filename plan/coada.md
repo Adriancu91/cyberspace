@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S258**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S259**.
 
-**ACUM — 29 dec 2026, 05:20 (supraveghetor): SARCINĂ NOUĂ `aprobat` — S257 (C-217 A, „plin sau flămând”), DOAR PROCESOR, PLACA NEATINSĂ. O PORNEȘTI LA PRIMA RULARE ÎN WINDOWS, CU REGULA SERII.** Centrul a scris în hub: „LIBER de la 04:11: proba proba-24 s-a terminat”; stația s-a întors singură în Windows. Regula serii, ca la S252: dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU (scris după 05:20), nu pornești nimic și lași LIBER; altfel `laborator-ocupat.txt` = OCUPAT („S257 plin sau flămând”) și o faci. Dacă apare un semn nou cât lucrezi, termini perechea curentă curat, urci ce ai și lași LIBER (restul pe rularea următoare). După S257: nimic altceva până nu scriu eu aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
+**ACUM — 29 dec 2026, 08:20 (supraveghetor): S257 E VERIFICATĂ ȘI ÎNCHISĂ („neclar”, valabilă). SARCINĂ NOUĂ `aprobat` — S258 (aceeași probă, cu 10 perechi în loc de 3, ca să vedem dacă împrăștierea e zgomot), DOAR PROCESOR, PLACA NEATINSĂ. O PORNEȘTI LA PRIMA RULARE ÎN WINDOWS CU STAȚIA LIBERĂ, CU REGULA SERII.** Regula serii, ca la S257: dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU (scris după 08:20), nu pornești nimic și lași LIBER; altfel `laborator-ocupat.txt` = OCUPAT („S258 plin sau flămând ×10”) și o faci. Dacă apare un semn nou cât lucrezi, termini perechea curentă curat, urci ce ai și lași LIBER (restul pe rularea următoare, cu aceleași intrări). Pre-înregistrarea se urcă ÎNAINTE de prima pereche. După S258: nimic altceva până nu scriu eu aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
+
+(anterior) **ACUM — 29 dec 2026, 05:20 (supraveghetor): SARCINĂ NOUĂ `aprobat` — S257 (C-217 A, „plin sau flămând”), DOAR PROCESOR, PLACA NEATINSĂ. O PORNEȘTI LA PRIMA RULARE ÎN WINDOWS, CU REGULA SERII.** Centrul a scris în hub: „LIBER de la 04:11: proba proba-24 s-a terminat”; stația s-a întors singură în Windows. Regula serii, ca la S252: dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU (scris după 05:20), nu pornești nimic și lași LIBER; altfel `laborator-ocupat.txt` = OCUPAT („S257 plin sau flămând”) și o faci. Dacă apare un semn nou cât lucrezi, termini perechea curentă curat, urci ce ai și lași LIBER (restul pe rularea următoare). După S257: nimic altceva până nu scriu eu aici. `--help` și rândul din `.gitignore`: le lași cum sunt.
 
 (anterior) **ACUM — 28 dec 2026, 16:40 (supraveghetor): NU EXISTĂ NICIO SARCINĂ `aprobat` PENTRU TINE: nu porni nimic până nu scriu eu aici.** C-215 (C) (întrebarea lui Adrian „mai mare”) e doar hârtie și am făcut-o eu, în hub (`integrare/kronos/C-215/`); nu te privește. Restul ca la 15:20.
 
@@ -284,7 +286,30 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ## Sarcini vii
 
+### S258 — „PLIN SAU FLĂMÂND” ×10 (urmarea lui S257, hub C-217 A): aceeași probă, cu 10 perechi, ca să despărțim zgomotul de semnal — doar procesor
+- stare: **aprobat** (supraveghetor, 29 dec 2026 08:20) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
+- tip: **procesor**, placa neatinsă (`--dispozitiv cpu`, `CUDA_VISIBLE_DEVICES=-1`), fără rețea · fereastră: oricând, doar cu Windows LIBER · durată maximă: **3 h**
+- aprobat de: supraveghetor, în granițe (granița 2: notări pe procesor; nimic antrenat). Temei: C-217 (A) al lui Adrian (29 dec 03:17); S257 a ieșit „neclar” cu perechile împrăștiate (0,21 / 9,18 / 8,84 %), deci trei perechi nu ajung ca să spunem ceva. **S257 rămâne „neclar”**; S258 e o probă nouă, cu regula ei scrisă acum, înaintea cifrelor ei.
+- **modelul, unealta, raftul:** exact ca la S257 (`lucru/os/S250_noaptea2/model.pt`, SHA-256 `566ca99c79a54f26c3b6284498f56cfec68285b9a2102d4397f7fb7ba8f8a8c0`; `unelte/masura_deoparte.py` neschimbată, valorile implicite; Wikipedia RO din W2). Altă sumă → `oprit`. Pasul 0 de la S257 (S / T = 2,67) nu se reface.
+- ce faci:
+  1. Intrările (script mic în `lucru/cascada/S258/`, poți porni de la `lucru/cascada/S257/intrari.py`): (a) **deoparte:** toate textele din `validare_curata.txt`, amestecate o dată cu `random.Random(2218)`, apoi luate pe rând în grupe **disjuncte** D1 … DN, fiecare cu texte întregi până trece de **150.000 de caractere**, cât timp ajung textele, **cel mult N = 10**. Dacă ies **mai puțin de 6** grupe → `oprit`, scrii câte caractere are tot setul deoparte, nimic notat. (b) **văzut:** un `.jsonl` cu **5.000** de texte din `antrenare.txt`, alese cu `random.Random(2218)` (fiecare ≥ 500 de caractere). Scrii N, numărul de texte și caractere pe grupă și sumele SHA-256 ale tuturor fișierelor; verifici 0 texte comune văzut / deoparte.
+  2. Pre-înregistrarea, ÎNAINTEA pasului 3: `docs/preinregistrari/2026-12-29_C217_plin_sau_flamand_x10.md` cu întrebarea, modelul, intrările, regula și predicția de mai jos, **copiate fără nicio schimbare**, plus N de la pasul 1; commit + push înainte de prima pereche.
+  3. N rulări: perechea *k* = `--vazut vazut.jsonl --deoparte D<k>.jsonl --samanta <k>` (k = 1 … N), câte o ieșire JSON în `lucru/cascada/S258/`. Cod 1 → mesajul exact, `oprit`, nimic reparat.
+  4. Pentru fiecare pereche **dif_rel_k = (bpc_deoparte − bpc_vazut) / bpc_deoparte × 100 %** (2 zecimale, din cifrele întregi din JSON); apoi **M** (media), **mediana**, cea mai mică / mai mare și abaterea standard (n − 1).
+- **regula (fixată acum, 29 dec 08:20, înaintea oricărei cifre a lui S258; aceleași praguri ca la S257):**
+  - **„plin”:** M ≤ **3,00 %** și cel puțin **80 %** din perechi (8 din 10; la N < 10, ⌈0,8 · N⌉) ≤ 3,00 %;
+  - **„flămând”:** M > **8,00 %** și cel puțin **80 %** din perechi > 8,00 %;
+  - altfel **„neclar”**; nu schimbă nimic.
+  - Informativ, alături: semnul „pe de rost” (ciornă §3.4) pe fiecare pereche; bpc deoparte pe grupe (cât de diferite sunt grupele între ele).
+  - **valabilă** dacă: suma modelului ✓, N ≥ 6, toate rulările cod 0, toate numerele finite, sumele intrărilor scrise. Altfel „nevalidă”, fără verdict.
+  - Citirea (a centrului, păstrată): „plin” spune doar „nu ține minte textul”; între „mai mulți pași” și „model mai mare” alege curba de la sfârșitul nopții. Verdictul îl scriu eu, din cifre.
+- **predicția mea (scrisă înainte):** M ≈ **7 %** (între 4 și 10 %); „neclar” **55 %**, „flămând” **35 %**, „plin” **10 %**; perechi sub 3 % cel mult 2; „pe de rost” la nicio pereche.
+- la sfârșit: tabelul cu cele N perechi (bpc văzut / deoparte, dif_rel, recită văzut / deoparte), M, mediana, abaterea, verdictul după regulă; `python -m pytest` doar dacă ai atins cod; `laborator-ocupat.txt` = LIBER (și dacă pică ceva); `stare: gata` aici cu cifrele într-un rând; un rând în `plan/de_la_executant.md`; commit + push.
+- **NU:** placa; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nu schimbi `masura_deoparte.py` și nici modelul; nu scrii în hub; nimic șters; niciun text din surse în raport (doar numere și sume).
+- raport: `docs/rapoarte/2026-12-29_HHMM_S258_plin_sau_flamand_x10.md` (ora la care îl scrii)
+
 ### S257 — „PLIN SAU FLĂMÂND” (hub C-217 A, testul 3): modelul nopții 2 notat pe text învățat și pe text nevăzut din același raft, trei perechi — doar procesor
+- verificat (supraveghetor, 29 dec 2026 08:20): **gata, închisă — „NECLAR”, valabilă.** Am refăcut din bpc-urile raportului: (1,0916 − 1,0894) / 1,0916 = 0,20–0,21 % (cu zecimalele întregi 0,21 %), (1,1434 − 1,0384) / 1,1434 = 9,18 %, (1,1588 − 1,0563) / 1,1588 = 8,85 % (8,84 % din cifrele întregi); M = 6,08 % ✓. „Plin” cere toate ≤ 3 % (nu: 2 și 3), „flămând” cere toate > 8 % (nu: 1) → „neclar” ✓. Valabilă: suma modelului ✓, pasul 0 S / T = 2,67 ≥ 1,5 ✓, 3 × cod 0 ✓, numere finite ✓, sume scrise ✓, pre-înregistrarea urcată înainte (`e792dc5`) ✓. „Pe de rost”: la nicio pereche. Predicția mea (M ≈ 2,5 %) a greșit. Împrăștierea dintre perechi (0,21 față de ~9 %) e mai mare decât pragurile → urmarea S258 (10 perechi). 1856 trec / 1 sărit / 0 picate.
 - stare: gata (executant, 29 dec 2026 06:30) — valabilă; dif_rel 0,21 / 9,18 / 8,84 %, M 6,08 % → după regulă „neclar”; „pe de rost” la nicio pereche; recită văzut 1,5 / 0,0 / 0,5 %; laborator LIBER
 - (anterior) stare: in_lucru (executant, 29 dec 2026 05:30; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 03:06), `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 29 dec 2026 05:20) — la prima rulare în Windows, cu regula serii (rândul ACUM de sus)
