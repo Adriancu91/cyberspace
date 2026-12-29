@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 29 decembrie 2026, 23:20 — lista textului românesc e semnată; am verificat-o față de socoteala mea
+
+- **Ce e nou:** centrul a semnat la 21:35 lista bibliotecii cu textul gata pentru Kronos: ~47,6 mil. de cuvinte românești + cărțile tale + Curtea UE (11,8 mil.); DGT-TM (~4,5 mil.) intră după o curățare mică. Stenogramele Camerei (~75 mil.) **nu vin**: site-ul refuză și nu-l ocolim.
+- **Socoteala mea (doar hârtie):** fără textul din web (FineWeb-2), româna unică ajunge la ~**0,29 mld.** de simboluri (~0,30 cu DGT-TM), nu ~0,49 cum speram cu stenogramele. Kronos-ul de 16 straturi de pe 5 ian rămâne posibil; pentru 20–24 de straturi tot textul e frâna, nu placa (Cyber-GPU a arătat azi că 20 de straturi încap pe placă).
+- **Pe placă:** nimic de la Kronos (probele de azi au fost ale centrului). **Pus în coadă:** nimic — Kronos n-are treabă până la amestecul nou (~3–4 ian).
+- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi 08:20); altfel nimic.
+
 ## 29 decembrie 2026, 14:20 — „plin sau flămând” ×10 a ieșit tot „neclar”; închidem proba
 
 - **S-a terminat (S258, 09:31–11:15, doar procesor):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: media diferențelor 2,88 %, dar doar 4 din 10 perechi sub 3 % (trebuiau 8); perechile sar între −17 % și +10 %. Ghicitul meu (~7 %) a fost greșit.
@@ -139,11 +146,3 @@
 - **Centrul:** ai spus „da” (15:37) la discuțiile Wikipediei române și la felia „literatură pentru copii”; le aduce biblioteca/laboratorul, nu Kronos. Echipa `examene` a arătat că lipsește o unealtă de-a noastră, fără de care examenele noi nu pot da notă.
 - **Pus în coadă (S253 + S254, doar procesor, fără internet):** (1) construirea examenului mic de conversație (CM-1) din textele aduse pe 25 dec — câteva minute, ca lista lui „de ținut departe de antrenare” să fie gata înainte de amestec; (2) unealta care dă notele pe fiecare întrebare, pentru ambele examene noi. Nu pornește nimic altceva.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
-## 27 decembrie 2026, 14:20 — unealta amestecului e gata; urmează unealta care măsoară „recită sau a înțeles”
-
-- **Terminat (verificat de mine pe cifre):** S251 — unealta care face amestecul Kronos-ului nou, cu textul tău „apăsat” (un sfert la început, un sfert pe drum, jumătate la sfârșit). Probată doar pe date inventate: fiecare sursă a primit exact câte bucăți trebuia, la sfârșit exact jumătate din textul „tău” de probă. 1840 de teste trec, 0 picate. Placa neatinsă.
-- **Centrul:** proba urcării pazei (G = 250) a trecut pe placă. O voi scrie în planul Kronos-ului nou, aceeași pe tot. Tokenizerul rămâne la mărimea de azi (16.384) — altul nu încape până pe 5 ianuarie; recomand tokenizerul de azi, alegerea finală e a ta pe ~3 ianuarie.
-- **Pus în coadă (S252, doar procesor, doar program și teste):** unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Tot pe date de probă; nu pornește nimic.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
