@@ -25,6 +25,30 @@ Scris de agentul `examene`, cerut de centru (nota din `examene/COADA.md`, 27 dec
   în decembrie 2026; după regula veche ar scoate tot anul 2026, deși nu are cum să conțină subiectele.
 - O sursă `web` fără dată = **oprire**, fără cifre. Un fel necunoscut = oprire. O sursă care lipsește de pe disc = oprire.
 
+## 1b. Adaos 30 dec 2026, 16:33 — `zero-1.1`: copiile Wikimedia (propunere, ÎNAINTE de orice cifră a liniei noi)
+Scris de `examene` la nota centrului din 30 dec 15:28 (C-216: „potrivirea cu amestecul fără web”). Linia nouă n-are încă
+nicio cifră (nu s-a antrenat), iar regula nu e fixată (ciorna Kronos, §3.2, nu e în vigoare) — deci se poate îndrepta acum.
+- **Ce am găsit (doar citind regula, fără nicio cifră):** §3 de mai jos spune „Wikipedia / Wikisource = `web` cu data
+  copiei”. Rafturile semnate care intră (Wikisource RO, legile istorice, Alecsandri, Wikivoyage, proverbele — și Wikipedia
+  nouă, dacă o ia Kronos) sunt **copii din 1 decembrie 2026** (`rowiki*-20261201`). Cu `fel: web`, data de tăiere ar fi
+  1 dec 2026 → **toate cele 65 de grupuri R4 2026 (examen 1 iunie, simulare 1 martie) ies prin dată**, fără nicio potrivire
+  de text; R4-EN = 0 < 40 → R4 „doar scris” și pentru linia nouă. Contra-proba e în teste
+  (`test_contraproba_aceeasi_copie_ca_web_scoate_tot_2026`). Asta se întâmpla și cu FineWeb-2 în amestec; fără el, rămân
+  doar copiile Wikimedia ca „web”.
+- **Propunerea (`zero-1.1`):** felul nou **`wiki`** = copie datată a unui proiect Wikimedia (pagini scrise și îndreptate de
+  oameni, nu culese de un robot de pe tot internetul). „data” e obligatorie (data copiei) și se scrie în ieșire
+  (`data_copii_wiki`), dar **nu mută data de tăiere**: copia trece doar prin verificarea pe text (§2), la fel de strictă ca
+  la `carte` (o singură bucată proprie de 50 de caractere scoate itemul; ≥ 2 itemi cu bucăți proprii scot anul). Data de
+  tăiere rămâne doar pentru `web` adevărat (FineWeb, Common Crawl, culegeri de pe site-uri) — azi niciuna în amestec.
+- **De ce e cinstit:** dacă o pagină Wikimedia ar copia un subiect 2026, l-ar copia literă cu literă (nu are de ce să-l
+  rescrie), iar verificarea pe text îl prinde; data era o pază pentru culegerile de pe web, unde aceleași subiecte apar
+  rescrise și amestecate. Regula de text, pragurile, itemii și sumele rămân neatinse.
+- **Ce alege Kronos (o dată, înaintea `surse_zero.json`):** (a) `zero-1.1` cu `wiki` pentru copiile Wikimedia → predicția
+  §4 rămâne (R4-EN ≥ 40, cel mai probabil 57); (b) `zero-1.0` cum era → **predicția scrisă acum: R4 = 0 grupuri rămase,
+  „doar scris”, doar din cauza datei**. Ambele sunt scrise înaintea oricărei cifre; după alegere nu se mai schimbă.
+- Programul: `scurgeri_zero.py` `zero-1.1` (doar `FELURI` + `wiki`; restul neschimbat), 13 teste OK (11 vechi + 2 noi);
+  `scurgeri_cm.py` (CM-1) citește surse prin aceeași funcție, deci primește și el `wiki` (la CM-1 felul nu contează).
+
 ## 2. Textul (înlocuiește §2.2 pentru linia nouă)
 Aceleași bucăți de 50 de caractere, aceeași normalizare, aceeași căutare în **tot** amestecul liniei noi (toate felurile,
 inclusiv textul lui Adrian și al testerilor).
@@ -40,8 +64,8 @@ inclusiv textul lui Adrian și al testerilor).
 5. După scoatere, **bucățile proprii rămase în ce se notează = 0** (`potriviri_ramase_in_ce_se_noteaza`; `noteaza.py`
    refuză altfel). Câte grupuri rămase sunt atinse doar prin formule comune se scrie separat
    (`atinse_doar_prin_formule_comune_ramase`), ca să se vadă.
-6. Programul: `scurgeri_zero.py` (versiunea `zero-1.0`; importă funcțiile din `../program/scurgeri.py`, nu le copiază;
-   setul celor 7 programe nu e atins). Testele: `python -m unittest test_scurgeri_zero` → **11 OK** (printre ele
+6. Programul: `scurgeri_zero.py` (versiunea `zero-1.0`, iar din 30 dec `zero-1.1` — §1b; importă funcțiile din `../program/scurgeri.py`, nu le copiază;
+   setul celor 7 programe nu e atins). Testele: `python -m unittest test_scurgeri_zero` → **11 OK** (din 30 dec: 13 OK; printre ele
    contra-proba: aceeași intrare, cu regula veche, scoate anul; cu cea nouă, nu). Sumele: `SHA256SUMS`.
 
 ## 3. Când se rulează și ce iese în hub
@@ -49,7 +73,7 @@ inclusiv textul lui Adrian și al testerilor).
   notare: `python scurgeri_zero.py --dest <DEST R4> --surse surse_zero.json --iesire scurgeri_zero.json`.
   Încă o dată la fiecare amestec nou (de exemplu când Adrian adaugă text): textul lui crește, deci se reface.
 - `surse_zero.json` se scrie de supraveghetorul Kronos, cu `fel` pus după rafturile bibliotecii (web: FineWeb-2,
-  Common Crawl; Wikipedia / Wikisource = `web` cu data copiei; cărțile de pe raft = `carte`; Adrian și testerii =
+  Common Crawl; Wikipedia / Wikisource = `web` cu data copiei [cu `zero-1.1`: `wiki` cu data copiei, §1b]; cărțile de pe raft = `carte`; Adrian și testerii =
   `direct`; codul = `cod`).
 - În hub vin doar numerele: pe parte câți itemi, câți scoși, câți rămân, câte grupuri atinse doar prin formule comune,
   anii scoși. Niciun text, nicio amprentă.

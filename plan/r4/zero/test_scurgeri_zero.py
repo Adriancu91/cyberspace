@@ -111,9 +111,32 @@ class TestData(unittest.TestCase):
         self.assertIsNone(d)
         self.assertEqual(sz.judeca_zero(examen(), np.zeros(0, np.uint64), d)["excluse"], [])
 
+    def test_wiki_nu_muta_data(self):
+        # zero-1.1: o copie Wikimedia din 1 dec 2026 nu scoate prin dată anul 2026; doar textul o poate face
+        _c, d, r = sz.citeste_surse({"surse": [
+            {"cale": "wikisource.jsonl", "fel": "wiki", "data": "2026-12-01"},
+            {"cale": "wikipedia.txt", "fel": "wiki", "data": "2023-11-01"},
+            {"cale": "adrian.txt", "fel": "direct"}]})
+        self.assertIsNone(d)
+        self.assertEqual([x["data"] for x in r], ["2026-12-01", "2023-11-01", None])
+        it = examen() + grup("s26", "Enunț de probă de la simularea din 2026, fără formula comună", sesiune="simulare")
+        self.assertEqual(sz.judeca_zero(it, np.zeros(0, np.uint64), d)["excluse"], [])
+        # textul rămâne la fel de strict: o bucată proprie găsită în copia wiki scoate itemul
+        self.assertEqual(sz.judeca_zero(it, gasite_din(enunt(2)), d)["excluse"], ["g2"])
+
+    def test_contraproba_aceeasi_copie_ca_web_scoate_tot_2026(self):
+        # de aici vine zero-1.1: aceeași copie trecută `web` scoate prin dată tot anul 2026 (examen și simulare)
+        _c, d, _r = sz.citeste_surse({"surse": [{"cale": "wikisource.jsonl", "fel": "web", "data": "2026-12-01"}]})
+        self.assertEqual(d, date(2026, 12, 1))
+        it = examen() + grup("s26", "Enunț de probă de la simularea din 2026, fără formula comună", sesiune="simulare")
+        rez = sz.judeca_zero(it, np.zeros(0, np.uint64), d)
+        self.assertEqual(len(rez["excluse"]), 6)
+        self.assertEqual(set(rez["motive"]), {"publicat înainte de cea mai nouă sursă culeasă de pe web"})
+
     def test_refuzuri(self):
         for o in ({}, {"surse": []}, {"surse": [{"cale": "a", "fel": "web"}]},
-                  {"surse": [{"cale": "a", "fel": "alt"}]}, {"surse": [{"fel": "carte"}]}):
+                  {"surse": [{"cale": "a", "fel": "alt"}]}, {"surse": [{"fel": "carte"}]},
+                  {"surse": [{"cale": "a", "fel": "wiki"}]}):
             with self.assertRaises(sz.SurseGresite):
                 sz.citeste_surse(o)
 
@@ -140,7 +163,8 @@ class TestCapLaCap(unittest.TestCase):
             o = json.loads((d / "o.json").read_text("utf-8"))
             self.assertEqual(o["excluse"], ["g4"])
             self.assertEqual(o["potriviri_ramase_in_ce_se_noteaza"], 0)
-            self.assertEqual(o["versiune"], "zero-1.0")
+            self.assertEqual(o["versiune"], "zero-1.1")
+            self.assertIsNone(o["data_copii_wiki"])
             self.assertEqual([s["fel"] for s in o["surse"]], ["web", "direct"])
 
     def test_sursa_lipsa_opreste(self):

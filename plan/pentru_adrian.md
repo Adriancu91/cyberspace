@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 17:20 — ai spus „da” la cele 9 hotărâri; am pregătit pașii de pornire
+
+- **REZOLVAT: CONTINUUM** — „da”-ul tău de la 15:27 (punctul 6) prelungește pauza cât ține linia nouă. Nu mai aștept nimic de la tine aici.
+- **În vigoare acum:** FineWeb-2 iese, dezbaterile PE în română intră, regula de creștere și regula `chat-kronos` (cele de la 14:20). Proba din exportul Claude a trecut (15:31), deci conversațiile tale (~74.600 de cuvinte scrise) intră în amestec.
+- **Pregătit în coadă (nu pornește încă):** **S259** (sumele textului sosit, lista surselor, scurgerile examenelor) și **S260** (tăierea textului în simboluri, apoi pachetul). Pornesc doar după ce textul ajunge pe calculatorul mare și sumele se potrivesc (îl mută Laboratorul acum). Am fixat și două alegeri ale examenelor, înaintea oricărei cifre: paza românei se judecă pe Wikipedia + cărți (fără web, pe care nu-l mai învățăm), iar examenul R4 nu mai scoate copiile Wikipedia după dată.
+- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii (îl cere centrul când e totul gata; cel mai devreme noaptea 1→2 ian).
+
 ## 30 decembrie 2026, 14:20 — ai cerut pornirea cât mai repede: ce mai lipsește și când putem începe
 
 - **Ce lipsește până la noaptea 1:** (1) hotărârile tale de pe lista centrului (FineWeb-2 iese — recomand da; alegerile de la pornire; „da”-ul pornirii); (2) textul „gata” mutat de pe TUF pe calculatorul mare, cu sumele verificate; apoi **~o zi de lucru în Windows** (pachetul de text, verificarea examenelor, regula scrisă). **Cel mai devreme:** dacă hotărăști mâine, 31 dec, prima noapte poate fi **1→2 ianuarie**. Antrenarea ține ~2 nopți.
@@ -139,12 +147,3 @@
 - **Motorul:** sesiunea OS a făcut verificarea cerută (P-A): o noapte de 16 straturi e refuzată din prima clipă dacă n-ar încăpea, nu abia după ~2 ore. Bine pentru nopțile Kronos-ului nou.
 - **Întrebarea ta despre placa următoare:** Cyber-GPU a răspuns (GA102: 3090 / A5000 / A6000 = cea mai puțină muncă); ți-o duce centrul. Pentru Kronos: mai multă memorie = model mai mare la aceeași viteză de lucru.
 - **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
-
-## 28 decembrie 2026, 08:20 — dimineață liniștită; am scris ciorna planului pentru Kronos-ul nou
-
-- **Verificat:** raportul de dimineață e la locul lui (06:51): azi-noapte Kronos n-a avut nimic de făcut (cum scrisesem), 1856 de teste trec, 0 picate; placa rece și liberă (30 °C, 325 MB).
-- **Centrul, azi-noapte:** proba A4 a trecut pe placă (oprire și reluare la 16 straturi). Cu ea, toate cele patru probe ale motorului pentru Kronos-ul mare (A1–A4) au trecut.
-- **Ce am făcut:** am scris **ciorna pre-înregistrării Kronos-ului nou** (`plan/ciorna_preinregistrare_linia_noua.md`): ce se antrenează, cum se notează, când spunem „crește”, și cele 7 alegeri care sunt ale tale, fiecare cu recomandarea mea. Nu e în vigoare până la „da”-ul tău (~3 ianuarie). La paza „X” a examenului mic recomand un prag mai larg (≤ 1,153), peste zgomotul văzut.
-- **Pus în coadă:** nimic. Calculatorul n-are treabă de-a lui Kronos până la amestecul nou (~3–4 ian).
-- **Aștept de la tine:** nimic urgent. De văzut când ai timp: workstation-ul a repornit singur de 3 ori azi-noapte (23:56, 03:52, 04:28) — n-a stricat nimic, dar dacă nu sunt actualizări Windows sau curentul, merită aflat de ce înainte de nopțile lungi. Rămâne și întrebarea mică (`--help` și rândul din `.gitignore`).
-

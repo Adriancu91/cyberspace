@@ -175,3 +175,27 @@ nume și de fapte, nu de praguri: niciun prag din §3–§6 și §9 nu se mișc�
    Pe TUF: învățare 18 fișiere / 8.734 de cuvinte, deoparte 2 fișiere / 1.370 de cuvinte (M-81). **Recomandarea mea pentru §6 g:**
    intră cu aceleași treceri ca textul lui Adrian (≤ 16, profil `apasat`), fiindcă e hotărârea lui; cele 1.370 de cuvinte
    deoparte nu intră niciodată și servesc la semnul „pe de rost”. Alegerea rămâne a lui.
+
+## 12. Alegerile de la 30 dec 2026, 17:20 — după „da”-ul lui Adrian (15:27) și predarea `examene` (`POTRIVIRE-FARA-WEB.md`)
+*Scrise de supraveghetor **înaintea oricărei cifre a liniei noi** (nimic antrenat, niciun text al amestecului final citit).
+Nu se mai schimbă după cifre.*
+
+1. **§6 a–g sunt închise** cum am recomandat (Adrian 15:27, punctele 1–4, 7): tokenizerul de azi; 16 × 768 din prima;
+   economiile + paza NaN + fără `acc` din primul pas; numerele programului **nu** intră; `punct-deoparte` (117.064) înainte
+   de orice scriere; FineWeb-2 iese (Î78 a); Europarl RO și `adrian-carti` intră. §6 f (paza CM-X): **(2), prag lărgit
+   CM-X ≤ 1,153441** (r ≤ 1,13), refăcut pe reuniunea scoaterilor cu același factor (§3.1).
+2. **R4 zero (§3.2):** regula **zero-1.1** (`plan/r4/zero/`, copiată azi din hub, 13 teste OK): copiile Wikimedia sunt felul
+   `wiki` (data scrisă, nu taie); data de tăiere rămâne doar pentru web adevărat (azi niciunul în amestec). Predicția
+   `PREINREGISTRARE_ZERO.md` §4 rămâne: R4-EN ≥ 40 de grupuri (cel mai probabil 57). R4 rămâne informativ la §4.
+3. **Paza română (§3.3), înlocuită așa (alegerea (b) a `examene`):** paza = media pe octeți a validărilor **Wikipedia +
+   cărți** (fără `romana_web`), cu textele găsite în rafturi scoase din TEXT înainte (S259 pasul 7). Martorul 513 se
+   **renotează pe aceleași două fișiere** înainte de orice cifră a liniei noi; pragul = martorul × 1,03. `romana_web` și
+   media pe trei părți (cea veche, prag 1,178370) se scriu alături, **informativ**, cu predicția „web-ul urcă” (linia nu
+   mai învață web, din hotărârea lui Adrian). De ce: paza trebuie să prindă „a stricat româna pe care o învață”, nu lipsa
+   unui raft scos cu bună știință.
+4. **Setul deoparte (§3.4):** fișierele `DOAR-PENTRU-MASURARE` ale celor patru rafturi `adrian-*` (v0.8) sunt setul deoparte;
+   nu intră niciodată în amestec (S260 le taie separat).
+5. **Partea C (engleza, 92,23 mil. cuvinte) e necesară:** fără ea textul unic e ~0,30 mld. de simboluri, sub cele ~0,63
+   cerute de 16 × 768. Dacă nu se mută, linia pornește doar cu un „da” nou al lui Adrian pe un buget mai mic.
+6. **Trecerile** (§2.7) le scriu în `reteta_linia_noua.json` după S260 (a), din simbolurile măsurate pe sursă, cu regula
+   §2.7 neschimbată și cu `--umple` pe Wikipedia W2; totalul = pași × adunare × lot de la A3 / PF-4 (lotul nopții la 16 × 768).

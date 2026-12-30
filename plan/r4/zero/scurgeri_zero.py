@@ -7,6 +7,11 @@ aceleași bucăți de 50 de caractere, aceeași normalizare, aceeași căutare �
 
 1. **Data** se ia doar de la sursele culese de pe web (`"fel": "web"` în `--surse`). Textele scrise direct pentru Kronos
    (`direct`: Adrian, testeri), cărțile (`carte`) și codul (`cod`) trec doar prin verificarea pe text.
+   **zero-1.1 (30 dec 2026, propunere scrisă înaintea oricărei cifre a liniei noi, `PREINREGISTRARE_ZERO.md` §1b):**
+   felul nou `wiki` = o copie datată a unui proiect Wikimedia (Wikipedia, Wikisource, Wikivoyage, Wikicitat), pagini
+   scrise și îndreptate de oameni. Cere „data” (data copiei), care se scrie în ieșire, dar **nu mută data de tăiere**:
+   trece doar prin verificarea pe text, la fel de strictă. Fără el, o copie din 1 dec 2026 trecută `web` ar scoate prin
+   dată tot R4 2026.
 2. **Formulele comune:** o amprentă care apare în întrebarea (enunț + variante, sau textul notat la Bac) a **≥ 3 grupuri
    diferite** ale examenului e „formulă comună” (rânduri de instrucțiuni). Lista lor se face **din examen singur**,
    înainte de orice căutare. O formulă comună găsită în date **nu** scoate itemul.
@@ -16,8 +21,8 @@ bucățile proprii rămase în ce se notează = 0 (`noteaza.py` refuză altfel).
 
     python scurgeri_zero.py --dest D:/kronos/examene_r4 --surse surse_zero.json --iesire scurgeri_zero.json
 
-`surse_zero.json`: `{"surse": [{"cale": "…", "fel": "web" | "direct" | "carte" | "cod", "data": "AAAA-LL-ZZ"}, …]}`
-(„data” e obligatorie doar la `web` = data celei mai noi copii culese). Ieșirea are aceleași chei ca `scurgeri_r4.json`
+`surse_zero.json`: `{"surse": [{"cale": "…", "fel": "web" | "wiki" | "direct" | "carte" | "cod", "data": "AAAA-LL-ZZ"}, …]}`
+(„data” e obligatorie la `web` = data celei mai noi copii culese, și la `wiki` = data copiei, doar scrisă). Ieșirea are aceleași chei ca `scurgeri_r4.json`
 (`excluse`, `potriviri_ramase_in_ce_se_noteaza`), deci intră în `noteaza.py --excluse` fără nicio schimbare.
 Cere numpy (îl are Kronos); la .parquet și pyarrow. Doar citește.
 """
@@ -39,9 +44,9 @@ from comun import citeste_jsonl, iesire_utf8  # noqa: E402
 from scurgeri import (LUNGIME, PRAG_AN, PRAG_PASAJ, amprente, data_publicarii, gaseste,  # noqa: E402
                       normal, texte_examen)
 
-VERSIUNE = "zero-1.0"
+VERSIUNE = "zero-1.1"
 PRAG_COMUNA = 3                      # amprentă în întrebarea a ≥ 3 grupuri = formulă comună (fixat 27 dec, înainte)
-FELURI = ("web", "direct", "carte", "cod")
+FELURI = ("web", "wiki", "direct", "carte", "cod")   # `wiki`: zero-1.1, 30 dec 2026
 
 
 class SurseGresite(ValueError):
@@ -66,6 +71,10 @@ def citeste_surse(o: dict) -> tuple[list[Path], date | None, list[dict]]:
                 raise SurseGresite(f"sursa {k} e de pe web și nu are „data” (data celei mai noi copii culese)")
             d = date.fromisoformat(s["data"])
             date_web.append(d)
+        elif fel == "wiki":                                         # zero-1.1: data scrisă, nu mută tăietura
+            if not s.get("data"):
+                raise SurseGresite(f"sursa {k} e o copie Wikimedia și nu are „data” (data copiei)")
+            d = date.fromisoformat(s["data"])
         cai.append(Path(s["cale"]))
         randuri.append({"cale": s["cale"], "fel": fel, "data": d.isoformat() if d else None})
     return cai, (max(date_web) if date_web else None), randuri
@@ -170,6 +179,8 @@ def main(argv: list[str] | None = None) -> int:
     gasite = gaseste(ex, cai, a.caractere, lambda t: print(t, flush=True))
     rez = judeca_zero(itemi, gasite, data_web)
     rez["surse"] = randuri
+    copii_wiki = [r["data"] for r in randuri if r["fel"] == "wiki"]
+    rez["data_copii_wiki"] = max(copii_wiki) if copii_wiki else None   # doar scrisă (zero-1.1)
     rez["amprente_gasite"] = [int(x) for x in gasite]
     a.iesire.write_text(json.dumps(rez, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for parte, s in sorted(rez["pe_parte"].items()):
