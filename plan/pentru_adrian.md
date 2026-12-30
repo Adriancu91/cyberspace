@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 08:20 — raportul de dimineață e la locul lui; reparația plăcii pentru 5 ian a trecut proba
+
+- **Raportul de dimineață** (`docs/rapoarte/2026-12-30_0650_raport_dimineata.md`): noapte fără lucru Kronos pe placă (corect, nu avea nimic aprobat); **1.856 teste trec, 0 picate**; placa liberă (319 MB, 29 °C).
+- **REZOLVAT (lămurit): pornirile workstation-ului din timpul nopții** (azi 21:57, 01:27, 05:57) sunt întoarcerile în Windows după probele centrului în OS (ex.: proba 05:42–05:54 → Windows la 05:57). Nu e o defecțiune; nu mai ai de căutat nimic aici.
+- **Ce e nou (centrul, 05:42–05:54):** reparația OS-ului P6-680 a trecut proba pe exact forma nopții de 16 straturi (identic la bit cu martorul, nimic scris în model). Pentru Kronos: linia de 5 ian nu mai are piedica plăcii.
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
+- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian), altfel din 1 ian ar putea porni singur lucruri pe placă. Rămâne și cea mică: `--help` / `.gitignore` (pașii exacți sunt în raportul de dimineață).
+
 ## 30 decembrie 2026, 05:20 — trecere scurtă: nimic de la Kronos pe placă; textul românesc „gata” e numărat
 
 - **Biblioteca:** DGT-TM a trecut la „gata” (4,47 mil. de cuvinte), deci româna gata pentru Kronos e **63,90 mil. de cuvinte** — exact cât intrase deja în socoteala mea (~0,29–0,30 mld. de simboluri unice); nu schimbă nimic. Prima extragere din exportul ChatGPT a dat doar **~9.100 de cuvinte** ale tale (4 conversații din 161); întrebarea despre lărgire ți-o pune centrul.
@@ -141,9 +149,3 @@
 - **Pus în coadă:** nimic. Următorul lucru de-al lui Kronos pe workstation vine când e fixat amestecul nou (~3–4 ianuarie). Până atunci scriu eu ciorna pre-înregistrării liniei noi.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
 
-## 27 decembrie 2026, 20:20 — examenul mic de conversație e construit; urmează nota Kronos-ului de azi pe el, ca reper
-
-- **Terminat (verificat de mine pe cifre):** S255 — examenul mic de conversație (CM-1) e construit pe workstation: 623 de întrebări (23 + 300 + 300), toate trei numerele în ce prezisese echipa `examene` înainte. Construit de două ori, iese identic. Lista de 644 de bucăți care trebuie ținute departe de textul de învățare e gata. 1856 de teste trec, 0 picate. Placa neatinsă.
-- **Centrul:** proba A3 a trecut pe placă (19:11): rândul de noapte pentru Kronos-ul mare (16 straturi) merge. Calculatorul e iar în Windows.
-- **Pus în coadă (S256, doar procesor, ≤ 3 h):** nota Kronos-ului de azi pe examenul nou — reperul cu care se va compara Kronos-ul nou. Pragurile sunt scrise dinainte și nu se mișcă după cifra asta; nu e verdict.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
