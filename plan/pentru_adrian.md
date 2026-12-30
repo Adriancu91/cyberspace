@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 02:20 — trecere scurtă: Kronos-ul de 24 de straturi a mers pe placă (probă scurtă, a centrului)
+
+- **Ce e nou (centrul, 00:33–01:35):** proba a patra a formei de 24 de straturi a rulat **4.000 / 4.000 de pași** fără nicio oprire a plăcii; reparația OS-ului a prins exact cauza. Pasul pe simboluri: **566,9 ms** (~21.700 simboluri/s), loc liber 1.079 MB. Modelul de azi (punctul 117.064) n-a fost atins.
+- **Ce înseamnă pentru Kronos (socotit de mine):** placa nu mai e piedica nici pentru 24 de straturi; piedica rămâne textul — ~0,29 mld. de simboluri românești unice față de ~0,92 cât ar cere forma de 24. Hotărârea 16 / 20 / 24 rămâne la alegerile de pe ~3 ian.
+- **Biblioteca:** raftul `prieteni` din WhatsApp e mic (~2.200 de cuvinte); exportul ChatGPT e desfăcut pe TUF, numărătorile încă nu sunt.
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
+- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
+
 ## 29 decembrie 2026, 23:20 — lista textului românesc e semnată; am verificat-o față de socoteala mea
 
 - **Ce e nou:** centrul a semnat la 21:35 lista bibliotecii cu textul gata pentru Kronos: ~47,6 mil. de cuvinte românești + cărțile tale + Curtea UE (11,8 mil.); DGT-TM (~4,5 mil.) intră după o curățare mică. Stenogramele Camerei (~75 mil.) **nu vin**: site-ul refuză și nu-l ocolim.
@@ -140,9 +148,3 @@
 - **Reparat și pus în coadă (S255, doar procesor, câteva minute):** am adus bucata lipsă din centru, cu sumele verificate, și am probat aici testele echipei `examene` (12 din 12 trec). S255 reia construirea la prima rulare în Windows. Noaptea rămâne a centrului (în OS); Kronos nu pune nimic pe placă.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
 
-## 27 decembrie 2026, 16:20 — unealta „recită sau a înțeles” e gata; urmează examenul mic de conversație și unealta care îl notează
-
-- **Terminat (verificat de mine pe cifre):** S252 — unealta care măsoară, pe textul tău pus deoparte, dacă Kronos îți înțelege felul de a scrie sau doar îți „recită” propozițiile. Probată doar pe date inventate, cu un „papagal” făcut intenționat: pe textul văzut recită 100 %, pe cel pus deoparte 0 % — deci vede diferența. 1845 de teste trec, 0 picate. Placa neatinsă.
-- **Centrul:** ai spus „da” (15:37) la discuțiile Wikipediei române și la felia „literatură pentru copii”; le aduce biblioteca/laboratorul, nu Kronos. Echipa `examene` a arătat că lipsește o unealtă de-a noastră, fără de care examenele noi nu pot da notă.
-- **Pus în coadă (S253 + S254, doar procesor, fără internet):** (1) construirea examenului mic de conversație (CM-1) din textele aduse pe 25 dec — câteva minute, ca lista lui „de ținut departe de antrenare” să fie gata înainte de amestec; (2) unealta care dă notele pe fiecare întrebare, pentru ambele examene noi. Nu pornește nimic altceva.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
