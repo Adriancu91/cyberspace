@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 05:20 — trecere scurtă: nimic de la Kronos pe placă; textul românesc „gata” e numărat
+
+- **Biblioteca:** DGT-TM a trecut la „gata” (4,47 mil. de cuvinte), deci româna gata pentru Kronos e **63,90 mil. de cuvinte** — exact cât intrase deja în socoteala mea (~0,29–0,30 mld. de simboluri unice); nu schimbă nimic. Prima extragere din exportul ChatGPT a dat doar **~9.100 de cuvinte** ale tale (4 conversații din 161); întrebarea despre lărgire ți-o pune centrul.
+- **Pentru noaptea de 5 ian:** reparația OS-ului (P6-680) e acum în versiunea pregătită pentru antrenarea de 16 straturi — bine, fără ea noaptea s-ar fi putut opri.
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
+- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
+
 ## 30 decembrie 2026, 02:20 — trecere scurtă: Kronos-ul de 24 de straturi a mers pe placă (probă scurtă, a centrului)
 
 - **Ce e nou (centrul, 00:33–01:35):** proba a patra a formei de 24 de straturi a rulat **4.000 / 4.000 de pași** fără nicio oprire a plăcii; reparația OS-ului a prins exact cauza. Pasul pe simboluri: **566,9 ms** (~21.700 simboluri/s), loc liber 1.079 MB. Modelul de azi (punctul 117.064) n-a fost atins.
@@ -140,11 +147,3 @@
 - **Centrul:** proba A3 a trecut pe placă (19:11): rândul de noapte pentru Kronos-ul mare (16 straturi) merge. Calculatorul e iar în Windows.
 - **Pus în coadă (S256, doar procesor, ≤ 3 h):** nota Kronos-ului de azi pe examenul nou — reperul cu care se va compara Kronos-ul nou. Pragurile sunt scrise dinainte și nu se mișcă după cifra asta; nu e verdict.
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
-## 27 decembrie 2026, 18:20 — unealta care dă notele pe fiecare întrebare e gata; construirea examenului mic s-a oprit la o greșeală a mea, reparată
-
-- **Terminat (verificat de mine pe cifre):** S254 — unealta care dă nota pe fiecare întrebare, aceeași pentru ambele examene noi (R4 și examenul mic de conversație). Probată doar pe date inventate; 1856 de teste trec (11 noi), 0 picate. Placa neatinsă.
-- **Oprit corect:** S253 (construirea examenului mic) s-a oprit singur la verificare: în copia pe care o adusesem eu din centru lipsea o bucată (programul R4 „zero”). Nu e o problemă a calculatorului — executantul a făcut exact ce trebuia (s-a oprit, n-a reparat pe ascuns).
-- **Reparat și pus în coadă (S255, doar procesor, câteva minute):** am adus bucata lipsă din centru, cu sumele verificate, și am probat aici testele echipei `examene` (12 din 12 trec). S255 reia construirea la prima rulare în Windows. Noaptea rămâne a centrului (în OS); Kronos nu pune nimic pe placă.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
