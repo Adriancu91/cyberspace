@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **30 dec 23:39 — S262 e gata: de unde vin „16 GB liber”.** Cei 16 GB sunt pe stick-ul OS-ului (D:, 30 GB), nu pe
+  discul principal. Pe C: sunt 99 GB liberi din 475, deci nu e criză. Ce se poate șterge sigur e puțin (~1,3 GB:
+  arhiva mutării, deja desfăcută și verificată, și fișierele temporare) și nu există fișiere dublate. Cel mai mare
+  câștig ar fi fișierul de hibernare al Windows (51 GB), dar asta e o setare Windows: doar dacă spui „da”. Am mai pus
+  câteva întrebări (date vechi FineWeb, modele Qwen descărcate de alte unelte). Nu am șters și nu am mutat nimic.
+  Raportul: `docs/rapoarte/2026-12-30_2339_S262_inventar_loc.md`.
 - **30 dec 23:29 — S259 e gata: amestecul liniei noi e curat.** Toate cele 50 de fișiere sosite au suma bună. Am
   căutat în tot textul (265 de milioane de cuvinte) bucăți din examene și din textele de verificare: R4 nu e atins
   deloc, din examenul de conversație (CM-1) 7 întrebări din 623 aveau bucăți în text, iar textele de verificare se
