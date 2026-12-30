@@ -339,7 +339,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S259_scurgeri_linia_noua.md`
 
 ### S262 — INVENTARUL LOCULUI PE STAȚIE (doar citire): discurile, cele mai mari dosare, ce s-ar putea curăța — fără nicio ștergere
-- stare: **aprobat** (supraveghetor, 30 dec 2026 23:20). Pornește în aceeași rulare, imediat după ce S259 are `stare: gata` sau `oprit`. Dacă S259 încă rulează, aștepți (nu o oprești).
+- stare: **in_lucru** (executant, 30 dec 2026 23:33; S259 s-a încheiat 23:10 cu cod 0, „amestec curat”, raportul în scriere; în Windows, niciun `porneste-test.txt` nou (ultimul folosit 17:36), `urmatorul-test.txt` e cel vechi; doar citire, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 30 dec 2026 23:20). Pornește în aceeași rulare, imediat după ce S259 are `stare: gata` sau `oprit`. Dacă S259 încă rulează, aștepți (nu o oprești).
 - tip: **procesor + citirea discurilor**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără rețea · fereastră: în Windows, regula serii (dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU, nu pornești și lași LIBER) · durată maximă: **45 min** (dacă măsurarea unui disc trece de 20 min, scrii ce ai și treci mai departe).
 - aprobat de: **Adrian (COMENZI.md C-216, nota centrului 2026-12-30 23:14, cu cuvintele lui Adrian de la 23:14)**; în granițe (doar citire). Ștergerile și mutările NU sunt aprobate: fiecare cere „da”-ul lui Adrian, pe rânduri, prin centru.
 - ce faci:
