@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 18:05 — trecere în plus (ai spus „Da” la 17:59): executantul primește textul de pe TUF
+
+- **Pus în coadă, aprobat de mine (în granițe):** **S261** — executantul găsește arhiva cu textul trimisă de Laborator pe legătura dintre calculatoare, îi verifică suma față de cea din hub, o desface într-un dosar în afara depozitelor și verifică fiecare fișier (50 de rânduri: româna, „datele noastre”, engleza). Arhiva nu se șterge; textul tău (partea B) rămâne doar pe disc.
+- **Ca să nu se piardă ore:** dacă S261 iese „50 / 50 egale”, S259 (scurgerile examenelor) pornește singură imediat după, fără să mai aștepte trecerea mea.
+- **Ce e nou la centru:** proba candidatului nopții 1 pe placă (17:35–17:54) a ieșit bine la toate punctele C7-0…C7-4 (verdictul îl dă Cyber-GPU); nimic scris peste modelul nopții 2.
+- **Noaptea 31 dec → 1 ian:** posibilă doar dacă S261 + S259 + S260 trec la noapte și mâine dimineață și probele centrului merg din prima; strâns. Realist rămâne **1→2 ianuarie**.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 30 decembrie 2026, 17:20 — ai spus „da” la cele 9 hotărâri; am pregătit pașii de pornire
 
 - **REZOLVAT: CONTINUUM** — „da”-ul tău de la 15:27 (punctul 6) prelungește pauza cât ține linia nouă. Nu mai aștept nimic de la tine aici.
@@ -138,12 +146,4 @@
 - **Kronos:** nimic de făcut azi (nicio sarcină în coadă), nicio problemă nouă; workstation-ul n-are treabă de-a noastră.
 - **Ciorna liniei noi, verificată din afară:** echipa `examene` a refăcut toate pragurile din ciornă — ies la fel. A găsit un singur lucru lipsă: când se scot întrebările „văzute”, trebuie refăcută și paza mică „X”, nu doar pragul principal. L-am adăugat în ciornă (fără nicio cifră nouă), plus cele două „amprente” ale examenelor, ca executantul să le verifice înainte de pornire.
 - **Biblioteca:** cele două manuale englezești (M1 / M2, ~862.000 de cuvinte) sunt acum „gata” și predate Kronos-ului; intră în amestec doar după filtrul față de examene.
-- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
-
-## 28 decembrie 2026, 12:20 — prânz liniștit; textele noi pentru amestec sosesc la centru
-
-- **Kronos:** nimic de făcut de dimineață, cum scrisesem (nicio sarcină în coadă); nicio problemă nouă.
-- **Centrul, de dimineață:** laboratorul a adus **discuțiile Wikipediei române** (sumele verificate) și cele două **manuale englezești** M1 / M2 (~860.000 de cuvinte, la octet); **felia „cărți pentru copii”** se aduce acum, e gata pe la miezul nopții. Toate pot intra în amestecul Kronos-ului nou, după verificarea bibliotecii.
-- **Motorul:** sesiunea OS a făcut verificarea cerută (P-A): o noapte de 16 straturi e refuzată din prima clipă dacă n-ar încăpea, nu abia după ~2 ore. Bine pentru nopțile Kronos-ului nou.
-- **Întrebarea ta despre placa următoare:** Cyber-GPU a răspuns (GA102: 3090 / A5000 / A6000 = cea mai puțină muncă); ți-o duce centrul. Pentru Kronos: mai multă memorie = model mai mare la aceeași viteză de lucru.
 - **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
