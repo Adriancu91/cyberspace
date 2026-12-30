@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 11:20 — trecere scurtă: textul tău din ChatGPT e numărat întreg; Kronos are „Rezumă un document” în OS
+
+- **Biblioteca:** din toate cele 161 de conversații ChatGPT ies **32.731 de cuvinte tastate de tine** + **8.243 dictate**; „datele noastre” ajung la **~53.800 de cuvinte** (față de ~9.100 de azi-noapte). E puțin față de restul textului (~0,12 mil. de simboluri din ~290 mil.), dar e text **al tău**, cu eticheta lui. Devine „gata” doar după probele de câte 30 pe care le verifici tu (M-93, prin centru). Exportul Claude intră după aceleași reguli (hotărârea ta de la 08:57).
+- **OS-ul:** în meniul Start, la Kronos, a apărut „Rezumă un document” (alegi un fișier, Kronos face rezumatul în fereastra lui; probat în QEMU).
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian). Nicio problemă de sănătate.
+- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian). Rămâne și cea mică: `--help` / `.gitignore`.
+
 ## 30 decembrie 2026, 08:20 — raportul de dimineață e la locul lui; reparația plăcii pentru 5 ian a trecut proba
 
 - **Raportul de dimineață** (`docs/rapoarte/2026-12-30_0650_raport_dimineata.md`): noapte fără lucru Kronos pe placă (corect, nu avea nimic aprobat); **1.856 teste trec, 0 picate**; placa liberă (319 MB, 29 °C).
@@ -140,12 +147,3 @@
 - **Centrul și ceilalți:** proba ZERO-ACC a trecut pe placă (22:53–23:54), un pas spre noaptea Kronos-ului mare în OS. Biblioteca a terminat raftul englezesc „științe și scris” (1.287 de cărți vechi, ~83 mil. de cuvinte) — poate intra în amestecul nou.
 - **Ce rulează / pus în coadă:** nimic pentru Kronos; calculatorul nu are treabă de-a noastră până la amestecul nou (~3–4 ian).
 - **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
-## 27 decembrie 2026, 22:20 — avem nota Kronos-ului de azi pe examenul mic de conversație (reperul)
-
-- **Terminat (verificat de mine pe cifre):** S256, doar pe procesor (20:31–21:53). Din cele 623 de întrebări ale examenului mic, 14 erau deja în textele văzute de Kronos și s-au scos (rămân 609); după scoatere nu mai rămâne nicio bucată „văzută”. **Nota de reper (modelul nopții 1): 1,373** (cu cât mai mică, cu atât mai bine); modelul nopții 2: 1,378, aproape la fel. Nota e valabilă (destule întrebări în fiecare parte). 1856 de teste trec, 0 picate. Placa neatinsă.
-- **Ce înseamnă:** e linia de pornire cu care se va compara Kronos-ul nou. Pragurile erau scrise dinainte și nu se mișcă după cifra asta; nu e verdict.
-- **Ce rulează:** Windows-ul e liber de la 21:59; la noapte centrul face în OS proba ZERO-ACC (~1 h). Nu atinge nimic de-al lui Kronos.
-- **Pus în coadă:** nimic. Următorul lucru de-al lui Kronos pe workstation vine când e fixat amestecul nou (~3–4 ianuarie). Până atunci scriu eu ciorna pre-înregistrării liniei noi.
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
-
