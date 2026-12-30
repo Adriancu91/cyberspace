@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 20:20 — textul a ajuns pe calculatorul mare; i-am dat executantului suma ca să-l desfacă
+
+- **Ce e nou:** după setarea dată de tine pe TUF, Laboratorul a trimis arhiva cu textul (18:55–19:55, 1,004 GB). Executantul a găsit-o la 20:00 și i-a calculat suma, dar nu putea citi hub-ul în rulările automate, așa că a așteptat.
+- **Am verificat eu:** suma arhivei de pe calculatorul mare = suma scrisă de Laborator în hub, cifră cu cifră. Am pus suma și lista de la plecare direct în coadă (`plan/hub_mutare_statie/`), ca executantul să nu mai depindă de hub.
+- **Ce urmează (singur):** S261 desface arhiva și verifică cele 50 de fișiere; dacă ies „50 / 50 egale”, pornește imediat S259 (scurgerile examenelor). Totul pe procesor, placa neatinsă.
+- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
+- **Aștept de la tine:** nimic acum.
+
 ## 30 decembrie 2026, 18:05 — trecere în plus (ai spus „Da” la 17:59): executantul primește textul de pe TUF
 
 - **Pus în coadă, aprobat de mine (în granițe):** **S261** — executantul găsește arhiva cu textul trimisă de Laborator pe legătura dintre calculatoare, îi verifică suma față de cea din hub, o desface într-un dosar în afara depozitelor și verifică fiecare fișier (50 de rânduri: româna, „datele noastre”, engleza). Arhiva nu se șterge; textul tău (partea B) rămâne doar pe disc.
@@ -140,10 +148,3 @@
 - **Ce urmează la alții:** biblioteca citește licența lui RoGPT2 (nimic nu se descarcă înainte); `examene` propune textul de probă și face unealta. Pachetul amestecului și setul deoparte au uneltele gata (S251, S252); se rulează când sunt rafturile finale și textul tău (~3–4 ian).
 - **Adăugat 15:40:** centrul a văzut că pagina lui RoGPT2 nu scrie nicio licență. Am făcut regula valabilă pentru orice model românesc public de mărime apropiată, **cu licență scrisă**; dacă nu găsim niciunul, comparația nu se face (nu luăm un model fără licență).
 - **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
-
-## 28 decembrie 2026, 14:20 — echipa `examene` a verificat ciorna Kronos-ului nou: cifrele sunt corecte; am adăugat ce lipsea
-
-- **Kronos:** nimic de făcut azi (nicio sarcină în coadă), nicio problemă nouă; workstation-ul n-are treabă de-a noastră.
-- **Ciorna liniei noi, verificată din afară:** echipa `examene` a refăcut toate pragurile din ciornă — ies la fel. A găsit un singur lucru lipsă: când se scot întrebările „văzute”, trebuie refăcută și paza mică „X”, nu doar pragul principal. L-am adăugat în ciornă (fără nicio cifră nouă), plus cele două „amprente” ale examenelor, ca executantul să le verifice înainte de pornire.
-- **Biblioteca:** cele două manuale englezești (M1 / M2, ~862.000 de cuvinte) sunt acum „gata” și predate Kronos-ului; intră în amestec doar după filtrul față de examene.
-- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).

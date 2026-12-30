@@ -1,0 +1,14 @@
+Arhiva mutarii pe statie (M-96), facuta pe TUF 30 dec 2026 18:37 (ora Romaniei). Doar cai relative, octeti, sume.
+
+arhiva: mutare-20261230.tar (tar simplu, fara compresie; se desface cu tar.exe -xf)
+octeti: 1004369920 (1,004 GB)
+sha256: 1d301fbc50af6e59a154f5ca9a30d3dcf38c73179f2b6f571c6ee6da039c74c9
+
+continut: 53 de fisiere
+  50 de randuri din PLECARE.tsv (A, B, C; DOAR-PENTRU-MASURARE in masurare/<raft>/), fiecare cu suma si octetii egali cu PLECARE.tsv la 18:37
+  CAI.tsv       nr, cale_in_arhiva, octetii, sha256 (rand cu rand fata de PLECARE.tsv)
+  PLECARE.tsv   = laborator-tuf/biblioteca/mutare-statie/PLECARE.tsv
+  ATRIBUIRI.md  = biblioteca/ATRIBUIRI.md din hub (la commitul de la 18:37)
+cai: A/<raft>/..., B/<raft>/..., C/<raft>/... (raftul "programare-en sicp" -> C/programare-en/sicp/), masurare/<raft>/adrian.jsonl
+
+trimiterea: 18:38:10 picata (drept de administrator); dupa setarea data de Adrian: 18:54:50 -> 19:54:45, cod 0, primita intreaga de statie.
