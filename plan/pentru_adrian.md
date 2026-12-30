@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 23:20 — textul a sosit curat (50 / 50); acum se verifică scurgerile; inventarul locului vine după
+
+- **Gata, verificat de mine:** S261 — arhiva desfăcută pe calculatorul mare, **toate cele 50 de fișiere identice** cu cele plecate de pe TUF (sumă cu sumă). Textul tău (partea B) a rămas doar pe disc.
+- **Rulează:** S259 (pornită la 21:05, cel mult până ~01:05): verifică dacă vreo întrebare din examene s-a strecurat în textul de învățare. Primii pași au trecut (cuvinte: româna ~63,9 mil., datele noastre 83.326, engleza ~92,3 mil.). Placa neatinsă.
+- **Pus în coadă (ai cerut tu la 23:14, prin centru):** **S262** — inventarul locului: cât e liber pe fiecare disc, care e stick-ul, cele mai mari ~15 dosare și ce se poate curăța fără pierdere. **Doar citire, nu se șterge nimic.** Rulează imediat după S259, deci nu întârzie pasul următor. Un candidat sigur de pe acum: arhiva mutării (1 GB), după ce S259 e gata.
+- **Aștept de la tine:** nimic acum. Lista de curățenie ți-o aduce centrul; ștergerile se fac doar cu „da”-ul tău, pe rânduri.
+
 ## 30 decembrie 2026, 20:20 — textul a ajuns pe calculatorul mare; i-am dat executantului suma ca să-l desfacă
 
 - **Ce e nou:** după setarea dată de tine pe TUF, Laboratorul a trimis arhiva cu textul (18:55–19:55, 1,004 GB). Executantul a găsit-o la 20:00 și i-a calculat suma, dar nu putea citi hub-ul în rulările automate, așa că a așteptat.
@@ -139,12 +146,4 @@
 - **Ce am făcut (doar pe hârtie):** am socotit cât text îi trebuie fiecărei mărimi de Kronos ca să nu învețe pe de rost: ~20 de simboluri văzute pe greutate și același text de cel mult ~4 ori, deci **cel puțin 5 simboluri de text diferit pe greutate**. Fișierul: hub `integrare/kronos/C-215/studiu_C-215_mai_mare_kronos.md`.
 - **Ce iese:** Kronos-ul nou (16 × 768) cere ~0,63 mld. de simboluri diferite; avem ~0,6–0,7 mld. doar dacă intră felia „cărți pentru copii” (vine la noapte). **Peste ~20 × 768 ne oprește textul, mai ales cel românesc (~0,24 mld. în total), nu placa.** O placă de 24 / 48 GB ar ajuta Kronos-ul abia când avem de câteva ori mai mult text cu licență bună.
 - **Ce aș măsura întâi:** numărătoarea reală a amestecului final (~3–4 ian) și semnul „pe de rost” pe Kronos-ul nou. Nu propun acum nicio formă mai mare; nimic nu schimbă planul de 5 ianuarie.
-- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
-
-## 28 decembrie 2026, 15:20 — „da 3”-ul tău: regula comparației cu RoGPT2 e scrisă, înaintea oricărei cifre
-
-- **Ce am făcut:** după „da”-ul tău de la 14:57, am scris în ciorna Kronos-ului nou (§9) cum îl comparăm cu RoGPT2-base (un model românesc public de aceeași mărime): același text românesc, publicat după 2023 (deci nevăzut de el) și scos din învățarea noastră; măsura „biți pe octet”, aceeași pentru amândouă; „peste / la fel / sub” cu marja zgomotului scrisă acum. RoGPT2 e doar măsurat — nu ne învață și nu ne notează. Se face după prima noapte (informativ) și pe modelul de la capăt.
-- **Tot azi (§10):** cele patru alegeri de la pornire, pe scurt, cu recomandarea mea: tokenizerul de azi — da; 16 straturi din prima — da; economiile + paza din primul pas — da; numerele făcute de program — nu, la prima linie.
-- **Ce urmează la alții:** biblioteca citește licența lui RoGPT2 (nimic nu se descarcă înainte); `examene` propune textul de probă și face unealta. Pachetul amestecului și setul deoparte au uneltele gata (S251, S252); se rulează când sunt rafturile finale și textul tău (~3–4 ian).
-- **Adăugat 15:40:** centrul a văzut că pagina lui RoGPT2 nu scrie nicio licență. Am făcut regula valabilă pentru orice model românesc public de mărime apropiată, **cu licență scrisă**; dacă nu găsim niciunul, comparația nu se face (nu luăm un model fără licență).
 - **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
