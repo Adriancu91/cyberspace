@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **30 dec 20:33 — S261 e gata: textul bibliotecii a sosit curat pe stație.** Arhiva venită de pe TUF are exact suma
+  scrisă de Laborator. Am desfăcut-o pe D: și toate cele 50 de fișiere sunt identice cu cele plecate (50 / 50). Fișierele
+  păstrate doar pentru măsurare stau separat, în `masurare/`. Nimic șters, placa neatinsă. Urmează S259 (verificarea
+  scurgerilor, doar procesor), la trecerea următoare. Nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2026-12-30_2033_S261_primirea_textului.md`.
 - **29 dec 11:30 — S258 e gata (aceeași probă, de data asta cu 10 perechi), rezultatul e tot „neclar”.** Diferența
   dintre textul învățat și cel nevăzut iese foarte diferit de la o pereche la alta: de la −17,40 % la 9,68 %; media
   2,88 %, mijlocul șirului 5,06 %. Patru perechi sunt sub 3 %, două peste 8 %; regula cere 8 din 10 de aceeași parte,

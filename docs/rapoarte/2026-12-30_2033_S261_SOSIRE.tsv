@@ -1,0 +1,52 @@
+nr	parte	raft	rol	cale_relativa	octetii	sha256	rezultat
+1	A	wikisource-ro	invatare	A/wikisource-ro/curat.jsonl	100893951	edc0bdea836e68a471ea92ee48792f1b2ab283893e2808f46e72e705fba68668	egal
+2	A	dgt-acquis	invatare	A/dgt-acquis/docs.jsonl	163399044	b7ed29742a919a824a6bcf31f09e0185b0907e4d91922d95f1d1d0daefd23bf9	egal
+3	A	legi-istorice	invatare	A/legi-istorice/curat.jsonl	484684	9546869922401b83c5ab68b6ef2c6c38624c724828971672766a485b424e5248	egal
+4	A	wikivoyage-ro	invatare	A/wikivoyage-ro/curat.jsonl	745554	3e6b6da8de37ded74f966f50ce58315b852da10773eecbc5ffbdf7c7732aa8c9	egal
+5	A	proverbe-ro	invatare (doar pagina Proverbe romanesti)	A/proverbe-ro/proverbe.jsonl	341090	fb6d5833005fb67e1f1c6e5fa987f5947df2a03623caccdbf6466b5c5742eaec	egal
+6	A	alecsandri-1866	invatare	A/alecsandri-1866/curat.jsonl	262665	a5b9a9fbdf8c6241bc5b3bc27fefa08327d3c79a51f66d72be3ebec9dec57903	egal
+7	A	europarl-ro	invatare	A/europarl-ro/texte.jsonl	66522876	b5546d9744988122c07ab2e8ec4155597f159e6d3ed31f58d34a05b81949a782	egal
+7i	A	europarl-ro	insotitor	A/europarl-ro/SURSA.txt	221	fd2bb15ba0451f0607e22e83a6ee74ca82458a51e5e14ac628ea7958fd24a577	egal
+8	A	curia-ro	invatare	A/curia-ro/texte.jsonl	83331455	b14649431f179df6ac892eb65e2003f31b3bc45268e69faaf8043057f69a902c	egal
+9	A	dgt-tm-2012	invatare	A/dgt-tm-2012/texte.jsonl	32379735	e907109d3b34d3522bb462e29dc396c5b9d90770734aa036ff1b93675644c115	egal
+10	B	adrian-carti	invatare	B/adrian-carti/adrian.jsonl	55102	0b1f462cab9618a6632794afc5491ad028de55fc109b80e80535a5844a4cc516	egal
+11	B	adrian-carti	DOAR-PENTRU-MASURARE	masurare/adrian-carti/adrian.jsonl	8269	b39e79e60cf4487ae3f3ab0a961aa5dfe6725be94fb3af8cec325c90246c6030	egal
+12	B	adrian-chatgpt	invatare	B/adrian-chatgpt/adrian.jsonl	238778	b395361f0d94a67d5d4365f97b059e5dc999cd119b9485d8778d23d474495eb1	egal
+13	B	adrian-chatgpt	DOAR-PENTRU-MASURARE	masurare/adrian-chatgpt/adrian.jsonl	2696	d94d73f2f2c2abbd57d4351c806994e3a371d83dcdd90a43988af63b096277ea	egal
+14	B	adrian-claude	invatare	B/adrian-claude/adrian.jsonl	294258	face3753e037e8c68544f167409d20dfdeb400e8dafc1dab1487547dd8c77c37	egal
+15	B	adrian-claude	DOAR-PENTRU-MASURARE	masurare/adrian-claude/adrian.jsonl	35497	4d3786972c2220c766083c9906b4f48082a7ade43a990a4ff7e39baef448b542	egal
+16	B	adrian-claude-canale	invatare	B/adrian-claude-canale/adrian.jsonl	33932	79dcb392fec652e2e40683388e17ff7b68f9ea7847fea1327ea4cc37a60df938	egal
+17	B	adrian-claude-canale	DOAR-PENTRU-MASURARE	masurare/adrian-claude-canale/adrian.jsonl	4902	884b6f000f160ebcb80a11b252bb3f4c0bcb910a44991c74694dfe9f46a1ba2e	egal
+18	C	taskmaster-1	invatare	C/taskmaster-1/dialoguri.jsonl	6737220	7c05e8da2aac6a6fd7619482d5ce4b131c4908ee3573cbf09a4036ae42bae7dd	egal
+18i	C	taskmaster-1	insotitor	C/taskmaster-1/README.md	8046	05e1bc05724716ca7905f567a2ec30d99c8d2f5f58e926c2ca7d9da116002446	egal
+19	C	multiwoz-2.0	invatare	C/multiwoz-2.0/dialoguri.jsonl	10117704	5810689c7e9f3e3a0290471f6e7973314133218d0e292e9ad2780083fda20e43	egal
+19i	C	multiwoz-2.0	insotitor	C/multiwoz-2.0/LICENSE	1086	d84d5c0261e1cfc4b4f10f16497feb217800ae6bf89240ee5622a75f659f5124	egal
+20	C	programare-en python-p3	invatare	C/programare-en/python-p3/texte.jsonl	8832518	0ce4b16056d93f551609f5b2d97ce8fd375e54b8d7d719784b1d5c2bd43e7b45	egal
+20i	C	programare-en python-p3	insotitor	C/programare-en/python-p3/license.html	74569	51cecc1d458ceb636672a09b5656cc9abfb6cef6701eab55fab049b0650585ba	egal
+21a	C	programare-en sicp	invatare	C/programare-en/sicp/texte.jsonl	1165734	7b01c7461365ec08be3f4e755e2a57772982813d5094d0e7c1ba6d4924c59c3e	egal
+21b	C	programare-en go	invatare	C/programare-en/go/texte.jsonl	2740977	9ff8af446bf8ff5bb3cb066e8e7dcb39a27de7e13312730b08716c2cbea1d775	egal
+21bi	C	programare-en go	insotitor	C/programare-en/go/LICENSE-BSD	1479	2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067	egal
+21c	C	programare-en rust-book	invatare	C/programare-en/rust-book/texte.jsonl	1125825	2bbfad4ff0740eaa0a244e2a60b404d618adfa3b7675220edabd8fd19082de18	egal
+21ci	C	programare-en rust-book	insotitor	C/programare-en/rust-book/LICENSE-MIT	1071	0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720	egal
+21cj	C	programare-en rust-book	insotitor	C/programare-en/rust-book/LICENSE-APACHE	10847	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	egal
+21d	C	programare-en rust-reference	invatare	C/programare-en/rust-reference/texte.jsonl	548176	01d203ed632cbac478f075862c850d713234e9a7ccda61be3bfe5bb1800fdd18	egal
+21di	C	programare-en rust-reference	insotitor	C/programare-en/rust-reference/LICENSE-MIT	1071	0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720	egal
+21dj	C	programare-en rust-reference	insotitor	C/programare-en/rust-reference/LICENSE-APACHE	10847	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	egal
+21e	C	programare-en rust-nomicon	invatare	C/programare-en/rust-nomicon/texte.jsonl	288565	4efe9c7cc1d35f3918588df1f2945cc436e60abc221d88dd561391773caee0f1	egal
+21ei	C	programare-en rust-nomicon	insotitor	C/programare-en/rust-nomicon/LICENSE-MIT	1071	0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720	egal
+21ej	C	programare-en rust-nomicon	insotitor	C/programare-en/rust-nomicon/LICENSE-APACHE	10847	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	egal
+21f	C	programare-en rust-by-example	invatare	C/programare-en/rust-by-example/texte.jsonl	371225	fff73a3d9778d84fdb79daa79ebbdac900d019d050b6519f03ffe37bbb124112	egal
+21fi	C	programare-en rust-by-example	insotitor	C/programare-en/rust-by-example/LICENSE-MIT	1058	4594f18866be94a3ce309ed8f94d92699f5b87739b76e1216addca75f5253fa7	egal
+21fj	C	programare-en rust-by-example	insotitor	C/programare-en/rust-by-example/LICENSE-APACHE	10847	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	egal
+21g	C	programare-en postgresql	invatare	C/programare-en/postgresql/texte.jsonl	5419692	ed87d86d93e50bc5c85ad8a4d9b39cfe0c60a084d236ec688de47edc74caeff3	egal
+22	C	ratiune-en g13n	invatare	C/ratiune-en/g13n/texte.jsonl	14850025	bf0f73977e6af785f14b6251166ca078fbc8168cd99ba3244fb9b406e7e413c5	egal
+23a	C	ratiune-en boole-legi	invatare	C/ratiune-en/boole-legi/texte.jsonl	839676	e95183bcb07dc1b6fddfd39d4846c468006a5ebfff36f751400f0359c90faaf5	egal
+23b	C	ratiune-en boole-mal	invatare	C/ratiune-en/boole-mal/texte.jsonl	145943	bc96fdd9957800ec7bd49e524544ec58109db6cb8c83d0878a8184d43853e223	egal
+23c	C	ratiune-en rouse-ball	invatare	C/ratiune-en/rouse-ball/texte.jsonl	705208	1ebee74353599f9ec677deca78d8f596a50c90f4e1bda2264ed406a97cfe9df5	egal
+23d	C	ratiune-en forallx	invatare	C/ratiune-en/forallx/texte.jsonl	250819	06a0bbcb107b30a26e8530a7231b32750bf8101de62ec246c04f870b51026309	egal
+23di	C	ratiune-en forallx	insotitor	C/ratiune-en/forallx/LICENTA-forallx-frontmatter.tex	1905	933ad05ce9f2da05819639cee0358f98b4614bf1cdf9fddf669473393e8bcd01	egal
+24	C	gutenberg-t6t7	invatare	C/gutenberg-t6t7/texte.jsonl	495452112	302bd59731b87efe3bd37aaf85b5ea7f8e4bc03cc97ae81a16e2dd3ee15dca9e	egal
+25	C	manuale-en M1	invatare	C/manuale-en/M1/texte.jsonl	1476184	3340f3cc1f4dd4d26b969f19ee0daf4547cffd3a8815fccda16f62e0567254e4	egal
+25i	C	manuale-en M1	insotitor	C/manuale-en/M1/LICENSE	246	f1426ccb2bd44580ab22c5b75d19e5eed4762aae054f574d796b3e7750236dc5	egal
+26	C	manuale-en M2	invatare	C/manuale-en/M2/texte.jsonl	4046776	8007d44b0769237cb1d1ca0f4087b6adf841c02fddcf6dca5ab3c9d69dba30db	egal
+50 / 50 egale
