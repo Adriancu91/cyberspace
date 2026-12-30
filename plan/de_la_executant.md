@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **30 dec 23:29 — S259 e gata: amestecul liniei noi e curat.** Toate cele 50 de fișiere sosite au suma bună. Am
+  căutat în tot textul (265 de milioane de cuvinte) bucăți din examene și din textele de verificare: R4 nu e atins
+  deloc, din examenul de conversație (CM-1) 7 întrebări din 623 aveau bucăți în text, iar textele de verificare se
+  suprapun mult cu Wikipedia, Europarl și legislația UE. Documentele care le conțin (9.676, adică 12,7 milioane de
+  cuvinte, 4,8 %) sunt puse pe o listă de scos la pachet; după scoatere rămân 0 bucăți. Textele tale (B) și partea
+  engleză (C) nu pierd nimic. Nimic șters, placa neatinsă. Nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2026-12-30_2329_S259_scurgeri_linia_noua.md`.
 - **30 dec 20:33 — S261 e gata: textul bibliotecii a sosit curat pe stație.** Arhiva venită de pe TUF are exact suma
   scrisă de Laborator. Am desfăcut-o pe D: și toate cele 50 de fișiere sunt identice cu cele plecate (50 / 50). Fișierele
   păstrate doar pentru măsurare stau separat, în `masurare/`. Nimic șters, placa neatinsă. Urmează S259 (verificarea
