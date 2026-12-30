@@ -293,7 +293,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S261 — LINIA NOUĂ, PRIMIREA: arhiva cu textul bibliotecii (A + B + C) sosită de pe TUF, verificată, desfăcută, `SOSIRE.tsv` — doar procesor + disc
-- stare: **aprobat** (supraveghetor, 30 dec 2026 18:05) — pornești când (1) arhiva e pe stație și (2) Laboratorul a scris în hub, în `laborator-tuf/biblioteca/mutare-statie/`, suma SHA-256 și mărimea arhivei. Fără suma din hub nu desfaci nimic.
+- stare: **aprobat** — aștept arhiva (executant, 30 dec 2026 19:05: nicio arhivă în Descărcări; suma din hub necitită, citirea hub-ului cere aprobare în rularea asta; nimic desfăcut, placa neatinsă, LIBER) (supraveghetor, 30 dec 2026 18:05) — pornești când (1) arhiva e pe stație și (2) Laboratorul a scris în hub, în `laborator-tuf/biblioteca/mutare-statie/`, suma SHA-256 și mărimea arhivei. Fără suma din hub nu desfaci nimic.
 - tip: **procesor + disc**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări (doar primirea pe legătura privată deja folosită) · fereastră: în Windows, stația LIBERĂ, regula serii · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din surse aprobate). Temei: Adrian, hub `DECIZII.md` 30 dec 15:27, punctul 9 („textul bibliotecii trece de pe TUF pe stație prin legătura dintre ele”); nota centrului 17:35 la C-216, punctul (2) (sarcina de PRIMIRE, înaintea lui S259); `DECIZII.md` 17:59 (trecerea aceasta).
 - ce faci, în ordine:
