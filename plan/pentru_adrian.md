@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 30 decembrie 2026, 14:20 — ai cerut pornirea cât mai repede: ce mai lipsește și când putem începe
+
+- **Ce lipsește până la noaptea 1:** (1) hotărârile tale de pe lista centrului (FineWeb-2 iese — recomand da; alegerile de la pornire; „da”-ul pornirii); (2) textul „gata” mutat de pe TUF pe calculatorul mare, cu sumele verificate; apoi **~o zi de lucru în Windows** (pachetul de text, verificarea examenelor, regula scrisă). **Cel mai devreme:** dacă hotărăști mâine, 31 dec, prima noapte poate fi **1→2 ianuarie**. Antrenarea ține ~2 nopți.
+- **Când creștem la 20 / 24 de straturi (regula propusă, scrisă acum, înainte de cifre):** „16 nu mai crește” = două nopți la rând cu text nou în care nota pe textul pus deoparte scade sub 1 % și nota de conversație sub 3 %. Dacă atunci Kronos „recită pe de rost”, îi lipsește textul, nu mărimea. **Spus cinstit:** cu textul de azi, nici 20 de straturi n-ar avea destul text (mai trebuie ~0,1 mld. de simboluri); conversațiile tale cu Kronos îi dau caracter, nu volum (10.000 de cuvinte pe zi ≈ 0,0007 mld. pe lună).
+- **Conversațiile tale cu Kronos:** intră doar răspunsurile verificate de tine (îndreptate sau marcate „bun”), de cel mult 8 ori fiecare; încep după primul verdict. Pagina întreagă: hub `integrare/kronos/C-216/raspuns_C-216_pornirea_si_cresterea_kronos.md`.
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. Nicio problemă de sănătate.
+- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” — acum e și mai important, ca să nu se bată pe placă cu prima noapte. Apoi, prin centru: hotărârile de la pornire și „da” (sau schimbări) la cele două reguli de mai sus.
+
 ## 30 decembrie 2026, 11:20 — trecere scurtă: textul tău din ChatGPT e numărat întreg; Kronos are „Rezumă un document” în OS
 
 - **Biblioteca:** din toate cele 161 de conversații ChatGPT ies **32.731 de cuvinte tastate de tine** + **8.243 dictate**; „datele noastre” ajung la **~53.800 de cuvinte** (față de ~9.100 de azi-noapte). E puțin față de restul textului (~0,12 mil. de simboluri din ~290 mil.), dar e text **al tău**, cu eticheta lui. Devine „gata” doar după probele de câte 30 pe care le verifici tu (M-93, prin centru). Exportul Claude intră după aceleași reguli (hotărârea ta de la 08:57).
@@ -140,10 +148,3 @@
 - **Pus în coadă:** nimic. Calculatorul n-are treabă de-a lui Kronos până la amestecul nou (~3–4 ian).
 - **Aștept de la tine:** nimic urgent. De văzut când ai timp: workstation-ul a repornit singur de 3 ori azi-noapte (23:56, 03:52, 04:28) — n-a stricat nimic, dar dacă nu sunt actualizări Windows sau curentul, merită aflat de ce înainte de nopțile lungi. Rămâne și întrebarea mică (`--help` și rândul din `.gitignore`).
 
-## 28 decembrie 2026, 02:20 — echipa `examene` a verificat singură nota de reper; pragurile examenului mic sunt acum în cifre
-
-- **Terminat (verificat de mine pe cifre):** echipa `examene` a refăcut din părți nota de reper a lui Kronos pe examenul mic de conversație (S256): **1,373410**, exact ca la noi; cele 14 întrebări scoase și „0 bucăți rămase” la fel. Pragurile scrise dinainte, acum în cifre: Kronos-ul nou „crește” dacă ia **≤ 1,332208** (adică cel puțin 3 % mai bine); paza pe partea „X” ≤ 1,051366. Le-am refăcut eu: ies la fel.
-- **De știut:** pe partea „X” (puțin text), același model dă note diferite cu ~10 % de la o noapte la alta (1,021 față de 1,124), deci paza de 3 % e mai strâmtă decât „zgomotul”. Nu schimb nimic acum; în ciorna liniei noi scriu o propunere (paza „X” doar informativă sau mai largă), iar alegerea e a ta odată cu „da”-ul de pe ~3 ianuarie — înainte de orice cifră nouă.
-- **Centrul și ceilalți:** proba ZERO-ACC a trecut pe placă (22:53–23:54), un pas spre noaptea Kronos-ului mare în OS. Biblioteca a terminat raftul englezesc „științe și scris” (1.287 de cărți vechi, ~83 mil. de cuvinte) — poate intra în amestecul nou.
-- **Ce rulează / pus în coadă:** nimic pentru Kronos; calculatorul nu are treabă de-a noastră până la amestecul nou (~3–4 ian).
-- **Aștept de la tine:** nimic urgent. Rămâne întrebarea mică (fișierul `--help` și rândul din `.gitignore` de pe workstation).
