@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 29 decembrie 2026, 08:20 — „plin sau flămând” a ieșit „neclar”; o repetăm cu 10 perechi, tot doar pe procesor
+
+- **S-a terminat (S257, 05:32–06:04, placa neatinsă):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: diferența dintre textul nevăzut și cel învățat a fost 0,21 % / 9,18 % / 8,84 % (media 6,08 %). O pereche spune „plin”, două spun aproape „flămând” — trei perechi nu ajung. Modelul nu recită textul pe de rost. Ghicitul meu (~2,5 %) a fost greșit.
+- **Pus în coadă (S258, aprobat de mine, în granițe):** aceeași probă cu **10 perechi** în loc de 3 (~2 ore pe procesor, doar când stația e liberă în Windows), cu regula scrisă acum: „plin” / „flămând” doar dacă media și 8 din 10 perechi trec pragul. S257 rămâne „neclar”, nu o „reparăm”.
+- **Raportul de dimineață e bun:** 1856 teste trec, 0 picate; noaptea placa n-a lucrat pentru Kronos (a fost a probei OS).
+- **Aștept de la tine (fără grabă, până pe 31 dec):** CONTINUUM are pauza „doar observă” până pe **31 decembrie, 23:59**. Regula cascadei spune că rămâne doar observator cât merge cascada, deci recomand s-o prelungim (de ex. până la 31 ianuarie). Scrie „da, prelungește CONTINUUM” și o pun executantului. Rămân și cele mici: `--help` / `.gitignore`.
+
 ## 26 decembrie 2026, 04:20 — paza împotriva erorii de calcul a mers; examenul R4 poate continua
 
 - **Proba centrului din noaptea asta (02:53–03:55, în OS):** antrenarea A2 a trecut de locul unde cădea (pasul 90.290): paza a coborât singură „scara” de trei ori, a refăcut pasul, apoi a urcat-o la loc și a mers curat până la 97.297. Nimic scris peste modelul salvat. Costul în forma de probă: pasul cu 24 % mai lent (forma pentru noapte se măsoară separat).

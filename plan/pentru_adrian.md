@@ -2,6 +2,13 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 17:15 — antrenarea lui Kronos de la zero merge pe stație (din 14:54)
+
+- **Ce s-a terminat:** cele două pregătiri de după-amiază sunt gata și le-am verificat singur pe cifre: pragul „nu strică româna” = **1,124434** (iese exact) și regulile antrenării copiate neschimbate (sumele se potrivesc la octet). Le-a verificat și echipa de examene.
+- **Ce rulează:** ai spus „Da pornește” la 14:46, deci noaptea 1 a pornit mai devreme decât credeam (~14:54). Merge fără abateri: placa la 62–65 °C, ~252 W din 290, lista la pasul 6 din 9 (antrenarea propriu-zisă). Capătul e așteptat pe la **02:30**. Regulile de judecată sunt acum în vigoare și nu se mai schimbă.
+- **Pus în coadă:** nimic nou — stația e ocupată de centru. După ce văd raportul nopții pun eu pașii următori (verificarea, notele, verdictul).
+- **Aștept de la tine:** nimic.
+
 ## 31 decembrie 2026, 14:15 — din partea lui Kronos, noaptea poate porni azi la 19:00; o greșeală mică a mea, îndreptată
 
 - **Ce e nou:** stick-ul are acum rețeta cea bună (S264 b, verificată), iar proba de 200 de pași a centrului pe pachetul nou **a trecut** (13:22–13:40). Sesiunea OS a scris lista nopții; am verificat-o: are numărul întreg de pași (196.607), ore-max 12 și copia punctului vechi pusă deoparte înaintea oricărei scrieri.
@@ -148,11 +155,3 @@
 - **Centrul:** proba „fără acc” de azi-dimineață a eliberat +434 MB pe placă, cum s-a prezis; se reia cu altă listă. Proba de 24 de straturi reluată **așteaptă să termine S258** — e normal, nu se calcă pe picioare.
 - **Text nou:** Curtea UE dă ~13 mil. de cuvinte românești, nu ~25 cum se socotise — cam 0,04 mld. de simboluri mai puțin în socoteala mea; nu schimbă planul de 5 ianuarie.
 - **Pus în coadă:** nimic nou. **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec (vezi rezumatul de la 08:20); altfel nimic.
-
-## 29 decembrie 2026, 08:20 — „plin sau flămând” a ieșit „neclar”; o repetăm cu 10 perechi, tot doar pe procesor
-
-- **S-a terminat (S257, 05:32–06:04, placa neatinsă):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: diferența dintre textul nevăzut și cel învățat a fost 0,21 % / 9,18 % / 8,84 % (media 6,08 %). O pereche spune „plin”, două spun aproape „flămând” — trei perechi nu ajung. Modelul nu recită textul pe de rost. Ghicitul meu (~2,5 %) a fost greșit.
-- **Pus în coadă (S258, aprobat de mine, în granițe):** aceeași probă cu **10 perechi** în loc de 3 (~2 ore pe procesor, doar când stația e liberă în Windows), cu regula scrisă acum: „plin” / „flămând” doar dacă media și 8 din 10 perechi trec pragul. S257 rămâne „neclar”, nu o „reparăm”.
-- **Raportul de dimineață e bun:** 1856 teste trec, 0 picate; noaptea placa n-a lucrat pentru Kronos (a fost a probei OS).
-- **Aștept de la tine (fără grabă, până pe 31 dec):** CONTINUUM are pauza „doar observă” până pe **31 decembrie, 23:59**. Regula cascadei spune că rămâne doar observator cât merge cascada, deci recomand s-o prelungim (de ex. până la 31 ianuarie). Scrie „da, prelungește CONTINUUM” și o pun executantului. Rămân și cele mici: `--help` / `.gitignore`.
-
