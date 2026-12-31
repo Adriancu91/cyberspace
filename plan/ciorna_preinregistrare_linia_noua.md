@@ -199,3 +199,17 @@ Nu se mai schimbă după cifre.*
    cerute de 16 × 768. Dacă nu se mută, linia pornește doar cu un „da” nou al lui Adrian pe un buget mai mic.
 6. **Trecerile** (§2.7) le scriu în `reteta_linia_noua.json` după S260 (a), din simbolurile măsurate pe sursă, cu regula
    §2.7 neschimbată și cu `--umple` pe Wikipedia W2; totalul = pași × adunare × lot de la A3 / PF-4 (lotul nopții la 16 × 768).
+
+## 13. Ce lipsea la §8, completat 31 dec 2026, 05:15 — după S260 (a), înaintea oricărei cifre de antrenare
+*Scris de supraveghetor. Pe linia nouă nu s-a antrenat nimic; singura cifră nouă e numărul de simboluri pe sursă (S260 a).
+Niciun prag din §3–§6, §9, §12 nu se mișcă.*
+
+1. **Lotul × adunarea:** lot 6 × adunare 4 × context 512 = 12.288 simboluri / pas, K = 4; sursa: rândul nopții la 16 × 768
+   (PF-4 / PT-5, MĂSURAT, ~349 ms / pas; `integrare/kronos/C-216/raspuns_C-216_pornirea_si_cresterea_kronos.md` §1).
+2. **Sămânța rețetei:** 20261231. **Rețeta:** `plan/linia_noua/reteta_linia_noua.json`, rulată cu `--umple wikipedia-ro-w2`.
+3. **Trecerile (§2.7 neschimbată, capătul de sus):** textul lui Adrian + `adrian-carti` 16 (`apasat`); cărți și texte cu licența
+   citită 6; Wikipedia W2 + Wikivoyage 4; cod 2. **196.607 pași** = 4.718.568 ferestre; ~2,42 mld. de simboluri văzute.
+4. **Bugetul §2.6 îndreptat:** U = 482.623.688 (S260 a), nu ~0,63–0,70 mld. (estimarea mea greșită: 1,91 simboluri / cuvânt,
+   nu ~2,5). Chiar la capătul de sus al trecerilor ies ~2,42 mld. (−3,4 % față de ~2,5; ~19,1 pe greutate). Media trecerilor
+   e ~5,0, mai mare decât ~4 cât presupunea ciorna, deci semnul „pe de rost” (§3.4) e mai probabil; regula lui rămâne.
+5. Rămâne: orele nopților (centrul) și predicția mea (înainte de pornire).

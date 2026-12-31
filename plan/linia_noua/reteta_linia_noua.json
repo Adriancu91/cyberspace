@@ -1,0 +1,300 @@
+{
+ "despre": "Rețeta S260 (b), linia nouă 16 × 768. Scrisă de supraveghetor 31 dec 2026 05:15, înaintea oricărei cifre de antrenare. Regula §2.7 a ciornei, neschimbată, la capătul de sus al intervalelor. Câmpurile *_S260 și `clasa` sunt doar pentru verificare; unealta citește pasi, adunare, lot, context, k, samanta și surse[].nume/sir/treceri/profil. Se rulează cu --umple wikipedia-ro-w2.",
+ "pasi": 196607,
+ "adunare": 4,
+ "lot": 6,
+ "context": 512,
+ "k": 4,
+ "samanta": 20261231,
+ "umple": "wikipedia-ro-w2",
+ "surse": [
+  {
+   "nume": "adrian-carti",
+   "sir": "lucru/bucati/linia_noua/adrian-carti",
+   "treceri": 16,
+   "profil": "apasat",
+   "simboluri_S260": 15335,
+   "sha256_tot_S260_inceput": "1c0863e9b68b2f09",
+   "clasa": "textul lui Adrian (≤ 16, apăsat; adrian-carti cu aceleași treceri, §11.5)"
+  },
+  {
+   "nume": "adrian-chatgpt",
+   "sir": "lucru/bucati/linia_noua/adrian-chatgpt",
+   "treceri": 16,
+   "profil": "apasat",
+   "simboluri_S260": 52052,
+   "sha256_tot_S260_inceput": "d0efb3e2f4a7a3ff",
+   "clasa": "textul lui Adrian (≤ 16, apăsat; adrian-carti cu aceleași treceri, §11.5)"
+  },
+  {
+   "nume": "adrian-claude",
+   "sir": "lucru/bucati/linia_noua/adrian-claude",
+   "treceri": 16,
+   "profil": "apasat",
+   "simboluri_S260": 61030,
+   "sha256_tot_S260_inceput": "7c4f214eb15a51f1",
+   "clasa": "textul lui Adrian (≤ 16, apăsat; adrian-carti cu aceleași treceri, §11.5)"
+  },
+  {
+   "nume": "adrian-claude-canale",
+   "sir": "lucru/bucati/linia_noua/adrian-claude-canale",
+   "treceri": 16,
+   "profil": "apasat",
+   "simboluri_S260": 7071,
+   "sha256_tot_S260_inceput": "b8c0915f9e351e1a",
+   "clasa": "textul lui Adrian (≤ 16, apăsat; adrian-carti cu aceleași treceri, §11.5)"
+  },
+  {
+   "nume": "wikisource-ro",
+   "sir": "lucru/bucati/linia_noua/wikisource-ro",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 29557381,
+   "sha256_tot_S260_inceput": "7f40aaec6daf4081",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "dgt-acquis",
+   "sir": "lucru/bucati/linia_noua/dgt-acquis",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 38192585,
+   "sha256_tot_S260_inceput": "25ccdba9a63cbf58",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "legi-istorice",
+   "sir": "lucru/bucati/linia_noua/legi-istorice",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 115060,
+   "sha256_tot_S260_inceput": "5518aa157c012184",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "wikivoyage-ro",
+   "sir": "lucru/bucati/linia_noua/wikivoyage-ro",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 227018,
+   "sha256_tot_S260_inceput": "dc43f25de4602890",
+   "clasa": "Wikipedia (3–4, capătul de sus)"
+  },
+  {
+   "nume": "proverbe-ro",
+   "sir": "lucru/bucati/linia_noua/proverbe-ro",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 17668,
+   "sha256_tot_S260_inceput": "f630126dc3da1348",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "alecsandri-1866",
+   "sir": "lucru/bucati/linia_noua/alecsandri-1866",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 90659,
+   "sha256_tot_S260_inceput": "d7e6873c4291d18f",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "europarl-ro",
+   "sir": "lucru/bucati/linia_noua/europarl-ro",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 5623097,
+   "sha256_tot_S260_inceput": "76f292a3469fa2ee",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "curia-ro",
+   "sir": "lucru/bucati/linia_noua/curia-ro",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 19874560,
+   "sha256_tot_S260_inceput": "4fdcafeb54d19d69",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "dgt-tm-2012",
+   "sir": "lucru/bucati/linia_noua/dgt-tm-2012",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 7538164,
+   "sha256_tot_S260_inceput": "027992d6a12ecdbf",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "taskmaster-1",
+   "sir": "lucru/bucati/linia_noua/taskmaster-1",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 1269475,
+   "sha256_tot_S260_inceput": "c0d976b1c87a5006",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "multiwoz-2.0",
+   "sir": "lucru/bucati/linia_noua/multiwoz-2.0",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 2161397,
+   "sha256_tot_S260_inceput": "973294878c08bdda",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "programare-en/python-p3",
+   "sir": "lucru/bucati/linia_noua/programare-en/python-p3",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 2529340,
+   "sha256_tot_S260_inceput": "b027cd54bd8d8b97",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/sicp",
+   "sir": "lucru/bucati/linia_noua/programare-en/sicp",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 320251,
+   "sha256_tot_S260_inceput": "2792db5a8dc248a2",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/go",
+   "sir": "lucru/bucati/linia_noua/programare-en/go",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 761896,
+   "sha256_tot_S260_inceput": "bbc6def509d8810d",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/rust-book",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-book",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 315029,
+   "sha256_tot_S260_inceput": "cfada92e1d1723a3",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/rust-reference",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-reference",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 164293,
+   "sha256_tot_S260_inceput": "573850fbd9fe2082",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/rust-nomicon",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-nomicon",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 84622,
+   "sha256_tot_S260_inceput": "72136cb98f811e4e",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/rust-by-example",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-by-example",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 107603,
+   "sha256_tot_S260_inceput": "999f6544459a4e9f",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "programare-en/postgresql",
+   "sir": "lucru/bucati/linia_noua/programare-en/postgresql",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 1530633,
+   "sha256_tot_S260_inceput": "f19ad734c137b8fc",
+   "clasa": "cod (~2)"
+  },
+  {
+   "nume": "ratiune-en/g13n",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/g13n",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 4049188,
+   "sha256_tot_S260_inceput": "92e6783b65fe3fe1",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "ratiune-en/boole-legi",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/boole-legi",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 274324,
+   "sha256_tot_S260_inceput": "8f3870da49e38940",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "ratiune-en/boole-mal",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/boole-mal",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 51401,
+   "sha256_tot_S260_inceput": "0aaa9aa4d78b494f",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "ratiune-en/rouse-ball",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/rouse-ball",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 218830,
+   "sha256_tot_S260_inceput": "d74228010847fe9e",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "ratiune-en/forallx",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/forallx",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 80985,
+   "sha256_tot_S260_inceput": "c2fbb30d84136761",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "gutenberg-t6t7",
+   "sir": "lucru/bucati/linia_noua/gutenberg-t6t7",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 146469749,
+   "sha256_tot_S260_inceput": "b542338d95f5d23e",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "manuale-en/M1",
+   "sir": "lucru/bucati/linia_noua/manuale-en/M1",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 420404,
+   "sha256_tot_S260_inceput": "f4d58cbef9df32a0",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "manuale-en/M2",
+   "sir": "lucru/bucati/linia_noua/manuale-en/M2",
+   "treceri": 6,
+   "profil": "uniform",
+   "simboluri_S260": 1135818,
+   "sha256_tot_S260_inceput": "d80f1f41b0f47fd0",
+   "clasa": "cărți / texte cu licența citită (4–6, capătul de sus)"
+  },
+  {
+   "nume": "wikipedia-ro-w2",
+   "sir": "lucru/bucati/linia_noua/wikipedia-ro-w2",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 219306770,
+   "sha256_tot_S260_inceput": "fd9cd9c572f2339a",
+   "clasa": "Wikipedia (3–4, capătul de sus)"
+  }
+ ]
+}

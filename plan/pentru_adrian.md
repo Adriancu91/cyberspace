@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 05:15 — textul e tăiat în simboluri; am scris rețeta amestecului; urmează pachetul
+
+- **Gata, verificat de mine:** S260 (a). Textul e copiat pe discul principal (50 / 50 egale, pe stick nu s-a atins nimic) și e tăiat în **482,6 milioane de simboluri**, fără documentele cu bucăți din examene. Documentele și cuvintele sunt exact cele de ieri. Toate testele trec.
+- **Spus cinstit:** eu estimasem 630–700 de milioane. **Greșeala e a mea, la socoteală.** Nu lipsește niciun text. Ca bugetul să rămână aproape de cel stabilit, am pus fiecare raft la **numărul maxim de treceri** din regula aprobată (cărțile de 6 ori, Wikipedia de 4 ori, codul de 2 ori, textul tău de 16 ori). Kronos va vedea **~2,42 miliarde de simboluri**, adică 3 % sub ~2,5. Asta înseamnă tot **~2 nopți** (196.607 pași). Riscul să învețe pe de rost e puțin mai mare, dar proba care îl prinde rămâne aceeași.
+- **Pus în coadă (aprobat de mine, doar procesor):** S260 (b), adică pachetul amestecului după această rețetă. L-am probat dinainte aici, pe aceleași cifre, și știu suma la care trebuie să iasă. Placa nu se atinge.
+- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
+- **Aștept de la tine:** nimic acum. Dacă preferi mai puține treceri, bugetul ar scădea la ~2,05 miliarde (~1,5 nopți); spune „mai puține treceri” prin centru. Altfel rămâne cum am scris. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 31 decembrie 2026, 02:15 — textul e curat de examene; începe tăierea lui în simboluri; locul pe disc lămurit
 
 - **Gata, verificat de mine:** S259 — „amestec curat”. În text erau bucăți din examene (mai ales din validările de cărți și Europarl); documentele care le conțin (9.676, ~4,8 % din cuvinte) sunt pe o listă de scos și nu vor intra la învățare. După scoatere: **0 bucăți de examen rămase**. Am refăcut eu adunările și am verificat și sumele din centru: 50 / 50. Textul tău (partea B) nu pierde nimic.
@@ -139,13 +147,4 @@
 - **Ce înseamnă pentru Kronos:** linia nouă de 16 straturi (~3 ian) nu se schimbă. Varianta de 24 de straturi are nevoie de mai multă engleză nouă, deci așteaptă oricum până vine engleza. Când centrul semnează lista, verific numerele ei față de socoteala mea din C-216.
 - **Pe placă acum:** centrul rulează proba PF-4 (OS) pe workstation de la 18:20; Kronos nu are nimic de pornit, deci nu se calcă pe picioare.
 - **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
-
-## 28 decembrie 2026, 18:30 — „24 de straturi” (C-216): partea Kronos e socotită; o întrebare despre textul din web
-
-- **Ce am făcut (doar pe hârtie):** socoteala pentru Kronos 24 × 768: îi trebuie ~3,7 mld. de simboluri văzute, din cel puțin **~0,92 mld. de text diferit**, și ~5 nopți de la zero (cifra exactă după proba de 4.000 de pași a centrului). Fișierul: hub `integrare/kronos/C-216/socoteala_C-216_24x768_kronos.md`.
-- **Ajunge textul?** Da, la limită: româna (~0,26 mld. cu dezbaterile UE) ar fi ~30 % din amestec (azi ~38 % la 16 straturi); restul e engleză, care ajunge cu felia „cărți pentru copii” și cele patru wiki englezești noi, plus la nevoie o felie Gutenberg sub 1 GB. **Nu trebuie nimic peste 1 GB.** Am scris și ce punem deoparte ca să nu stricăm examenele (dezbaterile folosite ca martor, textele din care e făcut examenul FLORES, rețetele examenului de planificare).
-- **Mărim modelul de 16 sau pornim 24 de la zero?** Regula mea (nu e în vigoare fără „da”-ul tău): mărim doar dacă avem ≥ ~1,1 mld. de text, linia de 16 „crește” și nu învață pe de rost; altfel de la zero; sub ~0,92 mld. → 20 de straturi sau așteptăm text.
-- **Am mai răspuns:** da la GPT-Neo Romanian 125M pentru comparație (licență MIT, doar măsurat, niciodată în antrenare).
-- **De știut (fără grabă, până pe ~3 ian):** textul din web în română (FineWeb-2) are aceeași licență ca FuLG, pe care l-am scos azi — dar e deja în amestecul Kronos. Am întrebat centrul și biblioteca dacă trece regula; hotărârea finală e a ta.
-- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
 
