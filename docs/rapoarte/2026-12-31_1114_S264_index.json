@@ -1,0 +1,238 @@
+{
+ "versiune": 1,
+ "tip": "int16",
+ "ordine_octeti": "little",
+ "partial": false,
+ "simboluri_total": 482623688,
+ "sha256_tot": "8a4a7d8f7c194526d72b217c151decb6b57a3c22630198d04a7fcaba6dd52db1",
+ "bucati": [
+  {
+   "fisier": "bucata_00000.bin",
+   "inceput": 0,
+   "simboluri": 15335,
+   "sha256": "1c0863e9b68b2f090ed026acb8699d9a46941b5d3b878c39e157d4e45ad12d39"
+  },
+  {
+   "fisier": "bucata_00001.bin",
+   "inceput": 15335,
+   "simboluri": 52052,
+   "sha256": "d0efb3e2f4a7a3ffb5932676579dd771d6488d6e01473b5ad80c46eb90c2189e"
+  },
+  {
+   "fisier": "bucata_00002.bin",
+   "inceput": 67387,
+   "simboluri": 61030,
+   "sha256": "7c4f214eb15a51f1e13a08f3ef43c4df497ae88fe012b5c88b856c7f40f0ea16"
+  },
+  {
+   "fisier": "bucata_00003.bin",
+   "inceput": 128417,
+   "simboluri": 7071,
+   "sha256": "b8c0915f9e351e1a0a16ce059069973886a42268c02763f4d0cf1683307c92ea"
+  },
+  {
+   "fisier": "bucata_00004.bin",
+   "inceput": 135488,
+   "simboluri": 29557381,
+   "sha256": "7f40aaec6daf40815e34733dca378465c1b4717e38c4cfc7c2511a7f1c30c3e0"
+  },
+  {
+   "fisier": "bucata_00005.bin",
+   "inceput": 29692869,
+   "simboluri": 38192585,
+   "sha256": "25ccdba9a63cbf58cf0844fd0d9bf15ff6aafa7a6ca5edd9d337f86c737dff59"
+  },
+  {
+   "fisier": "bucata_00006.bin",
+   "inceput": 67885454,
+   "simboluri": 115060,
+   "sha256": "5518aa157c0121849cf9ad6bd73222829ade030d14dedb1c096baee3fe50f17e"
+  },
+  {
+   "fisier": "bucata_00007.bin",
+   "inceput": 68000514,
+   "simboluri": 227018,
+   "sha256": "dc43f25de460289040aaef834ad50486638def0e75b15081a9d1f868e15af7a1"
+  },
+  {
+   "fisier": "bucata_00008.bin",
+   "inceput": 68227532,
+   "simboluri": 17668,
+   "sha256": "f630126dc3da1348a6895db149ac064ea38b6d41dac7a237f05df371c4cb43ac"
+  },
+  {
+   "fisier": "bucata_00009.bin",
+   "inceput": 68245200,
+   "simboluri": 90659,
+   "sha256": "d7e6873c4291d18fa01754a86614bd61c3971850befa5e78380bbf1a4876e2d4"
+  },
+  {
+   "fisier": "bucata_00010.bin",
+   "inceput": 68335859,
+   "simboluri": 5623097,
+   "sha256": "76f292a3469fa2ee78623be3b020bc98da582d24522590c11a0c9bd44327e0f8"
+  },
+  {
+   "fisier": "bucata_00011.bin",
+   "inceput": 73958956,
+   "simboluri": 19874560,
+   "sha256": "4fdcafeb54d19d691ad26860b41910c6a45eb7e61ff54fc7038ebe05dcf4e35b"
+  },
+  {
+   "fisier": "bucata_00012.bin",
+   "inceput": 93833516,
+   "simboluri": 7538164,
+   "sha256": "027992d6a12ecdbf6685a25ac7bbfdbf556681f7a4a2adaa67ca89d886efb18f"
+  },
+  {
+   "fisier": "bucata_00013.bin",
+   "inceput": 101371680,
+   "simboluri": 1269475,
+   "sha256": "c0d976b1c87a5006150bd853af121a0149564f85a87f6a956ca2d9ac4847e8d5"
+  },
+  {
+   "fisier": "bucata_00014.bin",
+   "inceput": 102641155,
+   "simboluri": 2161397,
+   "sha256": "973294878c08bdda076e3b4281ef83c9bfd0a963dfcdaa8de641417526792861"
+  },
+  {
+   "fisier": "bucata_00015.bin",
+   "inceput": 104802552,
+   "simboluri": 2529340,
+   "sha256": "b027cd54bd8d8b977064d459583cf2c2f090106b71754e5e6abd7c5dc2e15bd8"
+  },
+  {
+   "fisier": "bucata_00016.bin",
+   "inceput": 107331892,
+   "simboluri": 320251,
+   "sha256": "2792db5a8dc248a2f32588117dfe3b870c5310db4ac937e2adc09c67591a64f1"
+  },
+  {
+   "fisier": "bucata_00017.bin",
+   "inceput": 107652143,
+   "simboluri": 761896,
+   "sha256": "bbc6def509d8810d770e7382d566095cae5ab120c3c31c81eee35b4f15291604"
+  },
+  {
+   "fisier": "bucata_00018.bin",
+   "inceput": 108414039,
+   "simboluri": 315029,
+   "sha256": "cfada92e1d1723a3820bb32e9b734f6388daacb3d3dc0fe8523686f3af2ee673"
+  },
+  {
+   "fisier": "bucata_00019.bin",
+   "inceput": 108729068,
+   "simboluri": 164293,
+   "sha256": "573850fbd9fe20826813897a648b71dc5e17a89a332a261cbf5726accc94058b"
+  },
+  {
+   "fisier": "bucata_00020.bin",
+   "inceput": 108893361,
+   "simboluri": 84622,
+   "sha256": "72136cb98f811e4ef6c90956c5bd921846c47fa8ead0dc29223c47dbb6a4942c"
+  },
+  {
+   "fisier": "bucata_00021.bin",
+   "inceput": 108977983,
+   "simboluri": 107603,
+   "sha256": "999f6544459a4e9f0e30c92e79b0f8e952d36a3f16b5dcac67e7d26af91238ca"
+  },
+  {
+   "fisier": "bucata_00022.bin",
+   "inceput": 109085586,
+   "simboluri": 1530633,
+   "sha256": "f19ad734c137b8fc801545ce5b7131846da98e56d47aa162ebda446ff67d1e8e"
+  },
+  {
+   "fisier": "bucata_00023.bin",
+   "inceput": 110616219,
+   "simboluri": 4049188,
+   "sha256": "92e6783b65fe3fe1fa6bcfc5de605bed69e95bcd2d1adceb8ae7520a591f4baa"
+  },
+  {
+   "fisier": "bucata_00024.bin",
+   "inceput": 114665407,
+   "simboluri": 274324,
+   "sha256": "8f3870da49e38940615d46d35abe386796d3c21166491f56e560e89eb03bfd5b"
+  },
+  {
+   "fisier": "bucata_00025.bin",
+   "inceput": 114939731,
+   "simboluri": 51401,
+   "sha256": "0aaa9aa4d78b494f7231cc1bd1d082e003e45d33a24e245fe4676e6f3e972e45"
+  },
+  {
+   "fisier": "bucata_00026.bin",
+   "inceput": 114991132,
+   "simboluri": 218830,
+   "sha256": "d74228010847fe9e7e30fb28f1e4bb35ba0f946206acb898cb465c24d357be01"
+  },
+  {
+   "fisier": "bucata_00027.bin",
+   "inceput": 115209962,
+   "simboluri": 80985,
+   "sha256": "c2fbb30d8413676152131a037fe9b3f4e5817ac8bf9f69c25ee8de0181f89008"
+  },
+  {
+   "fisier": "bucata_00028.bin",
+   "inceput": 115290947,
+   "simboluri": 50000000,
+   "sha256": "943ce4479cf3a3740981c2f562ad6ef78718960001e700eaa53e1aea3e48dabb"
+  },
+  {
+   "fisier": "bucata_00029.bin",
+   "inceput": 165290947,
+   "simboluri": 50000000,
+   "sha256": "6bd6372fc9f63fa63b2709a7d89bfaed4f1b100e180247ae551dbc4b846010e9"
+  },
+  {
+   "fisier": "bucata_00030.bin",
+   "inceput": 215290947,
+   "simboluri": 46469749,
+   "sha256": "e4b34602a0ad9c47c655705b8a0f7b8aeef464436531fab7382624c4f143f6be"
+  },
+  {
+   "fisier": "bucata_00031.bin",
+   "inceput": 261760696,
+   "simboluri": 420404,
+   "sha256": "f4d58cbef9df32a006b28e2a3226ec3d68b2ed841c59d379d762b51845de6f5d"
+  },
+  {
+   "fisier": "bucata_00032.bin",
+   "inceput": 262181100,
+   "simboluri": 1135818,
+   "sha256": "d80f1f41b0f47fd00731c7ab844c0510d1f05b58087ba329ee995c1311929b20"
+  },
+  {
+   "fisier": "bucata_00033.bin",
+   "inceput": 263316918,
+   "simboluri": 50000000,
+   "sha256": "6c578225f5e9de06fc0e039bfc7c8dab0df04882ed5ff5cf8b5caf62997fe23b"
+  },
+  {
+   "fisier": "bucata_00034.bin",
+   "inceput": 313316918,
+   "simboluri": 50000000,
+   "sha256": "6dcf9f043dc4a2db61c4ff0b06f58bfa7023ed2511e2c3cd47d38c4954e14b10"
+  },
+  {
+   "fisier": "bucata_00035.bin",
+   "inceput": 363316918,
+   "simboluri": 50000000,
+   "sha256": "ec3addb5d7e3f97dc7f386d0882920e506824bc3aae95fdbf07f83cfa0460089"
+  },
+  {
+   "fisier": "bucata_00036.bin",
+   "inceput": 413316918,
+   "simboluri": 50000000,
+   "sha256": "19a8c1a6ed8573e7dd9197e061e90dc65ec61edbbf63659931e0959da610a5fb"
+  },
+  {
+   "fisier": "bucata_00037.bin",
+   "inceput": 463316918,
+   "simboluri": 19306770,
+   "sha256": "8e3d190fcc0f062c0602e3b67a4cb6b72151cb0ecafd61b134d967de2eef7a4d"
+  }
+ ]
+}
