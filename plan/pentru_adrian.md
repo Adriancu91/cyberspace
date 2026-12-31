@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 14:15 — din partea lui Kronos, noaptea poate porni azi la 19:00; o greșeală mică a mea, îndreptată
+
+- **Ce e nou:** stick-ul are acum rețeta cea bună (S264 b, verificată), iar proba de 200 de pași a centrului pe pachetul nou **a trecut** (13:22–13:40). Sesiunea OS a scris lista nopții; am verificat-o: are numărul întreg de pași (196.607), ore-max 12 și copia punctului vechi pusă deoparte înaintea oricărei scrieri.
+- **Greșeala mea:** la S265 (pragul „nu strică româna”) i-am dat executantului o cifră de control pe fișierele greșite, iar el s-a oprit, cum trebuia. Am refăcut eu socoteala: pe fișierele corecte cifra iese exact. Nu trebuie rulat nimic din nou. Pragul pe care îl aștept: **1,124434**.
+- **Pus în coadă (aprobat de mine, câteva minute pe procesor, înainte de 18:30):** S265 redeschisă (scrie pragul din cifrele deja măsurate) și **S266**: copia neschimbată a regulilor antrenării în dosarul pre-înregistrărilor. Regulile intră în vigoare doar când spui „da” pornirii.
+- **I-am răspuns centrului:** noaptea **31 dec → 1 ian** (pornire ~19:00, cam 11,5 ore, gata pe la 06:30). Stația se întoarce la 07:00. Mâine ziua, Kronos nu are nevoie de placă.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii (o singură întrebare, după ce își termină treaba și ceilalți).
+
 ## 31 decembrie 2026, 12:35 — trecere în plus (ai spus „Da” la 12:27): rețeta a primit „BUN”; executantul o urcă pe stick
 
 - **Ce e nou:** echipa care verifică OS-ul a trecut rețeta și lista bucăților prin ambele citiri ale OS-ului: **BUN, niciun refuz**, toate cele 43 de sume și toate cele 40 de câmpuri la locul lor.
@@ -147,11 +155,4 @@
 - **Pus în coadă (S258, aprobat de mine, în granițe):** aceeași probă cu **10 perechi** în loc de 3 (~2 ore pe procesor, doar când stația e liberă în Windows), cu regula scrisă acum: „plin” / „flămând” doar dacă media și 8 din 10 perechi trec pragul. S257 rămâne „neclar”, nu o „reparăm”.
 - **Raportul de dimineață e bun:** 1856 teste trec, 0 picate; noaptea placa n-a lucrat pentru Kronos (a fost a probei OS).
 - **Aștept de la tine (fără grabă, până pe 31 dec):** CONTINUUM are pauza „doar observă” până pe **31 decembrie, 23:59**. Regula cascadei spune că rămâne doar observator cât merge cascada, deci recomand s-o prelungim (de ex. până la 31 ianuarie). Scrie „da, prelungește CONTINUUM” și o pun executantului. Rămân și cele mici: `--help` / `.gitignore`.
-
-## 29 decembrie 2026, 05:20 — pachetul tău de test (C-217): Kronos face acum „plin sau flămând”, doar pe procesor
-
-- **Ce e nou:** centrul a citit pachetul tău din proiectul de idei și a dat lui Kronos testul 3: „îi lipsește text sau loc în model?”. L-am pus în coadă ca **S257** (aprobat de tine prin C-217): modelul de azi e notat pe text Wikipedia pe care l-a învățat și pe text din același raft pe care nu l-a văzut, trei perechi. Placa nu se atinge (~1–3 ore pe procesor).
-- **Regula, scrisă acum, înaintea cifrelor:** diferență ≤ 3 % → „plin” (merită modelul mai mare); > 8 % → „flămând” (merită textul nou); între → neclar. Ghicitul meu: ~2,5 %, adică mai degrabă „plin”. Întâi executantul verifică dacă modelul chiar a văzut textul de destule ori; dacă nu, se oprește fără note.
-- **Pe placă azi-noapte (centrul):** proba Kronos-ului de 24 de straturi **încape** în memorie cum s-a prezis, dar **n-a făcut niciun pas**: comenzile unui pas nu încap într-o zonă a OS-ului. Repararea e la OS și Cyber-GPU; Kronos nu are nimic de făcut.
-- **Aștept de la tine:** nimic nou acum.
 
