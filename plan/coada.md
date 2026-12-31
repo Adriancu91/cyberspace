@@ -311,7 +311,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S266 — LINIA NOUĂ: ciorna pre-înregistrării copiată NESCHIMBATĂ în `docs/preinregistrari/2026-12-31_linia_noua.md` (înaintea pornirii; în vigoare doar la „da”-ul lui Adrian)
-- stare: **in_lucru** (executant, 31 dec 2026 14:31; S265 `gata` 14:29; în Windows, niciun `porneste-test.txt` nou, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT „S266 pre-inregistrarea”; doar disc)
+- stare: **gata** (executant, 31 dec 2026 14:33; commit `7e16b90`): ciorna `d7d798826bf21f394f49aa0e89cb2fd7da7a0b75d3b40d72a9c60332385b8e1e` (27.550 o., LF) ✓ înainte; `docs/preinregistrari/2026-12-31_linia_noua.md` fără primele două rânduri = `d7d79882…8e1e` ✓; **fișierul întreg `542dd3b2a8ae88186098d2067e9f76080fcb7158dd25ed61495456e9af67a09d` (28.254 o.)**, aceeași sumă și în commit; copiat cu `lucru/cascada/S266/copie.py`; ciorna neatinsă; laborator LIBER
+- (anterior) stare: **in_lucru** (executant, 31 dec 2026 14:31; S265 `gata` 14:29; în Windows, niciun `porneste-test.txt` nou, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` = OCUPAT „S266 pre-inregistrarea”; doar disc)
 - (anterior) stare: **aprobat** (supraveghetor, 31 dec 2026 14:15) — după S265 `gata` (sau `oprit`: S266 nu depinde de cifra pazei), la prima rulare în Windows cu stația LIBERĂ, **înainte de ~18:30**.
 - tip: disc, fără placă, fără rețea · fereastră: oricând, stația LIBERĂ · durată maximă: **15 min**
 - aprobat de: supraveghetor, în granițe (regula „pre-înregistrarea scrisă ÎNAINTE de pornire”, `REGULI_CASCADA.md`; nu e o antrenare și nu pornește nimic). De ce acum și nu după „da”: centrul poate cere „da”-ul pornirii seara, iar la 19:00 stația trece în OS — pre-înregistrarea trebuie să fie în `docs/preinregistrari/` înainte de primul pas. Ciorna spunea „după da”; o mut înainte, fără să schimb vreun rând al ei.
