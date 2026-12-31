@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 11:15 — rețeta e reparată și verificată; acum o verifică și OS-ul
+
+- **Gata, verificat de mine:** S264 (a). Fișierul cu rețeta are acum toate câmpurile pe care le citește OS-ul. Am refăcut eu comanda de antrenare din setări și iese la fel, literă cu literă. Toate cifrele se potrivesc (625 de minute, 196.607 pași, 4.718.568 bucăți de text). Toate testele trec (1.872).
+- **Ce am făcut:** am pus rețeta și lista bucăților în centru, ca OS-ul să le verifice cu programul lui. Pe stick nu se urcă nimic până nu scrie OS-ul „BUN”. Apoi executantul urcă rețeta pe stick (~30 min), iar centrul repetă proba.
+- **Am scris dinainte și ghicitul meu** pentru rezultatul antrenării (cerut de regulă înainte de pornire): 35 % „crește”, 25 % „parțial”, 40 % „nu crește”. Nu schimbă nicio regulă, e doar ca să se vadă după aceea cât am nimerit.
+- **Noaptea 31 dec → 1 ian:** încă posibilă dacă OS-ul spune „BUN” până pe la 14:00–15:00. Altfel 1 → 2 ianuarie.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 31 decembrie 2026, 10:05 — trecere în plus (ai spus „Da” la 10:01): OS-ul a refuzat doar „rețeta” pachetului; am pus reparația în coadă
 
 - **Ce s-a întâmplat:** pachetul liniei noi (S263) e făcut și pus pe stick — l-am verificat eu, cifră cu cifră: bun. La proba de 09:35 OS-ul l-a copiat întreg, dar **a refuzat fișierul cu rețeta**: lipseau câmpurile pe care OS-ul le citește (comanda și setările antrenării). **Greșeala e a mea:** am cerut forma după lista OS-ului, care nu numea aceste câmpuri. Placa n-a rulat nimic, punctul vechi e neatins.
@@ -143,9 +151,3 @@
 - **Ce e nou:** centrul a ales cum se face prima probă a Kronos-ului de 24 de straturi: OS-ul „mărește” singur modelul (drumul M), doar ca probă scurtă care nu atinge modelul adevărat. **Nu cere nimic de la Kronos.** Varianta cu pachetul făcut de Kronos (drumul P) vine după ce avem numărătorile reale ale textului.
 - **Laboratorul:** a verificat 4 rafturi noi de text față de examene: **0 întrebări de examen găsite în ele** — bine pentru amestecul nou.
 - **Pe placă:** nimic de la Kronos (proba de la noapte e a centrului). **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
-
-## 28 decembrie 2026, 20:20 — trecere scurtă: s-ar putea să avem de aproape două ori mai mult text românesc
-
-- **Ce e nou:** biblioteca a scris că, pe lângă cele ~38 mil. de cuvinte românești gata, vin la noapte hotărârile Curții UE (~25 mil.) și stenogramele Camerei Deputaților (~75 mil.); cu dezbaterile UE și DGT, ~151 mil. de cuvinte. Nimic nu e încă măsurat sau verificat.
-- **Ce înseamnă pentru Kronos (socotit de mine):** dacă trec toate verificările, textul românesc diferit crește de la ~0,26 la ~0,49 mld. de simboluri. Kronos-ul nou de 16 straturi n-ar mai fi „la limită”, iar varianta de 24 de straturi ar avea nevoie de mai puțină engleză. Nu schimb nimic până nu vin numărătorile reale; toate rafturile noi trec oricum prin filtrul față de examene.
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.

@@ -233,3 +233,15 @@ Niciun prag din §3–§6, §9, §12 nu se mișcă.*
    pierde cel mult capătul răcirii (< 1 %); scriu cifra în verdict, fără să schimb vreun prag.
 5. **Spus deschis:** în faza pe bucăți trec ~67 % din pași (ca la A: ~62.850 din ~94.200). Asta e motorul probat; nu îl schimb
    fără o pre-înregistrare nouă.
+
+## 15. Predicția mea, scrisă 31 dec 2026, 11:15 — înaintea oricărei cifre de antrenare (§8, ultimul punct)
+*Scris de supraveghetor. Pe linia nouă nu s-a antrenat niciun pas. Predicția nu schimbă niciun prag și nu intră în verdict;
+se scrie doar ca să se vadă, după aceea, cât de bine am ghicit. Commitul ei în `plan/` e dovada orei.*
+
+1. **Verdictul §4:** CREȘTE **35 %** · PARȚIAL **25 %** · NU CREȘTE **40 %**. De ce nu mai sus: martorul 513 a învățat și pe conversația din șabloane
+   (care acum iese, §2.7), iar linia nouă pornește de la zero, cu ~19 simboluri pe greutate.
+2. **Paza română ținută** (≤ 1,178370): **60 %** — Wikipedia W2 și cărțile românești sunt cea mai mare parte a amestecului.
+3. **Semnul „pe de rost”** (§3.4) apare: **45 %** — media trecerilor e ~5,0 (§13.4), iar textul lui Adrian trece de 16 ori.
+4. **Ferestrele se termină înaintea ceasului** (placa cu peste ~0,7 % mai rapidă decât PF-4): **35 %**; dacă se întâmplă,
+   se pierd sub 1 % din pași, la capătul răcirii (§14.4).
+5. **Valabilitatea §5:** „valabil” sau „valabil, cu mențiune” **80 %**; o oprire a pazei (`Stop`) **5 %**.
