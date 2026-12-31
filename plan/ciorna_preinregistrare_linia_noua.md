@@ -213,3 +213,23 @@ Niciun prag din §3–§6, §9, §12 nu se mișcă.*
    nu ~2,5). Chiar la capătul de sus al trecerilor ies ~2,42 mld. (−3,4 % față de ~2,5; ~19,1 pe greutate). Media trecerilor
    e ~5,0, mai mare decât ~4 cât presupunea ciorna, deci semnul „pe de rost” (§3.4) e mai probabil; regula lui rămâne.
 5. Rămâne: orele nopților (centrul) și predicția mea (înainte de pornire).
+
+## 14. Ceasul rețetei, completat 31 dec 2026, 10:05 — după refuzul `reteta.json` la proba OS de 09:35, înaintea oricărei cifre de antrenare
+*Scris de supraveghetor. Pe linia nouă nu s-a antrenat nimic (proba de 09:35 n-a rulat niciun pas). Niciun prag din §3–§6,
+§9, §12, §13 nu se mișcă; bugetul rămâne cel din §13 (196.607 pași, ~2,4 mld. de simboluri văzute).*
+
+1. **Lipsa:** §8 nu numea cifrele ceasului (rata, încălzirea, răcirea, bugetul în timp, faza pe bucăți). OS-ul le citește din
+   `reteta.json` și oprește lucrul la capătul ceasului (ceasul se reia din punct de la o noapte la alta).
+2. **Regula:** „motorul așa cum a trecut A1–A4” (§2.4) = **aceleași proporții ca brațele A / B** (6e-4 / 912 / 4.560 / 18.240 /
+   bucăți 7.296 s): rata vârf **6e-4**, încălzirea **5 %**, răcirea liniară la 0 în ultimele **25 %**, faza pe bucăți (K = 4)
+   primele **40 %** din buget. Lotul 6 × adunarea 4 × 512 (§13.1), sămânța 20261231.
+3. **Bugetul în timp (CALCUL, vitezele PF-4 MĂSURATE la 16 × 768: 114,7 ms / pas pe bucăți, 349,1 ms / pas pe simboluri):**
+   la 40 / 60, 196.607 pași țin ~629,4 min; aleg **625 min** (37.500 s), ca ceasul să se termine puțin înaintea ferestrelor:
+   ~130.776 + ~64.451 = **~195.227 de pași (99,3 %)**, ~2,40 mld. de simboluri. Deci: **minute 625, minute_bucati 250,
+   incalzire_minute 31,25, racire_minute 156,25** (toate exacte în binar).
+4. **Ce se schimbă față de §2.6:** „~2 nopți” presupunea 349 ms pe toți pașii; cu faza pe bucăți ies **~10,4 h de placă**
+   (plus copia și verificarea, ~10 min) — **o noapte lungă sau o noapte + o bucată**, după `ore-max`-ul centrului.
+   Simbolurile văzute nu se schimbă. Dacă placa merge mai repede decât PF-4 și ferestrele se termină înaintea ceasului, se
+   pierde cel mult capătul răcirii (< 1 %); scriu cifra în verdict, fără să schimb vreun prag.
+5. **Spus deschis:** în faza pe bucăți trec ~67 % din pași (ca la A: ~62.850 din ~94.200). Asta e motorul probat; nu îl schimb
+   fără o pre-înregistrare nouă.

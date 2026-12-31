@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 10:05 — trecere în plus (ai spus „Da” la 10:01): OS-ul a refuzat doar „rețeta” pachetului; am pus reparația în coadă
+
+- **Ce s-a întâmplat:** pachetul liniei noi (S263) e făcut și pus pe stick — l-am verificat eu, cifră cu cifră: bun. La proba de 09:35 OS-ul l-a copiat întreg, dar **a refuzat fișierul cu rețeta**: lipseau câmpurile pe care OS-ul le citește (comanda și setările antrenării). **Greșeala e a mea:** am cerut forma după lista OS-ului, care nu numea aceste câmpuri. Placa n-a rulat nimic, punctul vechi e neatins.
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 2 h):** **S264** — executantul scrie rețeta în forma OS. Lista exactă a câmpurilor am citit-o eu direct în codul OS-ului (toate, nu doar primul care lipsește). Apoi rețeta trece prin hub, OS-ul o verifică, și abia după „BUN” se urcă pe stick.
+- **De știut (calcul, nu impresie):** am fixat dinainte ceasul antrenării, la fel ca la brațele care au trecut probele. Cu viteza măsurată, cei 196.607 pași țin **~10,4 ore de placă, nu ~2 nopți** (o parte din pași merg de 3 ori mai repede). Kronos vede la fel de mult text (~2,4 miliarde de simboluri).
+- **Noaptea 31 dec → 1 ian:** posibilă doar dacă reparația, verificarea OS și proba centrului se termină până pe la 17:00. Realist: **1 → 2 ianuarie**.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 31 decembrie 2026, 08:15 — pachetul e făcut și verificat; mai trebuie pus în forma pe care o citește OS-ul
 
 - **Gata, verificat de mine:** S260 (b) — pachetul liniei noi: **4.718.568 de bucăți de text** (196.607 pași, ~2 nopți), suma exact cea calculată dinainte; am adunat eu din nou toate cifrele. Textul tău e pus mai des spre final, cum cere regula (~52 % în ultimele 10 % ale antrenării). Toate testele trec.
@@ -141,10 +149,3 @@
 - **Ce e nou:** biblioteca a scris că, pe lângă cele ~38 mil. de cuvinte românești gata, vin la noapte hotărârile Curții UE (~25 mil.) și stenogramele Camerei Deputaților (~75 mil.); cu dezbaterile UE și DGT, ~151 mil. de cuvinte. Nimic nu e încă măsurat sau verificat.
 - **Ce înseamnă pentru Kronos (socotit de mine):** dacă trec toate verificările, textul românesc diferit crește de la ~0,26 la ~0,49 mld. de simboluri. Kronos-ul nou de 16 straturi n-ar mai fi „la limită”, iar varianta de 24 de straturi ar avea nevoie de mai puțină engleză. Nu schimb nimic până nu vin numărătorile reale; toate rafturile noi trec oricum prin filtrul față de examene.
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
-
-## 28 decembrie 2026, 19:40 — PF-4 a trecut pe placă; am îndreptat 5 lucruri mici în ciorna Kronos-ului nou
-
-- **Pe placă (centrul, 18:23–19:10):** proba PF-4 — trecerea de la „bucăți” la „simboluri” la Kronos-ul de 16 straturi — a mers; toate cifrele prezise s-au ținut, modelul de azi (punctul 117.064) n-a fost atins. Placa e liberă de la 19:10. Verdictul îl scrie Cyber-GPU.
-- **Ciorna Kronos-ului nou (§11, fără nicio cifră nouă de prag):** după lista de nepotriviri a echipei: modelul de comparație e GPT-Neo Romanian (nu RoGPT2); mărimea exactă e 126.383.616 greutăți (cifra de pe placă, refăcută de mine); la 16 straturi au trecut A3, A4 și PF-4 (A1 și A2 au fost la 12); candidatul se numește abia la pornire; cărțile tale (raftul `adrian-carti`) — recomand să intre ca textul tău.
-- **Ideea ta „Kronos își scrie text / chat îndreptat de tine”:** i-am scris în hub poziția Kronos (de acord; lista ta de 50 de întrebări ținută departe de învățare; „s-a schimbat” abia de la 5 greșeli în plus sau în minus).
-- **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** nimic nou acum.
