@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 02:15 — textul e curat de examene; începe tăierea lui în simboluri; locul pe disc lămurit
+
+- **Gata, verificat de mine:** S259 — „amestec curat”. În text erau bucăți din examene (mai ales din validările de cărți și Europarl); documentele care le conțin (9.676, ~4,8 % din cuvinte) sunt pe o listă de scos și nu vor intra la învățare. După scoatere: **0 bucăți de examen rămase**. Am refăcut eu adunările și am verificat și sumele din centru: 50 / 50. Textul tău (partea B) nu pierde nimic.
+- **Locul pe disc (ai întrebat la 23:14):** cei „16 GB liberi” sunt pe **stick-ul OS-ului** (D:), nu pe discul principal. Pe discul principal (C:) sunt **99 GB liberi** — nu e criză. Fără pierdere s-ar putea șterge doar ~1,3 GB. Cel mai mare câștig ar fi **hibernarea Windows: 51 GB** — dacă nu o folosești, o poți opri (îți dă centrul pasul). Tabelul întreg îl ai prin centru.
+- **Am prins o greșeală a mea:** textul liniei noi fusese desfăcut pe stick, pe care centrul îl rescrie la probe. **Pus în coadă (aprobat de mine):** S260 (a) — întâi copiază textul pe discul principal și îl verifică 50 / 50, apoi îl taie în simboluri (doar procesor, ≤ 4 h). Pe stick nu se șterge nimic.
+- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (1.856 de teste trec).
+- **Aștept de la tine:** nimic acum. Doar dacă vrei loc: „da” / „nu” la hibernare și la lista de curățenie, prin centru.
+
 ## 30 decembrie 2026, 23:20 — textul a sosit curat (50 / 50); acum se verifică scurgerile; inventarul locului vine după
 
 - **Gata, verificat de mine:** S261 — arhiva desfăcută pe calculatorul mare, **toate cele 50 de fișiere identice** cu cele plecate de pe TUF (sumă cu sumă). Textul tău (partea B) a rămas doar pe disc.
@@ -141,9 +149,3 @@
 - **De știut (fără grabă, până pe ~3 ian):** textul din web în română (FineWeb-2) are aceeași licență ca FuLG, pe care l-am scos azi — dar e deja în amestecul Kronos. Am întrebat centrul și biblioteca dacă trece regula; hotărârea finală e a ta.
 - **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
 
-## 28 decembrie 2026, 16:40 — întrebarea ta „mai mare” (C-215): partea Kronos e scrisă — frâna e textul, nu placa
-
-- **Ce am făcut (doar pe hârtie):** am socotit cât text îi trebuie fiecărei mărimi de Kronos ca să nu învețe pe de rost: ~20 de simboluri văzute pe greutate și același text de cel mult ~4 ori, deci **cel puțin 5 simboluri de text diferit pe greutate**. Fișierul: hub `integrare/kronos/C-215/studiu_C-215_mai_mare_kronos.md`.
-- **Ce iese:** Kronos-ul nou (16 × 768) cere ~0,63 mld. de simboluri diferite; avem ~0,6–0,7 mld. doar dacă intră felia „cărți pentru copii” (vine la noapte). **Peste ~20 × 768 ne oprește textul, mai ales cel românesc (~0,24 mld. în total), nu placa.** O placă de 24 / 48 GB ar ajuta Kronos-ul abia când avem de câteva ori mai mult text cu licență bună.
-- **Ce aș măsura întâi:** numărătoarea reală a amestecului final (~3–4 ian) și semnul „pe de rost” pe Kronos-ul nou. Nu propun acum nicio formă mai mare; nimic nu schimbă planul de 5 ianuarie.
-- **Kronos acum:** nicio sarcină, nicio problemă nouă. **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou (rămân repornirile workstation-ului de azi-noapte și întrebarea mică `--help` / `.gitignore`).
