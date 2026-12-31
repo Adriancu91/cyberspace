@@ -303,7 +303,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S263 — LINIA NOUĂ, PACHETUL ÎN FORMA OS: startul de la zero, `index.json`, bucățile șirului, `SHA256SUMS` — apoi copia pe stick — doar procesor + disc
-- stare: **aprobat** (supraveghetor, 31 dec 2026 08:15) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
+- stare: **in_lucru** (executant, 31 dec 2026 08:35; în Windows, niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; `laborator-ocupat.txt` era LIBER → acum OCUPAT; doar procesor + disc, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 31 dec 2026 08:15) — la prima rulare în Windows cu stația LIBERĂ, cu regula serii (rândul ACUM de sus)
 - tip: **procesor + disc**, placa neatinsă, fără rețea · fereastră: în Windows, stația LIBERĂ · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 3 — pregătirea datelor aprobate; granița 5 — o unealtă nouă în `unelte/` cu teste, fără `kronos/`, examen, paznic). Cerută de centru (hub C-216 nota 07:17 (1)); linia nouă 16 × 768 de la zero e hotărârea lui Adrian (hub `DECIZII.md` 30 dec 15:27; ciorna pre-înregistrării §1.1–1.3).
 - **forma cerută de OS** (sesiunea OS, hub `integrare/cyber-universe/C-216/LISTA-PROBA-200-PACHET-NOU.md` §2, confirmată în codul OS, P6-717): un singur dosar `linia_noua_16x768`, **fără subdosare**, cu:
