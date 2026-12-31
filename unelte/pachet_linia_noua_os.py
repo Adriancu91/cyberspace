@@ -12,6 +12,13 @@ le importă.
     python -X utf8 unelte/pachet_linia_noua_os.py verifica --pachet lucru/pachet_os/linia_noua_16x768_os/ \\
         --reteta lucru/linia_noua/reteta_linia_noua.json
 
+S264 (C-216 nota 09:54 (1)): `reteta.json` în forma citită de OS (`argumente`, `comanda_windows`, `setari_model`,
+`faze`, `ferestre`, ca `pachet_os.py`), într-un dosar NOU (fișierele S263 legate tare), și verificările OS-ului:
+
+    python -X utf8 unelte/pachet_linia_noua_os.py reteta-os --pachet lucru/pachet_os/linia_noua_16x768_os/ \\
+        --reteta-b lucru/pachet_os/S232_B_16x768_t304/reteta.json --iesire lucru/pachet_os/linia_noua_16x768_os2/
+    python -X utf8 unelte/pachet_linia_noua_os.py verifica --os --pachet lucru/pachet_os/linia_noua_16x768_os2/
+
 Bucățile se leagă tare (hard link) din dosarele surselor; unde nu se poate, se copiază (scris în ieșire, la `legare`).
 `fa` refuză (cod ≠ 0, nimic scris) dacă ieșirea există, dacă o bucată are altă sumă sau mărime decât indexul ei, dacă
 începutul unei surse în șirul lipit diferă de `reteta.json` S260 b, sau dacă totalul nu e cel așteptat. `verifica` dă
@@ -366,7 +373,8 @@ def verifica(pachet: str | Path, reteta: str | Path, tokenizer: str | Path = TOK
         probleme.append("reteta.json: câmpul `sha256` ≠ sumele fișierelor pachetului")
     if pachet_s260b is not None:
         vechi = _json(_cale(pachet_s260b) / "reteta.json")
-        dif = sorted(k for k in set(vechi) | set(r) if k not in ("sha256", "sir", "start") and vechi.get(k) != r.get(k))
+        sarite = {"sha256", "sir", "start"} | (set(CHEI_OS) if "argumente" in r else set())  # S264: forma OS
+        dif = sorted(k for k in set(vechi) | set(r) if k not in sarite and vechi.get(k) != r.get(k))
         rez["chei_diferite_de_S260b"] = dif
         if dif:
             probleme.append(f"reteta.json: chei schimbate față de S260 b: {dif}")
@@ -435,6 +443,276 @@ def verifica(pachet: str | Path, reteta: str | Path, tokenizer: str | Path = TOK
     return rez
 
 
+# --- S264: reteta.json în forma citită de OS ----------------------------------------------------------------------------
+# OS-ul (`cyber-universe` `pachet_kronos/src/noapte.rs` `verifica_reteta`, `reteta.rs`, commit 0b8b984c) cere în
+# `reteta.json`: `argumente`, `comanda_windows`, `setari_model`, `faze`, `ferestre` (ca `pachet_os.py` r. 275–299), plus
+# `sha256` și `sir` (S263). `reteta-os` face un dosar NOU cu fișierele S263 legate tare + `reteta.json` nou + `SHA256SUMS`
+# nou; S263 rămâne neatins. `verifica --os` reface în Python verificările OS-ului.
+
+SHA_S263 = "21d0ba8330a15544691ece2507cb7421c9a2b88bbb4b9d4b2253bad7f3ccddd7"  # SHA256SUMS al pachetului S263
+SHA_B = "3e072b3a729c4f91741bda1c89c934167c78d28b2f79c43ab367d002852b9b6b"  # reteta.json a brațului B (S232)
+RATA_B = 0.0006
+FORMA_B = {"straturi": 16, "capete": 12, "n_emb": 768, "context": 512}  # ce trebuie să aibă B (doar verificat)
+# Ceasul liniei noi (ciorna pre-înregistrării §14): aceleași proporții ca A / B (încălzirea 5 %, răcirea 25 %, faza pe
+# bucăți 40 % din buget); lot / adunare / K / rețeta = cele ale pachetului (antetul ferestre.bin).
+SCHIMBARI_OS = {"samanta": 20261231, "lot": 6, "adunare": 4, "k": 4, "reteta": 1, "minute": 625.0,
+                "minute_bucati": 250.0, "incalzire_minute": 31.25, "racire_minute": 156.25, "amestec": None,
+                "iesire": "lucru/linia_noua_16x768"}
+NOTA_OS = ("linia nouă 16 × 768 de la zero: datele = index.json + ferestre.bin ale pachetului; harta și amestecul din "
+           "argumente nu se folosesc; ceasul: ciorna §14")
+DIN_RULARE_OS = "linia nouă, de la zero (nicio rulare)"
+CE_ESTE_OS = "S264: rețeta liniei noi 16 × 768 în forma citită de OS"
+# Cuvintele de comandă pe care le știe OS-ul (S264, din `reteta.rs`).
+CUVINTE_OS = {"--reteta", "--minute", "--k", "--minute-bucati", "--straturi", "--capete", "--n-emb", "--context", "--lot",
+              "--adunare", "--rata", "--incalzire-minute", "--racire-minute", "--secunde-intre-randuri", "--iesire",
+              "--harta", "--amestec", "--samanta", "--dispozitiv", "--memorie-max-gb", "--martori", "--fara-r1",
+              "--fara-examene"}
+# Cheile pe care `reteta-os` le scrie / rescrie; `verifica` (vechi) nu le mai cere egale cu S260 b când rețeta e în forma OS.
+CHEI_OS = ("ce_este", "din_rulare", "argumente", "comanda_windows", "setari_model", "optimizator", "precizie", "faze",
+           "la_sfarsit", "ferestre", "nota_os")
+# Proiecția pașilor (CALCUL, vitezele PF-4): ms / pas pe bucăți și pe simboluri.
+MS_PAS_BUCATI, MS_PAS_SIMBOLURI = 114.7, 349.1
+
+
+def _implicite_ld() -> dict[str, Any]:
+    from unelte import laborator_date as ld
+
+    return vars(ld.parser().parse_args(["--reteta", "0", "--iesire", "x"]))
+
+
+def _sume_fisier(cale: Path) -> dict[str, str]:
+    return {f: s for s, f in (r.split("  ", 1) for r in cale.read_text(encoding="utf-8").splitlines() if r)}
+
+
+def campuri_os(argumente: dict[str, Any], antet: dict[str, Any]) -> dict[str, Any]:
+    """`comanda_windows`, `setari_model`, `optimizator`, `precizie`, `faze`, `la_sfarsit`, `ferestre` — exact ca
+    `pachet_os.main` (r. 279–296), din argumente și din `ferestre.bin` citit (`po.citeste_ferestre`)."""
+    from unelte import laborator_trepte as lt
+
+    a = argparse.Namespace(**argumente)
+    setari = lt.setari_model(a)
+    grupe = antet["grupa"]
+    return {
+        "comanda_windows": "python -X utf8 unelte/laborator_date.py " + " ".join(po._argv_din(a)),
+        "setari_model": {**setari, "cale_tokenizer": lt.TOKENIZER, "dispozitiv": a.dispozitiv},
+        "optimizator": {"fel": "AdamW", "beta1": 0.9, "beta2": 0.999, "eps": 1e-8, "scaderea_greutatilor": 0.1,
+                        "taierea_gradientului": 1.0, "rata_varf": a.rata,
+                        "rata_dupa_ceas": "încălzire liniară în incalzire_secunde, constantă, răcire liniară la 0 în "
+                                          "ultimele racire_secunde ale bugetului (ModelTrepte.rata_dupa_ceas)",
+                        "pierderea_pe_pas": "media celor `adunare` loturi (pierderea ÷ adunare, gradientele adunate)"},
+        "precizie": "bf16 cu autocast pe placă (dacă torch.cuda.is_bf16_supported()), greutățile și AdamW în float32",
+        "faze": {"buget_secunde": a.minute * 60.0, "bucati_secunde": setari["minute_bucati"] * 60.0,
+                 "k_bucata": setari["k_bucata"],
+                 "lungime_fereastra_bucati": int(setari["context"]) + int(setari["k_bucata"]),
+                 "lungime_fereastra_simboluri": int(setari["context"]) + 1,
+                 "nota": "faza după ceas; începuturile ferestrelor sunt aceleași în ambele faze"},
+        "la_sfarsit": {"examene": not a.fara_examene, "r1": not a.fara_r1, "martori": a.martori,
+                       "ce": "laborator_trepte.examene (română curat, examen_bpb) + martori_date.masoara_model"},
+        "ferestre": {"fisier": "ferestre.bin", "pasi": int(antet["pasi"]), "ferestre": int(len(grupe)),
+                     "pe_grupe": {g: int((grupe == i).sum()) for i, g in enumerate(antet["grupe"])}},
+    }
+
+
+def proiectie(minute: float, minute_bucati: float, pasi: int) -> dict[str, Any]:
+    pb = round(minute_bucati * 60.0 / (MS_PAS_BUCATI / 1000.0))
+    ps = round((minute - minute_bucati) * 60.0 / (MS_PAS_SIMBOLURI / 1000.0))
+    return {"ms_pe_pas_bucati": MS_PAS_BUCATI, "ms_pe_pas_simboluri": MS_PAS_SIMBOLURI, "pasi_bucati": pb,
+            "pasi_simboluri": ps, "pasi_total": pb + ps, "pasi_ferestre_bin": int(pasi),
+            "procent": round(100.0 * (pb + ps) / pasi, 1), "incape": pb + ps <= pasi}
+
+
+def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_pachet: str | None = SHA_S263,
+              sha_b: str | None = SHA_B, rata: float = RATA_B, forma_b: dict[str, int] | None = None,
+              schimbari: dict[str, Any] | None = None) -> dict[str, Any]:
+    forma_b = dict(FORMA_B if forma_b is None else forma_b)
+    schimbari = dict(SCHIMBARI_OS if schimbari is None else schimbari)
+    pachet, reteta_b, iesire = _cale(pachet), _cale(reteta_b), _cale(iesire)
+    if iesire.exists():
+        raise Refuz(f"{iesire} există deja: nu scriu peste el")
+    # 0. pachetul S263 neschimbat (SHA256SUMS lui și fiecare fișier) și rețeta B
+    if sha_pachet is not None and _sha(pachet / "SHA256SUMS") != sha_pachet:
+        raise Refuz(f"SHA256SUMS al pachetului nu e {sha_pachet[:8]}…: pachetul S263 s-a schimbat")
+    sume_p = _sume_fisier(pachet / "SHA256SUMS")
+    fisiere = sorted(p.name for p in pachet.iterdir() if p.is_file() and p.name != "SHA256SUMS")
+    if [p.name for p in pachet.iterdir() if p.is_dir()] or sorted(sume_p) != fisiere:
+        raise Refuz("pachetul S263: SHA256SUMS nu are exact fișierele dosarului (sau are subdosare)")
+    rele = [f for f in fisiere if _sha(pachet / f) != sume_p[f]]
+    if rele:
+        raise Refuz(f"pachetul S263: sume schimbate la {rele[:5]}")
+    if sha_b is not None and _sha(reteta_b) != sha_b:
+        raise Refuz(f"reteta.json B nu are suma {sha_b[:8]}…")
+    b = _json(reteta_b)
+    arg_b = b.get("argumente")
+    if not isinstance(arg_b, dict):
+        raise Refuz("reteta.json B n-are `argumente`")
+    if float(arg_b.get("rata", -1)) != float(rata):
+        raise Refuz(f"rata din B e {arg_b.get('rata')}, nu {rata}: mă opresc")
+    for k, v in forma_b.items():
+        if arg_b.get(k) != v:
+            raise Refuz(f"B are {k} = {arg_b.get(k)}, nu {v}")
+
+    # 1. argumentele: cheile parserului, în ordinea lui; valorile din B, cu schimbările liniei noi
+    implicite = _implicite_ld()
+    lipsa = sorted(set(implicite) - set(arg_b))
+    if lipsa:
+        raise Refuz(f"argumentele lui B n-au cheile {lipsa}")
+    noi = {**schimbari, "harta": implicite["harta"]}
+    argumente = {k: (noi[k] if k in noi else arg_b[k]) for k in implicite}
+    for k in ("minute", "minute_bucati", "incalzire_minute", "racire_minute"):
+        argumente[k] = float(argumente[k])
+    lista_schimbari = [{"cheie": k, "B": arg_b.get(k), "nou": argumente[k]} for k in implicite
+                       if arg_b.get(k) != argumente[k]]
+    if argumente["reteta"] != 1 or not (2 <= int(argumente["k"]) <= 4) or \
+            int(argumente["context"]) % int(argumente["k"]):
+        raise Refuz("rețeta 1 cere K de la 2 la 4 care împarte contextul")
+    if argumente["amestec_2"] is not None or argumente["minut_schimb"] is not None or argumente["ferestre_trepte"]:
+        raise Refuz("amestec_2 / minut_schimb / ferestre_trepte trebuie să lipsească")
+
+    antet = po.citeste_ferestre(pachet / "ferestre.bin")
+    for k_antet, k_arg in (("adunare", "adunare"), ("lot", "lot"), ("context", "context"), ("k", "k")):
+        if int(antet[k_antet]) != int(argumente[k_arg]):
+            raise Refuz(f"ferestre.bin are {k_antet} = {antet[k_antet]}, argumentele {argumente[k_arg]}")
+
+    r = dict(_json(pachet / "reteta.json"))
+    for k in ("sha256", "sir"):
+        if k not in r:
+            raise Refuz(f"reteta.json S263 n-are `{k}`")
+    r.update({"ce_este": CE_ESTE_OS, "din_rulare": DIN_RULARE_OS, "argumente": argumente,
+              **campuri_os(argumente, antet), "nota_os": NOTA_OS})
+
+    # 2. dosarul nou: fișierele S263 legate tare, reteta.json nou, SHA256SUMS nou
+    iesire.mkdir(parents=True)
+    legare = {"legat": 0, "copiat": 0}
+    for f in fisiere:
+        if f != "reteta.json":
+            legare[_leaga(pachet / f, iesire / f)] += 1
+    (iesire / "reteta.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    sume = {f: sume_p[f] for f in fisiere if f != "reteta.json"}
+    sume["reteta.json"] = _sha(iesire / "reteta.json")
+    (iesire / "SHA256SUMS").write_text("".join(f"{sume[f]}  {f}\n" for f in sorted(sume)), encoding="utf-8")
+    return {"iesire": iesire.as_posix(), "fisiere": len(list(iesire.iterdir())), "legare": legare,
+            "schimbari_fata_de_B": lista_schimbari, "comanda_windows": r["comanda_windows"], "faze": r["faze"],
+            "ferestre": r["ferestre"], "setari_model": r["setari_model"],
+            "sha256_reteta": sume["reteta.json"], "sha256_SHA256SUMS": _sha(iesire / "SHA256SUMS"),
+            "proiectie": proiectie(argumente["minute"], argumente["minute_bucati"], antet["pasi"])}
+
+
+def verifica_os(pachet: str | Path) -> dict[str, Any]:
+    """Verificările OS-ului pe `reteta.json` (1–6), refăcute punct cu punct. Orice nepotrivire = un rând în `probleme`."""
+    from unelte import laborator_trepte as lt
+
+    pachet = _cale(pachet)
+    probleme: list[str] = []
+    rez: dict[str, Any] = {"pachet": pachet.as_posix()}
+    r = _json(pachet / "reteta.json")
+
+    # 1. argumentele
+    implicite = _implicite_ld()
+    a = r.get("argumente")
+    if not isinstance(a, dict):
+        probleme.append("reteta.json: lipsește `argumente` (obiect)")
+        a = None
+    else:
+        if list(a) != list(implicite):
+            probleme.append(f"argumente: cheile nu sunt cele {len(implicite)} ale parserului, în ordinea lui")
+        if a.get("reteta") != 1:
+            probleme.append(f"argumente: reteta = {a.get('reteta')}, nu 1")
+        k, ctx = a.get("k"), a.get("context")
+        if not (isinstance(k, int) and isinstance(ctx, int) and 2 <= k <= 4 and ctx % k == 0):
+            probleme.append(f"argumente: K = {k} nu e de la 2 la 4 sau nu împarte contextul {ctx}")
+        if a.get("amestec_2") is not None or a.get("minut_schimb") is not None:
+            probleme.append("argumente: amestec_2 / minut_schimb trebuie să fie null")
+        if a.get("ferestre_trepte") not in (None, False):
+            probleme.append("argumente: ferestre_trepte trebuie să fie null / false")
+        if set(implicite) - set(a):
+            a = None  # fără toate cheile nu se poate reface restul
+    antet = po.citeste_ferestre(pachet / "ferestre.bin")
+    if a is not None:
+        asteptat = campuri_os(a, antet)
+        # 2. comanda
+        cmd = r.get("comanda_windows")
+        if cmd is None:
+            probleme.append("reteta.json: lipsește `comanda_windows`")
+        elif cmd != asteptat["comanda_windows"]:
+            probleme.append("comanda_windows ≠ cea refăcută din argumente (_argv_din)")
+        if cmd is not None:
+            if "\\" in cmd:
+                probleme.append("comanda_windows conține `\\`")
+            necunoscute = sorted({w for w in cmd.split() if w.startswith("--")} - CUVINTE_OS)
+            if necunoscute:
+                probleme.append(f"comanda_windows: cuvinte pe care OS-ul nu le știe: {necunoscute}")
+        rez["comanda_windows"] = cmd
+        # 3. setările modelului
+        sm = r.get("setari_model")
+        if sm is None:
+            probleme.append("reteta.json: lipsește `setari_model`")
+        elif sm != asteptat["setari_model"]:
+            dif = sorted(k for k in set(sm) | set(asteptat["setari_model"]) if sm.get(k) != asteptat["setari_model"].get(k))
+            probleme.append(f"setari_model ≠ laborator_trepte.setari_model(argumente): {dif}")
+        if lt.TOKENIZER != (sm or {}).get("cale_tokenizer"):
+            probleme.append("setari_model: cale_tokenizer nu e cea din laborator_trepte")
+        # 4. fazele
+        fz = r.get("faze")
+        if not isinstance(fz, dict):
+            probleme.append("reteta.json: lipsește `faze`")
+        else:
+            for k, v in asteptat["faze"].items():
+                if k == "nota":
+                    if not isinstance(fz.get("nota"), str):
+                        probleme.append("faze: lipsește `nota`")
+                elif fz.get(k) != v:
+                    probleme.append(f"faze.{k} = {fz.get(k)}, nu {v}")
+        # 5. ferestrele (antetul = argumentele)
+        for k_antet in ("adunare", "lot", "context", "k"):
+            if int(antet[k_antet]) != int(a[k_antet]):
+                probleme.append(f"ferestre.bin: {k_antet} = {antet[k_antet]} în antet, {a[k_antet]} în argumente")
+    fe = r.get("ferestre")
+    cu_grupa = int((antet["grupa"] != po.FARA_GRUPA).sum())
+    pe_grupe_antet = {g: int((antet["grupa"] == i).sum()) for i, g in enumerate(antet["grupe"])}
+    if not isinstance(fe, dict):
+        probleme.append("reteta.json: lipsește `ferestre`")
+    else:
+        if fe.get("fisier") != "ferestre.bin":
+            probleme.append("ferestre.fisier nu e ferestre.bin")
+        if fe.get("pasi") != int(antet["pasi"]):
+            probleme.append(f"ferestre.pasi = {fe.get('pasi')}, antetul are {antet['pasi']}")
+        if fe.get("ferestre") != int(len(antet["grupa"])):
+            probleme.append(f"ferestre.ferestre = {fe.get('ferestre')}, antetul are {len(antet['grupa'])}")
+        pg = fe.get("pe_grupe")
+        if not isinstance(pg, dict) or pg != pe_grupe_antet:
+            probleme.append("ferestre.pe_grupe ≠ grupele din ferestre.bin")
+        elif sum(pg.values()) != cu_grupa:
+            probleme.append(f"ferestre.pe_grupe: suma {sum(pg.values())} ≠ {cu_grupa} ferestre cu grupă")
+    rez["ferestre"] = {"pasi": int(antet["pasi"]), "ferestre": int(len(antet["grupa"])), "cu_grupa": cu_grupa}
+    # 6. sumele și șirul
+    sh = r.get("sha256")
+    if not isinstance(sh, dict) or not sh:
+        probleme.append("reteta.json: lipsește `sha256`")
+    else:
+        rele = sorted(f for f, s in sh.items() if not (pachet / f).is_file() or _sha(pachet / f) != s)
+        rez["sha256_ok"] = f"{len(sh) - len(rele)} / {len(sh)}"
+        if rele:
+            probleme.append(f"sha256: fișiere lipsă sau cu altă sumă: {rele[:10]}")
+    index = _json(pachet / "index.json")
+    if r.get("sir") != {"simboluri_total": index.get("simboluri_total"), "sha256_tot": index.get("sha256_tot")}:
+        probleme.append("reteta.json: `sir` ≠ index.json (simboluri_total, sha256_tot)")
+    # SHA256SUMS = fișierele dosarului (inclusiv reteta.json nouă)
+    sume = _sume_fisier(pachet / "SHA256SUMS")
+    fisiere = sorted(p.name for p in pachet.iterdir() if p.is_file() and p.name != "SHA256SUMS")
+    if sorted(sume) != fisiere:
+        probleme.append("SHA256SUMS nu are exact fișierele dosarului")
+    if sume.get("reteta.json") != _sha(pachet / "reteta.json"):
+        probleme.append("SHA256SUMS: suma reteta.json ≠ fișierul")
+    if isinstance(sh, dict):
+        if sorted(sh) != [f for f in fisiere if f != "reteta.json"]:
+            probleme.append("sha256 din reteta.json nu are exact fișierele dosarului (fără reteta.json)")
+        if any(sume.get(f) != s for f, s in sh.items()):
+            probleme.append("sha256 din reteta.json ≠ SHA256SUMS")
+    rez["probleme"] = probleme
+    rez["ok"] = not probleme
+    return rez
+
+
 # --- unealta ----------------------------------------------------------------------------------------------------------
 
 def main(argv: list[str] | None = None) -> int:
@@ -446,13 +724,32 @@ def main(argv: list[str] | None = None) -> int:
     f.add_argument("--tokenizer", required=True)
     f.add_argument("--samanta", type=int, required=True)
     f.add_argument("--iesire", required=True)
+    o = sub.add_parser("reteta-os", help="S264: dosar nou cu reteta.json în forma OS (S263 rămâne neatins)")
+    o.add_argument("--pachet", required=True, help="pachetul S263 (linia_noua_16x768_os)")
+    o.add_argument("--reteta-b", required=True, help="reteta.json a brațului B (S232_B_16x768_t304)")
+    o.add_argument("--iesire", required=True)
     v = sub.add_parser("verifica")
     v.add_argument("--pachet", required=True)
-    v.add_argument("--reteta", required=True)
+    v.add_argument("--reteta", default=None, help="rețeta de intrare (nu trebuie la --os)")
     v.add_argument("--tokenizer", default=TOKENIZER)
     v.add_argument("--samanta", type=int, default=20261231)
     v.add_argument("--pachet-s260b", default=PACHET_S260B)
+    v.add_argument("--os", action="store_true", help="S264: doar verificările OS-ului pe reteta.json (1–6)")
     a = p.parse_args(argv)
+    if a.comanda == "reteta-os":
+        try:
+            rez = reteta_os(a.pachet, a.reteta_b, a.iesire)
+        except Refuz as e:
+            print(f"REFUZ: {e}", file=sys.stderr)
+            return 2
+        print(json.dumps(rez, ensure_ascii=False, indent=1))
+        return 0
+    if a.comanda == "verifica" and a.os:
+        rez = verifica_os(a.pachet)
+        print(json.dumps(rez, ensure_ascii=False, indent=1))
+        return 0 if rez["ok"] else 1
+    if a.comanda == "verifica" and a.reteta is None:
+        p.error("verifica fără --os cere --reteta")
     if a.comanda == "fa":
         try:
             rez = fa(a.pachet, a.reteta, a.tokenizer, a.samanta, a.iesire)

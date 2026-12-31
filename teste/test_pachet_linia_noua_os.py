@@ -151,3 +151,105 @@ def test_verifica_prinde_bucata_stricata_si_subdosar(s260b):
     assert not v["ok"]
     text = " ".join(v["probleme"])
     assert "subdosare" in text and "bucata_00002.bin" in text and "sha256_tot" in text
+
+
+# --- S264: reteta.json în forma OS ------------------------------------------------------------------------------------
+
+FORMA_MIC = {"straturi": 2, "capete": 2, "n_emb": 64, "context": CTX}
+SCHIMBARI_MIC = {**pl.SCHIMBARI_OS, "lot": LOT, "adunare": ADUNARE, "k": K, "minute": 10.0, "minute_bucati": 4.0,
+                 "incalzire_minute": 0.5, "racire_minute": 2.5}
+
+
+def _reteta_b(tmp_path, rata=0.0006):
+    a = pl._implicite_ld()
+    a.update({"reteta": 1, "minute": 304.0, "minute_bucati": 121.6, "samanta": 1163, "iesire": "lucru/laborator/B",
+              "straturi": 2, "capete": 2, "n_emb": 64, "context": CTX, "lot": 12, "adunare": 2, "rata": rata,
+              "incalzire_minute": 15.2, "racire_minute": 76.0, "fara_r1": True, "martori": True,
+              "amestec": "en=0.5,wiki=0.5"})
+    cale = tmp_path / f"b_{rata}.json"
+    cale.write_text(json.dumps({"ce_este": "B de probă", "argumente": a}), encoding="utf-8")
+    return cale
+
+
+def _os2(s260b, rata=0.0006, nume="os2"):
+    tmp_path, reteta, pachet = s260b
+    if not (tmp_path / "os").exists():
+        _fa(tmp_path, reteta, pachet)
+    return pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path, rata), tmp_path / nume, sha_pachet=None, sha_b=None,
+                        forma_b=FORMA_MIC, schimbari=SCHIMBARI_MIC)
+
+
+def _rescrie(d, schimba):
+    r = json.loads((d / "reteta.json").read_text(encoding="utf-8"))
+    schimba(r)
+    (d / "reteta.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def test_reteta_os_trece_verifica_os_si_verifica(s260b):
+    tmp_path, reteta, pachet = s260b
+    rez = _os2(s260b)
+    d = tmp_path / "os2"
+    s263 = tmp_path / "os"
+    assert sorted(p.name for p in d.iterdir()) == sorted(p.name for p in s263.iterdir())
+    assert rez["legare"]["legat"] + rez["legare"]["copiat"] == len(list(s263.iterdir())) - 2
+    assert (s263 / "reteta.json").read_bytes() != (d / "reteta.json").read_bytes()
+    r = json.loads((d / "reteta.json").read_text(encoding="utf-8"))
+    a = r["argumente"]
+    assert list(a) == list(pl._implicite_ld())
+    assert (a["lot"], a["adunare"], a["k"], a["samanta"], a["amestec"]) == (LOT, ADUNARE, K, 20261231, None)
+    assert a["iesire"] == "lucru/linia_noua_16x768" and a["rata"] == 0.0006
+    assert r["comanda_windows"].startswith("python -X utf8 unelte/laborator_date.py --reteta 1 --minute 10.0 ")
+    assert "--amestec" not in r["comanda_windows"] and "--harta" not in r["comanda_windows"]
+    assert r["faze"]["buget_secunde"] == 600.0 and r["faze"]["bucati_secunde"] == 240.0
+    assert r["faze"]["lungime_fereastra_bucati"] == CTX + K and r["faze"]["lungime_fereastra_simboluri"] == CTX + 1
+    assert r["ferestre"]["ferestre"] == PASI * ADUNARE * LOT == sum(r["ferestre"]["pe_grupe"].values())
+    assert r["nota_os"] == pl.NOTA_OS and r["ce_este"] == pl.CE_ESTE_OS
+    assert r["sir"] == json.loads((s263 / "reteta.json").read_text(encoding="utf-8"))["sir"]
+    chei = {s["cheie"] for s in rez["schimbari_fata_de_B"]}
+    assert {"samanta", "lot", "minute", "amestec", "iesire"} <= chei and "rata" not in chei
+    v = pl.verifica_os(d)
+    assert v["ok"], v["probleme"]
+    vechi = _verifica(d, reteta, pachet)
+    assert vechi["ok"], vechi["probleme"]
+    assert pl.verifica_os(s263)["ok"] is False  # forma S263 nu are argumentele
+
+
+def test_verifica_vechi_tot_prinde_alte_chei_schimbate(s260b):
+    tmp_path, reteta, pachet = s260b
+    _os2(s260b)
+    d = tmp_path / "os2"
+    _rescrie(d, lambda r: r.update({"umplere": {"sursa": "web", "diferenta": 1}}))
+    v = _verifica(d, reteta, pachet)
+    assert not v["ok"] and "umplere" in " ".join(v["probleme"])
+
+
+def test_reteta_os_refuza_rata_b_diferita(s260b):
+    tmp_path, _, _ = s260b
+    with pytest.raises(SystemExit, match="rata"):
+        _os2(s260b, rata=0.0005)
+    assert not (tmp_path / "os2").exists()
+
+
+def test_reteta_os_refuza_iesire_existenta(s260b):
+    tmp_path, _, _ = s260b
+    (tmp_path / "os2").mkdir()
+    with pytest.raises(SystemExit, match="există deja"):
+        _os2(s260b)
+
+
+@pytest.mark.parametrize("schimba, mesaj", [
+    (lambda r: r.pop("argumente"), "lipsește `argumente`"),
+    (lambda r: r.update({"comanda_windows": r["comanda_windows"].replace("--minute 10.0", "--minute 11.0")}),
+     "comanda_windows ≠"),
+    (lambda r: r["faze"].update({"buget_secunde": 601.0}), "faze.buget_secunde"),
+    (lambda r: r["ferestre"]["pe_grupe"].update({"web": r["ferestre"]["pe_grupe"]["web"] + 1}), "pe_grupe"),
+    (lambda r: r["setari_model"].update({"lot": 3}), "setari_model"),
+], ids=["fara_argumente", "comanda_diferita", "buget_gresit", "pe_grupe_gresit", "setari_gresite"])
+def test_verifica_os_refuza(s260b, schimba, mesaj):
+    tmp_path, _, _ = s260b
+    _os2(s260b)
+    d = tmp_path / "os2"
+    _rescrie(d, schimba)
+    v = pl.verifica_os(d)
+    assert not v["ok"]
+    assert mesaj in " ".join(v["probleme"]), v["probleme"]
