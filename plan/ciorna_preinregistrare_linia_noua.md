@@ -245,3 +245,22 @@ se scrie doar ca să se vadă, după aceea, cât de bine am ghicit. Commitul ei 
 4. **Ferestrele se termină înaintea ceasului** (placa cu peste ~0,7 % mai rapidă decât PF-4): **35 %**; dacă se întâmplă,
    se pierd sub 1 % din pași, la capătul răcirii (§14.4).
 5. **Valabilitatea §5:** „valabil” sau „valabil, cu mențiune” **80 %**; o oprire a pazei (`Stop`) **5 %**.
+
+## 16. Lămuriri scrise 31 dec 2026, 12:35 — după citirea `examene` (hub `examene/INAINTE-DE-NOTE-LINIA-NOUA.md`) și a reviziei OS (`echipa-25/e25-revizie-motor/P200-RAPORT.md` §3), înaintea oricărei cifre a liniei noi și înaintea renotării martorului
+*Scris de supraveghetor. Pe linia nouă nu s-a antrenat niciun pas. Nu am văzut nicio notă a martorului 513 pe validările curate.
+Niciun prag CM-1 / CM-X din §3.1, §12.1 nu se mișcă.*
+
+1. **Pragul pazei române din §4 este cel din §12.3**, și numai acesta: media pe octeți a validărilor **`romana_wikipedia_curat`
+   + `romana_carti_curat`** (bucățile tăiate la 100.000 de caractere, SHA-256 `21b6681e…5420179` și `9922ef8e…04fdd`, 103.501 +
+   80.259 octeți), cu **prag = martorul 513 (S228 brațul A, `model.pt` `b10f71f0…b901`) renotat pe aceleași două bucăți × 1,03**
+   (6 zecimale). Cifra o dă S265, înaintea primei note a liniei noi. **1,178370 (§3.3) și media pe trei părți sunt doar informative.**
+2. **De ce fișierele curate (alegerea (b) a `examene`):** pe `romana_wikipedia` ne-curată 28,6 % din texte sunt aproape copiate în
+   W2 (S259), deci martorul le-a văzut probabil, iar linia nouă nu (documentele atinse ies din TEXT, S259 pasul 7). Paza pe ele ar
+   măsura ce a văzut martorul, nu dacă linia nouă strică româna. Alături, informativ: Wikipedia + cărți ne-curate, web curat și ne-curat.
+3. **Predicția §15.2** (60 %) se citește pe paza de la punctul 1; cifra nu se schimbă.
+4. **`--excluse` la CM-1 (§3.1):** reuniunea = `scurgeri_cm_martor.json` (S256) + **`scurgeri_cm_linia_noua.json` de DINAINTEA scoaterii**
+   (S259 pasul 4, `145f160d…ab99`, 7 itemi atinși), nu cel de după (`e86b3928…07a4`, 0 atinși). Pragurile se refac pe reuniune ca la §3.1.
+5. **Rândul nopții (cifrele le pune centrul în listă; aici e doar ce cere valabilitatea §5):** `--pasi-513 196607` (= `ferestre.bin`),
+   nu 170.000 din exemplul vechi — cu 170.000 rularea se oprește la ~478 min din 625, cu rata la ~94 % din vârf, fără răcire (R78-1).
+   `ore-max` ≥ 12 (ceasul 625 min + ~50 min scrierea punctelor + ~15 min restul; R78-2). Dacă raportul nopții nu arată „oprita la
+   bugetul retetei” (sau, cu placa mai iute, „toti cei 196607 pasi”), verdictul §4 se scrie „valabil, cu mențiune: răcirea neterminată”.

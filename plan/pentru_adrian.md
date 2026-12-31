@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 12:35 — trecere în plus (ai spus „Da” la 12:27): rețeta a primit „BUN”; executantul o urcă pe stick
+
+- **Ce e nou:** echipa care verifică OS-ul a trecut rețeta și lista bucăților prin ambele citiri ale OS-ului: **BUN, niciun refuz**, toate cele 43 de sume și toate cele 40 de câmpuri la locul lor.
+- **Am dat semnalul:** executantul urcă pe stick doar cele două fișiere noi (~30 min, cu stația liberă și stick-ul în calculator), le recitește de acolo, apoi centrul repetă proba. Placa nu antrenează nimic.
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 1 h): S265** — notez Kronos-ul de azi (martorul) pe partea curată a Wikipedia și a cărților, ca să fie fixat dinainte pragul „nu strică româna”. Am lămurit în ciornă, la cererea echipei de examene, că acesta e singurul prag al pazei (cel vechi rămâne doar informativ).
+- **De știut pentru pornire (prins de revizie):** în lista nopții trebuie scris numărul întreg de pași (196.607, nu 170.000 ca în exemplul vechi) și ore-max cel puțin 12; altfel noaptea s-ar opri fără „răcire”, fără nicio eroare. Le-am trecut în ciornă; centrul le pune în listă.
+- **Noaptea 31 dec → 1 ian:** încă posibilă dacă stick-ul și proba repetată se termină după-amiază. Altfel 1 → 2 ianuarie.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 31 decembrie 2026, 11:15 — rețeta e reparată și verificată; acum o verifică și OS-ul
 
 - **Gata, verificat de mine:** S264 (a). Fișierul cu rețeta are acum toate câmpurile pe care le citește OS-ul. Am refăcut eu comanda de antrenare din setări și iese la fel, literă cu literă. Toate cifrele se potrivesc (625 de minute, 196.607 pași, 4.718.568 bucăți de text). Toate testele trec (1.872).
@@ -146,8 +155,3 @@
 - **Pe placă azi-noapte (centrul):** proba Kronos-ului de 24 de straturi **încape** în memorie cum s-a prezis, dar **n-a făcut niciun pas**: comenzile unui pas nu încap într-o zonă a OS-ului. Repararea e la OS și Cyber-GPU; Kronos nu are nimic de făcut.
 - **Aștept de la tine:** nimic nou acum.
 
-## 28 decembrie 2026, 23:20 — trecere scurtă: proba de 24 de straturi merge fără Kronos
-
-- **Ce e nou:** centrul a ales cum se face prima probă a Kronos-ului de 24 de straturi: OS-ul „mărește” singur modelul (drumul M), doar ca probă scurtă care nu atinge modelul adevărat. **Nu cere nimic de la Kronos.** Varianta cu pachetul făcut de Kronos (drumul P) vine după ce avem numărătorile reale ale textului.
-- **Laboratorul:** a verificat 4 rafturi noi de text față de examene: **0 întrebări de examen găsite în ele** — bine pentru amestecul nou.
-- **Pe placă:** nimic de la Kronos (proba de la noapte e a centrului). **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
