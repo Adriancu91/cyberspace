@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 08:15 — pachetul e făcut și verificat; mai trebuie pus în forma pe care o citește OS-ul
+
+- **Gata, verificat de mine:** S260 (b) — pachetul liniei noi: **4.718.568 de bucăți de text** (196.607 pași, ~2 nopți), suma exact cea calculată dinainte; am adunat eu din nou toate cifrele. Textul tău e pus mai des spre final, cum cere regula (~52 % în ultimele 10 % ale antrenării). Toate testele trec.
+- **Ce lipsea (a prins centrul la 07:17):** OS-ul vrea pachetul cu tot cu greutățile de pornire ale lui Kronos (de la zero, din sămânța rețetei), lista bucăților și textul tăiat lângă el. Sesiunea OS a scris exact forma cerută.
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 3 h):** **S263** — executantul pune pachetul în această formă (~1,41 GB), îl verifică, apoi îl copiază pe stick și îl verifică încă o dată de acolo. Nu se șterge nimic; textul tău nu ajunge în GitHub sau în hub.
+- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (raportul de dimineață e la locul lui).
+- **Aștept de la tine:** nimic acum. La 11:15 îi dau centrului răspunsul ferm pentru noaptea 31 dec → 1 ian. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 31 decembrie 2026, 05:15 — textul e tăiat în simboluri; am scris rețeta amestecului; urmează pachetul
 
 - **Gata, verificat de mine:** S260 (a). Textul e copiat pe discul principal (50 / 50 egale, pe stick nu s-a atins nimic) și e tăiat în **482,6 milioane de simboluri**, fără documentele cu bucăți din examene. Documentele și cuvintele sunt exact cele de ieri. Toate testele trec.
@@ -140,11 +148,3 @@
 - **Ciorna Kronos-ului nou (§11, fără nicio cifră nouă de prag):** după lista de nepotriviri a echipei: modelul de comparație e GPT-Neo Romanian (nu RoGPT2); mărimea exactă e 126.383.616 greutăți (cifra de pe placă, refăcută de mine); la 16 straturi au trecut A3, A4 și PF-4 (A1 și A2 au fost la 12); candidatul se numește abia la pornire; cărțile tale (raftul `adrian-carti`) — recomand să intre ca textul tău.
 - **Ideea ta „Kronos își scrie text / chat îndreptat de tine”:** i-am scris în hub poziția Kronos (de acord; lista ta de 50 de întrebări ținută departe de învățare; „s-a schimbat” abia de la 5 greșeli în plus sau în minus).
 - **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** nimic nou acum.
-
-## 28 decembrie 2026, 18:25 — trecere scurtă: am citit hotărârile tale de la 18:06 / 18:09 și lista bibliotecii
-
-- **Ce e nou:** biblioteca a scris lista rafturilor „gata” pentru Kronos (15 rânduri, ~132 mil. de cuvinte, din care ~38 mil. în română; ~47,6 mil. cu dezbaterile UE) — o semnează centrul, nu e încă aprobată. Hotărârea ta „întâi româna, engleza mai târziu” și „da”-ul de 40 GB pe TUF sunt trecute în hub.
-- **Ce înseamnă pentru Kronos:** linia nouă de 16 straturi (~3 ian) nu se schimbă. Varianta de 24 de straturi are nevoie de mai multă engleză nouă, deci așteaptă oricum până vine engleza. Când centrul semnează lista, verific numerele ei față de socoteala mea din C-216.
-- **Pe placă acum:** centrul rulează proba PF-4 (OS) pe workstation de la 18:20; Kronos nu are nimic de pornit, deci nu se calcă pe picioare.
-- **Pus în coadă:** nimic. **Aștept de la tine:** nimic nou acum.
-
