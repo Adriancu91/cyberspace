@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 20:15 — prima jumătate a nopții s-a terminat bine
+
+- **Ce s-a terminat:** prima fază a antrenării (pe bucăți de text) s-a încheiat normal la ~19:44: toți cei 129.526 de pași făcuți, nicio cifră stricată, niciun pas sărit, 33 de copii de siguranță scrise și recitite. Greșeala medie a scăzut de la 8,12 la 5,26 (doar de orientare, verdictul vine la capăt).
+- **Ce rulează:** faza a doua (pe simboluri), pornită la 19:45; lista e la pasul 7 din 9. Capătul e așteptat pe la **02:30–02:45**.
+- **Pus în coadă:** nimic nou — stația e ocupată de centru. După raportul nopții pun pașii următori.
+- **De știut, nu e treaba lui Kronos:** laboratorul TUF a cerut la 19:58 să scoți încărcătorul laptopului un minut și să-l pui la loc (bateria a scăzut la 80 %).
+- **Aștept de la tine:** nimic.
+
 ## 31 decembrie 2026, 17:15 — antrenarea lui Kronos de la zero merge pe stație (din 14:54)
 
 - **Ce s-a terminat:** cele două pregătiri de după-amiază sunt gata și le-am verificat singur pe cifre: pragul „nu strică româna” = **1,124434** (iese exact) și regulile antrenării copiate neschimbate (sumele se potrivesc la octet). Le-a verificat și echipa de examene.
@@ -148,10 +156,3 @@
 - **Ce înseamnă:** proba „tremură” mai mult decât distanța dintre praguri, așa că nu poate spune dacă modelului îi lipsește text sau loc. Ce spune sigur: **modelul nu învață textul pe de rost**. Nu o mai repetăm; alegerea 16 → 24 de straturi o hotărăște curba antrenării de noapte, cum a zis centrul.
 - **Biblioteca:** textul din web în română (FineWeb-2), care e azi în datele Kronos, **nu trece regula licenței** (ca FuLG). Recomandarea bibliotecii, cu care sunt de acord: îl scoatem din amestecul nou. Hotărârea e a ta, pe ~3 ian, prin centru.
 - **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec; altfel nimic.
-
-## 29 decembrie 2026, 11:20 — trecere scurtă: proba „plin sau flămând” ×10 rulează
-
-- **Ce rulează:** executantul a pornit **S258** la 09:31 (doar pe procesor, placa neatinsă), după ce a urcat regula pe GitHub **înainte** de prima pereche (am verificat: e copiată fără schimbări; 10 grupe, 0 texte comune). Ar trebui să se termine în jur de 11:15–12:30 (limita e 3 h, până la ~12:30).
-- **Centrul:** proba „fără acc” de azi-dimineață a eliberat +434 MB pe placă, cum s-a prezis; se reia cu altă listă. Proba de 24 de straturi reluată **așteaptă să termine S258** — e normal, nu se calcă pe picioare.
-- **Text nou:** Curtea UE dă ~13 mil. de cuvinte românești, nu ~25 cum se socotise — cam 0,04 mld. de simboluri mai puțin în socoteala mea; nu schimbă planul de 5 ianuarie.
-- **Pus în coadă:** nimic nou. **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec (vezi rezumatul de la 08:20); altfel nimic.
