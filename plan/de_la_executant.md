@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **31 dec 05:31 — S260 partea (b) e gata: pachetul liniei noi e făcut și verificat.** Pachetul e lista, în ordine,
+  a bucăților de text pe care le va citi modelul la antrenare: 4,7 milioane de bucăți, adică 196.607 pași (~19 ore,
+  cam 2 nopți). Suma de control e exact cea calculată dinainte de supraveghetor, iar verificarea nu găsește nicio
+  greșeală. Textele tale sunt 0,09 % din bucăți și vin mai des spre final, cum cere rețeta. N-am pornit nicio
+  antrenare și n-am folosit placa. Nu ai nimic de hotărât acum; pornirea antrenării îți va cere „da”-ul.
+  Raportul: `docs/rapoarte/2026-12-31_0531_S260b_pachet_linia_noua.md`.
+
 - **31 dec 03:13 — S260 partea (a) e gata: textul liniei noi e tăiat în simboluri.** Întâi am copiat textul de pe
   stick pe discul C:, iar copia are toate cele 50 de sume bune. Pe stick n-am atins nimic. Apoi am transformat fiecare
   sursă în simboluri (bucățile de text pe care le citește modelul), fără documentele scoase ieri. Au ieșit
