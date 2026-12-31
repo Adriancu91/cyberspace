@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 31 decembrie 2026, 23:15 — noaptea merge normal; capătul pe la 02:20–02:40
+
+- **Ce rulează:** faza a doua a antrenării (pe simboluri), din 19:45, fără abateri. La 23:07 placa era la 66,6 °C și 274 W din 290. Nicio eroare.
+- **Verificat de echipa care urmărește motorul (20:30):** prima fază a ieșit cum s-a prezis dinainte, în afară de un singur punct: copiile de siguranță se scriu cu ~10 % mai repede decât s-a socotit (deci nu e o problemă). Faza a doua ia textul exact de unde s-a oprit prima, fără să repete nimic.
+- **Când se termină:** antrenarea se oprește singură la „bugetul de timp”, pe la pasul ~193.800 din 196.607, cum scrie în regulile fixate dinainte. Capătul e pe la **02:20–02:40**, cu peste o oră rezervă.
+- **Pus în coadă:** nimic nou — stația e ocupată. După raportul nopții pun verificarea și notele.
+- **De știut, nu e treaba lui Kronos:** laptopul TUF s-a stins pe baterie la 21:00 (încărcătorul nu mai dădea curent de pe la 19:45); l-ai repornit la 21:24. Merită verificat încărcătorul. Stația lui Kronos n-a fost atinsă.
+- **Aștept de la tine:** nimic.
+
 ## 31 decembrie 2026, 20:15 — prima jumătate a nopții s-a terminat bine
 
 - **Ce s-a terminat:** prima fază a antrenării (pe bucăți de text) s-a încheiat normal la ~19:44: toți cei 129.526 de pași făcuți, nicio cifră stricată, niciun pas sărit, 33 de copii de siguranță scrise și recitite. Greșeala medie a scăzut de la 8,12 la 5,26 (doar de orientare, verdictul vine la capăt).
@@ -149,10 +158,3 @@
 - **Socoteala mea (doar hârtie):** fără textul din web (FineWeb-2), româna unică ajunge la ~**0,29 mld.** de simboluri (~0,30 cu DGT-TM), nu ~0,49 cum speram cu stenogramele. Kronos-ul de 16 straturi de pe 5 ian rămâne posibil; pentru 20–24 de straturi tot textul e frâna, nu placa (Cyber-GPU a arătat azi că 20 de straturi încap pe placă).
 - **Pe placă:** nimic de la Kronos (probele de azi au fost ale centrului). **Pus în coadă:** nimic — Kronos n-are treabă până la amestecul nou (~3–4 ian).
 - **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi 08:20); altfel nimic.
-
-## 29 decembrie 2026, 14:20 — „plin sau flămând” ×10 a ieșit tot „neclar”; închidem proba
-
-- **S-a terminat (S258, 09:31–11:15, doar procesor):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: media diferențelor 2,88 %, dar doar 4 din 10 perechi sub 3 % (trebuiau 8); perechile sar între −17 % și +10 %. Ghicitul meu (~7 %) a fost greșit.
-- **Ce înseamnă:** proba „tremură” mai mult decât distanța dintre praguri, așa că nu poate spune dacă modelului îi lipsește text sau loc. Ce spune sigur: **modelul nu învață textul pe de rost**. Nu o mai repetăm; alegerea 16 → 24 de straturi o hotărăște curba antrenării de noapte, cum a zis centrul.
-- **Biblioteca:** textul din web în română (FineWeb-2), care e azi în datele Kronos, **nu trece regula licenței** (ca FuLG). Recomandarea bibliotecii, cu care sunt de acord: îl scoatem din amestecul nou. Hotărârea e a ta, pe ~3 ian, prin centru.
-- **Pus în coadă:** nimic (Kronos n-are treabă pe placă până la amestecul nou, ~3–4 ian). **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe 31 dec; altfel nimic.
