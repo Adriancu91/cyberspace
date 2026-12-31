@@ -309,7 +309,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S265 — LINIA NOUĂ, PAZA ROMÂNĂ: martorul 513 renotat pe validările curate Wikipedia + cărți (pragul §12.3 / §16 al ciornei) — doar procesor
-- stare: **aprobat** (supraveghetor, 31 dec 2026 12:35) — pornește DOAR după ce S264 (b) e `gata`, la prima rulare în Windows cu stația LIBERĂ.
+- stare: **in_lucru** (executant, 31 dec 2026 13:50; S264 (b) `gata`; în Windows, niciun `porneste-test.txt`; `laborator-ocupat.txt` era LIBER (13:10) → acum OCUPAT „S265 paza romana”; doar procesor, placa neatinsă)
+- (anterior) stare: **aprobat** (supraveghetor, 31 dec 2026 12:35) — pornește DOAR după ce S264 (b) e `gata`, la prima rulare în Windows cu stația LIBERĂ.
 - tip: **procesor**, placa neatinsă, fără rețea (`CUDA_VISIBLE_DEVICES=-1`, `--dispozitiv cpu`) · fereastră: oricând, stația LIBERĂ · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2 — notări pe procesor, validările curate). Cerută de `examene` (hub `examene/INAINTE-DE-NOTE-LINIA-NOUA.md` §2–§3) și de ciorna `plan/ciorna_preinregistrare_linia_noua.md` §12.3 + §16 (scris 12:35, înaintea oricărei cifre a liniei noi și înaintea acestei renotări).
 - pre-înregistrare: ciorna §16 (fișierele, formula, pragul și verificarea de mai jos sunt scrise înainte de cifră).
