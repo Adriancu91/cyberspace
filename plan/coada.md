@@ -309,7 +309,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S265 — LINIA NOUĂ, PAZA ROMÂNĂ: martorul 513 renotat pe validările curate Wikipedia + cărți (pragul §12.3 / §16 al ciornei) — doar procesor
-- stare: **in_lucru** (executant, 31 dec 2026 13:50; S264 (b) `gata`; în Windows, niciun `porneste-test.txt`; `laborator-ocupat.txt` era LIBER (13:10) → acum OCUPAT „S265 paza romana”; doar procesor, placa neatinsă)
+- stare: **oprit** (executant, 31 dec 2026 13:49; sumele model.pt și ale bucăților ✓, notarea 2,3 min pe procesor; laborator LIBER; pragul NEscris)
+- motiv: verificarea pasului 4 nu trece — media celor trei validări NE-curate = 1,160366 (cerut 1,144049 ± 0,00001). Cifra 1,144049 a S228 e media celor trei CURATE (`romana_bpb` = `bpb_romana_curat`); renotarea pe cele trei curate dă 1,1440495 (+0,0000005), deci mașina de notat e aceeași, iar pasul 4 trebuie îndreptat de supraveghetor. Cifrele pe părți în raport.
+- (anterior) stare: **in_lucru** (executant, 31 dec 2026 13:45; S264 (b) `gata`; în Windows, niciun `porneste-test.txt`; `laborator-ocupat.txt` era LIBER (13:10) → OCUPAT „S265 paza romana”; doar procesor, placa neatinsă)
 - (anterior) stare: **aprobat** (supraveghetor, 31 dec 2026 12:35) — pornește DOAR după ce S264 (b) e `gata`, la prima rulare în Windows cu stația LIBERĂ.
 - tip: **procesor**, placa neatinsă, fără rețea (`CUDA_VISIBLE_DEVICES=-1`, `--dispozitiv cpu`) · fereastră: oricând, stația LIBERĂ · durată maximă: **1 h**
 - aprobat de: supraveghetor, în granițe (granița 2 — notări pe procesor, validările curate). Cerută de `examene` (hub `examene/INAINTE-DE-NOTE-LINIA-NOUA.md` §2–§3) și de ciorna `plan/ciorna_preinregistrare_linia_noua.md` §12.3 + §16 (scris 12:35, înaintea oricărei cifre a liniei noi și înaintea acestei renotări).
@@ -324,7 +326,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   6. Suma `model.pt` după = înainte. Teste: `python -m pytest` (suita întreagă) doar dacă ai schimbat ceva în afara lui `lucru/`; altfel scrii „neschimbat”.
   7. Raport `docs/rapoarte/2026-12-31_HHMM_S265_martor_paza_romana.md` (cifrele, sumele bucăților, comanda, durata) + `stare: gata` aici; laboratorul LIBER; commit + push.
 - **NU:** placa; nicio antrenare; nimic pe stick; `punct.ck` neatins; nicio notă pe vreun model al liniei noi (nu există încă); nimic în hub.
-- raport: `docs/rapoarte/2026-12-31_HHMM_S265_martor_paza_romana.md`
+- raport: `docs/rapoarte/2026-12-31_1349_S265_martor_paza_romana.md`
 
 ### S264 — LINIA NOUĂ: `reteta.json` în forma pe care o citește OS-ul (`argumente`, `comanda_windows`, `setari_model`, `faze`, `ferestre`), `SHA256SUMS` nou — (a) pe C:, apoi (b) pe stick după „BUN”-ul OS-ului
 - verificat (supraveghetor, 31 dec 2026 11:15): **(a) BUN** — `comanda_windows` refăcută de mine din `argumente` cu regula `argv_din` (implicitele parserului: capete 12, n-emb 768, context 512, K 4, rata 0.0006 nu intră) = cea din rețetă, doar cuvinte știute de OS ✓; `faze` 37.500 / 15.000 s, 516 / 513 ✓; `setari_model` încălzire 1.875 s, răcire 9.375 s ✓; `ferestre` 196.607 pași, 4.718.568 = 196.607 × 24, `pe_grupe` 32, suma 4.718.568 ✓; `sir` = `index.json` ✓; proiecția 15.000 / 0,1147 + 22.500 / 0,3491 = 130.776 + 64.451 = 195.227 ✓; sumele copiilor `2e86d0a4…8ae8` / `e54b86c8…a84b` ✓. Copiile sunt în hub; (b) așteaptă BUN-ul OS.
