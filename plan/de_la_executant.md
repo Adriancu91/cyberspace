@@ -2,6 +2,14 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **31 dec 03:13 — S260 partea (a) e gata: textul liniei noi e tăiat în simboluri.** Întâi am copiat textul de pe
+  stick pe discul C:, iar copia are toate cele 50 de sume bune. Pe stick n-am atins nimic. Apoi am transformat fiecare
+  sursă în simboluri (bucățile de text pe care le citește modelul), fără documentele scoase ieri. Au ieșit
+  **482,6 milioane de simboluri**. Supraveghetorul aștepta 630–700 de milioane, dar textul e întreg: documentele și
+  cuvintele sunt exact cele de ieri, doar estimarea era prea mare. Textele tale păstrate pentru măsurare stau separat.
+  Toate testele trec. Pachetul (partea b) vine după semnalul supraveghetorului. Nu ai nimic de hotărât acum.
+  Raportul: `docs/rapoarte/2026-12-31_0313_S260_simboluri_pachet_linia_noua.md`.
+
 - **30 dec 23:39 — S262 e gata: de unde vin „16 GB liber”.** Cei 16 GB sunt pe stick-ul OS-ului (D:, 30 GB), nu pe
   discul principal. Pe C: sunt 99 GB liberi din 475, deci nu e criză. Ce se poate șterge sigur e puțin (~1,3 GB:
   arhiva mutării, deja desfăcută și verificată, și fișierele temporare) și nu există fișiere dublate. Cel mai mare
