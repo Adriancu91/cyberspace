@@ -1,0 +1,23 @@
+{
+ "sarcina": "S271 pasul 2 — pragurile pe reuniune, înaintea notelor N1 / N2 (§3.1, §16.4)",
+ "scris": "2027-01-02T00:31:36",
+ "martor": "S228 brațul A (lucru/os/S228_bratA/model.pt b10f71f0…b901), biti_cm_S228.jsonl 8af02c23…cc62",
+ "excluse_fisiere": {
+  "scurgeri_cm_martor.json": "3224ab86f3ea5e9eadc0fbab1d66b279cae9d88d8ffa13d455ff091bf7229b0f",
+  "scurgeri_cm_linia_noua.json (dinainte)": "145f160dd42ff59a1c33f90b967cf6b5e79897bd1c8fac4f19b22e8882e8ab99"
+ },
+ "excluse_reuniune": 14,
+ "itemi_ramasi": {
+  "CM-O": 22,
+  "CM-C": 289,
+  "CM-X": 298,
+  "CM-D": 311
+ },
+ "valabil": true,
+ "CM-D_M": 1.37341,
+ "CM-X_M": 1.020744,
+ "prag_creste_CM-D_max": 1.332208,
+ "prag_nu_creste_CM-D_min": 1.37341,
+ "prag_paza_CM-X_max": 1.153441,
+ "rotunjire": "6 zecimale, jumătate în sus"
+}
