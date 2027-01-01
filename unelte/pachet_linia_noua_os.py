@@ -19,6 +19,11 @@ S264 (C-216 nota 09:54 (1)): `reteta.json` în forma citită de OS (`argumente`,
         --reteta-b lucru/pachet_os/S232_B_16x768_t304/reteta.json --iesire lucru/pachet_os/linia_noua_16x768_os2/
     python -X utf8 unelte/pachet_linia_noua_os.py verifica --os --pachet lucru/pachet_os/linia_noua_16x768_os2/
 
+S267 (noaptea 2, continuare): startul poate fi un model învățat, copiat la octet (`fa --start-kgr`, verificat: forma,
+parametrii, 0 nefinite, încărcare strictă, pierderea pe 1 lot de 2 × context în `--pierdere-start`, implicit 1,5–3,5);
+`verifica --pierdere-start MIN MAX` (implicit 9,0 10,5); `reteta-os --schimbari <json>` (cheile argumentelor + `texte`)
+și `--sha-pachet`; rețeta 0 e primită doar cu `minute_bucati` 0 (fără faza pe bucăți). Fără opțiunile noi, ca înainte.
+
 Bucățile se leagă tare (hard link) din dosarele surselor; unde nu se poate, se copiază (scris în ieșire, la `legare`).
 `fa` refuză (cod ≠ 0, nimic scris) dacă ieșirea există, dacă o bucată are altă sumă sau mărime decât indexul ei, dacă
 începutul unei surse în șirul lipit diferă de `reteta.json` S260 b, sau dacă totalul nu e cel așteptat. `verifica` dă
@@ -57,6 +62,7 @@ FERESTRE_SHA = "3aa4ba212fb5aa6ac9a6f225a80e99053a9e04bd3b543ab6f1c5d1fb91dd0193
 TOKENIZER = "date/ws/bpe_16384.json"
 PACHET_S260B = "lucru/pachet_os/linia_noua_16x768"
 PIERDERE_MIN, PIERDERE_MAX = 9.0, 10.5
+PIERDERE_INVATAT = (1.5, 3.5)  # S267: startul = un model învățat (noaptea 1), nu unul de la zero
 ABATERE_INCORPORARI = 0.02  # ca la rândul nopții / pachetele OS (laborator_trepte.setari_model)
 BLOC = 1 << 22
 
@@ -167,6 +173,60 @@ def _bucati_surse(reteta_in: dict[str, Any], reteta_pachet: dict[str, Any], sha_
     return lista, tot.hexdigest()
 
 
+def _simboluri_lista(lista: list[dict[str, Any]], inceput: int, n: int) -> np.ndarray:
+    """Ca `_simboluri`, dar pe lista din `_bucati_surse` (căile bucăților din dosarele surselor)."""
+    out = []
+    for b in lista:
+        a, z = int(b["inceput"]), int(b["inceput"]) + int(b["simboluri"])
+        if z <= inceput or a >= inceput + n:
+            continue
+        m = np.memmap(b["cale"], dtype="<i2", mode="r")
+        lo, hi = max(inceput, a) - a, min(inceput + n, z) - a
+        out.append(np.array(m[lo:hi], dtype=np.int64))
+        del m
+    return np.concatenate(out)
+
+
+def verifica_start_kgr(cale: Path, marime: dict[str, int], context: int, k: int, lot: int, adunare: int,
+                       tokenizer: Path, parametri: int | None, sir_pentru_lot: Any,
+                       pierdere: tuple[float, float]) -> dict[str, Any]:
+    """S267: verifică un start învățat, fără să-l schimbe. `sir_pentru_lot(n)` dă 2 rânduri de n simboluri.
+    Refuză (Refuz) la formă greșită, alt număr de parametri, nefinite, încărcare nestrictă sau pierdere în afara
+    intervalului."""
+    chei, tensori = eg.citeste(cale)
+    forma = {c: chei.get(c) for c in ("arhitectura", "fel", "n_straturi", "n_capete", "n_emb", "context", "vocabular")}
+    cerut = {"arhitectura": "kronos_gpt", "fel": "f32", **marime, "context": int(context), "vocabular": 16384}
+    if forma != cerut:
+        raise Refuz(f"--start-kgr: forma {forma}, nu {cerut}")
+    n_par = sum(int(np.asarray(t).size) for t in tensori.values())
+    p_cerut = parametri if parametri is not None else parametri_asteptati(
+        marime["n_straturi"], marime["n_emb"], int(context), 16384)
+    if n_par != p_cerut:
+        raise Refuz(f"--start-kgr: {n_par} parametri, nu {p_cerut}")
+    nefinite = sum(int((~np.isfinite(np.asarray(t, dtype=np.float32))).sum()) for t in tensori.values())
+    if nefinite:
+        raise Refuz(f"--start-kgr: {nefinite} numere nefinite")
+    del tensori
+    salvat = kmp.kgr1_in_salvat(cale)
+    s = salvat["setari"]
+    if {c: s.get(c) for c in ("n_straturi", "n_capete", "n_emb", "context")} != {**marime, "context": int(context)}:
+        raise Refuz(f"--start-kgr: kronos.setari {s} nu are forma cerută")
+    setari = setari_start(marime, context, k, lot, adunare, tokenizer, 0)
+    model = construieste_start(setari)
+    try:
+        model.retea.load_state_dict(salvat["stare"], strict=True)
+    except Exception as e:  # noqa: BLE001
+        raise Refuz(f"--start-kgr: nu se încarcă strict: {type(e).__name__}: {e}") from e
+    model.retea.eval()
+    sir = torch.from_numpy(np.stack(sir_pentru_lot(int(context) + 1)))
+    with torch.no_grad():
+        p = float(model.pierdere_simboluri(sir[:, :-1], sir[:, 1:]))
+    if not (math.isfinite(p) and pierdere[0] <= p <= pierdere[1]):
+        raise Refuz(f"--start-kgr: pierderea pe 1 lot de 2 × {context} e {p}, nu în [{pierdere[0]}, {pierdere[1]}]")
+    return {"forma": forma, "parametri": n_par, "nefinite": 0, "pierdere_2x_context": p,
+            "kronos_setari": s}
+
+
 def _leaga(sursa: Path, tinta: Path) -> str:
     try:
         os.link(sursa, tinta)
@@ -179,9 +239,14 @@ def _leaga(sursa: Path, tinta: Path) -> str:
 # --- fa ---------------------------------------------------------------------------------------------------------------
 
 def fa(pachet: str | Path, reteta: str | Path, tokenizer: str | Path, samanta: int, iesire: str | Path,
-       marime: dict[str, int] | None = None, total: int = TOTAL, ferestre_sha: str | None = FERESTRE_SHA) -> dict:
+       marime: dict[str, int] | None = None, total: int = TOTAL, ferestre_sha: str | None = FERESTRE_SHA,
+       start_kgr: str | Path | None = None, pierdere_start: tuple[float, float] = PIERDERE_INVATAT,
+       parametri: int | None = PARAMETRI) -> dict:
     marime = dict(marime or MARIME)
     pachet, iesire, tokenizer = _cale(pachet), _cale(iesire), _cale(tokenizer)
+    start_kgr = None if start_kgr is None else _cale(start_kgr)
+    if start_kgr is not None and marime != MARIME and parametri == PARAMETRI:
+        parametri = None  # alt model decât 16 × 768: parametrii din formulă
     if iesire.exists():
         raise Refuz(f"{iesire} există deja: nu scriu peste el")
     reteta_in = _json(_cale(reteta))
@@ -199,12 +264,25 @@ def fa(pachet: str | Path, reteta: str | Path, tokenizer: str | Path, samanta: i
     # startul, înainte de orice scriere pe disc (dacă pică, nu rămâne nimic pe jumătate)
     setari = setari_start(marime, reteta_p["context"], reteta_p["k"], reteta_p["lot"], reteta_p["adunare"], tokenizer,
                           samanta)
-    model = construieste_start(setari)
-    parametri = sum(t.numel() for t in model.retea.parameters())
-    salvat = po.salvat_din_model(model)
-    nefinite = sum(int((~torch.isfinite(t)).sum()) for t in salvat["stare"].values())
-    if nefinite:
-        raise Refuz(f"startul are {nefinite} numere nefinite")
+    start_info = None
+    if start_kgr is None:
+        model = construieste_start(setari)
+        parametri = sum(t.numel() for t in model.retea.parameters())
+        salvat = po.salvat_din_model(model)
+        nefinite = sum(int((~torch.isfinite(t)).sum()) for t in salvat["stare"].values())
+        if nefinite:
+            raise Refuz(f"startul are {nefinite} numere nefinite")
+        kronos_setari = salvat["setari"]
+    else:
+        if not start_kgr.is_file():
+            raise Refuz(f"--start-kgr: {start_kgr} nu există")
+        poz = po.citeste_ferestre(pachet / "ferestre.bin")["inceputuri"][:2]
+        start_info = verifica_start_kgr(
+            start_kgr, marime, reteta_p["context"], reteta_p["k"], reteta_p["lot"], reteta_p["adunare"], tokenizer,
+            parametri, lambda n: [_simboluri_lista(lista, int(p), n) for p in poz], pierdere_start)
+        start_info["sha256"] = _sha(start_kgr)
+        parametri = start_info["parametri"]
+        kronos_setari = start_info["kronos_setari"]
 
     iesire.mkdir(parents=True)
     legare = {"legat": 0, "copiat": 0}
@@ -216,8 +294,13 @@ def fa(pachet: str | Path, reteta: str | Path, tokenizer: str | Path, samanta: i
     index = {"versiune": 1, "tip": "int16", "ordine_octeti": "little", "partial": False, "simboluri_total": total,
              "sha256_tot": sha_tot, "bucati": bucati}
     (iesire / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
-    kmp.salvat_in_kgr1(salvat, iesire / "start_f32.kgr",
-                       sursa=f"S263 pachet_linia_noua_os: pasul 0, de la zero, cpu, samanta {samanta}")
+    if start_kgr is None:
+        kmp.salvat_in_kgr1(salvat, iesire / "start_f32.kgr",
+                           sursa=f"S263 pachet_linia_noua_os: pasul 0, de la zero, cpu, samanta {samanta}")
+    else:
+        shutil.copyfile(start_kgr, iesire / "start_f32.kgr")
+        if _sha(iesire / "start_f32.kgr") != start_info["sha256"]:
+            raise Refuz(f"start_f32.kgr: copia are altă sumă decât {start_kgr} (dosarul {iesire} rămâne de văzut)")
     shutil.copyfile(pachet / "ferestre.bin", iesire / "ferestre.bin")
     shutil.copyfile(pachet / "FORMAT.md", iesire / "FORMAT.md")
 
@@ -231,16 +314,20 @@ def fa(pachet: str | Path, reteta: str | Path, tokenizer: str | Path, samanta: i
             raise Refuz(f"{f}: copia are altă sumă (dosarul {iesire} rămâne de văzut)")
     r = dict(reteta_p)
     r["sir"] = {"simboluri_total": total, "sha256_tot": sha_tot}
-    r["start"] = {"init_pe": "cpu", "samanta": int(samanta), "de_la_zero": True}
+    if start_kgr is None:
+        r["start"] = {"init_pe": "cpu", "samanta": int(samanta), "de_la_zero": True}
+    else:
+        r["start"] = {"init_pe": "fisier", "de_la_zero": False, "din": start_kgr.name, "sha256": start_info["sha256"]}
     r["sha256"] = {f: sume[f] for f in sorted(sume)}
     (iesire / "reteta.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     sume["reteta.json"] = _sha(iesire / "reteta.json")
     (iesire / "SHA256SUMS").write_text("".join(f"{sume[f]}  {f}\n" for f in sorted(sume)), encoding="utf-8")
     octeti = sum(p.stat().st_size for p in iesire.iterdir())
+    extra = {} if start_info is None else {"start_kgr": {k: v for k, v in start_info.items() if k != "kronos_setari"}}
     return {"iesire": iesire.as_posix(), "fisiere": len(list(iesire.iterdir())), "octeti": octeti,
             "bucati": len(bucati), "legare": legare, "simboluri_total": total, "sha256_tot": sha_tot,
             "parametri": parametri, "setari_start": {k: v for k, v in setari.items() if k != "cale_tokenizer"},
-            "kronos_setari": salvat["setari"],
+            "kronos_setari": kronos_setari, **extra,
             "sha256": {f: sume[f] for f in ("start_f32.kgr", "index.json", "reteta.json", "ferestre.bin",
                                              "FORMAT.md")},
             "sha256_SHA256SUMS": _sha(iesire / "SHA256SUMS")}
@@ -265,8 +352,10 @@ def _simboluri(dosar: Path, bucati: list[dict[str, Any]], inceput: int, n: int) 
 def verifica(pachet: str | Path, reteta: str | Path, tokenizer: str | Path = TOKENIZER,
              marime: dict[str, int] | None = None, total: int = TOTAL, parametri: int | None = PARAMETRI,
              ferestre_sha: str | None = FERESTRE_SHA, samanta: int | None = 20261231,
-             pachet_s260b: str | Path | None = PACHET_S260B) -> dict[str, Any]:
+             pachet_s260b: str | Path | None = PACHET_S260B,
+             pierdere_start: tuple[float, float] = (PIERDERE_MIN, PIERDERE_MAX)) -> dict[str, Any]:
     marime = dict(marime or MARIME)
+    p_min, p_max = float(pierdere_start[0]), float(pierdere_start[1])
     pachet = _cale(pachet)
     probleme: list[str] = []
     rez: dict[str, Any] = {"pachet": pachet.as_posix()}
@@ -366,7 +455,13 @@ def verifica(pachet: str | Path, reteta: str | Path, tokenizer: str | Path = TOK
     if r.get("sir") != {"simboluri_total": total, "sha256_tot": index.get("sha256_tot")}:
         probleme.append("reteta.json: blocul `sir` ≠ index.json")
     start_cerut = {"init_pe": "cpu", "samanta": samanta, "de_la_zero": True}
-    if samanta is not None and r.get("start") != start_cerut:
+    st = r.get("start") if isinstance(r.get("start"), dict) else {}
+    if st.get("init_pe") == "fisier":  # S267: start învățat, copiat la octet
+        if not (set(st) == {"init_pe", "de_la_zero", "din", "sha256"} and st["de_la_zero"] is False
+                and isinstance(st["din"], str) and st["sha256"] == calc.get("start_f32.kgr")):
+            probleme.append(f"reteta.json: blocul `start` (din fișier) e {st}, start_f32.kgr are "
+                            f"{calc.get('start_f32.kgr')}")
+    elif samanta is not None and r.get("start") != start_cerut:
         probleme.append(f"reteta.json: blocul `start` e {r.get('start')}")
     asteptat_sha = {f: calc[f] for f in fisiere if f not in ("reteta.json", "SHA256SUMS")}
     if r.get("sha256") != asteptat_sha:
@@ -433,8 +528,8 @@ def verifica(pachet: str | Path, reteta: str | Path, tokenizer: str | Path = TOK
             pierdere = float(model.pierdere_simboluri(sir[:, :-1], sir[:, 1:]))
         rez["start"]["pierdere_2x_context"] = pierdere
         rez["start"]["ln_V"] = math.log(vocab)
-        if not (math.isfinite(pierdere) and PIERDERE_MIN <= pierdere <= PIERDERE_MAX):
-            probleme.append(f"pierderea startului {pierdere} nu e în [{PIERDERE_MIN}, {PIERDERE_MAX}]")
+        if not (math.isfinite(pierdere) and p_min <= pierdere <= p_max):
+            probleme.append(f"pierderea startului {pierdere} nu e în [{p_min}, {p_max}]")
     except Exception as e:  # noqa: BLE001 — orice eroare la încărcare e o problemă de raportat
         probleme.append(f"startul nu se încarcă înapoi: {type(e).__name__}: {e}")
 
@@ -523,9 +618,12 @@ def proiectie(minute: float, minute_bucati: float, pasi: int) -> dict[str, Any]:
 
 def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_pachet: str | None = SHA_S263,
               sha_b: str | None = SHA_B, rata: float = RATA_B, forma_b: dict[str, int] | None = None,
-              schimbari: dict[str, Any] | None = None) -> dict[str, Any]:
+              schimbari: dict[str, Any] | None = None, texte: dict[str, str] | None = None) -> dict[str, Any]:
     forma_b = dict(FORMA_B if forma_b is None else forma_b)
     schimbari = dict(SCHIMBARI_OS if schimbari is None else schimbari)
+    texte = {"ce_este": CE_ESTE_OS, "din_rulare": DIN_RULARE_OS, "nota_os": NOTA_OS, **(texte or {})}
+    if set(texte) != {"ce_este", "din_rulare", "nota_os"}:
+        raise Refuz(f"texte: doar ce_este / din_rulare / nota_os, nu {sorted(texte)}")
     pachet, reteta_b, iesire = _cale(pachet), _cale(reteta_b), _cale(iesire)
     if iesire.exists():
         raise Refuz(f"{iesire} există deja: nu scriu peste el")
@@ -562,8 +660,12 @@ def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_
         argumente[k] = float(argumente[k])
     lista_schimbari = [{"cheie": k, "B": arg_b.get(k), "nou": argumente[k]} for k in implicite
                        if arg_b.get(k) != argumente[k]]
-    if argumente["reteta"] != 1 or not (2 <= int(argumente["k"]) <= 4) or \
-            int(argumente["context"]) % int(argumente["k"]):
+    if argumente["reteta"] == 0:  # S267: fără faza pe bucăți
+        if float(argumente["minute_bucati"]) != 0.0:
+            raise Refuz("rețeta 0 cere minute_bucati 0")
+    elif argumente["reteta"] != 1:
+        raise Refuz(f"rețeta {argumente['reteta']}: doar 1 sau 0 (cu minute_bucati 0)")
+    if not (2 <= int(argumente["k"]) <= 4) or int(argumente["context"]) % int(argumente["k"]):
         raise Refuz("rețeta 1 cere K de la 2 la 4 care împarte contextul")
     if argumente["amestec_2"] is not None or argumente["minut_schimb"] is not None or argumente["ferestre_trepte"]:
         raise Refuz("amestec_2 / minut_schimb / ferestre_trepte trebuie să lipsească")
@@ -577,8 +679,8 @@ def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_
     for k in ("sha256", "sir"):
         if k not in r:
             raise Refuz(f"reteta.json S263 n-are `{k}`")
-    r.update({"ce_este": CE_ESTE_OS, "din_rulare": DIN_RULARE_OS, "argumente": argumente,
-              **campuri_os(argumente, antet), "nota_os": NOTA_OS})
+    r.update({"ce_este": texte["ce_este"], "din_rulare": texte["din_rulare"], "argumente": argumente,
+              **campuri_os(argumente, antet), "nota_os": texte["nota_os"]})
 
     # 2. dosarul nou: fișierele S263 legate tare, reteta.json nou, SHA256SUMS nou
     iesire.mkdir(parents=True)
@@ -615,7 +717,10 @@ def verifica_os(pachet: str | Path) -> dict[str, Any]:
     else:
         if list(a) != list(implicite):
             probleme.append(f"argumente: cheile nu sunt cele {len(implicite)} ale parserului, în ordinea lui")
-        if a.get("reteta") != 1:
+        if a.get("reteta") == 0:  # S267: rețeta 0 doar fără faza pe bucăți
+            if a.get("minute_bucati") != 0.0:
+                probleme.append(f"argumente: reteta 0 cu minute_bucati = {a.get('minute_bucati')}, nu 0")
+        elif a.get("reteta") != 1:
             probleme.append(f"argumente: reteta = {a.get('reteta')}, nu 1")
         k, ctx = a.get("k"), a.get("context")
         if not (isinstance(k, int) and isinstance(ctx, int) and 2 <= k <= 4 and ctx % k == 0):
@@ -724,21 +829,38 @@ def main(argv: list[str] | None = None) -> int:
     f.add_argument("--tokenizer", required=True)
     f.add_argument("--samanta", type=int, required=True)
     f.add_argument("--iesire", required=True)
+    f.add_argument("--start-kgr", default=None,
+                   help="S267: startul = acest fișier KGR1 F32, copiat la octet (după verificare), nu unul de la zero")
+    f.add_argument("--pierdere-start", type=float, nargs=2, metavar=("MIN", "MAX"), default=list(PIERDERE_INVATAT),
+                   help="S267: intervalul pierderii startului dat cu --start-kgr (implicit 1,5 3,5)")
+    f.add_argument("--ferestre-sha", default=FERESTRE_SHA, help="suma cerută pentru ferestre.bin (implicit S260 b)")
     o = sub.add_parser("reteta-os", help="S264: dosar nou cu reteta.json în forma OS (S263 rămâne neatins)")
     o.add_argument("--pachet", required=True, help="pachetul S263 (linia_noua_16x768_os)")
     o.add_argument("--reteta-b", required=True, help="reteta.json a brațului B (S232_B_16x768_t304)")
     o.add_argument("--iesire", required=True)
+    o.add_argument("--sha-pachet", default=SHA_S263, help="suma SHA256SUMS a pachetului de intrare (implicit S263)")
+    o.add_argument("--schimbari", default=None,
+                   help="S267: JSON cu argumentele schimbate (în locul SCHIMBARI_OS) și, opțional, `texte`")
     v = sub.add_parser("verifica")
     v.add_argument("--pachet", required=True)
     v.add_argument("--reteta", default=None, help="rețeta de intrare (nu trebuie la --os)")
     v.add_argument("--tokenizer", default=TOKENIZER)
     v.add_argument("--samanta", type=int, default=20261231)
     v.add_argument("--pachet-s260b", default=PACHET_S260B)
+    v.add_argument("--ferestre-sha", default=FERESTRE_SHA)
+    v.add_argument("--pierdere-start", type=float, nargs=2, metavar=("MIN", "MAX"),
+                   default=[PIERDERE_MIN, PIERDERE_MAX], help="S267: intervalul pierderii startului (implicit 9,0 10,5)")
     v.add_argument("--os", action="store_true", help="S264: doar verificările OS-ului pe reteta.json (1–6)")
     a = p.parse_args(argv)
     if a.comanda == "reteta-os":
         try:
-            rez = reteta_os(a.pachet, a.reteta_b, a.iesire)
+            schimbari = texte = None
+            if a.schimbari is not None:
+                sj = _json(_cale(a.schimbari))
+                texte = sj.pop("texte", None)
+                schimbari = sj
+            rez = reteta_os(a.pachet, a.reteta_b, a.iesire, sha_pachet=a.sha_pachet, schimbari=schimbari,
+                            texte=texte)
         except Refuz as e:
             print(f"REFUZ: {e}", file=sys.stderr)
             return 2
@@ -752,13 +874,15 @@ def main(argv: list[str] | None = None) -> int:
         p.error("verifica fără --os cere --reteta")
     if a.comanda == "fa":
         try:
-            rez = fa(a.pachet, a.reteta, a.tokenizer, a.samanta, a.iesire)
+            rez = fa(a.pachet, a.reteta, a.tokenizer, a.samanta, a.iesire, ferestre_sha=a.ferestre_sha,
+                     start_kgr=a.start_kgr, pierdere_start=tuple(a.pierdere_start))
         except Refuz as e:
             print(f"REFUZ: {e}", file=sys.stderr)
             return 2
         print(json.dumps(rez, ensure_ascii=False, indent=1))
         return 0
-    rez = verifica(a.pachet, a.reteta, a.tokenizer, samanta=a.samanta, pachet_s260b=a.pachet_s260b)
+    rez = verifica(a.pachet, a.reteta, a.tokenizer, samanta=a.samanta, pachet_s260b=a.pachet_s260b,
+                   ferestre_sha=a.ferestre_sha, pierdere_start=tuple(a.pierdere_start))
     print(json.dumps(rez, ensure_ascii=False, indent=1))
     return 0 if rez["ok"] else 1
 

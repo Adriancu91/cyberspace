@@ -237,6 +237,103 @@ def test_reteta_os_refuza_iesire_existenta(s260b):
         _os2(s260b)
 
 
+# --- S267: startul învățat (--start-kgr), --pierdere-start, rețeta 0 ----------------------------------------------------
+
+def _fa_din(tmp_path, reteta, pachet, start, nume="n2", pierdere=(9.0, 10.5)):
+    return pl.fa(pachet, reteta, TOK, 20270101, tmp_path / nume, marime=MIC, total=TOTAL, ferestre_sha=None,
+                 start_kgr=start, pierdere_start=pierdere, parametri=None)
+
+
+def test_start_kgr_copiat_la_octet_si_verifica(s260b):
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    start = tmp_path / "os" / "start_f32.kgr"
+    rez = _fa_din(tmp_path, reteta, pachet, start)
+    d = tmp_path / "n2"
+    assert (d / "start_f32.kgr").read_bytes() == start.read_bytes()
+    sha = hashlib.sha256(start.read_bytes()).hexdigest()
+    r = json.loads((d / "reteta.json").read_text(encoding="utf-8"))
+    assert r["start"] == {"init_pe": "fisier", "de_la_zero": False, "din": "start_f32.kgr", "sha256": sha}
+    assert rez["sha256"]["start_f32.kgr"] == sha and rez["start_kgr"]["nefinite"] == 0
+    assert 9.0 <= rez["start_kgr"]["pierdere_2x_context"] <= 10.5
+    v = pl.verifica(d, reteta, TOK, marime=MIC, total=TOTAL, parametri=None, ferestre_sha=None, samanta=20270101,
+                    pachet_s260b=pachet, pierdere_start=(9.0, 10.5))
+    assert v["ok"], v["probleme"]
+    # același pachet, alt interval: verifica prinde pierderea
+    v2 = pl.verifica(d, reteta, TOK, marime=MIC, total=TOTAL, parametri=None, ferestre_sha=None, samanta=20270101,
+                     pachet_s260b=pachet, pierdere_start=(1.5, 3.5))
+    assert not v2["ok"] and "pierderea startului" in " ".join(v2["probleme"])
+    # blocul start nu mai bate cu fișierul
+    _rescrie(d, lambda r: r["start"].update({"sha256": "0" * 64}))
+    v3 = pl.verifica(d, reteta, TOK, marime=MIC, total=TOTAL, parametri=None, ferestre_sha=None, samanta=20270101,
+                     pachet_s260b=pachet, pierdere_start=(9.0, 10.5))
+    assert not v3["ok"] and "blocul `start`" in " ".join(v3["probleme"])
+
+
+def test_start_kgr_refuza_pierdere_in_afara(s260b):
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    with pytest.raises(SystemExit, match="pierderea pe 1 lot"):
+        _fa_din(tmp_path, reteta, pachet, tmp_path / "os" / "start_f32.kgr", pierdere=(1.5, 3.5))
+    assert not (tmp_path / "n2").exists()
+
+
+def test_start_kgr_refuza_forma_gresita(s260b):
+    tmp_path, reteta, pachet = s260b
+    pl.fa(pachet, reteta, TOK, 1, tmp_path / "o3", marime={"n_straturi": 3, "n_capete": 2, "n_emb": 64}, total=TOTAL,
+          ferestre_sha=None)
+    with pytest.raises(SystemExit, match="forma"):
+        _fa_din(tmp_path, reteta, pachet, tmp_path / "o3" / "start_f32.kgr")
+    assert not (tmp_path / "n2").exists()
+
+
+def test_start_kgr_refuza_nefinite(s260b):
+    from unelte import kgr1_in_model_pt as kmp
+
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    salvat = kmp.kgr1_in_salvat(tmp_path / "os" / "start_f32.kgr")
+    t = next(iter(salvat["stare"].values()))
+    t.view(-1)[0] = float("nan")
+    kmp.salvat_in_kgr1(salvat, tmp_path / "nan.kgr", sursa="test nan")
+    with pytest.raises(SystemExit, match="nefinite"):
+        _fa_din(tmp_path, reteta, pachet, tmp_path / "nan.kgr")
+    assert not (tmp_path / "n2").exists()
+
+
+SCHIMBARI_R0 = {**SCHIMBARI_MIC, "reteta": 0, "minute_bucati": 0.0, "samanta": 20270101, "rata": 0.0003,
+                "iesire": "lucru/linia_noua_16x768_n2"}
+
+
+def test_reteta_os_reteta_0_fara_bucati(s260b):
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    texte = {"ce_este": "noaptea 2", "din_rulare": "continuare", "nota_os": "fără faza pe bucăți"}
+    rez = pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r0", sha_pachet=None, sha_b=None,
+                       forma_b=FORMA_MIC, schimbari=SCHIMBARI_R0, texte=texte)
+    d = tmp_path / "r0"
+    r = json.loads((d / "reteta.json").read_text(encoding="utf-8"))
+    assert r["argumente"]["reteta"] == 0 and r["argumente"]["minute_bucati"] == 0.0 and r["argumente"]["k"] == K
+    assert r["faze"]["bucati_secunde"] == 0.0 and r["faze"]["buget_secunde"] == 600.0
+    assert r["comanda_windows"].startswith("python -X utf8 unelte/laborator_date.py --reteta 0 ")
+    assert (r["ce_este"], r["din_rulare"], r["nota_os"]) == tuple(texte.values())
+    assert rez["proiectie"]["pasi_bucati"] == 0
+    v = pl.verifica_os(d)
+    assert v["ok"], v["probleme"]
+    _rescrie(d, lambda r: r["argumente"].update({"minute_bucati": 4.0}))
+    v2 = pl.verifica_os(d)
+    assert not v2["ok"] and "reteta 0 cu minute_bucati" in " ".join(v2["probleme"])
+
+
+def test_reteta_os_refuza_reteta_0_cu_bucati(s260b):
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    with pytest.raises(SystemExit, match="rețeta 0 cere minute_bucati 0"):
+        pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r0", sha_pachet=None, sha_b=None,
+                     forma_b=FORMA_MIC, schimbari={**SCHIMBARI_R0, "minute_bucati": 4.0})
+    assert not (tmp_path / "r0").exists()
+
+
 @pytest.mark.parametrize("schimba, mesaj", [
     (lambda r: r.pop("argumente"), "lipsește `argumente`"),
     (lambda r: r.update({"comanda_windows": r["comanda_windows"].replace("--minute 10.0", "--minute 11.0")}),
