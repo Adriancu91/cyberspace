@@ -305,33 +305,82 @@ SCHIMBARI_R0 = {**SCHIMBARI_MIC, "reteta": 0, "minute_bucati": 0.0, "samanta": 2
                 "iesire": "lucru/linia_noua_16x768_n2"}
 
 
-def test_reteta_os_reteta_0_fara_bucati(s260b):
+# S268: testul S267 „rețeta 0 trece verifica --os” codifica o greșeală (OS-ul de pe cc24ac5 refuză rețeta 0 la
+# noapte). Acum rețeta 0 e refuzată de `reteta-os` din prima și de `verifica --os`.
+
+SCHIMBARI_A_SCURT = {**SCHIMBARI_R0, "reteta": 1, "minute_bucati": 1.0}
+
+
+def _a_scurt(s260b, nume="n2a"):
+    tmp_path, reteta, pachet = s260b
+    if not (tmp_path / "os").exists():
+        _fa(tmp_path, reteta, pachet)
+    rez = pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / nume, sha_pachet=None, sha_b=None,
+                       forma_b=FORMA_MIC, schimbari=SCHIMBARI_A_SCURT)
+    return rez, tmp_path / nume
+
+
+def test_reteta_os_refuza_reteta_0(s260b):
     tmp_path, reteta, pachet = s260b
     _fa(tmp_path, reteta, pachet)
-    texte = {"ce_este": "noaptea 2", "din_rulare": "continuare", "nota_os": "fără faza pe bucăți"}
-    rez = pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r0", sha_pachet=None, sha_b=None,
-                       forma_b=FORMA_MIC, schimbari=SCHIMBARI_R0, texte=texte)
-    d = tmp_path / "r0"
+    for schimbari in (SCHIMBARI_R0, {**SCHIMBARI_R0, "minute_bucati": 4.0}):
+        with pytest.raises(SystemExit, match="cere rețeta 1"):
+            pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r0", sha_pachet=None, sha_b=None,
+                         forma_b=FORMA_MIC, schimbari=schimbari)
+        assert not (tmp_path / "r0").exists()
+
+
+def test_reteta_os_refuza_reteta_1_fara_bucati(s260b):
+    tmp_path, reteta, pachet = s260b
+    _fa(tmp_path, reteta, pachet)
+    with pytest.raises(SystemExit, match="minute_bucati > 0"):
+        pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r1", sha_pachet=None, sha_b=None,
+                     forma_b=FORMA_MIC, schimbari={**SCHIMBARI_A_SCURT, "minute_bucati": 0.0})
+    assert not (tmp_path / "r1").exists()
+
+
+def test_forma_a_scurt_trece_verifica_os(s260b):
+    rez, d = _a_scurt(s260b)
     r = json.loads((d / "reteta.json").read_text(encoding="utf-8"))
-    assert r["argumente"]["reteta"] == 0 and r["argumente"]["minute_bucati"] == 0.0 and r["argumente"]["k"] == K
-    assert r["faze"]["bucati_secunde"] == 0.0 and r["faze"]["buget_secunde"] == 600.0
-    assert r["comanda_windows"].startswith("python -X utf8 unelte/laborator_date.py --reteta 0 ")
-    assert (r["ce_este"], r["din_rulare"], r["nota_os"]) == tuple(texte.values())
-    assert rez["proiectie"]["pasi_bucati"] == 0
+    assert r["argumente"]["reteta"] == 1 and r["argumente"]["minute_bucati"] == 1.0 and r["argumente"]["k"] == K
+    assert r["faze"]["bucati_secunde"] == 60.0 and r["faze"]["buget_secunde"] == 600.0
+    assert r["faze"]["k_bucata"] == K and r["faze"]["lungime_fereastra_bucati"] == CTX + K
+    assert r["setari_model"]["k_bucata"] == K and r["setari_model"]["minute_bucati"] == 1.0
+    assert " --minute-bucati 1.0 " in r["comanda_windows"]
+    assert r["comanda_windows"].startswith("python -X utf8 unelte/laborator_date.py --reteta 1 ")
     v = pl.verifica_os(d)
     assert v["ok"], v["probleme"]
-    _rescrie(d, lambda r: r["argumente"].update({"minute_bucati": 4.0}))
-    v2 = pl.verifica_os(d)
-    assert not v2["ok"] and "reteta 0 cu minute_bucati" in " ".join(v2["probleme"])
 
 
-def test_reteta_os_refuza_reteta_0_cu_bucati(s260b):
-    tmp_path, reteta, pachet = s260b
-    _fa(tmp_path, reteta, pachet)
-    with pytest.raises(SystemExit, match="rețeta 0 cere minute_bucati 0"):
-        pl.reteta_os(tmp_path / "os", _reteta_b(tmp_path), tmp_path / "r0", sha_pachet=None, sha_b=None,
-                     forma_b=FORMA_MIC, schimbari={**SCHIMBARI_R0, "minute_bucati": 4.0})
-    assert not (tmp_path / "r0").exists()
+def _ca_reteta_0(r):
+    """Ce scria S267: rețeta 0, minute_bucati 0, setari_model / faze refăcute cu k_bucata 1 (forma refuzată de OS)."""
+    r["argumente"].update({"reteta": 0, "minute_bucati": 0.0})
+    r["comanda_windows"] = r["comanda_windows"].replace("--reteta 1", "--reteta 0").replace(" --minute-bucati 1.0", "")
+    r["setari_model"].update({"k_bucata": 1, "minute_bucati": 0.0})
+    r["faze"].update({"bucati_secunde": 0.0, "k_bucata": 1, "lungime_fereastra_bucati": CTX + 1})
+
+
+@pytest.mark.parametrize("schimba, mesaj", [
+    (_ca_reteta_0, "cere rețeta 1"),  # (a)
+    (lambda r: r["argumente"].update({"minute_bucati": 0.0}), "minute_bucati > 0"),  # (b)
+    (lambda r: r["argumente"].update({"k": 3}), "nu împarte contextul"),  # (b)
+    (lambda r: r["faze"].update({"k_bucata": 2}), "faze.k_bucata"),  # (c)
+    (lambda r: r["faze"].update({"bucati_secunde": 61.0}), "faze.bucati_secunde"),  # (d)
+    (lambda r: r["faze"].update({"buget_secunde": 601.0}), "minute × 60"),  # (e)
+    (lambda r: r["faze"].update({"lungime_fereastra_bucati": CTX + 1}), "context + K"),  # (f)
+    (lambda r: r["argumente"].update({"k": 2}), "ferestre.bin: K = 4 în antet"),  # (g)
+    (lambda r: r.update({"comanda_windows": r["comanda_windows"].replace(" --minute-bucati 1.0", "")}),
+     "fără --minute-bucati"),  # (h)
+    (lambda r: r["setari_model"].update({"minute_bucati": 2.0}), "setari_model.minute_bucati"),  # (i)
+    (lambda r: r["setari_model"].update({"k_bucata": 1}), "setari_model.k_bucata"),  # (i)
+], ids=["a_reteta_0", "b_fara_bucati", "b_k_3", "c_k_bucata", "d_bucati_secunde", "e_buget", "f_lungime",
+        "g_k_antet", "h_comanda", "i_minute_bucati", "i_k_bucata"])
+def test_verifica_os_reguli_noapte(s260b, schimba, mesaj):
+    _, d = _a_scurt(s260b)
+    _rescrie(d, schimba)
+    v = pl.verifica_os(d)
+    assert not v["ok"]
+    assert mesaj in " ".join(v["probleme"]), v["probleme"]
 
 
 @pytest.mark.parametrize("schimba, mesaj", [

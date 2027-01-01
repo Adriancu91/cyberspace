@@ -660,11 +660,10 @@ def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_
         argumente[k] = float(argumente[k])
     lista_schimbari = [{"cheie": k, "B": arg_b.get(k), "nou": argumente[k]} for k in implicite
                        if arg_b.get(k) != argumente[k]]
-    if argumente["reteta"] == 0:  # S267: fără faza pe bucăți
-        if float(argumente["minute_bucati"]) != 0.0:
-            raise Refuz("rețeta 0 cere minute_bucati 0")
-    elif argumente["reteta"] != 1:
-        raise Refuz(f"rețeta {argumente['reteta']}: doar 1 sau 0 (cu minute_bucati 0)")
+    if argumente["reteta"] != 1:  # S268: noaptea OS-ului (--faza-bucati) primește doar rețeta 1
+        raise Refuz(f"rețeta {argumente['reteta']}: noaptea (--faza-bucati) cere rețeta 1")
+    if not float(argumente["minute_bucati"]) > 0:
+        raise Refuz("rețeta 1 cere minute_bucati > 0")
     if not (2 <= int(argumente["k"]) <= 4) or int(argumente["context"]) % int(argumente["k"]):
         raise Refuz("rețeta 1 cere K de la 2 la 4 care împarte contextul")
     if argumente["amestec_2"] is not None or argumente["minut_schimb"] is not None or argumente["ferestre_trepte"]:
@@ -699,6 +698,52 @@ def reteta_os(pachet: str | Path, reteta_b: str | Path, iesire: str | Path, sha_
             "proiectie": proiectie(argumente["minute"], argumente["minute_bucati"], antet["pasi"])}
 
 
+def _egal(x: Any, y: Any) -> bool:
+    try:
+        return float(x) == float(y)
+    except (TypeError, ValueError):
+        return False
+
+
+def reguli_noapte(r: dict[str, Any], a: dict[str, Any], antet: dict[str, Any]) -> list[str]:
+    """S268: regulile lui `noapte::verifica` (OS, cc24ac5) care lipseau, (c)–(i), citite direct din argumente
+    (nu din ce reface `campuri_os`, care la rețeta 0 pune singur k_bucata 1)."""
+    p: list[str] = []
+    k, ctx = a.get("k"), a.get("context")
+    fz = r.get("faze") if isinstance(r.get("faze"), dict) else {}
+    sm = r.get("setari_model") if isinstance(r.get("setari_model"), dict) else {}
+    if fz.get("k_bucata") != k:  # (c)
+        p.append(f"faze.k_bucata = {fz.get('k_bucata')} ≠ argumente.k = {k}")
+    if not _egal(fz.get("bucati_secunde"), (a.get("minute_bucati") or 0) * 60.0):  # (d)
+        p.append(f"faze.bucati_secunde = {fz.get('bucati_secunde')} ≠ minute_bucati × 60")
+    if not _egal(fz.get("buget_secunde"), (a.get("minute") or 0) * 60.0):  # (e)
+        p.append(f"faze.buget_secunde = {fz.get('buget_secunde')} ≠ minute × 60")
+    if isinstance(k, int) and isinstance(ctx, int):  # (f)
+        if fz.get("lungime_fereastra_bucati") != ctx + k:
+            p.append(f"faze.lungime_fereastra_bucati = {fz.get('lungime_fereastra_bucati')} ≠ context + K = {ctx + k}")
+        if "lungime_fereastra_simboluri" in fz and fz["lungime_fereastra_simboluri"] != ctx + 1:
+            p.append(f"faze.lungime_fereastra_simboluri = {fz['lungime_fereastra_simboluri']} ≠ context + 1")
+    if int(antet["k"]) != k:  # (g)
+        p.append(f"ferestre.bin: K = {antet['k']} în antet ≠ argumente.k = {k}")
+    cmd = r.get("comanda_windows")  # (h)
+    if isinstance(cmd, str):
+        w = cmd.split()
+        val = dict(zip(w, w[1:]))
+        if val.get("--reteta") == "1":
+            try:
+                ok = float(val.get("--minute-bucati", "x")) > 0
+            except ValueError:
+                ok = False
+            if not ok:
+                p.append("comanda_windows: --reteta 1 fără --minute-bucati > 0")
+    if sm.get("k_bucata") != k:  # (i)
+        p.append(f"setari_model.k_bucata = {sm.get('k_bucata')} ≠ K-ul rețetei {k}")
+    if not _egal(sm.get("minute_bucati"), a.get("minute_bucati")):
+        p.append(f"setari_model.minute_bucati = {sm.get('minute_bucati')} ≠ argumente.minute_bucati "
+                 f"{a.get('minute_bucati')}")
+    return p
+
+
 def verifica_os(pachet: str | Path) -> dict[str, Any]:
     """Verificările OS-ului pe `reteta.json` (1–6), refăcute punct cu punct. Orice nepotrivire = un rând în `probleme`."""
     from unelte import laborator_trepte as lt
@@ -707,6 +752,7 @@ def verifica_os(pachet: str | Path) -> dict[str, Any]:
     probleme: list[str] = []
     rez: dict[str, Any] = {"pachet": pachet.as_posix()}
     r = _json(pachet / "reteta.json")
+    antet = po.citeste_ferestre(pachet / "ferestre.bin")
 
     # 1. argumentele
     implicite = _implicite_ld()
@@ -717,21 +763,22 @@ def verifica_os(pachet: str | Path) -> dict[str, Any]:
     else:
         if list(a) != list(implicite):
             probleme.append(f"argumente: cheile nu sunt cele {len(implicite)} ale parserului, în ordinea lui")
-        if a.get("reteta") == 0:  # S267: rețeta 0 doar fără faza pe bucăți
-            if a.get("minute_bucati") != 0.0:
-                probleme.append(f"argumente: reteta 0 cu minute_bucati = {a.get('minute_bucati')}, nu 0")
-        elif a.get("reteta") != 1:
-            probleme.append(f"argumente: reteta = {a.get('reteta')}, nu 1")
+        # S268 (a): noaptea OS-ului (--faza-bucati) primește doar rețeta 1 (rețeta 0 a S267 e refuzată pe cc24ac5)
+        if a.get("reteta") != 1:
+            probleme.append(f"argumente: reteta = {a.get('reteta')}: noaptea (--faza-bucati) cere rețeta 1")
         k, ctx = a.get("k"), a.get("context")
         if not (isinstance(k, int) and isinstance(ctx, int) and 2 <= k <= 4 and ctx % k == 0):
             probleme.append(f"argumente: K = {k} nu e de la 2 la 4 sau nu împarte contextul {ctx}")
+        mb = a.get("minute_bucati")
+        if not (isinstance(mb, (int, float)) and mb > 0):  # S268 (b)
+            probleme.append(f"argumente: rețeta 1 cere minute_bucati > 0, nu {mb}")
+        probleme += reguli_noapte(r, a, antet)
         if a.get("amestec_2") is not None or a.get("minut_schimb") is not None:
             probleme.append("argumente: amestec_2 / minut_schimb trebuie să fie null")
         if a.get("ferestre_trepte") not in (None, False):
             probleme.append("argumente: ferestre_trepte trebuie să fie null / false")
         if set(implicite) - set(a):
             a = None  # fără toate cheile nu se poate reface restul
-    antet = po.citeste_ferestre(pachet / "ferestre.bin")
     if a is not None:
         asteptat = campuri_os(a, antet)
         # 2. comanda
