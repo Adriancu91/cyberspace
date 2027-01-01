@@ -2,6 +2,10 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **1 ian 23:56 — S269 gata: modelul nopții 2 e pe laptopul TUF.** L-am luat de pe stick (`model_513_pas_123819.kgr`,
+  505.773.728 octeți), l-am copiat pe C: cu aceeași sumă și l-am trimis pe legătura privată, în ~5 minute (cod 0).
+  Placa n-a fost folosită. Nu ai nimic de hotărât. Raportul: `docs/rapoarte/2027-01-01_2356_S269_model_spre_TUF.md`.
+
 - **31 dec 05:31 — S260 partea (b) e gata: pachetul liniei noi e făcut și verificat.** Pachetul e lista, în ordine,
   a bucăților de text pe care le va citi modelul la antrenare: 4,7 milioane de bucăți, adică 196.607 pași (~19 ore,
   cam 2 nopți). Suma de control e exact cea calculată dinainte de supraveghetor, iar verificarea nu găsește nicio
