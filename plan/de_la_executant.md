@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 01:32 — S271 gata: am notat cele două modele noi (noaptea 1 și noaptea 2), doar pe procesor.** Pe examenul
+  CM-1 (mai mic = mai bine) modelul vechi de comparație are 1,3734; noaptea 1 are 1,3872, noaptea 2 are 1,3513. La
+  română, noaptea 1 are 1,1063 și noaptea 2 are 1,0418 (limita e 1,1244). Placa a rămas doar a chatului. Dacă modelele
+  trec sau nu după regulile scrise dinainte hotărăște supraveghetorul. Nu ai nimic de hotărât aici.
+  Raportul: `docs/rapoarte/2027-01-02_0132_S271_note_N1_N2.md`.
+
 - **2 ian 00:16 — S270 gata: chatul cu Kronos (modelul nopții 2) merge pe stație din 00:05, pe placă.** Răspunde în ~9
   secunde, cu 900 de litere, și folosește ~1,6 GB din placă. Se vede de pe telefon, pe legătura privată, la **aceeași
   adresă ca în noiembrie, dar pe portul 8788**: pe portul vechi (8787) paznicul stației repornește singur interfața veche
