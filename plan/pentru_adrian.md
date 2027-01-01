@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 11:15 — a doua antrenare a pornit și merge normal
+
+- **Ce rulează:** noaptea 2 a pornit în OS la ~09:29 (centrul, după „BUN”-ul pe rețeta nouă). Pornește din modelul nopții 1 (suma verificată), cu rețeta cea îndreptată (bucăți 1 minut, apoi 12 ore pe simboluri). La 11:14: pasul 6 din 7, placa la 67 °C, ~273 W din 290, nicio eroare.
+- **Semn bun:** la primul pas greșeala a fost 7,99, nu ~9,7 (cât ar fi de la zero) — deci chiar a pornit din ce a învățat noaptea 1.
+- **Când se termină:** pe la **22:10** azi. Greșeala pe simboluri o vedem abia la capăt.
+- **Pus în coadă:** nimic nou — stația e ocupată. Notele nopții 1 (cât de bine vorbește) le pun când stația revine în Windows, după noaptea 2.
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 08:15 — o greșeală a mea la rețeta nopții 2, prinsă înainte de pornire; îndreptarea e în coadă
 
 - **Ce s-a întâmplat:** pachetul pentru a doua antrenare (S267) e făcut și pus pe stick, dar OS-ul **nu-l primește**: i-am scris „fără faza pe bucăți”, iar OS-ul de azi pornește o noapte doar cu o fază pe bucăți. Au prins-o revizia și sesiunea OS, înainte de orice pornire. Nimic n-a rulat pe placă, nimic nu e stricat. **Greșeala e a mea**, nu a executantului.
@@ -153,12 +161,3 @@
 - **OS-ul:** în meniul Start, la Kronos, a apărut „Rezumă un document” (alegi un fișier, Kronos face rezumatul în fereastra lui; probat în QEMU).
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian). Nicio problemă de sănătate.
 - **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian). Rămâne și cea mică: `--help` / `.gitignore`.
-
-## 30 decembrie 2026, 08:20 — raportul de dimineață e la locul lui; reparația plăcii pentru 5 ian a trecut proba
-
-- **Raportul de dimineață** (`docs/rapoarte/2026-12-30_0650_raport_dimineata.md`): noapte fără lucru Kronos pe placă (corect, nu avea nimic aprobat); **1.856 teste trec, 0 picate**; placa liberă (319 MB, 29 °C).
-- **REZOLVAT (lămurit): pornirile workstation-ului din timpul nopții** (azi 21:57, 01:27, 05:57) sunt întoarcerile în Windows după probele centrului în OS (ex.: proba 05:42–05:54 → Windows la 05:57). Nu e o defecțiune; nu mai ai de căutat nimic aici.
-- **Ce e nou (centrul, 05:42–05:54):** reparația OS-ului P6-680 a trecut proba pe exact forma nopții de 16 straturi (identic la bit cu martorul, nimic scris în model). Pentru Kronos: linia de 5 ian nu mai are piedica plăcii.
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
-- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian), altfel din 1 ian ar putea porni singur lucruri pe placă. Rămâne și cea mică: `--help` / `.gitignore` (pașii exacți sunt în raportul de dimineață).
-
