@@ -8,6 +8,7 @@
 - **Ce am hotărât:** forma pe care OS-ul o primește azi, fără cod nou: **o fază pe bucăți de un singur minut**, apoi restul de ~12 ore ca înainte. Se schimbă doar un fișier mic (rețeta); datele amestecate, modelul de pornire și cele 12 ore rămân. Costă ~1,4 % pași (~123.950 în loc de ~125.200). Am verificat-o eu cu programul OS-ului: trece.
 - **Pus în coadă (aprobat de mine, doar procesor, ≤ 1 h 30 min): S268** — executantul face rețeta nouă, o trimite întâi aici, apoi o pune pe stick (cele vechi se păstrează). Verificarea noastră învață regula OS-ului, ca să nu se mai repete. Regulile de judecată ale nopții nu se schimbă; doar spun ce pas se citește.
 - **Când pornește:** centrul, după ce OS-ul și revizia dau „BUN” pe rețeta nouă, fără să te mai întrebe (cum ai spus).
+- **Adaos 09:50:** S268 e **gata și verificat de mine**: rețeta nouă trece verificarea OS-ului, e pe stick (toate sumele bune), cele vechi păstrate deoparte; toate testele trec (1890). Am dus-o în centru; noaptea 2 pornește după „BUN”-ul OS-ului și al reviziei.
 - **Aștept de la tine:** nimic.
 
 ## 1 ianuarie 2027, 05:15 — prima antrenare s-a terminat bine; a doua e pregătită din partea lui Kronos
