@@ -2,6 +2,14 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 00:16 — S270 gata: chatul cu Kronos (modelul nopții 2) merge pe stație din 00:05, pe placă.** Răspunde în ~9
+  secunde, cu 900 de litere, și folosește ~1,6 GB din placă. Se vede de pe telefon, pe legătura privată, la **aceeași
+  adresă ca în noiembrie, dar pe portul 8788**: pe portul vechi (8787) paznicul stației repornește singur interfața veche
+  (#651). Linkul întreg e pe stație, în `lucru/chat_statie/ADRESA.txt`. Din greșeala mea, întrebarea de probă a ajuns
+  întâi la interfața veche: sunt 2 mesaje în plus în discuția 1 din istoricul vechi, pe care nu le-am șters. Când vrei,
+  alege: rămâne pe 8788 sau îl mut pe 8787, oprind interfața veche (asta cere „da”-ul tău). Toate testele trec (1912).
+  Raportul: `docs/rapoarte/2027-01-02_0012_S270_chat_pe_statie.md`.
+
 - **1 ian 23:56 — S269 gata: modelul nopții 2 e pe laptopul TUF.** L-am luat de pe stick (`model_513_pas_123819.kgr`,
   505.773.728 octeți), l-am copiat pe C: cu aceeași sumă și l-am trimis pe legătura privată, în ~5 minute (cod 0).
   Placa n-a fost folosită. Nu ai nimic de hotărât. Raportul: `docs/rapoarte/2027-01-01_2356_S269_model_spre_TUF.md`.
