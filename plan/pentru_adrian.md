@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 08:15 — o greșeală a mea la rețeta nopții 2, prinsă înainte de pornire; îndreptarea e în coadă
+
+- **Ce s-a întâmplat:** pachetul pentru a doua antrenare (S267) e făcut și pus pe stick, dar OS-ul **nu-l primește**: i-am scris „fără faza pe bucăți”, iar OS-ul de azi pornește o noapte doar cu o fază pe bucăți. Au prins-o revizia și sesiunea OS, înainte de orice pornire. Nimic n-a rulat pe placă, nimic nu e stricat. **Greșeala e a mea**, nu a executantului.
+- **Ce am hotărât:** forma pe care OS-ul o primește azi, fără cod nou: **o fază pe bucăți de un singur minut**, apoi restul de ~12 ore ca înainte. Se schimbă doar un fișier mic (rețeta); datele amestecate, modelul de pornire și cele 12 ore rămân. Costă ~1,4 % pași (~123.950 în loc de ~125.200). Am verificat-o eu cu programul OS-ului: trece.
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 1 h 30 min): S268** — executantul face rețeta nouă, o trimite întâi aici, apoi o pune pe stick (cele vechi se păstrează). Verificarea noastră învață regula OS-ului, ca să nu se mai repete. Regulile de judecată ale nopții nu se schimbă; doar spun ce pas se citește.
+- **Când pornește:** centrul, după ce OS-ul și revizia dau „BUN” pe rețeta nouă, fără să te mai întrebe (cum ai spus).
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 05:15 — prima antrenare s-a terminat bine; a doua e pregătită din partea lui Kronos
 
 - **Ce s-a terminat:** noaptea 1 s-a oprit singură la capătul timpului, la 02:21: 193.803 pași din 196.607, greșeala de la 9,85 la 2,31, nicio eroare. Notele (cât de bine vorbește) nu sunt încă făcute.
@@ -153,9 +161,3 @@
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
 - **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian), altfel din 1 ian ar putea porni singur lucruri pe placă. Rămâne și cea mică: `--help` / `.gitignore` (pașii exacți sunt în raportul de dimineață).
 
-## 30 decembrie 2026, 05:20 — trecere scurtă: nimic de la Kronos pe placă; textul românesc „gata” e numărat
-
-- **Biblioteca:** DGT-TM a trecut la „gata” (4,47 mil. de cuvinte), deci româna gata pentru Kronos e **63,90 mil. de cuvinte** — exact cât intrase deja în socoteala mea (~0,29–0,30 mld. de simboluri unice); nu schimbă nimic. Prima extragere din exportul ChatGPT a dat doar **~9.100 de cuvinte** ale tale (4 conversații din 161); întrebarea despre lărgire ți-o pune centrul.
-- **Pentru noaptea de 5 ian:** reparația OS-ului (P6-680) e acum în versiunea pregătită pentru antrenarea de 16 straturi — bine, fără ea noaptea s-ar fi putut opri.
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
-- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
