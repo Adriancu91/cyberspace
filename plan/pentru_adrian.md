@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 23:15 — noaptea 2 s-a terminat bine; modelul vine pe stick, apoi laptopul și chatul
+
+- **Ce s-a terminat:** noaptea 2, la 22:17, fără nicio eroare: 123.819 pași, oprită singură la capătul timpului. Greșeala pe text a scăzut puțin: de la ~2,35 la ~2,15 (noaptea 1 ajunsese la ~2,26). E **valabilă** după regulile scrise dinainte (a pornit chiar din modelul nopții 1, nicio cifră stricată, niciun pas sărit). Câștigul e mic, fiindcă a citit același text a ~10-a oară — pentru noaptea 3 trebuie text nou (centrul și biblioteca se ocupă mâine dimineață).
+- **Ce rulează:** centrul scoate modelul pe stick (din 22:28, ~1 oră); stația revine în Windows pe la ~23:40.
+- **Apoi, singur, în ordine:** copia spre laptop (S269, ~30–45 min) → chatul pe stație (S270) → **nou: S271, notele celor două nopți** (doar procesor, ~2–4 ore, nu încurcă chatul). Abia notele spun dacă Kronos vorbește mai bine decât cel vechi și dacă noaptea 2 a adus ceva; le verific eu pe cifre.
+- **Îndreptat:** scrisesem greșit numărul pasului din numele fișierului (numărătoarea a pornit iar de la 1); am pus numele și suma exacte, ca executantul să nu se oprească degeaba.
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 20:15 — chatul pe stație: se poate, fără programe noi; vine după copia spre laptop
 
 - **Ce rulează:** noaptea 2, fără abateri (19:53: pasul 6 din 7, placa la 68 °C). Capătul ~**22:10**; stația revine în Windows pe la ~23:35.
@@ -154,12 +162,3 @@
 - **Ce e nou la centru:** proba candidatului nopții 1 pe placă (17:35–17:54) a ieșit bine la toate punctele C7-0…C7-4 (verdictul îl dă Cyber-GPU); nimic scris peste modelul nopții 2.
 - **Noaptea 31 dec → 1 ian:** posibilă doar dacă S261 + S259 + S260 trec la noapte și mâine dimineață și probele centrului merg din prima; strâns. Realist rămâne **1→2 ianuarie**.
 - **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
-
-## 30 decembrie 2026, 17:20 — ai spus „da” la cele 9 hotărâri; am pregătit pașii de pornire
-
-- **REZOLVAT: CONTINUUM** — „da”-ul tău de la 15:27 (punctul 6) prelungește pauza cât ține linia nouă. Nu mai aștept nimic de la tine aici.
-- **În vigoare acum:** FineWeb-2 iese, dezbaterile PE în română intră, regula de creștere și regula `chat-kronos` (cele de la 14:20). Proba din exportul Claude a trecut (15:31), deci conversațiile tale (~74.600 de cuvinte scrise) intră în amestec.
-- **Pregătit în coadă (nu pornește încă):** **S259** (sumele textului sosit, lista surselor, scurgerile examenelor) și **S260** (tăierea textului în simboluri, apoi pachetul). Pornesc doar după ce textul ajunge pe calculatorul mare și sumele se potrivesc (îl mută Laboratorul acum). Am fixat și două alegeri ale examenelor, înaintea oricărei cifre: paza românei se judecă pe Wikipedia + cărți (fără web, pe care nu-l mai învățăm), iar examenul R4 nu mai scoate copiile Wikipedia după dată.
-- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
-- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii (îl cere centrul când e totul gata; cel mai devreme noaptea 1→2 ian).
-
