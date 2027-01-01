@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 05:15 — prima antrenare s-a terminat bine; a doua e pregătită din partea lui Kronos
+
+- **Ce s-a terminat:** noaptea 1 s-a oprit singură la capătul timpului, la 02:21: 193.803 pași din 196.607, greșeala de la 9,85 la 2,31, nicio eroare. Notele (cât de bine vorbește) nu sunt încă făcute.
+- **Ce ai cerut la 04:04–04:12 (a doua antrenare, 13–14 ore):** am scris rețeta. Pornește din modelul nopții 1, cu **datele amestecate din nou**, **12 ore de antrenare** (~13,5 ore cu totul), mai multă română (~69 %, față de 43 %), mai puțină engleză (~21 %) și drept UE (~9,5 %); textul tău de 8 ori, nu de 16, ca să nu-l învețe pe de rost. Din ce ai enumerat intră tot ce e probat pe placă; ce nu intră și de ce e scris în centru.
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 3 h): S267** — executantul face pachetul nou și îl pune pe stick când stația revine în Windows. Apoi OS-ul și reviziile îl verifică, iar centrul pornește fără să te mai întrebe (cum ai spus).
+- **Chatul:** după a doua antrenare, cum ai vrut.
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 02:15 — noaptea merge încă normal; ți-am pregătit răspunsul pentru chatul cu Kronos
 
 - **Ce rulează:** faza a doua a antrenării, fără abateri (02:17: placa la 67 °C, ~275 W din 290, nicio eroare). Capătul e tot pe la **02:20–02:40**; verificarea și notele vin după raportul nopții.
@@ -151,12 +159,3 @@
 - **Pentru noaptea de 5 ian:** reparația OS-ului (P6-680) e acum în versiunea pregătită pentru antrenarea de 16 straturi — bine, fără ea noaptea s-ar fi putut opri.
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
 - **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
-
-## 30 decembrie 2026, 02:20 — trecere scurtă: Kronos-ul de 24 de straturi a mers pe placă (probă scurtă, a centrului)
-
-- **Ce e nou (centrul, 00:33–01:35):** proba a patra a formei de 24 de straturi a rulat **4.000 / 4.000 de pași** fără nicio oprire a plăcii; reparația OS-ului a prins exact cauza. Pasul pe simboluri: **566,9 ms** (~21.700 simboluri/s), loc liber 1.079 MB. Modelul de azi (punctul 117.064) n-a fost atins.
-- **Ce înseamnă pentru Kronos (socotit de mine):** placa nu mai e piedica nici pentru 24 de straturi; piedica rămâne textul — ~0,29 mld. de simboluri românești unice față de ~0,92 cât ar cere forma de 24. Hotărârea 16 / 20 / 24 rămâne la alegerile de pe ~3 ian.
-- **Biblioteca:** raftul `prieteni` din WhatsApp e mic (~2.200 de cuvinte); exportul ChatGPT e desfăcut pe TUF, numărătorile încă nu sunt.
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
-- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
-

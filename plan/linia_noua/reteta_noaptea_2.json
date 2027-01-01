@@ -1,0 +1,280 @@
+{
+ "despre": "Rețeta NOPȚII 2 a liniei noi 16 × 768 (continuare, hub C-216 notele 04:05 / 04:16). Scrisă de supraveghetor 1 ian 2027 05:15, înaintea oricărei cifre a nopții 2 și înaintea notelor nopții 1. Aceleași surse, același șir și aceleași bucăți ca noaptea 1 (index.json neschimbat); altă sămânță (20270101) și alte treceri (textul lui Adrian 8 în loc de 16, engleza și dreptul UE mai puțin, româna mai mult). Unealta citește pasi, adunare, lot, context, k, samanta și surse[].nume/sir/treceri/profil; se rulează cu --umple wikipedia-ro-w2 (diferența −2.543). Probat în cloud cu index-uri de probă (aceleași simboluri): 3.036.000 ferestre, ferestre.bin = 9352609e38930216531813652c19fcc287561c3158205fd9e544731a5d5e144a. Blocul `ceas` e pentru reteta.json în forma OS (S267), unealta de amestec nu-l citește.",
+ "pasi": 126500,
+ "adunare": 4,
+ "lot": 6,
+ "context": 512,
+ "k": 4,
+ "samanta": 20270101,
+ "umple": "wikipedia-ro-w2",
+ "ceas": {
+  "reteta": 0,
+  "minute": 720.0,
+  "k": 4,
+  "minute_bucati": 0.0,
+  "rata": 0.0003,
+  "incalzire_minute": 36.0,
+  "racire_minute": 180.0,
+  "start": "model_513_pas_193803.kgr al nopții 1, neschimbat (F32, 16 × 768), ca start_f32.kgr; m, v și ceasul de la zero",
+  "lista_os": "varianta B (fără faza pe bucăți, --adunare-fara-acc), ore-max 15",
+  "pasi_asteptati": "~125.200 (720 min × 60 / ~0,3451 s), 98,9 % din 126.500"
+ },
+ "surse": [
+  {
+   "nume": "adrian-carti",
+   "sir": "lucru/bucati/linia_noua/adrian-carti",
+   "treceri": 8,
+   "profil": "apasat",
+   "simboluri_S260": 15335,
+   "sha256_tot_S260_inceput": "1c0863e9b68b2f09"
+  },
+  {
+   "nume": "adrian-chatgpt",
+   "sir": "lucru/bucati/linia_noua/adrian-chatgpt",
+   "treceri": 8,
+   "profil": "apasat",
+   "simboluri_S260": 52052,
+   "sha256_tot_S260_inceput": "d0efb3e2f4a7a3ff"
+  },
+  {
+   "nume": "adrian-claude",
+   "sir": "lucru/bucati/linia_noua/adrian-claude",
+   "treceri": 8,
+   "profil": "apasat",
+   "simboluri_S260": 61030,
+   "sha256_tot_S260_inceput": "7c4f214eb15a51f1"
+  },
+  {
+   "nume": "adrian-claude-canale",
+   "sir": "lucru/bucati/linia_noua/adrian-claude-canale",
+   "treceri": 8,
+   "profil": "apasat",
+   "simboluri_S260": 7071,
+   "sha256_tot_S260_inceput": "b8c0915f9e351e1a"
+  },
+  {
+   "nume": "wikisource-ro",
+   "sir": "lucru/bucati/linia_noua/wikisource-ro",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 29557381,
+   "sha256_tot_S260_inceput": "7f40aaec6daf4081"
+  },
+  {
+   "nume": "dgt-acquis",
+   "sir": "lucru/bucati/linia_noua/dgt-acquis",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 38192585,
+   "sha256_tot_S260_inceput": "25ccdba9a63cbf58"
+  },
+  {
+   "nume": "legi-istorice",
+   "sir": "lucru/bucati/linia_noua/legi-istorice",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 115060,
+   "sha256_tot_S260_inceput": "5518aa157c012184"
+  },
+  {
+   "nume": "wikivoyage-ro",
+   "sir": "lucru/bucati/linia_noua/wikivoyage-ro",
+   "treceri": 3,
+   "profil": "uniform",
+   "simboluri_S260": 227018,
+   "sha256_tot_S260_inceput": "dc43f25de4602890"
+  },
+  {
+   "nume": "proverbe-ro",
+   "sir": "lucru/bucati/linia_noua/proverbe-ro",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 17668,
+   "sha256_tot_S260_inceput": "f630126dc3da1348"
+  },
+  {
+   "nume": "alecsandri-1866",
+   "sir": "lucru/bucati/linia_noua/alecsandri-1866",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 90659,
+   "sha256_tot_S260_inceput": "d7e6873c4291d18f"
+  },
+  {
+   "nume": "europarl-ro",
+   "sir": "lucru/bucati/linia_noua/europarl-ro",
+   "treceri": 3,
+   "profil": "uniform",
+   "simboluri_S260": 5623097,
+   "sha256_tot_S260_inceput": "76f292a3469fa2ee"
+  },
+  {
+   "nume": "curia-ro",
+   "sir": "lucru/bucati/linia_noua/curia-ro",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 19874560,
+   "sha256_tot_S260_inceput": "4fdcafeb54d19d69"
+  },
+  {
+   "nume": "dgt-tm-2012",
+   "sir": "lucru/bucati/linia_noua/dgt-tm-2012",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 7538164,
+   "sha256_tot_S260_inceput": "027992d6a12ecdbf"
+  },
+  {
+   "nume": "taskmaster-1",
+   "sir": "lucru/bucati/linia_noua/taskmaster-1",
+   "treceri": 3,
+   "profil": "uniform",
+   "simboluri_S260": 1269475,
+   "sha256_tot_S260_inceput": "c0d976b1c87a5006"
+  },
+  {
+   "nume": "multiwoz-2.0",
+   "sir": "lucru/bucati/linia_noua/multiwoz-2.0",
+   "treceri": 3,
+   "profil": "uniform",
+   "simboluri_S260": 2161397,
+   "sha256_tot_S260_inceput": "973294878c08bdda"
+  },
+  {
+   "nume": "programare-en/python-p3",
+   "sir": "lucru/bucati/linia_noua/programare-en/python-p3",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 2529340,
+   "sha256_tot_S260_inceput": "b027cd54bd8d8b97"
+  },
+  {
+   "nume": "programare-en/sicp",
+   "sir": "lucru/bucati/linia_noua/programare-en/sicp",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 320251,
+   "sha256_tot_S260_inceput": "2792db5a8dc248a2"
+  },
+  {
+   "nume": "programare-en/go",
+   "sir": "lucru/bucati/linia_noua/programare-en/go",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 761896,
+   "sha256_tot_S260_inceput": "bbc6def509d8810d"
+  },
+  {
+   "nume": "programare-en/rust-book",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-book",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 315029,
+   "sha256_tot_S260_inceput": "cfada92e1d1723a3"
+  },
+  {
+   "nume": "programare-en/rust-reference",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-reference",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 164293,
+   "sha256_tot_S260_inceput": "573850fbd9fe2082"
+  },
+  {
+   "nume": "programare-en/rust-nomicon",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-nomicon",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 84622,
+   "sha256_tot_S260_inceput": "72136cb98f811e4e"
+  },
+  {
+   "nume": "programare-en/rust-by-example",
+   "sir": "lucru/bucati/linia_noua/programare-en/rust-by-example",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 107603,
+   "sha256_tot_S260_inceput": "999f6544459a4e9f"
+  },
+  {
+   "nume": "programare-en/postgresql",
+   "sir": "lucru/bucati/linia_noua/programare-en/postgresql",
+   "treceri": 1,
+   "profil": "uniform",
+   "simboluri_S260": 1530633,
+   "sha256_tot_S260_inceput": "f19ad734c137b8fc"
+  },
+  {
+   "nume": "ratiune-en/g13n",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/g13n",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 4049188,
+   "sha256_tot_S260_inceput": "92e6783b65fe3fe1"
+  },
+  {
+   "nume": "ratiune-en/boole-legi",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/boole-legi",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 274324,
+   "sha256_tot_S260_inceput": "8f3870da49e38940"
+  },
+  {
+   "nume": "ratiune-en/boole-mal",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/boole-mal",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 51401,
+   "sha256_tot_S260_inceput": "0aaa9aa4d78b494f"
+  },
+  {
+   "nume": "ratiune-en/rouse-ball",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/rouse-ball",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 218830,
+   "sha256_tot_S260_inceput": "d74228010847fe9e"
+  },
+  {
+   "nume": "ratiune-en/forallx",
+   "sir": "lucru/bucati/linia_noua/ratiune-en/forallx",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 80985,
+   "sha256_tot_S260_inceput": "c2fbb30d84136761"
+  },
+  {
+   "nume": "gutenberg-t6t7",
+   "sir": "lucru/bucati/linia_noua/gutenberg-t6t7",
+   "treceri": 2,
+   "profil": "uniform",
+   "simboluri_S260": 146469749,
+   "sha256_tot_S260_inceput": "b542338d95f5d23e"
+  },
+  {
+   "nume": "manuale-en/M1",
+   "sir": "lucru/bucati/linia_noua/manuale-en/M1",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 420404,
+   "sha256_tot_S260_inceput": "f4d58cbef9df32a0"
+  },
+  {
+   "nume": "manuale-en/M2",
+   "sir": "lucru/bucati/linia_noua/manuale-en/M2",
+   "treceri": 4,
+   "profil": "uniform",
+   "simboluri_S260": 1135818,
+   "sha256_tot_S260_inceput": "d80f1f41b0f47fd0"
+  },
+  {
+   "nume": "wikipedia-ro-w2",
+   "sir": "lucru/bucati/linia_noua/wikipedia-ro-w2",
+   "treceri": 4.4,
+   "profil": "uniform",
+   "simboluri_S260": 219306770,
+   "sha256_tot_S260_inceput": "fd9cd9c572f2339a"
+  }
+ ]
+}
