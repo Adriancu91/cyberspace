@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 02:15 — noaptea merge încă normal; ți-am pregătit răspunsul pentru chatul cu Kronos
+
+- **Ce rulează:** faza a doua a antrenării, fără abateri (02:17: placa la 67 °C, ~275 W din 290, nicio eroare). Capătul e tot pe la **02:20–02:40**; verificarea și notele vin după raportul nopții.
+- **Ce ai cerut la 02:04–02:08 (C-220, chatul):** am răspuns partea lui Kronos în centru. Pe scurt: după o noapte, Kronos a învățat **text, nu dialog** — va continua frazele în română, dar va sări de la o idee la alta și va inventa lucruri. E bine ca să vezi cât a învățat, nu ca să-l crezi. **Da, antrenarea e de la zero.**
+- **De știut:** chatul din meniu deschide încă modelul VECHI; pe cel nou îl alegi din „Modele Kronos”. Îți spun numele exact după note.
+- **Pus în coadă:** nimic nou — stația e ocupată.
+- **Aștept de la tine:** nimic acum. Mai târziu o alegere (fără grabă): în materialul de antrenament din chat intră **doar ce rescrii sau adaugi tu** (propunerea mea), sau și răspunsurile lui Kronos pe care le lași neschimbate?
+
 ## 31 decembrie 2026, 23:15 — noaptea merge normal; capătul pe la 02:20–02:40
 
 - **Ce rulează:** faza a doua a antrenării (pe simboluri), din 19:45, fără abateri. La 23:07 placa era la 66,6 °C și 274 W din 290. Nicio eroare.
@@ -152,9 +160,3 @@
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian).
 - **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi rezumatul din 29 dec, 08:20); altfel nimic.
 
-## 29 decembrie 2026, 23:20 — lista textului românesc e semnată; am verificat-o față de socoteala mea
-
-- **Ce e nou:** centrul a semnat la 21:35 lista bibliotecii cu textul gata pentru Kronos: ~47,6 mil. de cuvinte românești + cărțile tale + Curtea UE (11,8 mil.); DGT-TM (~4,5 mil.) intră după o curățare mică. Stenogramele Camerei (~75 mil.) **nu vin**: site-ul refuză și nu-l ocolim.
-- **Socoteala mea (doar hârtie):** fără textul din web (FineWeb-2), româna unică ajunge la ~**0,29 mld.** de simboluri (~0,30 cu DGT-TM), nu ~0,49 cum speram cu stenogramele. Kronos-ul de 16 straturi de pe 5 ian rămâne posibil; pentru 20–24 de straturi tot textul e frâna, nu placa (Cyber-GPU a arătat azi că 20 de straturi încap pe placă).
-- **Pe placă:** nimic de la Kronos (probele de azi au fost ale centrului). **Pus în coadă:** nimic — Kronos n-are treabă până la amestecul nou (~3–4 ian).
-- **Aștept de la tine:** tot „da, prelungește CONTINUUM” până pe **31 dec** (vezi 08:20); altfel nimic.
