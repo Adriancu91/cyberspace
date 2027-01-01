@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 20:15 — chatul pe stație: se poate, fără programe noi; vine după copia spre laptop
+
+- **Ce rulează:** noaptea 2, fără abateri (19:53: pasul 6 din 7, placa la 68 °C). Capătul ~**22:10**; stația revine în Windows pe la ~23:35.
+- **Ce ai cerut la 19:15 (chatul pe stație, văzut pe telefon, salvat acolo):** se poate **fără nimic instalat și fără să atingem nucleul**. Pagina de chat din noiembrie are deja totul (ascultă doar pe stație și pe legătura privată, ține discuțiile, are bine / rău și „răspunsul corect ar fi”); îi lipsește doar o piesă mică care să încarce modelul nou. Am pus-o în coadă: **S270**, după S269.
+- **Ce primești:** răspunsuri de ~**900 de litere** (de ~4 ori mai lungi decât cele 48 de simboluri din OS), pe placă, deci repede; fiecare discuție salvată pe stație, cu îndreptările tale lângă original. Textul nu pleacă nicăieri (nici în GitHub, nici în centru). Adresa e cea din noiembrie.
+- **Când:** S269 (copia spre laptop) ~00:00–00:45, apoi S270 ~1–3 ore. Socotit: chatul pe stație **pe la 01:30–03:00 la noapte**; dacă nu iese, mâine cât stația stă în Windows. Până atunci, chatul de pe laptop rămâne drumul sigur. Când centrul pornește o listă în OS, chatul de pe stație se oprește singur (nu pierde nimic).
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 17:15 — noaptea 2 merge; copia modelului spre laptop, pentru chatul tău de diseară, e în coadă
 
 - **Ce rulează:** noaptea 2, fără abateri (17:10: pasul 6 din 7, nicio eroare). Se termină pe la **22:10**; apoi centrul pune modelul pe stick și stația revine în Windows pe la ~23:35.
@@ -155,10 +163,3 @@
 - **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
 - **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii (îl cere centrul când e totul gata; cel mai devreme noaptea 1→2 ian).
 
-## 30 decembrie 2026, 14:20 — ai cerut pornirea cât mai repede: ce mai lipsește și când putem începe
-
-- **Ce lipsește până la noaptea 1:** (1) hotărârile tale de pe lista centrului (FineWeb-2 iese — recomand da; alegerile de la pornire; „da”-ul pornirii); (2) textul „gata” mutat de pe TUF pe calculatorul mare, cu sumele verificate; apoi **~o zi de lucru în Windows** (pachetul de text, verificarea examenelor, regula scrisă). **Cel mai devreme:** dacă hotărăști mâine, 31 dec, prima noapte poate fi **1→2 ianuarie**. Antrenarea ține ~2 nopți.
-- **Când creștem la 20 / 24 de straturi (regula propusă, scrisă acum, înainte de cifre):** „16 nu mai crește” = două nopți la rând cu text nou în care nota pe textul pus deoparte scade sub 1 % și nota de conversație sub 3 %. Dacă atunci Kronos „recită pe de rost”, îi lipsește textul, nu mărimea. **Spus cinstit:** cu textul de azi, nici 20 de straturi n-ar avea destul text (mai trebuie ~0,1 mld. de simboluri); conversațiile tale cu Kronos îi dau caracter, nu volum (10.000 de cuvinte pe zi ≈ 0,0007 mld. pe lună).
-- **Conversațiile tale cu Kronos:** intră doar răspunsurile verificate de tine (îndreptate sau marcate „bun”), de cel mult 8 ori fiecare; încep după primul verdict. Pagina întreagă: hub `integrare/kronos/C-216/raspuns_C-216_pornirea_si_cresterea_kronos.md`.
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. Nicio problemă de sănătate.
-- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” — acum e și mai important, ca să nu se bată pe placă cu prima noapte. Apoi, prin centru: hotărârile de la pornire și „da” (sau schimbări) la cele două reguli de mai sus.
