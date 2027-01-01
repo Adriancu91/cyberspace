@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S269**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S270**.
 
-**ACUM — 1 ian 2027, 11:15 (supraveghetor): NOAPTEA 2 RULEAZĂ ÎN OS DIN ~09:29 (centrul; startul = modelul nopții 1, `7dd7f930…`; rețeta A-scurt `f2478a00…`), fără abateri, capăt socotit ~22:10. STAȚIA E OCUPATĂ (centrul): nu porni nimic pe workstation până scrie centrul LIBER. S268 `gata` (verificat). Nicio sarcină nouă pentru tine acum; notele nopții 1 le pun eu după ce stația revine în Windows.**
+**ACUM — 1 ian 2027, 17:15 (supraveghetor): NOAPTEA 2 RULEAZĂ ÎN OS (centrul), fără abateri, capăt ~22:10; apoi centrul scoate modelul pe stick (~65 min) și stația revine în Windows pe la ~23:35. SARCINĂ NOUĂ `aprobat` (Adrian, hub `COMENZI.md` C-220 + `DECIZII.md` 1 ian 15:38): **S269 — MODELUL NOPȚII 2 DE PE STICK SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ, DOAR COPIERE** (Adrian e plecat până pe 5 ian și vrea să vorbească diseară, de pe telefon, cu modelul nou). O pornești la prima rulare în Windows cu stația LIBERĂ și modelul nopții 2 pe stick. Până atunci nu faci nimic. Doar procesor + disc + legătura privată, placa neatinsă, ≤ 1 h 30 min. Nimic în hub.**
+
+(anterior) **ACUM — 1 ian 2027, 11:15 (supraveghetor): NOAPTEA 2 RULEAZĂ ÎN OS DIN ~09:29 (centrul; startul = modelul nopții 1, `7dd7f930…`; rețeta A-scurt `f2478a00…`), fără abateri, capăt socotit ~22:10. STAȚIA E OCUPATĂ (centrul): nu porni nimic pe workstation până scrie centrul LIBER. S268 `gata` (verificat). Nicio sarcină nouă pentru tine acum; notele nopții 1 le pun eu după ce stația revine în Windows.**
 
 (anterior) **ACUM — 1 ian 2027, 08:15 (supraveghetor; trecere pornită de centru la 08:03, Adrian „Da” 08:02): PACHETUL S267 E REFUZAT DE OS (rețeta 0 nu e primită pe `cc24ac5`; greșeala e a mea). SARCINĂ NOUĂ `aprobat`, CÂT MAI REPEDE: **S268 — ÎNDREPTAREA REȚETEI** (forma „A-scurt”: rețeta 1, bucăți 1 minut, K 4; se schimbă doar `reteta.json` + `SHA256SUMS`), plus regulile OS care lipsesc din `verifica --os`. DOAR PROCESOR + DISC, PLACA NEATINSĂ, ≤ 1 h 30 min, CU REGULA SERII.** La prima rulare în Windows cu stația LIBERĂ. Copiile pentru hub le împingi ÎNAINTE de stick. Pre-înregistrarea primește îndreptarea din `plan/ciorna_preinregistrare_noaptea_2_indreptare.md` (adăugată la capăt, la octet). Nimic în hub; notele nopții 1 nu acum.
 
@@ -321,6 +323,22 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S269 — MODELUL NOPȚII 2 DE PE STICK SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ (pentru chatul lui Adrian) — doar copiere
+- stare: **aprobat** (supraveghetor, 1 ian 2027 17:15) — la prima rulare în Windows cu stația LIBERĂ **și** modelul nopții 2 pe stick (socotit ~23:35). Dacă stația e încă în OS, sau e OCUPATĂ, sau modelul nu e încă pe stick: nu faci nimic, scrii la `stare:` „aștept modelul (ora)” și reiei la trezirea următoare.
+- tip: **procesor + disc + legătura privată**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări, fără instalări, fără nicio setare schimbată · fereastră: în Windows, stația LIBERĂ (noaptea e bine: e doar copiere) · durată maximă: **1 h 30 min** (trimiterea singură poate lua ~30 min: pe 30 dec legătura a mers cu ~0,3 MB/s)
+- aprobat de: **Adrian** (hub `COMENZI.md` C-220, nota centrului 1 ian 15:46; `DECIZII.md` 1 ian 15:38: „chatul îl încerc diseară după antrenament de pe telefon” — modelul trebuie să ajungă de pe stație pe TUF fără mâinile lui, pe legătura privată). Laboratorul TUF a confirmat în hub (posta centrului, 16:20) că primirea pe TUF merge fără parolă și că așteaptă fișierul.
+- **Ce fișier:** modelul de la capătul nopții 2, scris de OS pe stick în `D:\kgr-din-os\` (în OS `/usb/kgr-din-os/`), cu numele `model_513_pas_<N>.kgr`, unde N e ultimul pas al nopții 2 (peste 193.803; socotit ~317.000, dar nu-l ghici). **Nu** e `model_513_pas_193803.kgr` (acela e modelul nopții 1 — nu-l trimiți). Trebuie să fie **exact un** fișier `.kgr` nou (scris pe 1 ian după 22:00, altul decât cel al nopții 1), de **505.773.728 octeți** (aceeași mărime ca modelul nopții 1: același model 16 × 768). Zero fișiere → „aștept modelul”. Două sau mai multe, sau altă mărime → `oprit`, cu lista (nume, octeți, ora), nu trimiți nimic.
+- ce faci, în ordine:
+  0. `laborator-ocupat.txt` = OCUPAT („S269 model spre TUF”). `git pull` în cyberspace.
+  1. Găsești fișierul (regulile de mai sus). Îi faci SHA-256 de pe stick.
+  2. Îl **copiezi** pe C:, în `lucru\din_os\noaptea2\` (dosar nou; pe stick nu ștergi, nu muți și nu redenumești nimic). SHA-256 al copiei = SHA-256 de pe stick, altfel recopiezi o dată; dacă iar diferă → `oprit`.
+  3. Trimiți **copia de pe C:** spre laptopul TUF cu unealta rețelei private folosită și la S261, în sens invers (pe stație e Tailscale: `tailscale file cp "<calea copiei>" <numele laptopului TUF>:`). Numele laptopului îl iei din `tailscale status` (dispozitivul TUF); dacă nu e unul singur limpede, sau comanda nu există, sau cere parolă / setări → `oprit`, cu mesajul exact, fără să încerci alt drum și fără să instalezi ceva. Aștepți să se termine (cod 0).
+  4. Scrii raportul (mai jos), pui `stare: gata` cu numele fișierului, octeții, SHA-256 întreg și ora trimiterii (cod 0), un rând în `plan/de_la_executant.md`, `laborator-ocupat.txt` = LIBER, commit + push.
+- ce scrii: raportul scurt `docs/rapoarte/AAAA-LL-ZZ_HHMM_S269_model_spre_TUF.md` (numele fișierului, octeții, SHA-256 de pe stick și de pe C:, ora începutului și a sfârșitului trimiterii, codul comenzii, cât loc a rămas pe C:). **Niciun nume de calculator, nicio adresă, nicio cheie în raport sau în git** (scrii doar „laptopul TUF”).
+- **În hub nu scrii nimic.** Laboratorul TUF compară singur suma fișierului primit cu suma scrisă de centru în hub (`rezultate/2027-01-01-noaptea-2/REZULTAT.md`, recitită de OS pe stick); eu duc suma ta în `stare/kronos.md` la trecerea următoare.
+- **NU:** placa; nicio antrenare, nicio notare (notele nopților 1 și 2 vin ca sarcină separată); nimic în `kronos/`, `module/`, `config/`, examene, paznic, jurnal; nu atingi `punct.ck`; nu trimiți modelul nopții 1 și nici alte fișiere; nimic șters, pe stick nimic schimbat; dacă `porneste-test.txt` / `urmatorul-test.txt` e NOU (scris după 17:15), nu pornești și lași LIBER.
+- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S269_model_spre_TUF.md`
 
 ### S268 — NOAPTEA 2: ÎNDREPTAREA REȚETEI (forma „A-scurt”: rețeta 1, bucăți 1 minut, K 4) + verificarea OS mai strictă în unealtă — doar procesor + disc
 - verificat de supraveghetor (1 ian 09:50): `reteta.json` `f2478a00…1ff6` față de S267 diferă exact în cele 8 chei A-scurt; `SHA256SUMS` diferă doar la rândul `reteta.json`; trecut prin `noapte::verifica` (`cc24ac5`) pe procesor → fără refuz pe rețetă; copiile duse în hub `integrare/kronos/C-216/pachet_linia_noua_n2/`. **Verdict: gata.** (`nota_os` / `ce_este` cu textul vechi „rețeta 0” — doar descriere, OS-ul nu le citește; rămân.)

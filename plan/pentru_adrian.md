@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 1 ianuarie 2027, 17:15 — noaptea 2 merge; copia modelului spre laptop, pentru chatul tău de diseară, e în coadă
+
+- **Ce rulează:** noaptea 2, fără abateri (17:10: pasul 6 din 7, nicio eroare). Se termină pe la **22:10**; apoi centrul pune modelul pe stick și stația revine în Windows pe la ~23:35.
+- **Pus în coadă (cu „da”-ul tău de la 15:38): S269** — executantul ia modelul nou de pe stick, îl copiază, verifică suma și îl trimite pe laptopul TUF prin legătura dintre calculatoarele tale. Doar copiere, fără mâinile tale. Laboratorul l-a încercat deja în sens invers: merge fără parolă. Durează ~30 de minute, deci chatul de pe telefon merge pe la **~00:20**.
+- **De știut:** pe laptop modelul nou poate răspunde mai încet decât cel vechi (socotit 15–60 de secunde pe răspuns, nemăsurat). Laboratorul măsoară la prima întrebare.
+- **Rețeta nopții 3:** o scriu pe hârtie după ce văd cum a ieșit noaptea 2. Pornirea ei o hotărăști tu, la vremea ei.
+- **Aștept de la tine:** nimic.
+
 ## 1 ianuarie 2027, 11:15 — a doua antrenare a pornit și merge normal
 
 - **Ce rulează:** noaptea 2 a pornit în OS la ~09:29 (centrul, după „BUN”-ul pe rețeta nouă). Pornește din modelul nopții 1 (suma verificată), cu rețeta cea îndreptată (bucăți 1 minut, apoi 12 ore pe simboluri). La 11:14: pasul 6 din 7, placa la 67 °C, ~273 W din 290, nicio eroare.
@@ -154,10 +162,3 @@
 - **Conversațiile tale cu Kronos:** intră doar răspunsurile verificate de tine (îndreptate sau marcate „bun”), de cel mult 8 ori fiecare; încep după primul verdict. Pagina întreagă: hub `integrare/kronos/C-216/raspuns_C-216_pornirea_si_cresterea_kronos.md`.
 - **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic. Nicio problemă de sănătate.
 - **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” — acum e și mai important, ca să nu se bată pe placă cu prima noapte. Apoi, prin centru: hotărârile de la pornire și „da” (sau schimbări) la cele două reguli de mai sus.
-
-## 30 decembrie 2026, 11:20 — trecere scurtă: textul tău din ChatGPT e numărat întreg; Kronos are „Rezumă un document” în OS
-
-- **Biblioteca:** din toate cele 161 de conversații ChatGPT ies **32.731 de cuvinte tastate de tine** + **8.243 dictate**; „datele noastre” ajung la **~53.800 de cuvinte** (față de ~9.100 de azi-noapte). E puțin față de restul textului (~0,12 mil. de simboluri din ~290 mil.), dar e text **al tău**, cu eticheta lui. Devine „gata” doar după probele de câte 30 pe care le verifici tu (M-93, prin centru). Exportul Claude intră după aceleași reguli (hotărârea ta de la 08:57).
-- **OS-ul:** în meniul Start, la Kronos, a apărut „Rezumă un document” (alegi un fișier, Kronos face rezumatul în fereastra lui; probat în QEMU).
-- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian). Nicio problemă de sănătate.
-- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian). Rămâne și cea mică: `--help` / `.gitignore`.

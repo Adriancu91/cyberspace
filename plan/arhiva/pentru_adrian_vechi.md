@@ -1,5 +1,12 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 30 decembrie 2026, 11:20 — trecere scurtă: textul tău din ChatGPT e numărat întreg; Kronos are „Rezumă un document” în OS
+
+- **Biblioteca:** din toate cele 161 de conversații ChatGPT ies **32.731 de cuvinte tastate de tine** + **8.243 dictate**; „datele noastre” ajung la **~53.800 de cuvinte** (față de ~9.100 de azi-noapte). E puțin față de restul textului (~0,12 mil. de simboluri din ~290 mil.), dar e text **al tău**, cu eticheta lui. Devine „gata” doar după probele de câte 30 pe care le verifici tu (M-93, prin centru). Exportul Claude intră după aceleași reguli (hotărârea ta de la 08:57).
+- **OS-ul:** în meniul Start, la Kronos, a apărut „Rezumă un document” (alegi un fișier, Kronos face rezumatul în fereastra lui; probat în QEMU).
+- **Pe placă:** nimic de la Kronos. **Pus în coadă:** nimic (Kronos așteaptă amestecul nou, ~3–4 ian). Nicio problemă de sănătate.
+- **Aștept de la tine (până mâine, 31 dec, 23:59):** „da, prelungește CONTINUUM” (de ex. până pe 31 ian). Rămâne și cea mică: `--help` / `.gitignore`.
+
 ## 29 decembrie 2026, 08:20 — „plin sau flămând” a ieșit „neclar”; o repetăm cu 10 perechi, tot doar pe procesor
 
 - **S-a terminat (S257, 05:32–06:04, placa neatinsă):** proba e **valabilă**, verdictul după regula scrisă înainte e **„NECLAR”**. Am refăcut cifrele: diferența dintre textul nevăzut și cel învățat a fost 0,21 % / 9,18 % / 8,84 % (media 6,08 %). O pereche spune „plin”, două spun aproape „flămând” — trei perechi nu ajung. Modelul nu recită textul pe de rost. Ghicitul meu (~2,5 %) a fost greșit.
