@@ -331,7 +331,9 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S272 — NOTELE INFORMATIVE ALE LUI N1 ȘI N2: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV (linia nouă §3.5, noaptea 2 §3.5)
-- stare: in_lucru (executant, 2 ian 2027 02:32; în Windows, `laborator-ocupat.txt` era LIBER (01:06) → OCUPAT „S272 note informative N1 N2”; niciun `porneste-test.txt` nou; doar procesor, chatul S270 rămâne pe placa 1.582 MB / 32 °C)
+- stare: **gata** (executant, 2 ian 2027 03:59) — cod 0, 73,8 min, sumele după = înainte, laboratorul LIBER (03:44). N1 / N2 (martor S228): română 1,243820 / 1,172439 (1,144049) · `examen_bpb` 1,185571 / 1,182892 (1,509128) · cod 1,536267 / 1,509018 (0,884883) · numere 2,092438 / 2,054178 (0,482243) · fabule 0,856128 / 0,818676 (0,844167) · europarl 1,074285 / 1,056636 (0,777267) · EC-1 N1 1,1204 / 1,0659 (0,2408) · N2 10 / 18 (50) · N3 2 / 2 (168) · N4 13 / 10 (153) · N5 65,2 / 52,0 (84,53). Fără verdict. Teste 1912 trec.
+- raport: `docs/rapoarte/2027-01-02_0359_S272_note_informative_N1_N2.md`
+- (anterior) stare: in_lucru (executant, 2 ian 2027 02:32; în Windows, `laborator-ocupat.txt` era LIBER (01:06) → OCUPAT „S272 note informative N1 N2”; niciun `porneste-test.txt` nou; doar procesor, chatul S270 rămâne pe placa 1.582 MB / 32 °C)
 - (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 02:15) — la prima rulare în Windows cu stația LIBERĂ (poate fi chiar acum). Regula serii: dacă apare un `porneste-test.txt` / `urmatorul-test.txt` NOU, termini pasul în curs, lași LIBER și scrii unde ai rămas.
 - tip: **procesor** (`CUDA_VISIBLE_DEVICES=-1`, `--dispozitiv cpu`), placa neatinsă — **chatul S270 rămâne singur pe placă, nu-l oprești** · fereastră: în Windows, stația LIBERĂ · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări pe procesor; granița 5: scripturi mici doar în `lucru/cascada/S272/`). Temei: pre-înregistrările `docs/preinregistrari/2026-12-31_linia_noua.md` §3.5 și `2027-01-01_noaptea_2.md` §3.5 — notele acestea sunt **informative, fără prag**; verdictele S271 sunt deja scrise și **nu se schimbă** după ele.

@@ -2,6 +2,12 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 03:59 — S272 gata: notele de informare ale celor două modele noi, doar pe procesor (74 de minute).** Noaptea 2
+  e puțin mai bună decât noaptea 1 la toate notele de text (română 1,172 față de 1,244); ambele sunt mult sub modelul vechi
+  de comparație la cod, numere, europarl și la răspunsurile de conversație (EC-1: 10 / 18 corecte din 200 la chat, față de 50).
+  Fără verdict, doar informativ. Cele 20 de răspunsuri ale fiecăruia sunt în raport. Testele: 1912 trec. Nu ai nimic de hotărât.
+  Raportul: `docs/rapoarte/2027-01-02_0359_S272_note_informative_N1_N2.md`.
+
 - **2 ian 01:32 — S271 gata: am notat cele două modele noi (noaptea 1 și noaptea 2), doar pe procesor.** Pe examenul
   CM-1 (mai mic = mai bine) modelul vechi de comparație are 1,3734; noaptea 1 are 1,3872, noaptea 2 are 1,3513. La
   română, noaptea 1 are 1,1063 și noaptea 2 are 1,0418 (limita e 1,1244). Placa a rămas doar a chatului. Dacă modelele
