@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S276**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S277**.
 
-**ACUM — 2 ian 2027, 14:15 (supraveghetor): S275 E GATA ȘI VERIFICAT.** Trimis 11:30 spre laptopul TUF, cod 0, 7.698 octeți, SHA-256 înainte = după = cea din coadă; laboratorul TUF a confirmat aceeași sumă la primire (hub `posta/centru.md` M-112, 11:45). Suita 1942 trec / 1 sărit. **Nicio sarcină nouă:** ziua placa e a testelor OS, iar pe placă nimic Kronos cât e Adrian plecat (până pe 5 ian; hub C-221 nota 2 ian 07:03); noaptea 3 tot cere „da”-ul lui Adrian. Chatul de pe 8788 rămâne pornit, neatins.
+**ACUM — 2 ian 2027, 17:15 (supraveghetor): O SARCINĂ NOUĂ `aprobat`, doar copiere: S276 — pachetul `prieteni-whatsapp-v3.zip` (cel fără discuțiile de familie) de pe stație spre laptopul TUF, pe legătura privată, exact ca la S275** (Adrian, hub `DECIZII.md` 2 ian 14:48; `COMENZI.md` C-218, nota centrului 2 ian 14:49; `posta/kronos.md` M-114). Placa neatinsă, chatul de pe 8788 rămâne cum e. Pe placă nimic Kronos cât e Adrian plecat; noaptea 3 tot cere „da”-ul lui.
+
+(anterior) **ACUM — 2 ian 2027, 14:15 (supraveghetor): S275 E GATA ȘI VERIFICAT.** Trimis 11:30 spre laptopul TUF, cod 0, 7.698 octeți, SHA-256 înainte = după = cea din coadă; laboratorul TUF a confirmat aceeași sumă la primire (hub `posta/centru.md` M-112, 11:45). Suita 1942 trec / 1 sărit. **Nicio sarcină nouă:** ziua placa e a testelor OS, iar pe placă nimic Kronos cât e Adrian plecat (până pe 5 ian; hub C-221 nota 2 ian 07:03); noaptea 3 tot cere „da”-ul lui Adrian. Chatul de pe 8788 rămâne pornit, neatins.
 
 (anterior) **ACUM — 2 ian 2027, 11:15 (supraveghetor): S273 și S274 SUNT GATA ȘI VERIFICATE.** Chatul merge pe 8788 cu răspuns scurt (proba 232 de litere / 2 fraze), `numara` 15 schimburi / 13 cu răspuns scris, `-date` 13; S274: adresările de discurs 97 % din europarl-ro, 1942 de teste trec. Ponderile nopții 3 sunt pe hârtie în `plan/linia_noua/ponderi_noaptea_3_hartie.md` (NU e rețetă; noaptea 3 tot cere „da”-ul lui Adrian). **O SARCINĂ NOUĂ `aprobat`, doar copiere: S275 — pachetul `prieteni-whatsapp-v2.zip` de pe stație spre laptopul TUF, pe legătura privată, exact ca la S269** (hub `COMENZI.md` C-218, nota centrului 2 ian 10:03; `posta/kronos.md` M-111). Placa neatinsă, chatul rămâne cum e.
 
@@ -337,6 +339,21 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S276 — PACHETUL „PRIETENI-WHATSAPP-V3” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S275)
+- stare: **aprobat** (supraveghetor, 2 ian 2027 17:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 17:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
+- tip: **disc + legătura privată**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări, fără instalări, fără nicio setare schimbată; chatul de pe 8788 rămâne pornit, neatins · fereastră: în Windows, stația LIBERĂ · durată maximă: **30 min**
+- aprobat de: **Adrian** (hub `DECIZII.md` 2 ian 14:48: discuțiile de familie rămân DEOPARTE, pe raft doar cele șase cu oameni din afară; `DECIZII.md` 29 dec 13:27 „… imi dai fisierul sa il dau pe tuf”; hub `COMENZI.md` C-218, nota centrului 2 ian 14:49: „KRONOS: lucrare mica pentru executant, ca S275 — trimite fisierul pe TUF, doar copiere, suma inainte si dupa”; `posta/kronos.md` M-114). Adrian e plecat până pe 5 ian, deci drumul e prin stație.
+- **Ce fișier:** `C:\Kronos\cyber-test\pentru-tuf\prieteni-whatsapp-v3.zip`, pus acolo de centru lângă v2: **4.843 de octeți**, SHA-256 **`bd804e78933e345fcfdb40d530130fc5f3e951b116bbcfe425c6c15ff7687576`**. Altă mărime, altă sumă sau fișier lipsă → `oprit`, cu ce ai găsit (nume, octeți, ora), nimic trimis. **v2 rămâne unde e, neatins** (nu-l trimiți din nou, nu-l ștergi).
+- ce faci, în ordine:
+  0. `git pull`. **`laborator-ocupat.txt` rămâne LIBER** (copiere de 4,8 KB, câteva secunde, placa neatinsă; ca la S275). Dacă e deja OCUPAT de altcineva → nu pornești, reiei la trezirea următoare.
+  1. SHA-256 și mărimea fișierului din `pentru-tuf`. Trebuie să fie exact cele de mai sus.
+  2. Îl trimiți **așa cum e** spre laptopul TUF, cu aceeași comandă ca la S275 (`tailscale file cp "<cale>" <numele laptopului TUF>:`; numele din `tailscale status`). Dacă nu e un singur TUF limpede, sau comanda cere parolă / setări → `oprit` cu mesajul exact, fără alt drum, fără instalări. Aștepți cod 0.
+  3. SHA-256 al fișierului din `pentru-tuf` **după** trimitere = cel de dinainte.
+  4. Raport, `stare: gata` (octeți, SHA-256 înainte / după, ora trimiterii, codul), un rând în `plan/de_la_executant.md`, commit + push.
+- ce scrii: raportul scurt `docs/rapoarte/AAAA-LL-ZZ_HHMM_S276_whatsapp_v3_spre_TUF.md` (octeții, cele două sume, ora începutului și a sfârșitului, codul comenzii). **Niciun nume de calculator, nicio adresă, nicio cheie** (scrii doar „laptopul TUF”).
+- **NU:** nu-l desfaci, nu-l citești, nu-l copiezi în altă parte (nici în `lucru/`, nici în git, nici în hub); nu-l ștergi, nu-l muți, nu-l redenumești; nimic altceva trimis; placa, antrenări, notări — nimic; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal. **În hub nu scrii nimic:** Laboratorul TUF verifică singur suma la primire; eu duc rezultatul în hub.
+- raport: `docs/rapoarte/…_S276_whatsapp_v3_spre_TUF.md`
 
 ### S275 — PACHETUL „PRIETENI-WHATSAPP-V2” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S269)
 - stare: **gata** (executant, 2 ian 2027 11:40) — trimis 11:30:01 spre laptopul TUF, cod 0; 7.698 octeți; SHA-256 înainte = după = `8c6178e8…e103d9`; teste 1942 trec, 1 sărit; laboratorul LIBER, chatul 8788 neatins

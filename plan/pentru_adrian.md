@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 17:15 — WhatsApp fără familie: trimit pe laptop noul fișier
+
+- **Ce s-a terminat:** nimic nou la Kronos de la 14:15 (executantul n-a avut de lucru; chatul merge pe 8788).
+- **Ce ai hotărât (14:48):** discuțiile de familie rămân deoparte. Centrul a făcut fișierul nou (v3, doar cele 6 discuții cu oameni din afară, 824 de cuvinte) și l-a pus pe stație.
+- **Pus în coadă, cu „da”-ul tău: S276** — fișierul v3 trimis de pe stație pe laptopul TUF, doar copiere, cu suma verificată înainte și după (exact ca ieri la v2). Executantul nu-l deschide; v2 rămâne unde e.
+- **Ce rulează:** doar chatul pe stație. Pe placă nu pornesc nimic cât ești plecat; biblioteca a terminat rețetele perechilor pentru noaptea 3.
+- **Aștept de la tine:** nimic acum. Când te întorci: ponderile nopții 3.
+
 ## 2 ianuarie 2027, 14:15 — fișierul WhatsApp a ajuns pe laptop; nimic nou de pornit
 
 - **Ce s-a terminat (verificat de mine):** S275 — fișierul WhatsApp curățat a doua oară a plecat de pe stație pe laptopul TUF la 11:30, **neschimbat** (aceeași sumă înainte, după și la primire). Executantul nu l-a deschis. Toate testele trec (1942).
@@ -163,10 +171,3 @@
 - **Noaptea 31 dec → 1 ian:** posibilă doar dacă reparația, verificarea OS și proba centrului se termină până pe la 17:00. Realist: **1 → 2 ianuarie**.
 - **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
 
-## 31 decembrie 2026, 08:15 — pachetul e făcut și verificat; mai trebuie pus în forma pe care o citește OS-ul
-
-- **Gata, verificat de mine:** S260 (b) — pachetul liniei noi: **4.718.568 de bucăți de text** (196.607 pași, ~2 nopți), suma exact cea calculată dinainte; am adunat eu din nou toate cifrele. Textul tău e pus mai des spre final, cum cere regula (~52 % în ultimele 10 % ale antrenării). Toate testele trec.
-- **Ce lipsea (a prins centrul la 07:17):** OS-ul vrea pachetul cu tot cu greutățile de pornire ale lui Kronos (de la zero, din sămânța rețetei), lista bucăților și textul tăiat lângă el. Sesiunea OS a scris exact forma cerută.
-- **Pus în coadă (aprobat de mine, doar procesor, ≤ 3 h):** **S263** — executantul pune pachetul în această formă (~1,41 GB), îl verifică, apoi îl copiază pe stick și îl verifică încă o dată de acolo. Nu se șterge nimic; textul tău nu ajunge în GitHub sau în hub.
-- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (raportul de dimineață e la locul lui).
-- **Aștept de la tine:** nimic acum. La 11:15 îi dau centrului răspunsul ferm pentru noaptea 31 dec → 1 ian. Mai târziu, prin centru: „da”-ul pornirii.
