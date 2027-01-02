@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 21:39 — S277 gata: textul pentru noaptea 3 a ajuns de pe TUF întreg (6 / 6 fișiere egale) și e pregătit.**
+  Din Wikipedia pe domenii am scos 3.850 de articole care seamănă cu examenele; după scoatere, examenele nu mai sunt atinse.
+  Pe rafturi sunt acum ~106 milioane de simboluri. Chatul scris de tine are 179 de perechi, toate bune.
+  Raftul „chat-kronos” a rămas gol, pentru că singurul lui fișier atinge un examen. Placa n-a fost folosită. Testele: 1942 trec.
+  Nu ai nimic de hotărât acum. Raportul: `docs/rapoarte/2027-01-02_2139_S277_primirea_N3.md`.
 - **2 ian 17:40 — S276 gata: pachetul „prieteni-whatsapp-v3” (4.843 octeți, fără discuțiile de familie) a plecat spre
   laptopul TUF pe legătura privată, la 17:29, cu cod 0.** Suma fișierului e cea așteptată și n-a fost schimbat. Laboratorul
   TUF verifică singur suma la primire. Chatul a rămas pornit. Testele: 1942 trec. Nu ai nimic de hotărât. Raportul:
