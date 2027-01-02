@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S275**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S276**.
 
-**ACUM — 2 ian 2027, 08:15 (supraveghetor): DOUĂ SARCINI NOI `aprobat`, DOAR PROCESOR (chatul rămâne pe placă, ca acum), în Windows cu stația LIBERĂ, în ordinea asta: S273 (pagina de chat: răspuns scurt, rândul vechi de sus, numărătoarea perechilor, fișierul „date”) → S274 (de unde vin discursurile de parlament: numărătoare pe rafturile nopții 2, pentru ponderile nopții 3).** Temei: „da”-ul lui Adrian din hub `DECIZII.md` 2 ian 05:52 + nota centrului de la C-220 (2 ian 05:52) + `posta/kronos.md` M-109. Nimic pe placă în afară de chat (Adrian plecat până pe 5 ian; hub C-221 nota 07:03). Noaptea 3 tot nu pornește fără „da”-ul lui Adrian. Raportul de dimineață 06:45 verificat: verdictele bat cu cifrele, 1912 teste trec.
+**ACUM — 2 ian 2027, 11:15 (supraveghetor): S273 și S274 SUNT GATA ȘI VERIFICATE.** Chatul merge pe 8788 cu răspuns scurt (proba 232 de litere / 2 fraze), `numara` 15 schimburi / 13 cu răspuns scris, `-date` 13; S274: adresările de discurs 97 % din europarl-ro, 1942 de teste trec. Ponderile nopții 3 sunt pe hârtie în `plan/linia_noua/ponderi_noaptea_3_hartie.md` (NU e rețetă; noaptea 3 tot cere „da”-ul lui Adrian). **O SARCINĂ NOUĂ `aprobat`, doar copiere: S275 — pachetul `prieteni-whatsapp-v2.zip` de pe stație spre laptopul TUF, pe legătura privată, exact ca la S269** (hub `COMENZI.md` C-218, nota centrului 2 ian 10:03; `posta/kronos.md` M-111). Placa neatinsă, chatul rămâne cum e.
+
+(anterior) **ACUM — 2 ian 2027, 08:15 (supraveghetor): DOUĂ SARCINI NOI `aprobat`, DOAR PROCESOR (chatul rămâne pe placă, ca acum), în Windows cu stația LIBERĂ, în ordinea asta: S273 (pagina de chat: răspuns scurt, rândul vechi de sus, numărătoarea perechilor, fișierul „date”) → S274 (de unde vin discursurile de parlament: numărătoare pe rafturile nopții 2, pentru ponderile nopții 3).** Temei: „da”-ul lui Adrian din hub `DECIZII.md` 2 ian 05:52 + nota centrului de la C-220 (2 ian 05:52) + `posta/kronos.md` M-109. Nimic pe placă în afară de chat (Adrian plecat până pe 5 ian; hub C-221 nota 07:03). Noaptea 3 tot nu pornește fără „da”-ul lui Adrian. Raportul de dimineață 06:45 verificat: verdictele bat cu cifrele, 1912 teste trec.
 
 (anterior) **ACUM — 2 ian 2027, 05:15 (supraveghetor): S272 E GATA ȘI VERIFICATĂ** (doar informativ, fără verdict; româna pe trei părți refăcută din părți: N1 1,243819 / N2 1,172439, paza wikipedia + cărți 1,106292 / 1,041753 = S271). Verdictele S271 rămân. **Nicio sarcină nouă:** ziua placa e a testelor OS (C-149), chatul S270 rămâne pe placă neatins; noaptea 3 așteaptă „da”-ul lui Adrian (text nou + discuțiile lui). Nimic `aprobat` în coadă.**
 
@@ -334,6 +336,21 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 
 ## Sarcini vii
 
+### S275 — PACHETUL „PRIETENI-WHATSAPP-V2” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S269)
+- stare: **aprobat** (supraveghetor, 2 ian 2027 11:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 11:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
+- tip: **disc + legătura privată**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări, fără instalări, fără nicio setare schimbată; chatul de pe 8788 rămâne pornit, neatins · fereastră: în Windows, stația LIBERĂ · durată maximă: **30 min**
+- aprobat de: **Adrian** (hub `DECIZII.md` 29 dec 13:27 „Treci tu prin ele si scoti date personale apoi imi dai fisierul sa il dau pe tuf”, 1 ian 12:57 și 2 ian 05:52; hub `COMENZI.md` C-218, nota centrului 2 ian 10:03: „KRONOS: lucrare mica pentru executant — trimite acest fisier pe TUF pe legatura privata, exact ca la S269”; `posta/kronos.md` M-111). Adrian e plecat până pe 5 ian, deci drumul e prin stație.
+- **Ce fișier:** `C:\Kronos\cyber-test\pentru-tuf\prieteni-whatsapp-v2.zip`, pus acolo de centru: **7.698 de octeți**, SHA-256 **`8c6178e81e7b444f5cb16c868360704fdd24d07b30c213f95906ed1399e103d9`**. Altă mărime, altă sumă sau fișier lipsă → `oprit`, cu ce ai găsit (nume, octeți, ora), nimic trimis.
+- ce faci, în ordine:
+  0. `git pull`. **`laborator-ocupat.txt` rămâne LIBER** (e o copiere de 7,7 KB, de câteva secunde, placa neatinsă; un OCUPAT „S275” ar opri chatul, iar unealta chatului nu se schimbă pentru asta). Dacă e deja OCUPAT de altcineva → nu pornești, reiei la trezirea următoare.
+  1. SHA-256 și mărimea fișierului din `pentru-tuf`. Trebuie să fie exact cele de mai sus.
+  2. Îl trimiți **așa cum e** spre laptopul TUF, cu aceeași comandă ca la S269 (`tailscale file cp "<cale>" <numele laptopului TUF>:`; numele din `tailscale status`). Dacă nu e un singur TUF limpede, sau comanda cere parolă / setări → `oprit` cu mesajul exact, fără alt drum, fără instalări. Aștepți cod 0.
+  3. SHA-256 al fișierului din `pentru-tuf` **după** trimitere = cel de dinainte (nu l-ai schimbat).
+  4. Raport, `stare: gata` (octeți, SHA-256 înainte / după, ora trimiterii, codul), un rând în `plan/de_la_executant.md`, commit + push.
+- ce scrii: raportul scurt `docs/rapoarte/AAAA-LL-ZZ_HHMM_S275_whatsapp_v2_spre_TUF.md` (octeții, cele două sume, ora începutului și a sfârșitului, codul comenzii). **Niciun nume de calculator, nicio adresă, nicio cheie** (scrii doar „laptopul TUF”).
+- **NU:** nu-l desfaci, nu-l citești, nu-l copiezi în altă parte (nici în `lucru/`, nici în git, nici în hub); nu-l ștergi, nu-l muți, nu-l redenumești; nimic altceva trimis; placa, antrenări, notări — nimic; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal. **În hub nu scrii nimic:** Laboratorul TUF verifică singur suma la primire (M-112); eu duc rezultatul în hub.
+- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S275_whatsapp_v2_spre_TUF.md`
+
 ### S273 — PAGINA DE CHAT DE PE STAȚIE: RĂSPUNS SCURT, RÂNDUL VECHI DE SUS, NUMĂRĂTOAREA PERECHILOR, FIȘIERUL „DATE” (C-220 a–d) — doar procesor + repornirea chatului
 - stare: **gata** (executant, 2 ian 2027 08:47) — chatul repornit 08:44:12 pe 8788 (același model, aceeași bază); proba 232 de litere / 2 fraze / 9,4 s, placa ≤ 1.585 MB / 41 °C; `numara`: 15 schimburi, 13 cu răspuns scris, 0 „bine”, 0 doar „rău”, 2 fără notă → `-date` 13; teste 1934 trec, 1 sărit; laboratorul LIBER (08:46)
 - (anterior) stare: in_lucru (executant, 2 ian 2027 08:35; în Windows, `laborator-ocupat.txt` era LIBER (03:44); niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; chatul S270 pe placă 1.659 MB / 30 °C)
@@ -353,6 +370,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ce scrii: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S273_chat_scurt.md`: ce s-a schimbat, testele (câte trec), ora repornirii, lungimea răspunsului de probă (litere, fraze — nu textul lui), timpul lui, placa (MB, °C), **cifrele `numara`** (doar numere) și câte schimburi are fișierul `-date`.
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio antrenare, nicio notare; nimic instalat, șters sau în hub; niciun text de discuție în git sau în raport; nu schimbi portul, modelul sau baza.
 - raport: `docs/rapoarte/2027-01-02_0847_S273_chat_scurt.md`
+- verificat de supraveghetor (2 ian 11:15): cifrele din raport bat cu starea (proba ≤ 280 de litere, 2 fraze; `numara` 15 = 13 + 0 + 0 + 2; `-date` 13 = cele cu răspuns scris; 1934 trec). **Verdict: gata.**
 
 ### S274 — DE UNDE VIN DISCURSURILE DE PARLAMENT: numărătoare pe rafturile nopții 2 și pe răspunsurile modelului, pentru ponderile nopții 3 — doar procesor, DOAR INFORMATIV
 - stare: **gata** (executant, 2 ian 2027 09:25) — cod 0, 952 s, sumele pachetului și ale modelului după = înainte; semne: 12 fixe + „parlamentului european” (adăugată după citire). Rafturi (123.819 pași, 2.971.656 ferestre): europarl-ro 3.207,66 / 1 mil. (72,3 % ferestre cu semn), dgt-acquis 2.386,07 (cele mai multe semne văzute: 177.424, mai ales „consiliul” / „statele membre”), dgt-tm 1.770, curia 1.044, wikipedia 110; toate 348,80. Adresările de discurs: europarl 4.416 / 4.543 (97,2 %). Răspunsuri (încep / oriunde): EC-1 N2 1 / 1 din 204 · brut 0 (doar proba) · baza chatului 5 / 8 din 15 · 22 de întrebări pe N2 (procesor) 5 / 6. Teste 1942 trec, 1 sărit; laboratorul LIBER (09:25)
@@ -371,6 +389,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - ce scrii: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S274_semne_discurs.md`: lista semnelor, tabelul pe rafturi (simboluri, % din ferestrele nopții 2, semne la 1 mil., ferestre cu semn), cele trei numărători de răspunsuri, ce raft dă cele mai multe semne. **Fără propunere de ponderi** — ponderile nopții 3 le scriu eu din tabel, pe hârtie, și le vede Adrian.
 - **NU:** nicio antrenare; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; pachetul nopții 2, `punct.ck` și stick-ul neatinse; nimic șters, nimic în hub; niciun cuvânt din discuțiile lui Adrian în git.
 - raport: `docs/rapoarte/2027-01-02_0925_S274_semne_discurs.md`
+- verificat de supraveghetor (2 ian 11:15): tabelul adună (semnele 168.341 și ferestrele văzute 2.971.656 = 123.819 × 24); adresările 4.416 / 4.543 = 97,2 %; 1942 trec. **Verdict: gata (informativ).** Ponderile nopții 3 pe hârtie: `plan/linia_noua/ponderi_noaptea_3_hartie.md`. Pentru numărătorile viitoare adaug „dle președinte” / „dnă președintă”.
 
 ### S272 — NOTELE INFORMATIVE ALE LUI N1 ȘI N2: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV (linia nouă §3.5, noaptea 2 §3.5)
 - stare: **gata** (executant, 2 ian 2027 03:59) — cod 0, 73,8 min, sumele după = înainte, laboratorul LIBER (03:44). N1 / N2 (martor S228): română 1,243820 / 1,172439 (1,144049) · `examen_bpb` 1,185571 / 1,182892 (1,509128) · cod 1,536267 / 1,509018 (0,884883) · numere 2,092438 / 2,054178 (0,482243) · fabule 0,856128 / 0,818676 (0,844167) · europarl 1,074285 / 1,056636 (0,777267) · EC-1 N1 1,1204 / 1,0659 (0,2408) · N2 10 / 18 (50) · N3 2 / 2 (168) · N4 13 / 10 (153) · N5 65,2 / 52,0 (84,53). Fără verdict. Teste 1912 trec.

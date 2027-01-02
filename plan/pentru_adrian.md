@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 11:15 — chatul scurt merge; de unde vine „parlamentul” e numărat; ponderile nopții 3 sunt pe hârtie
+
+- **Ce s-a terminat (verificat de mine):** chatul de pe stație a fost repornit la 08:44 pe același port (8788), cu răspunsuri de **cel mult 2 fraze / 280 de litere** și rândul de sus nou. Numărătoarea: **15 schimburi, 13 cu răspunsul scris de tine** — toate 13 sunt în fișierul pentru date. Discuțiile tale sunt toate acolo. Toate testele trec (1942).
+- **De unde vin discursurile:** formulele de tip „domnule președinte” vin **97 %** din discursurile Parlamentului European, deși ele sunt doar ~1 % din ce a citit modelul noaptea trecută. Cred că modelul cade pe ele fiindcă sunt singurul text românesc în forma „cineva vorbește cuiva”. De aceea leacul adevărat sunt **perechile întrebare–răspuns** (ale tale din chat + cele pregătite de bibliotecă), nu doar tăierea parlamentului.
+- **Ponderile nopții 3, pe hârtie** (`plan/linia_noua/ponderi_noaptea_3_hartie.md`): parlamentul de 3 ori mai puțin, celelalte texte de drept european de 2 ori mai puțin (dreptul UE scade de la ~9,5 % la ~4,5 %); locul eliberat îl iau perechile tale (de 8 ori), perechile bibliotecii care trec proba ta, WhatsApp-ul și cărțile tale. Nimic nu pornește fără „da”-ul tău.
+- **Pus în coadă (cu „da”-ul tău din 29 dec / 1 ian): S275** — fișierul WhatsApp curățat a doua oară de centru trimis de pe stație pe laptop, doar copiere, cu suma verificată (cum s-a făcut cu modelul). Executantul nu-l deschide.
+- **Ce rulează:** doar chatul pe stație.
+- **Aștept de la tine:** nimic acum. Când te întorci: dacă ponderile de pe hârtie îți convin pentru noaptea 3.
+
 ## 2 ianuarie 2027, 08:15 — am pus în lucru ce ai cerut după primul chat: răspuns scurt, rândul vechi scos, perechile numărate
 
 - **Ce s-a terminat:** raportul de dimineață (06:45) e scris și bate cu cifrele mele: noaptea 1 NU CREȘTE, noaptea 2 PARȚIAL, toate cele 1912 teste trec, noaptea fără nicio eroare.
@@ -161,12 +170,3 @@
 - **Pus în coadă (aprobat de mine, doar procesor):** S260 (b), adică pachetul amestecului după această rețetă. L-am probat dinainte aici, pe aceleași cifre, și știu suma la care trebuie să iasă. Placa nu se atinge.
 - **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
 - **Aștept de la tine:** nimic acum. Dacă preferi mai puține treceri, bugetul ar scădea la ~2,05 miliarde (~1,5 nopți); spune „mai puține treceri” prin centru. Altfel rămâne cum am scris. Mai târziu, prin centru: „da”-ul pornirii.
-
-## 31 decembrie 2026, 02:15 — textul e curat de examene; începe tăierea lui în simboluri; locul pe disc lămurit
-
-- **Gata, verificat de mine:** S259 — „amestec curat”. În text erau bucăți din examene (mai ales din validările de cărți și Europarl); documentele care le conțin (9.676, ~4,8 % din cuvinte) sunt pe o listă de scos și nu vor intra la învățare. După scoatere: **0 bucăți de examen rămase**. Am refăcut eu adunările și am verificat și sumele din centru: 50 / 50. Textul tău (partea B) nu pierde nimic.
-- **Locul pe disc (ai întrebat la 23:14):** cei „16 GB liberi” sunt pe **stick-ul OS-ului** (D:), nu pe discul principal. Pe discul principal (C:) sunt **99 GB liberi** — nu e criză. Fără pierdere s-ar putea șterge doar ~1,3 GB. Cel mai mare câștig ar fi **hibernarea Windows: 51 GB** — dacă nu o folosești, o poți opri (îți dă centrul pasul). Tabelul întreg îl ai prin centru.
-- **Am prins o greșeală a mea:** textul liniei noi fusese desfăcut pe stick, pe care centrul îl rescrie la probe. **Pus în coadă (aprobat de mine):** S260 (a) — întâi copiază textul pe discul principal și îl verifică 50 / 50, apoi îl taie în simboluri (doar procesor, ≤ 4 h). Pe stick nu se șterge nimic.
-- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (1.856 de teste trec).
-- **Aștept de la tine:** nimic acum. Doar dacă vrei loc: „da” / „nu” la hibernare și la lista de curățenie, prin centru.
-
