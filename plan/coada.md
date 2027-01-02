@@ -358,7 +358,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/…_S277_primirea_N3.md`
 
 ### S276 — PACHETUL „PRIETENI-WHATSAPP-V3” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S275)
-- stare: in_lucru (executant, 2 ian 2027 17:30; `laborator-ocupat.txt` LIBER (09:27), niciun `porneste-test.txt`, `urmatorul-test.txt` cel vechi din 25 dec; fișierul 4.843 octeți, SHA-256 = cea de mai jos)
+- stare: **gata** (executant, 2 ian 2027 17:40) — trimis 17:29:31 spre laptopul TUF, cod 0; 4.843 octeți; SHA-256 înainte = după = `bd804e78…687576`; teste 1942 trec, 1 sărit; laboratorul LIBER, chatul 8788 neatins
+- (anterior) stare: in_lucru (executant, 2 ian 2027 17:29; `laborator-ocupat.txt` LIBER (09:27), niciun `porneste-test.txt`, `urmatorul-test.txt` cel vechi din 25 dec; fișierul 4.843 octeți, SHA-256 = cea de mai jos)
 - (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 17:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 17:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
 - tip: **disc + legătura privată**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări, fără instalări, fără nicio setare schimbată; chatul de pe 8788 rămâne pornit, neatins · fereastră: în Windows, stația LIBERĂ · durată maximă: **30 min**
 - aprobat de: **Adrian** (hub `DECIZII.md` 2 ian 14:48: discuțiile de familie rămân DEOPARTE, pe raft doar cele șase cu oameni din afară; `DECIZII.md` 29 dec 13:27 „… imi dai fisierul sa il dau pe tuf”; hub `COMENZI.md` C-218, nota centrului 2 ian 14:49: „KRONOS: lucrare mica pentru executant, ca S275 — trimite fisierul pe TUF, doar copiere, suma inainte si dupa”; `posta/kronos.md` M-114). Adrian e plecat până pe 5 ian, deci drumul e prin stație.
@@ -371,7 +372,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   4. Raport, `stare: gata` (octeți, SHA-256 înainte / după, ora trimiterii, codul), un rând în `plan/de_la_executant.md`, commit + push.
 - ce scrii: raportul scurt `docs/rapoarte/AAAA-LL-ZZ_HHMM_S276_whatsapp_v3_spre_TUF.md` (octeții, cele două sume, ora începutului și a sfârșitului, codul comenzii). **Niciun nume de calculator, nicio adresă, nicio cheie** (scrii doar „laptopul TUF”).
 - **NU:** nu-l desfaci, nu-l citești, nu-l copiezi în altă parte (nici în `lucru/`, nici în git, nici în hub); nu-l ștergi, nu-l muți, nu-l redenumești; nimic altceva trimis; placa, antrenări, notări — nimic; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal. **În hub nu scrii nimic:** Laboratorul TUF verifică singur suma la primire; eu duc rezultatul în hub.
-- raport: `docs/rapoarte/…_S276_whatsapp_v3_spre_TUF.md`
+- raport: `docs/rapoarte/2027-01-02_1740_S276_whatsapp_v3_spre_TUF.md`
 
 ### S275 — PACHETUL „PRIETENI-WHATSAPP-V2” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S269)
 - stare: **gata** (executant, 2 ian 2027 11:40) — trimis 11:30:01 spre laptopul TUF, cod 0; 7.698 octeți; SHA-256 înainte = după = `8c6178e8…e103d9`; teste 1942 trec, 1 sărit; laboratorul LIBER, chatul 8788 neatins

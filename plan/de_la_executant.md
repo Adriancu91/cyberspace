@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 17:40 — S276 gata: pachetul „prieteni-whatsapp-v3” (4.843 octeți, fără discuțiile de familie) a plecat spre
+  laptopul TUF pe legătura privată, la 17:29, cu cod 0.** Suma fișierului e cea așteptată și n-a fost schimbat. Laboratorul
+  TUF verifică singur suma la primire. Chatul a rămas pornit. Testele: 1942 trec. Nu ai nimic de hotărât. Raportul:
+  `docs/rapoarte/2027-01-02_1740_S276_whatsapp_v3_spre_TUF.md`.
+
 - **2 ian 11:40 — S275 gata: pachetul „prieteni-whatsapp-v2” (7.698 octeți) a plecat spre laptopul TUF pe legătura
   privată, la 11:30, cu cod 0.** Suma fișierului e cea așteptată și n-a fost schimbat. Laboratorul TUF verifică singur suma
   la primire. Chatul a rămas pornit. Testele: 1942 trec. Nu ai nimic de hotărât. Raportul:
