@@ -337,7 +337,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S275 — PACHETUL „PRIETENI-WHATSAPP-V2” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S269)
-- stare: **aprobat** (supraveghetor, 2 ian 2027 11:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 11:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
+- stare: in_lucru (executant, 2 ian 2027 11:30; `laborator-ocupat.txt` LIBER (09:27), niciun `porneste-test.txt`, `urmatorul-test.txt` cel vechi din 25 dec; fișierul 7.698 octeți, SHA-256 = cea de mai jos)
+- (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 11:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 11:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
 - tip: **disc + legătura privată**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără descărcări, fără instalări, fără nicio setare schimbată; chatul de pe 8788 rămâne pornit, neatins · fereastră: în Windows, stația LIBERĂ · durată maximă: **30 min**
 - aprobat de: **Adrian** (hub `DECIZII.md` 29 dec 13:27 „Treci tu prin ele si scoti date personale apoi imi dai fisierul sa il dau pe tuf”, 1 ian 12:57 și 2 ian 05:52; hub `COMENZI.md` C-218, nota centrului 2 ian 10:03: „KRONOS: lucrare mica pentru executant — trimite acest fisier pe TUF pe legatura privata, exact ca la S269”; `posta/kronos.md` M-111). Adrian e plecat până pe 5 ian, deci drumul e prin stație.
 - **Ce fișier:** `C:\Kronos\cyber-test\pentru-tuf\prieteni-whatsapp-v2.zip`, pus acolo de centru: **7.698 de octeți**, SHA-256 **`8c6178e81e7b444f5cb16c868360704fdd24d07b30c213f95906ed1399e103d9`**. Altă mărime, altă sumă sau fișier lipsă → `oprit`, cu ce ai găsit (nume, octeți, ora), nimic trimis.
