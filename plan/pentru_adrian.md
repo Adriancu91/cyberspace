@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 14:15 — fișierul WhatsApp a ajuns pe laptop; nimic nou de pornit
+
+- **Ce s-a terminat (verificat de mine):** S275 — fișierul WhatsApp curățat a doua oară a plecat de pe stație pe laptopul TUF la 11:30, **neschimbat** (aceeași sumă înainte, după și la primire). Executantul nu l-a deschis. Toate testele trec (1942).
+- **Ce a găsit laboratorul în el (doar cifre):** 4 conversații curate din 8 (înainte: 2 din 8); în celelalte 4 au rămas 15 locuri despre viața unor oameni, 6 sigure toate în aceeași conversație. Centrul te-a întrebat deja (13:02) dacă cele de familie rămân deoparte — răspunsul e al tău, nu al meu.
+- **Perechile pentru noaptea 3 sunt numărate (biblioteca + laboratorul):** ~50.000 de definiții, 501 proverbe (11 de scos: vulgare / urâte), ~7.600 de replici de teatru. Se potrivesc cu ponderile mele de pe hârtie; înainte de pachet trec prin filtrul meu față de examene.
+- **Ce rulează:** doar chatul pe stație (8788). **Pus în coadă:** nimic — ziua placa e a testelor OS, iar pe placă nu pornesc nimic cât ești plecat.
+- **Aștept de la tine:** nimic acum. Când te întorci: ponderile nopții 3 și răspunsul la întrebarea centrului despre WhatsApp.
+
 ## 2 ianuarie 2027, 11:15 — chatul scurt merge; de unde vine „parlamentul” e numărat; ponderile nopții 3 sunt pe hârtie
 
 - **Ce s-a terminat (verificat de mine):** chatul de pe stație a fost repornit la 08:44 pe același port (8788), cu răspunsuri de **cel mult 2 fraze / 280 de litere** și rândul de sus nou. Numărătoarea: **15 schimburi, 13 cu răspunsul scris de tine** — toate 13 sunt în fișierul pentru date. Discuțiile tale sunt toate acolo. Toate testele trec (1942).
@@ -162,11 +170,3 @@
 - **Pus în coadă (aprobat de mine, doar procesor, ≤ 3 h):** **S263** — executantul pune pachetul în această formă (~1,41 GB), îl verifică, apoi îl copiază pe stick și îl verifică încă o dată de acolo. Nu se șterge nimic; textul tău nu ajunge în GitHub sau în hub.
 - **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (raportul de dimineață e la locul lui).
 - **Aștept de la tine:** nimic acum. La 11:15 îi dau centrului răspunsul ferm pentru noaptea 31 dec → 1 ian. Mai târziu, prin centru: „da”-ul pornirii.
-
-## 31 decembrie 2026, 05:15 — textul e tăiat în simboluri; am scris rețeta amestecului; urmează pachetul
-
-- **Gata, verificat de mine:** S260 (a). Textul e copiat pe discul principal (50 / 50 egale, pe stick nu s-a atins nimic) și e tăiat în **482,6 milioane de simboluri**, fără documentele cu bucăți din examene. Documentele și cuvintele sunt exact cele de ieri. Toate testele trec.
-- **Spus cinstit:** eu estimasem 630–700 de milioane. **Greșeala e a mea, la socoteală.** Nu lipsește niciun text. Ca bugetul să rămână aproape de cel stabilit, am pus fiecare raft la **numărul maxim de treceri** din regula aprobată (cărțile de 6 ori, Wikipedia de 4 ori, codul de 2 ori, textul tău de 16 ori). Kronos va vedea **~2,42 miliarde de simboluri**, adică 3 % sub ~2,5. Asta înseamnă tot **~2 nopți** (196.607 pași). Riscul să învețe pe de rost e puțin mai mare, dar proba care îl prinde rămâne aceeași.
-- **Pus în coadă (aprobat de mine, doar procesor):** S260 (b), adică pachetul amestecului după această rețetă. L-am probat dinainte aici, pe aceleași cifre, și știu suma la care trebuie să iasă. Placa nu se atinge.
-- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
-- **Aștept de la tine:** nimic acum. Dacă preferi mai puține treceri, bugetul ar scădea la ~2,05 miliarde (~1,5 nopți); spune „mai puține treceri” prin centru. Altfel rămâne cum am scris. Mai târziu, prin centru: „da”-ul pornirii.
