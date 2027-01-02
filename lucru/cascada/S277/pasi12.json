@@ -1,0 +1,84 @@
+{
+ "inceput": "2027-01-02T20:31:49",
+ "pasi": {
+  "1": {
+   "octeti": 127109120,
+   "sha256": "8bd2a9fd7e94a76ee42f22f0d93e120fa144a492055f362ef586d21524014465",
+   "egal_semnal": true,
+   "arhiva_txt_sha": "e1d0dc759c9d33bd4586c19699dd274058f3961e166157c53cc4e2ad0be6c16f",
+   "secunde": 0.3
+  },
+  "2": {
+   "dosar": "C:\\Kronos\\biblioteca\\noaptea_3_20270102",
+   "cod_tar": 0,
+   "stderr": "",
+   "fisiere": [
+    "DESFACUT.tsv",
+    "PLECARE.tsv",
+    "prieteni-whatsapp-v3/numaratori.json",
+    "prieteni-whatsapp-v3/prieteni.jsonl",
+    "prieteni-whatsapp-v3/raport.txt",
+    "wikipedia-ro-domenii/ATRIBUIRE.txt",
+    "wikipedia-ro-domenii/articole.jsonl.gz",
+    "wikipedia-ro-domenii/manifest.json"
+   ],
+   "c_liber_inainte_gib": 90.78,
+   "secunde": 0.2,
+   "PLECARE.tsv": {
+    "in_arhiva": [
+     "PLECARE.tsv"
+    ],
+    "egal_la_octet_cu_repo": [
+     true
+    ]
+   },
+   "DESFACUT.tsv": {
+    "in_arhiva": [
+     "DESFACUT.tsv"
+    ],
+    "egal_la_octet_cu_repo": [
+     true
+    ]
+   },
+   "egale": 6,
+   "total": 6,
+   "diferite": [],
+   "sosire_sha256": "4400e3fe7889643f23e67ef3943c0819a784dc73d6520a983c0387bf9b204aef",
+   "in_afara_listei": [
+    "DESFACUT.tsv",
+    "PLECARE.tsv"
+   ]
+  },
+  "2b": {
+   "cale": "wikipedia-ro-domenii/articole.jsonl",
+   "octeti": 384941662,
+   "sha256": "7a59333fc8258915cdb827c18e4aa2f7032e9d358b0faaf7bee8ae752dd4a6f4",
+   "egal_desfacut": true,
+   "gz_ramas": true,
+   "secunde": 2.5
+  },
+  "2c": {
+   "octeti": 25696,
+   "sha256": "6bd27143be354efbb3cfb8822a2d45fc88b2f592088d88baa8a45964a291127d",
+   "egal": true,
+   "bom": false,
+   "randuri": 536,
+   "randuri_goale": 178,
+   "perechi": 179,
+   "intrebari": 179,
+   "raspunsuri": 179,
+   "randuri_schimbate": 358,
+   "randuri_fara_niciuna": 0,
+   "numerele_lor": [],
+   "crlf": false,
+   "copie": "C:\\Kronos\\biblioteca\\noaptea_3_20270102\\chat-adrian-corectat\\chat-scris-de-adrian-v1.txt",
+   "copie_octeti": 26770,
+   "copie_sha256": "39cba2d005b0543637a814fca6bccab34ea76288643ad453482f4bb6ac6fdc8e",
+   "original_dupa_sha256": "6bd27143be354efbb3cfb8822a2d45fc88b2f592088d88baa8a45964a291127d",
+   "secunde": 0.05
+  }
+ },
+ "gata": "2027-01-02T20:31:53",
+ "sfarsit": "2027-01-02T20:31:53",
+ "c_liber_dupa_gib": 90.31
+}
