@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 17:35 — noaptea 3: drumul textului fără tine, rețeta pe hârtie, cât durează
+
+- **Ce a cerut centrul (17:25, după întrebarea ta „când suntem gata de noaptea 3”):** am răspuns în hub (`integrare/kronos/C-220/RASPUNS-N3.md`, aceeași copie în `plan/linia_noua/reteta_noaptea_3_hartie.md`).
+- **Textul nou poate veni de pe laptop pe stație fără tine:** pe 30 dec ai apăsat o dată pe laptop (nu pe stație), iar setarea a rămas. Laboratorul trimite întâi un fișier mic de probă; dacă i se cere parolă, se oprește și spune.
+- **Rețeta nopții 3, pe hârtie:** pornește din modelul nopții 2, același ceas (12 h); parlamentul și dreptul UE la jumătate și mai puțin; intră chatul tău, perechile bibliotecii (doar ce aprobi tu din proba de 30) și Wikipedia pe domeniile tale (~6 citiri într-o noapte — am scris un semn care ne arată dacă o învață pe de rost).
+- **Cât durează pachetul după ce sosește textul:** ~2–2,5 ore. Am pregătit sarcina de primire (S277), dar nu pornește până nu sunt sumele în centru.
+- **Aștept de la tine (când poți, de pe telefon, prin centru):** proba de 30 a perechilor; dacă WhatsApp-ul intră la antrenare; „da”-ul de pornire al nopții 3.
+
 ## 2 ianuarie 2027, 17:15 — WhatsApp fără familie: trimit pe laptop noul fișier
 
 - **Ce s-a terminat:** nimic nou la Kronos de la 14:15 (executantul n-a avut de lucru; chatul merge pe 8788).
@@ -161,13 +169,5 @@
 - **Ce am făcut:** am pus rețeta și lista bucăților în centru, ca OS-ul să le verifice cu programul lui. Pe stick nu se urcă nimic până nu scrie OS-ul „BUN”. Apoi executantul urcă rețeta pe stick (~30 min), iar centrul repetă proba.
 - **Am scris dinainte și ghicitul meu** pentru rezultatul antrenării (cerut de regulă înainte de pornire): 35 % „crește”, 25 % „parțial”, 40 % „nu crește”. Nu schimbă nicio regulă, e doar ca să se vadă după aceea cât am nimerit.
 - **Noaptea 31 dec → 1 ian:** încă posibilă dacă OS-ul spune „BUN” până pe la 14:00–15:00. Altfel 1 → 2 ianuarie.
-- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
-
-## 31 decembrie 2026, 10:05 — trecere în plus (ai spus „Da” la 10:01): OS-ul a refuzat doar „rețeta” pachetului; am pus reparația în coadă
-
-- **Ce s-a întâmplat:** pachetul liniei noi (S263) e făcut și pus pe stick — l-am verificat eu, cifră cu cifră: bun. La proba de 09:35 OS-ul l-a copiat întreg, dar **a refuzat fișierul cu rețeta**: lipseau câmpurile pe care OS-ul le citește (comanda și setările antrenării). **Greșeala e a mea:** am cerut forma după lista OS-ului, care nu numea aceste câmpuri. Placa n-a rulat nimic, punctul vechi e neatins.
-- **Pus în coadă (aprobat de mine, doar procesor, ≤ 2 h):** **S264** — executantul scrie rețeta în forma OS. Lista exactă a câmpurilor am citit-o eu direct în codul OS-ului (toate, nu doar primul care lipsește). Apoi rețeta trece prin hub, OS-ul o verifică, și abia după „BUN” se urcă pe stick.
-- **De știut (calcul, nu impresie):** am fixat dinainte ceasul antrenării, la fel ca la brațele care au trecut probele. Cu viteza măsurată, cei 196.607 pași țin **~10,4 ore de placă, nu ~2 nopți** (o parte din pași merg de 3 ori mai repede). Kronos vede la fel de mult text (~2,4 miliarde de simboluri).
-- **Noaptea 31 dec → 1 ian:** posibilă doar dacă reparația, verificarea OS și proba centrului se termină până pe la 17:00. Realist: **1 → 2 ianuarie**.
 - **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
 

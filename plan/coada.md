@@ -22,9 +22,11 @@ Formatul unei sarcini:
 ```
 
 Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jos, o listă scurtă cu ce s-a terminat recent
-și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S277**.
+și ce e parcat. Nimic nu s-a șters — textul întreg al oricărei sarcini vechi e în arhivă. Următorul număr liber: **S278**.
 
-**ACUM — 2 ian 2027, 17:15 (supraveghetor): O SARCINĂ NOUĂ `aprobat`, doar copiere: S276 — pachetul `prieteni-whatsapp-v3.zip` (cel fără discuțiile de familie) de pe stație spre laptopul TUF, pe legătura privată, exact ca la S275** (Adrian, hub `DECIZII.md` 2 ian 14:48; `COMENZI.md` C-218, nota centrului 2 ian 14:49; `posta/kronos.md` M-114). Placa neatinsă, chatul de pe 8788 rămâne cum e. Pe placă nimic Kronos cât e Adrian plecat; noaptea 3 tot cere „da”-ul lui.
+**ACUM — 2 ian 2027, 17:35 (supraveghetor): NIMIC NOU DE PORNIT PENTRU TINE. S276 rămâne `aprobat` (doar copiere). Am pregătit S277 (primirea textului nopții 3 de la TUF), cu starea `pregătit — NU porni`: nu o porni până nu scriu aici „SEMNAL S277” cu sumele.** Temei: centrul, hub `posta/kronos.md` M-117 (2 ian 17:25); răspunsul meu: hub `integrare/kronos/C-220/RASPUNS-N3.md` = `plan/linia_noua/reteta_noaptea_3_hartie.md`. Placa neatinsă; noaptea 3 tot cere „da”-ul lui Adrian.
+
+(anterior) **ACUM — 2 ian 2027, 17:15 (supraveghetor): O SARCINĂ NOUĂ `aprobat`, doar copiere: S276 — pachetul `prieteni-whatsapp-v3.zip` (cel fără discuțiile de familie) de pe stație spre laptopul TUF, pe legătura privată, exact ca la S275** (Adrian, hub `DECIZII.md` 2 ian 14:48; `COMENZI.md` C-218, nota centrului 2 ian 14:49; `posta/kronos.md` M-114). Placa neatinsă, chatul de pe 8788 rămâne cum e. Pe placă nimic Kronos cât e Adrian plecat; noaptea 3 tot cere „da”-ul lui.
 
 (anterior) **ACUM — 2 ian 2027, 14:15 (supraveghetor): S275 E GATA ȘI VERIFICAT.** Trimis 11:30 spre laptopul TUF, cod 0, 7.698 octeți, SHA-256 înainte = după = cea din coadă; laboratorul TUF a confirmat aceeași sumă la primire (hub `posta/centru.md` M-112, 11:45). Suita 1942 trec / 1 sărit. **Nicio sarcină nouă:** ziua placa e a testelor OS, iar pe placă nimic Kronos cât e Adrian plecat (până pe 5 ian; hub C-221 nota 2 ian 07:03); noaptea 3 tot cere „da”-ul lui Adrian. Chatul de pe 8788 rămâne pornit, neatins.
 
@@ -339,6 +341,21 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ---
 
 ## Sarcini vii
+
+### S277 — NOAPTEA 3, PRIMIREA: textul nou de pe TUF (Wikipedia pe domenii + perechi-ro), verificat, desfăcut, scurgeri, simboluri — doar procesor + disc
+- stare: **pregătit — NU porni** (supraveghetor, 2 ian 2027 17:35). Devine `aprobat` doar când scriu aici un rând „**SEMNAL S277** (data ora)” cu numele arhivei, octeții și SHA-256 ei, plus `PLECARE.tsv` copiat în `plan/hub_mutare_statie/n3/`.
+- tip: **procesor + disc**, placa neatinsă (`CUDA_VISIBLE_DEVICES=-1`), fără rețea, fără instalări, fără nicio setare schimbată; chatul de pe 8788 rămâne pornit · fereastră: în Windows, stația LIBERĂ, cu regula serii · durată maximă: **3 h**
+- ce faci (după SEMNAL; la prima sumă greșită → `oprit` cu mesajul exact, nimic desfăcut mai departe):
+  0. `git pull`; `laborator-ocupat.txt` = OCUPAT („S277 primirea N3”), la final LIBER.
+  1. Arhiva din „Descărcări” (ca la S261): mărimea și SHA-256 = cele din SEMNAL. Altfel → `oprit`.
+  2. O desfaci cu `tar.exe -xf` în `C:\Kronos\biblioteca\noaptea_3_<data>\` (NU pe D:, stick-ul OS-ului). Fiecare fișier: octeți și SHA-256 față de `plan/hub_mutare_statie/n3/PLECARE.tsv` → `SOSIRE.tsv` („N / N egale”). Arhiva din Descărcări rămâne.
+  3. Scurgerile pe textul NOU (ca la S259: CM-1, R4 zero, validările, EC-1, cu aceleași unelte și praguri): ce găsești se trece în `de_scos.tsv`, nu se schimbă niciun examen.
+  4. Simbolurile rafturilor noi (ca la S260 a), în `lucru/bucati/linia_noua/wikipedia-ro-domenii/` și `lucru/bucati/linia_noua/perechi-ro/<fel>/` (definiții, proverbe, teatru separat), plus chat-kronos (`-date`) și `prieteni-whatsapp-v3` (deja pe stație). Dacă formatul (JSONL, câmpul `text`) nu îl citește unealta, scrii un cititor mic în `unelte/` cu un test (nimic în `kronos/` sau `module/`).
+  5. **NU faci amestecul și nici pachetul**: le scriu eu după alegerea variantei (A / C) și a perechilor.
+- pre-înregistrare: nu e nevoie (fără antrenare); cea a nopții 3 o scriu eu înainte de pachet.
+- aprobat de: supraveghetor, în granițe (granița 3: pregătirea datelor din surse aprobate), după SEMNAL. Temei: hub `posta/kronos.md` M-117 (centrul, 2 ian 17:25, pentru Adrian 16:00: „când suntem gata de noaptea 3”); `DECIZII.md` 30 dec 15:27 p. 9 (textul bibliotecii trece de pe TUF pe stație prin legătura dintre ele).
+- ce scrii: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S277_primirea_N3.md` (sume, N / N, scurgerile găsite, simbolurile pe raft, durata fiecărui pas) + `…_S277_SOSIRE.tsv`. Niciun text în hub.
+- raport: `docs/rapoarte/…_S277_primirea_N3.md`
 
 ### S276 — PACHETUL „PRIETENI-WHATSAPP-V3” DE PE STAȚIE SPRE LAPTOPUL TUF, PE LEGĂTURA PRIVATĂ — doar copiere (ca S275)
 - stare: **aprobat** (supraveghetor, 2 ian 2027 17:15) — la prima rulare în Windows cu stația LIBERĂ; cu regula serii (un `porneste-test.txt` / `urmatorul-test.txt` NOU, scris după 17:15 → nu pornești, lași LIBER și reiei la trezirea următoare)
