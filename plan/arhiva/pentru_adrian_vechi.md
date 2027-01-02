@@ -1,5 +1,13 @@
 # Rezumatele vechi pentru Adrian (scoase din plan/pentru_adrian.md când trec de 20; cele mai noi sus)
 
+## 30 decembrie 2026, 18:05 — trecere în plus (ai spus „Da” la 17:59): executantul primește textul de pe TUF
+
+- **Pus în coadă, aprobat de mine (în granițe):** **S261** — executantul găsește arhiva cu textul trimisă de Laborator pe legătura dintre calculatoare, îi verifică suma față de cea din hub, o desface într-un dosar în afara depozitelor și verifică fiecare fișier (50 de rânduri: româna, „datele noastre”, engleza). Arhiva nu se șterge; textul tău (partea B) rămâne doar pe disc.
+- **Ca să nu se piardă ore:** dacă S261 iese „50 / 50 egale”, S259 (scurgerile examenelor) pornește singură imediat după, fără să mai aștepte trecerea mea.
+- **Ce e nou la centru:** proba candidatului nopții 1 pe placă (17:35–17:54) a ieșit bine la toate punctele C7-0…C7-4 (verdictul îl dă Cyber-GPU); nimic scris peste modelul nopții 2.
+- **Noaptea 31 dec → 1 ian:** posibilă doar dacă S261 + S259 + S260 trec la noapte și mâine dimineață și probele centrului merg din prima; strâns. Realist rămâne **1→2 ianuarie**.
+- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
+
 ## 30 decembrie 2026, 11:20 — trecere scurtă: textul tău din ChatGPT e numărat întreg; Kronos are „Rezumă un document” în OS
 
 - **Biblioteca:** din toate cele 161 de conversații ChatGPT ies **32.731 de cuvinte tastate de tine** + **8.243 dictate**; „datele noastre” ajung la **~53.800 de cuvinte** (față de ~9.100 de azi-noapte). E puțin față de restul textului (~0,12 mil. de simboluri din ~290 mil.), dar e text **al tău**, cu eticheta lui. Devine „gata” doar după probele de câte 30 pe care le verifici tu (M-93, prin centru). Exportul Claude intră după aceleași reguli (hotărârea ta de la 08:57).

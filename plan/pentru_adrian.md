@@ -2,6 +2,17 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 02:15 — notele celor două nopți: noaptea 2 a adus ceva, dar puțin
+
+- **Ce s-a terminat (S271, verificat de mine pe cifre):** notele modelului nopții 1 și ale nopții 2, pe examenul de conversație (CM-1, mai mic = mai bine).
+  - **Noaptea 1 față de Kronos cel vechi: NU CREȘTE** — 1,387 față de 1,373 (cu ~1 % mai rău). Româna e păzită (1,106, sub pragul 1,124).
+  - **Noaptea 2 față de noaptea 1: PARȚIAL** — a scăzut cu 2,6 % (1,351), dar pragul lui „crește” cerea 3 %. Româna s-a îmbunătățit clar (1,042). Nu a învățat textul pe de rost și nu s-a „tocit”.
+  - Doar de știut: modelul nopții 2 e primul din linia nouă care notează puțin **mai bine decât Kronos cel vechi** (1,351 față de 1,373), dar nu destul cât să-i spunem „crește”.
+- **Chatul:** rămâne pe modelul nopții 2 (așa spune regula scrisă dinainte); merge pe stație, pe portul **8788** (nu 8787 — pe 8787 stă încă pagina veche, cu modelul vechi).
+- **Pus în coadă (aprobat de mine, doar procesor, ≤ 3 h): S272** — restul notelor (conversația EC-1, europarl și celelalte), ca să vedem tabloul întreg. Nu schimbă verdictele; chatul nu e atins.
+- **Noaptea 3:** așteaptă text nou și discuțiile tale cu Kronos; pornirea ei o hotărăști tu.
+- **Aștept de la tine:** nimic acum. Când vrei: portul chatului (8788 rămâne, sau pagina veche de pe 8787 să fie înlocuită?).
+
 ## 1 ianuarie 2027, 23:15 — noaptea 2 s-a terminat bine; modelul vine pe stick, apoi laptopul și chatul
 
 - **Ce s-a terminat:** noaptea 2, la 22:17, fără nicio eroare: 123.819 pași, oprită singură la capătul timpului. Greșeala pe text a scăzut puțin: de la ~2,35 la ~2,15 (noaptea 1 ajunsese la ~2,26). E **valabilă** după regulile scrise dinainte (a pornit chiar din modelul nopții 1, nicio cifră stricată, niciun pas sărit). Câștigul e mic, fiindcă a citit același text a ~10-a oară — pentru noaptea 3 trebuie text nou (centrul și biblioteca se ocupă mâine dimineață).
@@ -155,10 +166,3 @@
 - **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
 - **Aștept de la tine:** nimic acum.
 
-## 30 decembrie 2026, 18:05 — trecere în plus (ai spus „Da” la 17:59): executantul primește textul de pe TUF
-
-- **Pus în coadă, aprobat de mine (în granițe):** **S261** — executantul găsește arhiva cu textul trimisă de Laborator pe legătura dintre calculatoare, îi verifică suma față de cea din hub, o desface într-un dosar în afara depozitelor și verifică fiecare fișier (50 de rânduri: româna, „datele noastre”, engleza). Arhiva nu se șterge; textul tău (partea B) rămâne doar pe disc.
-- **Ca să nu se piardă ore:** dacă S261 iese „50 / 50 egale”, S259 (scurgerile examenelor) pornește singură imediat după, fără să mai aștepte trecerea mea.
-- **Ce e nou la centru:** proba candidatului nopții 1 pe placă (17:35–17:54) a ieșit bine la toate punctele C7-0…C7-4 (verdictul îl dă Cyber-GPU); nimic scris peste modelul nopții 2.
-- **Noaptea 31 dec → 1 ian:** posibilă doar dacă S261 + S259 + S260 trec la noapte și mâine dimineață și probele centrului merg din prima; strâns. Realist rămâne **1→2 ianuarie**.
-- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
