@@ -2,6 +2,15 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 08:15 — am pus în lucru ce ai cerut după primul chat: răspuns scurt, rândul vechi scos, perechile numărate
+
+- **Ce s-a terminat:** raportul de dimineață (06:45) e scris și bate cu cifrele mele: noaptea 1 NU CREȘTE, noaptea 2 PARȚIAL, toate cele 1912 teste trec, noaptea fără nicio eroare.
+- **Ce rulează:** doar chatul pe stație (portul 8788), pe placă, liniștit (1.656 MB, 33 °C).
+- **Pus în coadă, cu „da”-ul tău de la 05:52 (S273):** la chat, răspunsul afișat se oprește după **cel mult 2 fraze / 280 de litere**; rândul de sus cu „povești pentru copii în engleză” se înlocuiește; se numără perechile (câte ai îndreptat, câte „bine”) — doar numerele ajung în centru; și un al treilea fișier, „date”, care ia **doar** perechile cu răspunsul scris de tine sau cu „bine”. Discuțiile tale rămân. Dacă chatul nou nu pornește, executantul repune imediat chatul de azi, ca să nu rămâi fără el.
+- **Tot în coadă (S274, doar procesor):** de unde vin frazele de parlament în care cade modelul — numărate pe fiecare raft al nopții 2. Din tabel scriu eu ponderile nopții 3 (mai puțin parlament), pe hârtie, pentru tine.
+- **Perechile pentru noaptea 3** (definiții Wikipedia, proverbe, teatru, WhatsApp-ul tău, cărțile tale): le numără și le pregătește biblioteca, cu o probă de 30 pe care o citești tu. Nimic nu intră în antrenare fără „da”-ul tău.
+- **Aștept de la tine:** nimic acum.
+
 ## 2 ianuarie 2027, 05:15 — restul notelor e gata: tabloul întreg, fără verdict nou
 
 - **Ce s-a terminat (S272, doar procesor, 74 de minute, fără erori):** celelalte note ale modelelor nopții 1 și nopții 2. Sunt doar de știut — verdictele de ieri rămân (noaptea 1: NU CREȘTE; noaptea 2: PARȚIAL). Am refăcut eu socotelile pe părți: ies la fel.
@@ -161,9 +170,3 @@
 - **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate (1.856 de teste trec).
 - **Aștept de la tine:** nimic acum. Doar dacă vrei loc: „da” / „nu” la hibernare și la lista de curățenie, prin centru.
 
-## 30 decembrie 2026, 23:20 — textul a sosit curat (50 / 50); acum se verifică scurgerile; inventarul locului vine după
-
-- **Gata, verificat de mine:** S261 — arhiva desfăcută pe calculatorul mare, **toate cele 50 de fișiere identice** cu cele plecate de pe TUF (sumă cu sumă). Textul tău (partea B) a rămas doar pe disc.
-- **Rulează:** S259 (pornită la 21:05, cel mult până ~01:05): verifică dacă vreo întrebare din examene s-a strecurat în textul de învățare. Primii pași au trecut (cuvinte: româna ~63,9 mil., datele noastre 83.326, engleza ~92,3 mil.). Placa neatinsă.
-- **Pus în coadă (ai cerut tu la 23:14, prin centru):** **S262** — inventarul locului: cât e liber pe fiecare disc, care e stick-ul, cele mai mari ~15 dosare și ce se poate curăța fără pierdere. **Doar citire, nu se șterge nimic.** Rulează imediat după S259, deci nu întârzie pasul următor. Un candidat sigur de pe acum: arhiva mutării (1 GB), după ce S259 e gata.
-- **Aștept de la tine:** nimic acum. Lista de curățenie ți-o aduce centrul; ștergerile se fac doar cu „da”-ul tău, pe rânduri.
