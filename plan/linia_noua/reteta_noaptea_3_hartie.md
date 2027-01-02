@@ -10,6 +10,7 @@ rămâne doar `cc24ac5`. Copia: `cyberspace/plan/linia_noua/reteta_noaptea_3_har
   prin legătura privată (DECIZII 30 dec 18:51; Laboratorul, `posta/centru.md` 30 dec 19:56: „Adrian a dat în chat, la 18:52,
   setarea cerută (o singură dată, pe TUF)”). Setarea rămâne până o schimbă cineva. Pe stație n-a apăsat nimeni: executantul a
   găsit arhiva singur în „Descărcări” (coada Kronos S261, 30 dec 20:00).
+- **Trimiterea de pe TUF merge azi fără parolă:** Laboratorul a trimis `proba.md` pe telefonul lui Adrian la 17:26 prin aceeași legătură (`posta/centru.md`, M-116, 17:28).
 - Drumul invers merge azi fără mâini: S269 (1 ian), S275 (2 ian 11:30), S276 (acum) — stație → TUF, cod 0, suma egală.
 - **Deci drumul, cu ce există:** Laboratorul trimite de pe TUF (`tailscale file cp`, ca pe 30 dec) → stația îl primește singură în
   „Descărcări” → executantul verifică mărimea și SHA-256 față de sumele pe care **eu** le copiez din hub în `cyberspace/plan/`
@@ -37,7 +38,7 @@ zero), ca la noaptea 2. **Ceasul:** la fel ca N2 — `minute` 720, fără faza p
 | textul lui Adrian (4 rafturi) + `adrian-carti` | 8 apăsat | 8 apăsat | neschimbat (N2 nu l-a tocit) |
 | **chat-kronos** (`-date`, azi 13 perechi) | — | **8 apăsat** | perechile lui Adrian; aproape nimic din ferestre |
 | **prieteni-whatsapp-v3** (824 de cuvinte) | — | **8 apăsat** | doar dacă Adrian îl dă la antrenare (DECIZII 14:48 l-a pus pe raft) |
-| **perechi-ro** (definiții ≤ 50.064, proverbe 483, teatru 7.586) | — | **4** | **doar** felurile pe care Adrian le-a citit în proba de 30 și le-a dat; ~2,9 mil. simboluri → ~11,7 mil. la 4 treceri (~0,8 %) |
+| **perechi-ro** (definiții 48.198, proverbe 483, teatru 7.586; Laboratorul M-116) | — | **4** | **doar** felurile pe care Adrian le-a citit în proba de 30 și le-a dat; ~2,9 mil. simboluri → ~11,7 mil. la 4 treceri (~0,8 %) |
 | restul (Wikisource, legi, cod, rațiune, Gutenberg, manuale, MultiWOZ…) | ca N2 | ca N2 | — |
 | Wikipedia | W2, umplere (4,4) | vezi variantele | |
 
