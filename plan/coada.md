@@ -331,7 +331,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S272 — NOTELE INFORMATIVE ALE LUI N1 ȘI N2: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV (linia nouă §3.5, noaptea 2 §3.5)
-- stare: **aprobat** (supraveghetor, 2 ian 2027 02:15) — la prima rulare în Windows cu stația LIBERĂ (poate fi chiar acum). Regula serii: dacă apare un `porneste-test.txt` / `urmatorul-test.txt` NOU, termini pasul în curs, lași LIBER și scrii unde ai rămas.
+- stare: in_lucru (executant, 2 ian 2027 02:32; în Windows, `laborator-ocupat.txt` era LIBER (01:06) → OCUPAT „S272 note informative N1 N2”; niciun `porneste-test.txt` nou; doar procesor, chatul S270 rămâne pe placa 1.582 MB / 32 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 02:15) — la prima rulare în Windows cu stația LIBERĂ (poate fi chiar acum). Regula serii: dacă apare un `porneste-test.txt` / `urmatorul-test.txt` NOU, termini pasul în curs, lași LIBER și scrii unde ai rămas.
 - tip: **procesor** (`CUDA_VISIBLE_DEVICES=-1`, `--dispozitiv cpu`), placa neatinsă — **chatul S270 rămâne singur pe placă, nu-l oprești** · fereastră: în Windows, stația LIBERĂ · durată maximă: **3 h**
 - aprobat de: supraveghetor, în granițe (granița 2: notări pe procesor; granița 5: scripturi mici doar în `lucru/cascada/S272/`). Temei: pre-înregistrările `docs/preinregistrari/2026-12-31_linia_noua.md` §3.5 și `2027-01-01_noaptea_2.md` §3.5 — notele acestea sunt **informative, fără prag**; verdictele S271 sunt deja scrise și **nu se schimbă** după ele.
 - ce faci, în ordine (exact felul S250, pașii 2–3, pe modelele de la S271):
