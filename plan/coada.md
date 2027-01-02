@@ -355,7 +355,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2027-01-02_0847_S273_chat_scurt.md`
 
 ### S274 — DE UNDE VIN DISCURSURILE DE PARLAMENT: numărătoare pe rafturile nopții 2 și pe răspunsurile modelului, pentru ponderile nopții 3 — doar procesor, DOAR INFORMATIV
-- stare: in_lucru (executant, 2 ian 2027 09:00; în Windows, `laborator-ocupat.txt` era LIBER (08:46); niciun `porneste-test.txt`; doar procesor, chatul S273 rămâne pe placă 1.587 MB / 30 °C)
+- stare: **gata** (executant, 2 ian 2027 09:25) — cod 0, 952 s, sumele pachetului și ale modelului după = înainte; semne: 12 fixe + „parlamentului european” (adăugată după citire). Rafturi (123.819 pași, 2.971.656 ferestre): europarl-ro 3.207,66 / 1 mil. (72,3 % ferestre cu semn), dgt-acquis 2.386,07 (cele mai multe semne văzute: 177.424, mai ales „consiliul” / „statele membre”), dgt-tm 1.770, curia 1.044, wikipedia 110; toate 348,80. Adresările de discurs: europarl 4.416 / 4.543 (97,2 %). Răspunsuri (încep / oriunde): EC-1 N2 1 / 1 din 204 · brut 0 (doar proba) · baza chatului 5 / 8 din 15 · 22 de întrebări pe N2 (procesor) 5 / 6. Teste 1942 trec, 1 sărit; laboratorul LIBER (09:25)
+- (anterior) stare: in_lucru (executant, 2 ian 2027 09:00; în Windows, `laborator-ocupat.txt` era LIBER (08:46); niciun `porneste-test.txt`; doar procesor, chatul S273 rămâne pe placă 1.587 MB / 30 °C)
 - (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 08:15) — o pornești **după S273 `gata` sau `oprit`**, în aceeași rulare dacă stația e tot LIBERĂ.
 - tip: **procesor** (`CUDA_VISIBLE_DEVICES=-1`), placa neatinsă (chatul rămâne cum e) · fereastră: în Windows, stația LIBERĂ, regula serii · durată maximă: **2 h**
 - aprobat de: **supraveghetor**, în graniță (2: măsurători / notări; 3: date deja aduse și aprobate; 5: unealtă nouă + teste). Cerută de Adrian prin C-220 (nota 2 ian 05:52: „Kronos propune și ponderile nopții 3: mai puține discursuri de parlament”). Nu e antrenare → fără pre-înregistrare; nu dă verdict.
@@ -369,7 +370,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   6. `laborator-ocupat.txt` = LIBER. Raport, `stare: gata`, un rând în `plan/de_la_executant.md`, commit + push.
 - ce scrii: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S274_semne_discurs.md`: lista semnelor, tabelul pe rafturi (simboluri, % din ferestrele nopții 2, semne la 1 mil., ferestre cu semn), cele trei numărători de răspunsuri, ce raft dă cele mai multe semne. **Fără propunere de ponderi** — ponderile nopții 3 le scriu eu din tabel, pe hârtie, și le vede Adrian.
 - **NU:** nicio antrenare; nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; pachetul nopții 2, `punct.ck` și stick-ul neatinse; nimic șters, nimic în hub; niciun cuvânt din discuțiile lui Adrian în git.
-- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S274_semne_discurs.md`
+- raport: `docs/rapoarte/2027-01-02_0925_S274_semne_discurs.md`
 
 ### S272 — NOTELE INFORMATIVE ALE LUI N1 ȘI N2: cele cinci note + europarl + EC-1, pe procesor — DOAR INFORMATIV (linia nouă §3.5, noaptea 2 §3.5)
 - stare: **gata** (executant, 2 ian 2027 03:59) — cod 0, 73,8 min, sumele după = înainte, laboratorul LIBER (03:44). N1 / N2 (martor S228): română 1,243820 / 1,172439 (1,144049) · `examen_bpb` 1,185571 / 1,182892 (1,509128) · cod 1,536267 / 1,509018 (0,884883) · numere 2,092438 / 2,054178 (0,482243) · fabule 0,856128 / 0,818676 (0,844167) · europarl 1,074285 / 1,056636 (0,777267) · EC-1 N1 1,1204 / 1,0659 (0,2408) · N2 10 / 18 (50) · N3 2 / 2 (168) · N4 13 / 10 (153) · N5 65,2 / 52,0 (84,53). Fără verdict. Teste 1912 trec.

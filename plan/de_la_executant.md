@@ -2,6 +2,13 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 09:25 — S274 gata: am numărat de unde vin frazele de discurs de parlament (doar pe procesor, 16 minute).**
+  Adresările de tipul „domnule președinte” sau „doamnelor și domnilor” vin aproape toate (97 %) din raftul Europarl. Rafturile
+  de lege europeană (dgt, curia) sunt și ele pline de „consiliul” și „statele membre”. Modelul nopții 2 începe cu „…
+  strategie a Parlamentului European” la 5 din 22 de întrebări, inclusiv la „Salut”. Ponderile nopții 3 le scrie
+  supraveghetorul din tabel. Testele: 1942 trec. Nu ai nimic de hotărât. Raportul:
+  `docs/rapoarte/2027-01-02_0925_S274_semne_discurs.md`.
+
 - **2 ian 08:47 — S273 gata: chatul de pe stație dă acum răspunsuri scurte (cel mult 2 fraze, 280 de litere).** Rândul de
   sus al paginii e cel nou. Chatul a fost repornit la 08:44 pe aceeași adresă, cu același model, și discuțiile tale au
   rămas. Până acum ai 15 schimburi: la 13 ai scris tu răspunsul, 2 n-au notă. Cele 13 sunt în fișierul nou „date”, pentru
