@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 11:40 — S275 gata: pachetul „prieteni-whatsapp-v2” (7.698 octeți) a plecat spre laptopul TUF pe legătura
+  privată, la 11:30, cu cod 0.** Suma fișierului e cea așteptată și n-a fost schimbat. Laboratorul TUF verifică singur suma
+  la primire. Chatul a rămas pornit. Testele: 1942 trec. Nu ai nimic de hotărât. Raportul:
+  `docs/rapoarte/2027-01-02_1140_S275_whatsapp_v2_spre_TUF.md`.
+
 - **2 ian 09:25 — S274 gata: am numărat de unde vin frazele de discurs de parlament (doar pe procesor, 16 minute).**
   Adresările de tipul „domnule președinte” sau „doamnelor și domnilor” vin aproape toate (97 %) din raftul Europarl. Rafturile
   de lege europeană (dgt, curia) sunt și ele pline de „consiliul” și „statele membre”. Modelul nopții 2 începe cu „…
