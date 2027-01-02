@@ -266,3 +266,39 @@ Niciun prag CM-1 / CM-X din §3.1, §12.1 nu se mișcă.*
    nu 170.000 din exemplul vechi — cu 170.000 rularea se oprește la ~478 min din 625, cu rata la ~94 % din vârf, fără răcire (R78-1).
    `ore-max` ≥ 12 (ceasul 625 min + ~50 min scrierea punctelor + ~15 min restul; R78-2). Dacă raportul nopții nu arată „oprita la
    bugetul retetei” (sau, cu placa mai iute, „toti cei 196607 pasi”), verdictul §4 se scrie „valabil, cu mențiune: răcirea neterminată”.
+
+## Ce a ieșit
+
+*Scris de raportul de dimineață, 2 ian 2027, 06:44. `unelte/preinregistrare.py --inchide linia_noua` a refuzat („fișierul n-are
+semnul `<!-- scrisa: … -->`”): antrenarea a rulat în OS, nu în jurnalul Kronos. Am scris secțiunea de mână, doar cu cifre deja
+scrise în altă parte; nimic de mai sus nu s-a schimbat.*
+
+- **Noaptea 1 (OS, 31 dec 14:54 → 1 ian ~02:20; raportul `D:\raport\ciclu-auto-20270101-0221.txt`):** „oprita la bugetul
+  retetei dupa pasul 193803 din 196607”, toate pierderile și normele numere; pierderea medie pe ferestre de 500: prima 8,1175 →
+  ultima 2,2628 (faza pe bucăți 8,1175 → 5,2622, doar informativ). Refaceri 0, pași săriți 0, niciun `Stop` în raport.
+- **Modelul de la capătul bugetului:** `model_513_pas_193803.kgr` `7dd7f930…ba14` (505.773.728 o.) →
+  `lucru/note_linia_noua/N1/model.pt` `bc4cc1d0…daa4`.
+- **Pragurile pe reuniune (S271 pasul 2, `praguri.json`, commit dd58f62 împins la 00:32, înaintea notelor):** 14 scoateri,
+  martorul CM-D 1,373410, CM-X 1,020744 → crește ≤ 1,332208 · nu crește ≥ 1,373410 · paza CM-X ≤ 1,153441.
+- **Notele N1 (S271, `docs/rapoarte/2027-01-02_0132_S271_note_N1_N2.md`):** CM-D **1,387232** (311 itemi; CM-O 1,379208,
+  CM-C 1,387969, CM-X 0,859862); paza română (wikipedia_curat + carti_curat) **1,106292**; setul deoparte `diferenta`
+  +0,276203, recita văzut / deoparte 0,0 % / 0,0 %.
+- **Informative (S272):** română pe trei părți 1,243820 (pragul vechi 1,178370 e doar informativ, §16.1), `examen_bpb`
+  1,185571, cod 1,536267, numere 2,092438, fabule 0,856128, europarl 1,074285; EC-1 N1 1,1204, N2 10 / 200, N3 2, N4 13,
+  N5 65,2. R4 zero și RoGPT2 nu s-au făcut.
+
+## Verdictul
+
+*Judecat strict după §3, §4, §5, §12 și §16, cu pragurile neschimbate.*
+
+1. **CM-1:** CM-D(N1) 1,387232 ≥ 1,373410 → **nu crește** (r = 1,387232 / 1,373410 = 1,010064). Valabil: 289 + 298 itemi.
+2. **Paza română (§16.1):** 1,106292 ≤ 1,124434 → **ținută**.
+3. **Paza CM-X (§12.1):** 0,859862 ≤ 1,153441 → **ținută**.
+4. **Semnul „pe de rost” (§3.4):** `diferenta` 0,276203 ≤ 0,30, recita 0,0 ≤ 0,10 → **nu apare** (aproape de prag la `diferenta`).
+5. **Valabilitatea (§5, §16.5):** raportul arată „oprita la bugetul retetei” → fără mențiunea „răcirea neterminată”; pierderile
+   și normele finite; refaceri 0, pași săriți 0, fără `Stop` → **valabil**. „0 nefinite în w / m / v la capăt” și sumele
+   §5.3 nu le-am găsit scrise cu aceste cuvinte în raportul OS; nu le pot măsura eu de aici (supraveghetorul a scris noaptea
+   „la buget, 0 erori”, 1 ian 05:15).
+
+**VERDICT: NU CREȘTE** (CM-1 „nu crește”: 1,387232 față de martor 1,373410; pazele ținute). Același verdict l-a scris
+supraveghetorul la 2 ian, 02:15. Predicția §15: NU CREȘTE 40 %; paza română ținută 60 % (a ieșit ținută); „pe de rost” 45 % (n-a apărut).
