@@ -335,7 +335,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S273 — PAGINA DE CHAT DE PE STAȚIE: RĂSPUNS SCURT, RÂNDUL VECHI DE SUS, NUMĂRĂTOAREA PERECHILOR, FIȘIERUL „DATE” (C-220 a–d) — doar procesor + repornirea chatului
-- stare: **aprobat** (supraveghetor, 2 ian 2027 08:15)
+- stare: in_lucru (executant, 2 ian 2027 08:35; în Windows, `laborator-ocupat.txt` era LIBER (03:44); niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; chatul S270 pe placă 1.659 MB / 30 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 08:15)
 - tip: **procesor** pentru cod și teste (`CUDA_VISIBLE_DEVICES=-1` la teste); placa doar pentru chatul care rulează deja (inferență, ca la S270) · fereastră: în Windows, cu stația LIBERĂ; **regula serii** (un `porneste-test.txt` / `urmatorul-test.txt` nou → nu pornești, iar dacă ai pornit, termini doar pasul curat în care ești și lași chatul cum era) · durată maximă: **2 h**
 - aprobat de: **Adrian** (hub `DECIZII.md` 2 ian 05:52, „= DA, DIRECȚIE (C-220)”; hub `COMENZI.md` C-220, nota centrului 2 ian 05:52, punctele (a)–(d), „lucrare mică pe pagina de chat, fără cod în kronos/”; `posta/kronos.md` M-109). Și în granița 5 (unealtă + teste).
 - **De ce:** Adrian a vorbit cu modelul nopții 2 de pe telefon (~3 s pe răspuns) și a văzut un perete de text: aproape la orice întrebare modelul începe cu o frază de discurs din Parlamentul European. Vrea: (a) răspuns afișat de 1–2 fraze; (b) rândul de sus al paginii („engleză simplă și povești pentru copii … în engleză”) e de la pagina veche; (c) câte perechi a salvat și câte a îndreptat; (d) în date intră **doar** perechile cu răspunsul scris de el sau cu „bine”.
