@@ -2,6 +2,14 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 20:15 — textul nopții 3 a ajuns pe stație; îl pregătim, fără să pornim nimic
+
+- **Ce s-a terminat (verificat de mine):** S276 — WhatsApp v3 (fără familie) a plecat pe laptop la 17:29, neschimbat; testele trec (1942).
+- **Textul nou a venit singur de pe laptop pe stație** (19:26–19:32, fără parolă): Wikipedia pe domeniile tale + WhatsApp v3 curățat. Am dat drumul sarcinii **S277**: executantul verifică sumele, desface, caută scurgeri din examene și face simbolurile — doar procesorul, placa nu e atinsă, nu antrenează nimic.
+- **Setul tău de 179 de perechi (corectat de AI)** intră pe raftul lui separat, etichetat. Forma se potrivește aproape: executantul schimbă doar „Adrian:” în „Întrebare:” și „Kronos:” în „Răspuns:”. Propun să-l citească de **6 ori** într-o noapte (textul scris doar de tine: 8).
+- **Am schimbat o părere:** Wikipedia pe domenii e mai mică decât credeam (~52 mil. de cuvinte, nu 91). Dacă o punem singură, modelul ar citi-o de ~10 ori — prea mult. Propun: domeniile de 2 ori + Wikipedia largă ca umplere (textul tău de domenii e citit tot de ~5 ori).
+- **Aștept de la tine (prin centru, când poți):** „da”-ul de pornire al nopții 3; WhatsApp-ul intră la antrenare da / nu; ponderea setului de 179 (propun 6).
+
 ## 2 ianuarie 2027, 17:35 — noaptea 3: drumul textului fără tine, rețeta pe hârtie, cât durează
 
 - **Ce a cerut centrul (17:25, după întrebarea ta „când suntem gata de noaptea 3”):** am răspuns în hub (`integrare/kronos/C-220/RASPUNS-N3.md`, aceeași copie în `plan/linia_noua/reteta_noaptea_3_hartie.md`).
@@ -162,12 +170,3 @@
 - **De știut pentru pornire (prins de revizie):** în lista nopții trebuie scris numărul întreg de pași (196.607, nu 170.000 ca în exemplul vechi) și ore-max cel puțin 12; altfel noaptea s-ar opri fără „răcire”, fără nicio eroare. Le-am trecut în ciornă; centrul le pune în listă.
 - **Noaptea 31 dec → 1 ian:** încă posibilă dacă stick-ul și proba repetată se termină după-amiază. Altfel 1 → 2 ianuarie.
 - **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
-
-## 31 decembrie 2026, 11:15 — rețeta e reparată și verificată; acum o verifică și OS-ul
-
-- **Gata, verificat de mine:** S264 (a). Fișierul cu rețeta are acum toate câmpurile pe care le citește OS-ul. Am refăcut eu comanda de antrenare din setări și iese la fel, literă cu literă. Toate cifrele se potrivesc (625 de minute, 196.607 pași, 4.718.568 bucăți de text). Toate testele trec (1.872).
-- **Ce am făcut:** am pus rețeta și lista bucăților în centru, ca OS-ul să le verifice cu programul lui. Pe stick nu se urcă nimic până nu scrie OS-ul „BUN”. Apoi executantul urcă rețeta pe stick (~30 min), iar centrul repetă proba.
-- **Am scris dinainte și ghicitul meu** pentru rezultatul antrenării (cerut de regulă înainte de pornire): 35 % „crește”, 25 % „parțial”, 40 % „nu crește”. Nu schimbă nicio regulă, e doar ca să se vadă după aceea cât am nimerit.
-- **Noaptea 31 dec → 1 ian:** încă posibilă dacă OS-ul spune „BUN” până pe la 14:00–15:00. Altfel 1 → 2 ianuarie.
-- **Aștept de la tine:** nimic acum. Mai târziu, prin centru: „da”-ul pornirii.
-

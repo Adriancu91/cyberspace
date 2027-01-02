@@ -82,3 +82,29 @@ alegerea variantei și a perechilor. Cu text sosit până pe **3 ian ~12:00**, p
 seara” se poate, dacă reviziile citesc rețeta dimineața și Adrian spune „da”.
 
 **De la Adrian (prin centru):** „da”-ul de pornire; proba de 30 a perechilor (ce feluri intră); WhatsApp v3 la antrenare da / nu.
+
+## Adus la zi — 2 ian 2027, 20:15 (M-118 și M-119), tot pe hârtie
+
+- **Textul a sosit pe stație** (Laboratorul, M-119 (1), 19:26–19:32, cod 0, fără parolă): `pachet-20270102.tar`, 127.109.120 o.,
+  `8bd2a9fd…4465`. SEMNAL S277 dat (primire + scurgeri + simboluri, doar procesor); amestecul și pachetul NU.
+- **Perechi-ro ies din noaptea 3** (Adrian n-a primit proba; proverbele și teatrul afară, definițiile doar după o probă nouă —
+  DECIZII 2 ian 17:30). Rândul „perechi-ro 4” din tabel devine **0**. Întrebările Oracolului / Cafenelei (107 păstrate de
+  Laborator, M-119 (2)) intră doar după proba nouă citită de Adrian; dacă vin la timp, propun 4 treceri.
+- **Raft nou `chat-adrian-corectat`** (179 de perechi, 3.419 cuvinte; EXCEPȚIE ETICHETATĂ, DECIZII 18:36):
+  - **Forma:** nu e chiar FORMA noastră. Chatul și `-date` folosesc `Întrebare: …` / `Răspuns: …` (FORMA.md,
+    `FORMAT-TEXT-ADRIAN.md` „Dialog”). **Centrul nu trebuie să schimbe nimic:** executantul face o copie în care schimbă
+    doar începutul rândului (`Adrian: ` → `Întrebare: `, `Kronos: ` → `Răspuns: `) și numără (179 / 358 / 0). Rândul gol
+    între perechi e exact ca la noi. Pe viitor, textele lui Adrian pot veni direct cu `Întrebare:` / `Răspuns:`, sau așa — ambele merg.
+  - **Ponderea propusă: 6 treceri** (~6.500 de simboluri SOCOTITE → ~39.000, sub 0,01 % din ferestre). Mai puțin decât cele 8 ale
+    textului scris și îndreptat doar de el (chat-kronos), fiindcă un AI a schimbat vorbele; destul cât să conteze ca formă de
+    dialog. Hotărăște Adrian.
+- **Wikipedia pe domenii e mai mică decât am socotit la 17:35:** raftul „gata” are 121.328 de articole și ~**51,6 mil. de
+  cuvinte** (fără cele cu goluri), nu 91 mil. → ~**98,6 mil. de simboluri** SOCOTITE (1,91 / cuvânt), nu ~174.
+  - **Varianta C (domeniile în locul W2) ar da ~10,3 treceri** pe același text (1.016 / 98,6) — **nu o mai propun**: e aproape
+    dublul a tot ce am rulat (N2: 4,4), iar riscul de „pe de rost” crește.
+  - **Propun acum A′: domeniile 2 treceri fixe + W2 ca umplere (~3,7 treceri).** Textul de pe domenii e văzut ~5,3 ori
+    (2 + ~3,7 × 88,6 %), restul Wikipediei ~3,7 ori (N2: 4,4). Celelalte rânduri ale tabelului rămân.
+  - Semnul „tocește” din pre-înregistrare rămâne obligatoriu. Cifrele exacte (simboluri NUMĂRATE) vin din raportul S277;
+    dacă diferă cu peste 10 % de cele de aici, refac tabelul înainte de pachet.
+- **De la Adrian (prin centru), neschimbat:** „da”-ul de pornire; WhatsApp v3 la antrenare da / nu; acum și: ponderea lui
+  `chat-adrian-corectat` (propun 6) și, dacă vrea, proba nouă a întrebărilor.
