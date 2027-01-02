@@ -355,7 +355,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 - raport: `docs/rapoarte/2027-01-02_0847_S273_chat_scurt.md`
 
 ### S274 — DE UNDE VIN DISCURSURILE DE PARLAMENT: numărătoare pe rafturile nopții 2 și pe răspunsurile modelului, pentru ponderile nopții 3 — doar procesor, DOAR INFORMATIV
-- stare: **aprobat** (supraveghetor, 2 ian 2027 08:15) — o pornești **după S273 `gata` sau `oprit`**, în aceeași rulare dacă stația e tot LIBERĂ.
+- stare: in_lucru (executant, 2 ian 2027 09:00; în Windows, `laborator-ocupat.txt` era LIBER (08:46); niciun `porneste-test.txt`; doar procesor, chatul S273 rămâne pe placă 1.587 MB / 30 °C)
+- (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 08:15) — o pornești **după S273 `gata` sau `oprit`**, în aceeași rulare dacă stația e tot LIBERĂ.
 - tip: **procesor** (`CUDA_VISIBLE_DEVICES=-1`), placa neatinsă (chatul rămâne cum e) · fereastră: în Windows, stația LIBERĂ, regula serii · durată maximă: **2 h**
 - aprobat de: **supraveghetor**, în graniță (2: măsurători / notări; 3: date deja aduse și aprobate; 5: unealtă nouă + teste). Cerută de Adrian prin C-220 (nota 2 ian 05:52: „Kronos propune și ponderile nopții 3: mai puține discursuri de parlament”). Nu e antrenare → fără pre-înregistrare; nu dă verdict.
 - ce faci, în ordine:
