@@ -2,6 +2,16 @@
 
 *Scris de supraveghetor. Cel mai nou rezumat e sus.*
 
+## 2 ianuarie 2027, 05:15 — restul notelor e gata: tabloul întreg, fără verdict nou
+
+- **Ce s-a terminat (S272, doar procesor, 74 de minute, fără erori):** celelalte note ale modelelor nopții 1 și nopții 2. Sunt doar de știut — verdictele de ieri rămân (noaptea 1: NU CREȘTE; noaptea 2: PARȚIAL). Am refăcut eu socotelile pe părți: ies la fel.
+  - **Noaptea 2 e puțin mai bună decât noaptea 1 la tot** (română 1,172 față de 1,244; cod, numere, fabule, europarl).
+  - Față de Kronos cel vechi: la **fabule** noaptea 2 e deja mai bună (0,819 față de 0,844), la română aproape (1,172 față de 1,144); la **cod, numere, europarl** e mult în urmă (le-a văzut puțin în amestec).
+  - **Răspunsurile la întrebări (EC-1) sunt încă slabe:** 18 bune din 200 la chat (cel vechi: 50), la socoteli aproape nimic. Cele 20 de răspunsuri alese la întâmplare sunt în raport: de cele mai multe ori repetă întrebarea sau spune „Da.” / „Nu.”.
+- **Ce rulează:** doar chatul pe stație (portul 8788), pe placă, liniștit (1.582 MB, 32 °C).
+- **Pus în coadă:** nimic — ziua placa e a testelor OS, iar noaptea 3 (cu text nou și discuțiile tale) o hotărăști tu.
+- **Aștept de la tine:** nimic acum. Când vrei: dacă pornim noaptea 3 și portul chatului (8788 rămâne?).
+
 ## 2 ianuarie 2027, 02:15 — notele celor două nopți: noaptea 2 a adus ceva, dar puțin
 
 - **Ce s-a terminat (S271, verificat de mine pe cifre):** notele modelului nopții 1 și ale nopții 2, pe examenul de conversație (CM-1, mai mic = mai bine).
@@ -157,12 +167,3 @@
 - **Rulează:** S259 (pornită la 21:05, cel mult până ~01:05): verifică dacă vreo întrebare din examene s-a strecurat în textul de învățare. Primii pași au trecut (cuvinte: româna ~63,9 mil., datele noastre 83.326, engleza ~92,3 mil.). Placa neatinsă.
 - **Pus în coadă (ai cerut tu la 23:14, prin centru):** **S262** — inventarul locului: cât e liber pe fiecare disc, care e stick-ul, cele mai mari ~15 dosare și ce se poate curăța fără pierdere. **Doar citire, nu se șterge nimic.** Rulează imediat după S259, deci nu întârzie pasul următor. Un candidat sigur de pe acum: arhiva mutării (1 GB), după ce S259 e gata.
 - **Aștept de la tine:** nimic acum. Lista de curățenie ți-o aduce centrul; ștergerile se fac doar cu „da”-ul tău, pe rânduri.
-
-## 30 decembrie 2026, 20:20 — textul a ajuns pe calculatorul mare; i-am dat executantului suma ca să-l desfacă
-
-- **Ce e nou:** după setarea dată de tine pe TUF, Laboratorul a trimis arhiva cu textul (18:55–19:55, 1,004 GB). Executantul a găsit-o la 20:00 și i-a calculat suma, dar nu putea citi hub-ul în rulările automate, așa că a așteptat.
-- **Am verificat eu:** suma arhivei de pe calculatorul mare = suma scrisă de Laborator în hub, cifră cu cifră. Am pus suma și lista de la plecare direct în coadă (`plan/hub_mutare_statie/`), ca executantul să nu mai depindă de hub.
-- **Ce urmează (singur):** S261 desface arhiva și verifică cele 50 de fișiere; dacă ies „50 / 50 egale”, pornește imediat S259 (scurgerile examenelor). Totul pe procesor, placa neatinsă.
-- **Pe placă:** nimic de la Kronos. Nicio problemă de sănătate.
-- **Aștept de la tine:** nimic acum.
-
