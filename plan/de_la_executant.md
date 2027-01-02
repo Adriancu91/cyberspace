@@ -2,6 +2,11 @@
 
 Scris doar de executant, cel mai nou rând sus. Supraveghetorul îl trece în rezumatul din `plan/pentru_adrian.md`.
 
+- **2 ian 08:47 — S273 gata: chatul de pe stație dă acum răspunsuri scurte (cel mult 2 fraze, 280 de litere).** Rândul de
+  sus al paginii e cel nou. Chatul a fost repornit la 08:44 pe aceeași adresă, cu același model, și discuțiile tale au
+  rămas. Până acum ai 15 schimburi: la 13 ai scris tu răspunsul, 2 n-au notă. Cele 13 sunt în fișierul nou „date”, pentru
+  noaptea următoare. Testele: 1934 trec. Nu ai nimic de hotărât. Raportul: `docs/rapoarte/2027-01-02_0847_S273_chat_scurt.md`.
+
 - **2 ian 03:59 — S272 gata: notele de informare ale celor două modele noi, doar pe procesor (74 de minute).** Noaptea 2
   e puțin mai bună decât noaptea 1 la toate notele de text (română 1,172 față de 1,244); ambele sunt mult sub modelul vechi
   de comparație la cod, numere, europarl și la răspunsurile de conversație (EC-1: 10 / 18 corecte din 200 la chat, față de 50).

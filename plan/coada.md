@@ -335,7 +335,8 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
 ## Sarcini vii
 
 ### S273 — PAGINA DE CHAT DE PE STAȚIE: RĂSPUNS SCURT, RÂNDUL VECHI DE SUS, NUMĂRĂTOAREA PERECHILOR, FIȘIERUL „DATE” (C-220 a–d) — doar procesor + repornirea chatului
-- stare: in_lucru (executant, 2 ian 2027 08:35; în Windows, `laborator-ocupat.txt` era LIBER (03:44); niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; chatul S270 pe placă 1.659 MB / 30 °C)
+- stare: **gata** (executant, 2 ian 2027 08:47) — chatul repornit 08:44:12 pe 8788 (același model, aceeași bază); proba 232 de litere / 2 fraze / 9,4 s, placa ≤ 1.585 MB / 41 °C; `numara`: 15 schimburi, 13 cu răspuns scris, 0 „bine”, 0 doar „rău”, 2 fără notă → `-date` 13; teste 1934 trec, 1 sărit; laboratorul LIBER (08:46)
+- (anterior) stare: in_lucru (executant, 2 ian 2027 08:35; în Windows, `laborator-ocupat.txt` era LIBER (03:44); niciun `porneste-test.txt`, `urmatorul-test.txt` e cel vechi din 25 dec; chatul S270 pe placă 1.659 MB / 30 °C)
 - (anterior) stare: **aprobat** (supraveghetor, 2 ian 2027 08:15)
 - tip: **procesor** pentru cod și teste (`CUDA_VISIBLE_DEVICES=-1` la teste); placa doar pentru chatul care rulează deja (inferență, ca la S270) · fereastră: în Windows, cu stația LIBERĂ; **regula serii** (un `porneste-test.txt` / `urmatorul-test.txt` nou → nu pornești, iar dacă ai pornit, termini doar pasul curat în care ești și lași chatul cum era) · durată maximă: **2 h**
 - aprobat de: **Adrian** (hub `DECIZII.md` 2 ian 05:52, „= DA, DIRECȚIE (C-220)”; hub `COMENZI.md` C-220, nota centrului 2 ian 05:52, punctele (a)–(d), „lucrare mică pe pagina de chat, fără cod în kronos/”; `posta/kronos.md` M-109). Și în granița 5 (unealtă + teste).
@@ -351,7 +352,7 @@ Curățenia (C-194, 9 dec 08:15, supraveghetor): sus sunt doar sarcinile vii; jo
   7. `laborator-ocupat.txt` = LIBER. Raport, `stare: gata`, un rând în `plan/de_la_executant.md`, commit (unealta + testele + raportul; **niciun text de discuție**, nici `brut.jsonl`) + push.
 - ce scrii: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S273_chat_scurt.md`: ce s-a schimbat, testele (câte trec), ora repornirii, lungimea răspunsului de probă (litere, fraze — nu textul lui), timpul lui, placa (MB, °C), **cifrele `numara`** (doar numere) și câte schimburi are fișierul `-date`.
 - **NU:** nimic în `kronos/`, `module/`, `config/`, examen, paznic, jurnal; nicio antrenare, nicio notare; nimic instalat, șters sau în hub; niciun text de discuție în git sau în raport; nu schimbi portul, modelul sau baza.
-- raport: `docs/rapoarte/AAAA-LL-ZZ_HHMM_S273_chat_scurt.md`
+- raport: `docs/rapoarte/2027-01-02_0847_S273_chat_scurt.md`
 
 ### S274 — DE UNDE VIN DISCURSURILE DE PARLAMENT: numărătoare pe rafturile nopții 2 și pe răspunsurile modelului, pentru ponderile nopții 3 — doar procesor, DOAR INFORMATIV
 - stare: **aprobat** (supraveghetor, 2 ian 2027 08:15) — o pornești **după S273 `gata` sau `oprit`**, în aceeași rulare dacă stația e tot LIBERĂ.
